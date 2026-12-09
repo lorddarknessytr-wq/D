@@ -1,12 +1,16 @@
-"""YouTube metadata, video, and audio helpers shared by all entry points."""
+"""YouTube metadata, exact available quality selection, and media download helpers."""
 
+import json
 import os
+import shutil
+import subprocess
 from pathlib import Path
 from urllib.parse import urlparse
 
 import yt_dlp
 
 SUPPORTED_QUALITIES = (144, 240, 360, 480, 720, 1080)
+SUPPORTED_AUDIO_QUALITIES = (128, 320)
 VIDEO_EXTENSIONS = {".mp4", ".mkv", ".webm", ".mov", ".m4v"}
 AUDIO_EXTENSIONS = {".mp3", ".m4a", ".opus", ".webm", ".wav"}
 COOKIE_FILE_ENV = "YOUTUBE_COOKIES_FILE"
@@ -54,10 +58,7 @@ def friendly_download_error(error: BaseException) -> str:
             "کوکی تازه و کامل YOUTUBE_COOKIES را بررسی کن؛ IP سرور GitHub نیز ممکن است محدود شده باشد."
         )
     if "requested format is not available" in message:
-        return (
-            "فرمت درخواستی برای این ویدیو در دسترس نیست. ممکن است ویدیو محدود باشد، "
-            "اطلاعات فرمت از طرف یوتیوب ناقص باشد یا ویدیو به PO Token نیاز داشته باشد."
-        )
+        return "کیفیت انتخاب‌شده در حال حاضر در دسترس نیست. لینک را دوباره بفرست تا کیفیت‌های واقعی ویدیو شناسایی شوند."
     if "n challenge solving failed" in message or "javascript challenge" in message:
         return "حل چالش JavaScript یوتیوب ناموفق بود؛ نصب Deno و بسته yt-dlp-ejs را در Workflow بررسی کن."
     if "po token" in message or "proof of origin" in message:
@@ -83,7 +84,7 @@ def normalize_youtube_url(url: str) -> str:
 
 
 def extract_video_info(url: str) -> dict:
-    """Get title, thumbnail, description, duration, and format size estimates."""
+    """Get title, thumbnail, description, duration, and the real available formats."""
     normalized = normalize_youtube_url(url)
     options = _common_options()
     options.update({"skip_download": True, "extract_flat": False, "ignoreerrors": False})
@@ -103,56 +104,79 @@ def _format_size(fmt: dict) -> int | None:
 
 
 def _human_size(size: int | None) -> str:
+    """Render concise sizes without an approximation marker, as requested."""
     if not size or size <= 0:
-        return "حجم نامشخص"
+        return "نامشخص"
     mb = size / (1024 * 1024)
     if mb >= 1024:
-        return f"حدود {mb / 1024:.1f} گیگابایت"
-    return f"حدود {mb:.0f} مگابایت"
+        return f"{mb / 1024:.1f} GB"
+    if mb < 1:
+        return f"{max(1, round(size / 1024))} KB"
+    return f"{round(mb):,} MB"
+
+
+def _estimate_bytes(fmt: dict | None, duration: float, bitrate_key: str = "tbr") -> int | None:
+    if not fmt:
+        return None
+    known = _format_size(fmt)
+    if known:
+        return known
+    try:
+        bitrate = float(fmt.get(bitrate_key) or fmt.get("tbr") or 0)
+        if bitrate > 0 and duration > 0:
+            return int(duration * bitrate * 1000 / 8)
+    except (TypeError, ValueError):
+        pass
+    return None
+
+
+def _has_video(fmt: dict) -> bool:
+    return fmt.get("vcodec") not in (None, "none", "") and isinstance(fmt.get("height"), (int, float))
+
+
+def _has_audio(fmt: dict) -> bool:
+    return fmt.get("acodec") not in (None, "none", "")
+
+
+def get_available_quality_sizes(info: dict) -> dict[int, str]:
+    """Return only exact, downloadable standard resolutions present in metadata."""
+    formats = [item for item in (info.get("formats") or []) if isinstance(item, dict)]
+    duration = float(info.get("duration") or 0)
+    audio_only = [f for f in formats if f.get("vcodec") == "none" and _has_audio(f)]
+    best_audio = max(audio_only, key=lambda f: (float(f.get("abr") or 0), _format_size(f) or 0), default=None)
+    audio_bytes = _estimate_bytes(best_audio, duration, "abr")
+    result: dict[int, str] = {}
+
+    for quality in SUPPORTED_QUALITIES:
+        candidates = [f for f in formats if _has_video(f) and int(f.get("height") or 0) == quality]
+        # A silent video-only stream is not a valid choice unless YouTube also
+        # exposes an audio-only stream that yt-dlp can merge with it.
+        candidates = [f for f in candidates if _has_audio(f) or best_audio is not None]
+        if not candidates:
+            continue
+        chosen = max(candidates, key=lambda f: (float(f.get("fps") or 0), float(f.get("tbr") or 0), _format_size(f) or 0))
+        video_bytes = _estimate_bytes(chosen, duration, "tbr")
+        if _has_audio(chosen):
+            total_bytes = video_bytes
+        elif video_bytes and audio_bytes:
+            total_bytes = video_bytes + audio_bytes
+        else:
+            total_bytes = None
+        result[quality] = _human_size(total_bytes)
+    return result
 
 
 def estimate_quality_sizes(info: dict) -> dict[int, str]:
-    formats = info.get("formats") or []
-    duration = info.get("duration") or 0
+    """Backward-compatible alias used by earlier project modules."""
+    return get_available_quality_sizes(info)
 
-    def estimated_bytes(fmt: dict | None, bitrate_key: str = "tbr") -> int | None:
-        if not fmt:
-            return None
-        known = _format_size(fmt)
-        if known:
-            return known
-        try:
-            bitrate = float(fmt.get(bitrate_key) or fmt.get("tbr") or 0)
-            seconds = float(duration or 0)
-            if bitrate > 0 and seconds > 0:
-                # yt-dlp bitrates are in kbit/s; divide by 8 for bytes.
-                return int(seconds * bitrate * 1000 / 8)
-        except (TypeError, ValueError):
-            pass
-        return None
 
-    audio_only = [f for f in formats if f.get("vcodec") == "none" and f.get("acodec") not in (None, "none")]
-    best_audio = max(audio_only, key=lambda f: (f.get("abr") or 0, _format_size(f) or 0), default=None)
-    audio_size = estimated_bytes(best_audio, "abr")
-    result: dict[int, str] = {}
-    for quality in SUPPORTED_QUALITIES:
-        possible = []
-        for fmt in formats:
-            if fmt.get("vcodec") in (None, "none"):
-                continue
-            height = fmt.get("height")
-            if not isinstance(height, (int, float)) or height > quality:
-                continue
-            possible.append(fmt)
-        selected = max(possible, key=lambda f: (f.get("height") or 0, f.get("fps") or 0, f.get("tbr") or 0, _format_size(f) or 0), default=None)
-        total = None
-        if selected:
-            video_size = estimated_bytes(selected, "tbr")
-            has_audio = selected.get("acodec") not in (None, "none")
-            if video_size:
-                total = video_size if has_audio else (video_size + audio_size if audio_size else None)
-        result[quality] = _human_size(total)
-    return result
+def estimate_audio_sizes(info: dict) -> dict[int, str]:
+    duration = float(info.get("duration") or 0)
+    return {
+        bitrate: _human_size(int(duration * bitrate * 1000 / 8)) if duration > 0 else "نامشخص"
+        for bitrate in SUPPORTED_AUDIO_QUALITIES
+    }
 
 
 def _find_output(target_dir: Path, extensions: set[str], video_id: str | None = None) -> Path:
@@ -162,10 +186,42 @@ def _find_output(target_dir: Path, extensions: set[str], video_id: str | None = 
         candidates = [p for p in target_dir.iterdir() if p.is_file() and p.suffix.lower() in extensions]
     if not candidates:
         raise FileNotFoundError("دانلود تمام شد، اما فایل خروجی پیدا نشد.")
-    return max(candidates, key=lambda path: (path.stat().st_mtime, path.stat().st_size))
+    output = max(candidates, key=lambda path: (path.stat().st_mtime, path.stat().st_size))
+    if output.stat().st_size < 5_000:
+        raise RuntimeError("فایل خروجی غیرعادی و بسیار کوچک است؛ دانلود کامل نشده است.")
+    return output
 
 
-def download_video(url: str, quality: int, output_dir: str | Path) -> Path:
+def _validate_media(path: Path, media_type: str) -> None:
+    """Reject empty/invalid files instead of returning a broken 20 MB container."""
+    ffprobe = shutil.which("ffprobe")
+    if not ffprobe:
+        return
+    result = subprocess.run(
+        [ffprobe, "-v", "error", "-show_entries", "stream=codec_type", "-show_entries", "format=duration", "-of", "json", str(path)],
+        text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=30,
+    )
+    if result.returncode != 0:
+        raise RuntimeError("بررسی سلامت فایل دانلودشده ناموفق بود؛ فایل ناقص یا خراب است.")
+    try:
+        data = json.loads(result.stdout or "{}")
+    except json.JSONDecodeError as exc:
+        raise RuntimeError("اطلاعات سلامت فایل قابل‌خواندن نیست.") from exc
+    stream_types = {item.get("codec_type") for item in data.get("streams", [])}
+    expected = "audio" if media_type == "audio" else "video"
+    if expected not in stream_types:
+        raise RuntimeError("فایل دانلودشده جریان صوتی/تصویری معتبر ندارد و برای ارسال استفاده نشد.")
+    try:
+        duration = float((data.get("format") or {}).get("duration") or 0)
+    except (TypeError, ValueError):
+        duration = 0
+    if duration <= 0:
+        raise RuntimeError("مدت فایل دانلودشده صفر یا نامعتبر است؛ فایل ناقص است.")
+
+
+def download_video(
+    url: str, quality: int, output_dir: str | Path, progress_hook=None, *, exact_quality: bool = True
+) -> Path:
     try:
         quality = int(quality)
     except (TypeError, ValueError) as exc:
@@ -177,18 +233,34 @@ def download_video(url: str, quality: int, output_dir: str | Path) -> Path:
     target_dir = Path(output_dir).resolve()
     target_dir.mkdir(parents=True, exist_ok=True)
     options = _common_options()
+    # Exact height is used for user buttons. The channel watcher may opt into
+    # the best available resolution up to its ceiling instead.
+    format_selector = (
+        f"bv[height={quality}]+ba/b[height={quality}]"
+        if exact_quality else f"bv[height<={quality}]+ba/b[height<={quality}]"
+    )
     options.update({
-        "format": f"bv*[height<={quality}]+ba/b[height<={quality}]/bv*+ba/b",
+        "format": format_selector,
         "merge_output_format": "mp4",
         "outtmpl": str(target_dir / "%(id)s.%(ext)s"),
         "overwrites": True,
     })
+    if progress_hook:
+        options["progress_hooks"] = [progress_hook]
     with yt_dlp.YoutubeDL(options) as ydl:
         info = ydl.extract_info(normalized_url, download=True)
-    return _find_output(target_dir, VIDEO_EXTENSIONS, (info or {}).get("id"))
+    output = _find_output(target_dir, VIDEO_EXTENSIONS, (info or {}).get("id"))
+    _validate_media(output, "video")
+    return output
 
 
-def download_audio(url: str, output_dir: str | Path) -> Path:
+def download_audio(url: str, output_dir: str | Path, quality: int = 128, progress_hook=None) -> Path:
+    try:
+        quality = int(quality)
+    except (TypeError, ValueError) as exc:
+        raise ValueError("کیفیت صدا معتبر نیست.") from exc
+    if quality not in SUPPORTED_AUDIO_QUALITIES:
+        raise ValueError("کیفیت صدا باید 128 یا 320 باشد.")
     normalized_url = normalize_youtube_url(url)
     target_dir = Path(output_dir).resolve()
     target_dir.mkdir(parents=True, exist_ok=True)
@@ -197,8 +269,12 @@ def download_audio(url: str, output_dir: str | Path) -> Path:
         "format": "bestaudio/best",
         "outtmpl": str(target_dir / "%(id)s.%(ext)s"),
         "overwrites": True,
-        "postprocessors": [{"key": "FFmpegExtractAudio", "preferredcodec": "mp3", "preferredquality": "192"}],
+        "postprocessors": [{"key": "FFmpegExtractAudio", "preferredcodec": "mp3", "preferredquality": str(quality)}],
     })
+    if progress_hook:
+        options["progress_hooks"] = [progress_hook]
     with yt_dlp.YoutubeDL(options) as ydl:
         info = ydl.extract_info(normalized_url, download=True)
-    return _find_output(target_dir, AUDIO_EXTENSIONS, (info or {}).get("id"))
+    output = _find_output(target_dir, AUDIO_EXTENSIONS, (info or {}).get("id"))
+    _validate_media(output, "audio")
+    return output

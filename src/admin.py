@@ -10,7 +10,7 @@ from aiogram import F, Router, html
 from aiogram.filters import Command
 from aiogram.types import Message
 
-from src.config import ADMIN
+from src.owner import is_owner_user, remember_owner_chat_id
 from src.db import Database
 from src.repository import download_counts, load_bot_config, save_bot_config
 from src.youtube_channels import poll_channels_once, resolve_channel
@@ -21,7 +21,12 @@ db = Database()
 
 
 def _is_owner(message: Message) -> bool:
-    return bool(message.from_user and message.chat.type == "private" and message.from_user.id == ADMIN)
+    return bool(message.from_user and message.chat.type == "private" and is_owner_user(message.from_user))
+
+
+async def _remember_owner(message: Message) -> None:
+    if message.chat.type == "private" and message.from_user and is_owner_user(message.from_user):
+        await asyncio.to_thread(remember_owner_chat_id, message.chat.id)
 
 
 def _persian_digits(value: str) -> str:
@@ -38,12 +43,14 @@ def _jalali_now() -> str:
 async def tlp_help(message: Message) -> None:
     if not _is_owner(message):
         return
+    await _remember_owner(message)
     text = (
         "<b>راهنمای اختصاصی مالک ربات TLP</b>\n\n"
         "<b>شروع و استفاده عمومی</b>\n"
         "/start — شروع ربات و ثبت کاربر\n"
-        "ارسال لینک یوتیوب — نمایش پیش‌نمایش و کیفیت‌ها\n"
-        "راهنما — توضیح روش دانلود برای کاربران\n\n"
+        "ارسال لینک یوتیوب — نمایش تصویر، عنوان و فقط کیفیت‌های موجود\n"
+        "راهنما — توضیح روش دانلود برای کاربران\n"
+        "دریافت MP3 — انتخاب کیفیت 128 یا 320 کیلوبیت\n\n"
         "<b>مدیریت و آمار</b>\n"
         "/status — تعداد کاربران، کل ویدیوها (شامل آرشیو کانال‌ها)، فایل‌های صوتی و ساعت شمسی\n"
         "/TLPhelp — نمایش همین راهنما (فقط مالک)\n"
@@ -68,6 +75,7 @@ async def tlp_help(message: Message) -> None:
 async def status_command(message: Message) -> None:
     if not _is_owner(message):
         return
+    await _remember_owner(message)
     videos, audios = download_counts()
     config = load_bot_config()
     videos += int(config.get("channel_archived_count", 0))
@@ -86,6 +94,7 @@ async def status_command(message: Message) -> None:
 async def set_join(message: Message) -> None:
     if not _is_owner(message):
         return
+    await _remember_owner(message)
     parts = (message.text or "").split(maxsplit=1)
     if len(parts) < 2 or not re.fullmatch(r"@[A-Za-z0-9_]{5,32}", parts[1].strip()):
         await message.answer("فرمت صحیح: <code>/setjoin @ChannelUsername</code>\nفقط کانال عمومی با نام کاربری قابل استفاده است.")
@@ -117,6 +126,7 @@ async def set_join(message: Message) -> None:
 async def unset_join(message: Message) -> None:
     if not _is_owner(message):
         return
+    await _remember_owner(message)
     config = load_bot_config()
     config["forced_join_channel"] = None
     ok, detail = await asyncio.to_thread(save_bot_config, config)
@@ -129,6 +139,7 @@ async def unset_join(message: Message) -> None:
 async def join_status(message: Message) -> None:
     if not _is_owner(message):
         return
+    await _remember_owner(message)
     channel = load_bot_config().get("forced_join_channel")
     await message.answer(f"کانال عضویت اجباری: <b>{html.quote(channel or 'تنظیم نشده')}</b>")
 
@@ -137,6 +148,7 @@ async def join_status(message: Message) -> None:
 async def add_channel(message: Message) -> None:
     if not _is_owner(message):
         return
+    await _remember_owner(message)
     import os
     if not os.getenv("ALL_FILE_TOKEN") or not os.getenv("ALL_FILE_REPO"):
         await message.answer("ابتدا Secretهای ALL_FILE_TOKEN و ALL_FILE_REPO را در GitHub تنظیم کن و اجرای ربات را دوباره شروع کن.")
@@ -183,6 +195,7 @@ async def add_channel(message: Message) -> None:
 async def list_channels(message: Message) -> None:
     if not _is_owner(message):
         return
+    await _remember_owner(message)
     channels = load_bot_config().get("channels", [])
     if not channels:
         await message.answer("هنوز کانال یوتیوبی برای بررسی ثبت نشده است.")
@@ -200,6 +213,7 @@ async def list_channels(message: Message) -> None:
 async def delete_channel(message: Message) -> None:
     if not _is_owner(message):
         return
+    await _remember_owner(message)
     parts = (message.text or "").split(maxsplit=1)
     if len(parts) < 2:
         await message.answer("فرمت: <code>/delchannel barbari</code>")
@@ -219,6 +233,7 @@ async def delete_channel(message: Message) -> None:
 async def check_channels_now(message: Message) -> None:
     if not _is_owner(message):
         return
+    await _remember_owner(message)
     await message.answer("بررسی فوری کانال‌های ثبت‌شده شروع شد. نتیجه هر ویدیوی جدید به همین پیوی ارسال می‌شود.")
     await poll_channels_once(message.bot)
     await message.answer("بررسی فوری تمام شد.")

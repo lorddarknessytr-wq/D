@@ -7,6 +7,7 @@ from aiogram.enums import ParseMode
 
 from src.Sender.handler import rt as sender_router
 from src.admin import router as admin_router
+from src.branding import branding_request_middleware
 from src.config import TOKEN, validate_config
 from src.download import rt as download_router
 from src.handlers import router
@@ -23,6 +24,7 @@ async def main() -> None:
         timeout=180,
         default=DefaultBotProperties(parse_mode=ParseMode.HTML),
     )
+    bot.session.middleware(branding_request_middleware)
     dp.include_routers(admin_router, sender_router, router, download_router)
     watcher_task = asyncio.create_task(watcher_loop(bot), name="youtube-channel-watcher")
     try:

@@ -12,6 +12,10 @@ try:
 except ValueError:
     ADMIN = 0
 
+# The owner is authorized primarily by their public Telegram username.
+# ADMIN remains an optional numeric fallback and is useful before the owner
+# has opened the bot after deployment.
+OWNER_USERNAME = (os.getenv("OWNER_USERNAME") or "TheLord_Darkness").strip().lstrip("@").casefold()
 DB_PATH = os.getenv("DB_PATH", os.path.join("data", "users.db"))
 
 
@@ -20,7 +24,7 @@ def validate_config() -> None:
         raise RuntimeError(
             "توکن ربات تنظیم نشده است. در GitHub Secrets مقدار TOKEN را بسازید."
         )
-    if ADMIN <= 0:
+    if not OWNER_USERNAME and ADMIN <= 0:
         raise RuntimeError(
-            "شناسه ادمین معتبر نیست. در GitHub Secrets مقدار ADMIN را با عدد شناسه تلگرام تنظیم کنید."
+            "مالک مشخص نشده است؛ OWNER_USERNAME یا شناسه عددی ADMIN را تنظیم کنید."
         )

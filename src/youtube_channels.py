@@ -11,7 +11,7 @@ from pathlib import Path
 import yt_dlp
 from aiogram import Bot, html
 
-from src.config import ADMIN
+from src.owner import get_owner_chat_id
 from src.downloader import _common_options, download_video, extract_video_info
 from src.repository import archive_channel_video, load_bot_config, save_bot_config
 
@@ -76,10 +76,12 @@ def resolve_channel(reference: str) -> dict:
 
 
 async def _notify_owner(bot: Bot, text: str) -> None:
-    if not ADMIN:
+    owner_chat_id = get_owner_chat_id()
+    if not owner_chat_id:
+        logger.warning("Owner chat ID is unknown; owner must send /start to the bot.")
         return
     try:
-        await bot.send_message(ADMIN, text[:4000])
+        await bot.send_message(owner_chat_id, text[:4000])
     except Exception:
         logger.exception("Could not notify owner about watched channel")
 
@@ -129,7 +131,7 @@ async def _poll_channels_once_unlocked(bot: Bot) -> None:
                 title = str(info.get("title") or entry.get("title") or video_id)
                 description = str(info.get("description") or "")
                 with tempfile.TemporaryDirectory(prefix=f"youtuber-{slug}-") as tmp:
-                    file_path = await asyncio.to_thread(download_video, video_url, 1080, tmp)
+                    file_path = await asyncio.to_thread(download_video, video_url, 1080, tmp, exact_quality=False)
                     relative_path, result = await asyncio.to_thread(
                         archive_channel_video,
                         file_path,
