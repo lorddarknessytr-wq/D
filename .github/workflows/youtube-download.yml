@@ -38,6 +38,12 @@ jobs:
           python-version: "3.12"
           cache: pip
 
+      - name: راه‌اندازی Deno برای حل چالش‌های YouTube
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+          cache: true
+
       - name: نصب FFmpeg
         run: |
           sudo apt-get update

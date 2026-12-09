@@ -30,6 +30,12 @@ jobs:
           python-version: "3.12"
           cache: pip
 
+      - name: راه‌اندازی Deno برای حل چالش‌های YouTube
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+          cache: true
+
       - name: بازیابی دیتابیس کاربران
         uses: actions/cache@v6
         with:
