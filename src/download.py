@@ -12,7 +12,12 @@ from aiogram.types import (
     Message,
 )
 
-from src.downloader import SUPPORTED_QUALITIES, download_video, normalize_youtube_url
+from src.downloader import (
+    SUPPORTED_QUALITIES,
+    download_video,
+    friendly_download_error,
+    normalize_youtube_url,
+)
 
 logger = logging.getLogger(__name__)
 rt = Router()
@@ -99,8 +104,5 @@ async def download_selected_quality(call: CallbackQuery) -> None:
                 pass
     except Exception as exc:
         logger.exception("YouTube download/send failed")
-        error_text = str(exc).strip().replace("\n", " ")[:350]
-        await call.message.answer(
-            "دانلود ناموفق بود. ممکن است ویدیو محدود شده باشد یا یوتیوب تغییر کرده باشد.\n"
-            f"جزئیات: {html.quote(error_text or 'خطای نامشخص')}"
-        )
+        user_message = friendly_download_error(exc)
+        await call.message.answer(html.quote(user_message))

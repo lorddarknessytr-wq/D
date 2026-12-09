@@ -1,5 +1,6 @@
 """Shared YouTube downloader used by Telegram and the manual Actions workflow."""
 
+import os
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -7,6 +8,55 @@ import yt_dlp
 
 SUPPORTED_QUALITIES = (144, 240, 360, 480, 720, 1080)
 VIDEO_EXTENSIONS = {".mp4", ".mkv", ".webm", ".mov", ".m4v"}
+COOKIE_FILE_ENV = "YOUTUBE_COOKIES_FILE"
+
+
+def _youtube_cookie_file() -> str | None:
+    """Return a validated Netscape cookie file configured by the runner."""
+    raw_path = (os.getenv(COOKIE_FILE_ENV) or "").strip()
+    if not raw_path:
+        return None
+
+    cookie_path = Path(raw_path).expanduser()
+    if not cookie_path.is_file():
+        raise RuntimeError(
+            "فایل کوکی یوتیوب روی Runner پیدا نشد؛ Secret با نام YOUTUBE_COOKIES را بررسی کنید."
+        )
+
+    try:
+        with cookie_path.open("r", encoding="utf-8-sig", newline=None) as cookie_file:
+            first_line = cookie_file.readline().strip()
+    except OSError as exc:
+        raise RuntimeError("خواندن فایل کوکی یوتیوب ناموفق بود.") from exc
+
+    if first_line not in {"# Netscape HTTP Cookie File", "# HTTP Cookie File"}:
+        raise ValueError(
+            "فرمت کوکی معتبر نیست؛ فایل YOUTUBE_COOKIES باید در قالب Netscape cookies.txt باشد."
+        )
+    return str(cookie_path.resolve())
+
+
+def friendly_download_error(error: BaseException) -> str:
+    """Convert common YouTube authentication failures into actionable Persian text."""
+    message = str(error or "").casefold()
+    bot_check_phrases = (
+        "sign in to confirm",
+        "confirm you’re not a bot",
+        "confirm you're not a bot",
+        "not a bot",
+    )
+    if any(phrase in message for phrase in bot_check_phrases):
+        return (
+            "یوتیوب درخواست دانلود از سرور GitHub Actions را مشکوک تشخیص داده و ورود می‌خواهد.\n"
+            "کوکی معتبر یوتیوب را با نام YOUTUBE_COOKIES در GitHub Secrets مخزن ثبت کن و دوباره اجرا کن.\n"
+            "اگر این Secret از قبل وجود دارد، کوکی‌ها را تازه صادر کن؛ ممکن است IP سرورهای GitHub نیز محدود شده باشد."
+        )
+    if "cookie" in message and ("invalid" in message or "format" in message):
+        return (
+            "فایل کوکی یوتیوب معتبر نیست. فایل باید در قالب Netscape باشد؛ مقدار Secret با نام YOUTUBE_COOKIES را بررسی کن."
+        )
+    detail = str(error or "خطای نامشخص").strip().replace("\n", " ")[:220]
+    return f"دانلود ناموفق بود. جزئیات: {detail}"
 
 
 def normalize_youtube_url(url: str) -> str:
@@ -57,6 +107,9 @@ def download_video(url: str, quality: int, output_dir: str | Path) -> Path:
         "overwrites": True,
         "continuedl": True,
     }
+    cookie_file = _youtube_cookie_file()
+    if cookie_file:
+        options["cookiefile"] = cookie_file
 
     with yt_dlp.YoutubeDL(options) as ydl:
         info = ydl.extract_info(normalized_url, download=True)
