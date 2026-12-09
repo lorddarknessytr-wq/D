@@ -6,6 +6,7 @@ import logging
 import os
 import re
 import tempfile
+import threading
 from pathlib import Path
 
 import yt_dlp
@@ -18,6 +19,11 @@ from src.repository import archive_channel_video, load_bot_config, save_bot_conf
 logger = logging.getLogger(__name__)
 POLL_SECONDS = int(os.getenv("YOUTUBE_CHANNEL_POLL_SECONDS", "600"))
 _POLL_LOCK = asyncio.Lock()
+_CHECK_REQUESTED = threading.Event()
+
+def request_channels_check() -> None:
+    """Wake the single watcher for an owner-requested immediate channel check."""
+    _CHECK_REQUESTED.set()
 
 
 def _channel_url(reference: str) -> str:
@@ -182,8 +188,12 @@ async def poll_channels_once(bot: Bot) -> None:
 
 
 async def watcher_loop(bot: Bot) -> None:
-    """Background watcher. The GitHub Actions runner bounds how long this can run."""
+    """Single background watcher; can be woken by either platform's /checkchannels."""
     await asyncio.sleep(30)
     while True:
         await poll_channels_once(bot)
-        await asyncio.sleep(max(POLL_SECONDS, 120))
+        # threading.Event allows a request from the Rubika worker thread to wake
+        # the watcher without sharing asyncio primitives across event loops.
+        requested = await asyncio.to_thread(_CHECK_REQUESTED.wait, max(POLL_SECONDS, 120))
+        if requested:
+            _CHECK_REQUESTED.clear()

@@ -2,6 +2,9 @@
 from __future__ import annotations
 
 import asyncio
+import base64
+import hashlib
+import hmac
 import inspect
 import logging
 import os
@@ -16,6 +19,7 @@ from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
 import jdatetime
+from cryptography.fernet import Fernet, InvalidToken
 
 from src.downloader import (
     SUPPORTED_AUDIO_QUALITIES,
@@ -33,7 +37,13 @@ from src.repository import (
     download_counts,
     load_platform_state,
     record_platform_user,
+    save_platform_state,
+    load_bot_config,
+    save_bot_config,
+    record_platform_membership,
+    test_all_file_connection,
 )
+from src.youtube_channels import resolve_channel, request_channels_check
 
 logger = logging.getLogger("src.rubika")
 OWNER_USERNAME = (os.getenv("RUBIKA_OWNER_USERNAME") or "Lord_Phantom").strip().lstrip("@").casefold()
@@ -42,15 +52,25 @@ _PENDING: dict[str, dict] = {}
 _PROFILE_CACHE: dict[str, tuple[float, dict]] = {}
 _PROFILE_TTL = 600
 _OWNER_IDS: set[str] = set()
+_OWNER_CHAT_ID: str | None = None
+_SUPPORT_WAITING: dict[str, dict] = {}
+_SUPPORT_PENDING: dict[str, dict] = {}
+_BROADCAST_WAITING: set[str] = set()
+_BROADCAST_PENDING: dict[str, dict] = {}
+_BRAND = "**✨️ TLP Downloader Bot**"
+_MAIN_CHAT_KEYPAD = [["ارتباط با پشتیبانی"], ["راهنما"]]
+_CANCEL_CHAT_KEYPAD = [["لغو /cancel"]]
 
 
 def _is_private_event(event) -> bool:
-    """Use the official private chat GUID prefix (b0) as a reliable fallback."""
-    explicit = getattr(event, "is_pv", None)
-    if explicit is not None:
-        return bool(explicit)
+    """Use MAXRubika's documented is_user flag and b0 chat-id fallback."""
+    is_user = getattr(event, "is_user", None)
+    if is_user is not None:
+        return bool(is_user)
     chat_id = str(getattr(event, "chat_id", "") or "")
-    return chat_id.startswith("b0")
+    if chat_id.startswith("b0"):
+        return True
+    return bool(getattr(event, "is_pv", False))
 
 
 def _field(value, name: str, default=None):
@@ -62,12 +82,161 @@ def _field(value, name: str, default=None):
 
 
 async def _call_api(target, *args, **kwargs):
+    """Call MAXRubika methods on their owning event loop (never move sessions to threads)."""
     result = target(*args, **kwargs)
-
     if inspect.isawaitable(result):
         return await result
-
     return result
+
+
+def _brand(text: str | None) -> str:
+    value = str(text or "")
+    if "TLP Downloader Bot" in value:
+        return value
+    return f"{value.rstrip()}\n\n{_BRAND}" if value.strip() else _BRAND
+
+
+def _owner_fernet() -> Fernet | None:
+    """Derive a stable Fernet key from the Rubika bot token without storing it."""
+    token = (os.getenv("RUBIKA_TOKEN") or "").strip()
+    if not token:
+        return None
+    key = base64.urlsafe_b64encode(
+        hashlib.sha256(("TLP-Rubika-owner-v2:" + token).encode("utf-8")).digest()
+    )
+    return Fernet(key)
+
+
+def _decrypt_legacy_owner_chat_id(value: str) -> str | None:
+    """Read owner IDs encrypted by v2.3's legacy authenticated format."""
+    token = (os.getenv("RUBIKA_TOKEN") or "").strip()
+    if not token or not value:
+        return None
+    try:
+        raw = base64.urlsafe_b64decode(value.encode("ascii"))
+        if len(raw) < 48:
+            return None
+        root = hashlib.sha512(("TLP-Rubika-owner:" + token).encode("utf-8")).digest()
+        enc_key, mac_key = root[:32], root[32:]
+        nonce, tag, cipher = raw[:16], raw[16:48], raw[48:]
+        expected = hmac.new(mac_key, nonce + cipher, hashlib.sha256).digest()
+        if not hmac.compare_digest(tag, expected):
+            return None
+        stream = bytearray()
+        counter = 0
+        while len(stream) < len(cipher):
+            stream.extend(hmac.new(enc_key, b"stream" + nonce + counter.to_bytes(4, "big"), hashlib.sha256).digest())
+            counter += 1
+        return bytes(a ^ b for a, b in zip(cipher, stream)).decode("utf-8")
+    except Exception:
+        logger.debug("Legacy Rubika owner chat ID could not be decrypted", exc_info=True)
+        return None
+
+
+def _encrypt_owner_chat_id(chat_id: str) -> str | None:
+    fernet = _owner_fernet()
+    if not fernet:
+        return None
+    return fernet.encrypt(str(chat_id).encode("utf-8")).decode("ascii")
+
+
+def _decrypt_owner_chat_id(value: str) -> str | None:
+    fernet = _owner_fernet()
+    if not fernet or not value:
+        return None
+    try:
+        return fernet.decrypt(value.encode("ascii")).decode("utf-8")
+    except (InvalidToken, ValueError, UnicodeDecodeError):
+        # Preserve compatibility with owner IDs persisted by v2.3.
+        return _decrypt_legacy_owner_chat_id(value)
+    except Exception:
+        logger.exception("Could not decrypt saved Rubika owner chat ID")
+        return None
+
+
+def _callback_button_id(event) -> str:
+    """Read callback id from MAXRubika dicts and Rubka-style object attributes."""
+    for name in ("button_id", "callback_button_id"):
+        value = _field(event, name)
+        if value is not None and not isinstance(value, (dict, list, tuple)):
+            text = str(value).strip()
+            if text:
+                return text
+
+    containers = [
+        _field(event, "aux_data"),
+        _field(event, "callback_payload"),
+        _field(event, "callback_data"),
+        _field(event, "original_data"),
+    ]
+    keys = ("button_id", "callback_button_id", "id")
+    for container in containers:
+        for key in keys:
+            value = _field(container, key)
+            if value is not None and not isinstance(value, (dict, list, tuple)):
+                text = str(value).strip()
+                if text:
+                    return text
+        for nested_name in ("data", "aux_data", "callback", "inline_message"):
+            nested = _field(container, nested_name)
+            for key in keys:
+                value = _field(nested, key)
+                if value is not None and not isinstance(value, (dict, list, tuple)):
+                    text = str(value).strip()
+                    if text:
+                        return text
+    return ""
+
+
+def _remember_owner_chat_id(chat_id: str) -> None:
+    global _OWNER_CHAT_ID
+    _OWNER_CHAT_ID = str(chat_id)
+    encrypted = _encrypt_owner_chat_id(_OWNER_CHAT_ID)
+    if encrypted:
+        state = load_platform_state("rubika")
+        state.setdefault("settings", {})["owner_chat_id_encrypted"] = encrypted
+        save_platform_state("rubika", state)
+
+
+def _get_owner_chat_id() -> str | None:
+    global _OWNER_CHAT_ID
+    if _OWNER_CHAT_ID:
+        return _OWNER_CHAT_ID
+    state = load_platform_state("rubika")
+    encrypted = state.get("settings", {}).get("owner_chat_id_encrypted")
+    if encrypted:
+        _OWNER_CHAT_ID = _decrypt_owner_chat_id(str(encrypted))
+    return _OWNER_CHAT_ID
+
+
+def _rubika_user_digest(user_id: str) -> str:
+    secret = (os.getenv("RUBIKA_TOKEN") or os.getenv("STATE_HASH_SALT") or "TLP-state").encode("utf-8")
+    return hmac.new(secret, str(user_id).encode("utf-8"), hashlib.sha256).hexdigest()[:32]
+
+
+def _record_rubika_user(user_id: str, chat_id: str) -> None:
+    """Record privacy-preserving user stats and an encrypted private-chat target for /sender."""
+    if not user_id:
+        return
+    record_platform_user("rubika", user_id)
+    if not chat_id:
+        return
+    encrypted = _encrypt_owner_chat_id(chat_id)
+    if not encrypted:
+        return
+    state = load_platform_state("rubika")
+    user = state.setdefault("users", {}).get(_rubika_user_digest(user_id))
+    if user is not None:
+        user["chat_id_encrypted"] = encrypted
+        save_platform_state("rubika", state)
+
+
+def _message_id(event) -> str:
+    return str(getattr(event, "msg_id", None) or getattr(event, "message_id", None) or "")
+
+
+async def _send_text(bot, chat_id: str, text: str, **kwargs):
+    return await _call_api(bot.send_message, chat_id=chat_id, text=_brand(text), **kwargs)
 
 
 async def _profile(bot, event) -> dict:
@@ -92,8 +261,11 @@ async def _profile(bot, event) -> dict:
 async def _is_owner(bot, event) -> bool:
     if not _is_private_event(event):
         return False
+    chat_id = str(getattr(event, "chat_id", "") or "")
     author_id = str(getattr(event, "author_id", "") or "")
     if author_id and author_id in _OWNER_IDS:
+        if chat_id:
+            _remember_owner_chat_id(chat_id)
         return True
     try:
         profile = await _profile(bot, event)
@@ -104,13 +276,15 @@ async def _is_owner(bot, event) -> bool:
     if username == OWNER_USERNAME:
         if author_id:
             _OWNER_IDS.add(author_id)
-        # Never persist the raw Rubika sender/chat ID in the public repository.
+        # The private chat GUID is encrypted before it is saved in state JSON.
+        if chat_id:
+            _remember_owner_chat_id(chat_id)
         return True
     return False
 
 
 async def _reply(event, text: str, **kwargs):
-    return await _call_api(event.reply, text, **kwargs)
+    return await _call_api(event.reply, _brand(text), **kwargs)
 
 
 def _extract_url(text: str) -> str | None:
@@ -145,21 +319,29 @@ def _download_thumbnail(url: str, path: Path) -> bool:
         return False
 
 
-def _size_keyboard(key: str, sizes: dict[int, str], audio_sizes: dict[int, str]) -> list[list[tuple[str, str]]]:
-    rows: list[list[tuple[str, str]]] = []
-    row: list[tuple[str, str]] = []
+def _size_keyboard(key: str, sizes: dict[int, str], audio_sizes: dict[int, str]) -> dict:
+    buttons = []
     for height in sorted(sizes, reverse=True):
-        row.append((f"{height}p | {sizes[height]}", f"rbdl:v:{key}:{height}"))
-        if len(row) == 2:
-            rows.append(row)
-            row = []
-    if row:
-        rows.append(row)
-    rows.append([
-        (f"MP3 {rate} kbps | {audio_sizes.get(rate, 'نامشخص')}", f"rbdl:a:{key}:{rate}")
-        for rate in SUPPORTED_AUDIO_QUALITIES
-    ])
-    return rows
+        buttons.append({
+            "id": f"rbdl:v:{key}:{height}",
+            "type": "Simple",
+            "button_text": f"{height}p | {sizes[height]}"[:64],
+        })
+    for rate in SUPPORTED_AUDIO_QUALITIES:
+        buttons.append({
+            "id": f"rbdl:a:{key}:{rate}",
+            "type": "Simple",
+            "button_text": f"MP3 {rate} kbps | {audio_sizes.get(rate, 'نامشخص')}"[:64],
+        })
+    return {"rows": [{"buttons": buttons[i:i + 2]} for i in range(0, len(buttons), 2)]}
+
+
+def _inline_button_count(keypad: dict, prefix: str) -> int:
+    return sum(
+        1 for row in (keypad or {}).get("rows", [])
+        for button in row.get("buttons", [])
+        if str(button.get("id", "")).startswith(prefix)
+    )
 
 
 async def _send_preview(bot, chat_id: str, info: dict, keypad) -> None:
@@ -169,10 +351,7 @@ async def _send_preview(bot, chat_id: str, info: dict, keypad) -> None:
     text = f"**{title[:350]}**"
     if duration:
         text += f"\nمدت: {minutes}:{seconds:02d}"
-    quality_count = sum(
-        1 for row in (keypad or []) for item in row
-        if isinstance(item, (tuple, list)) and len(item) >= 2 and str(item[1]).startswith("rbdl:v:")
-    )
+    quality_count = _inline_button_count(keypad, "rbdl:v:")
     text += f"\nکیفیت‌های واقعی قابل دانلود: {quality_count} مورد."
     text += "\nفقط کیفیت‌های واقعی موجود در دکمه‌ها نمایش داده شده‌اند؛ یکی را انتخاب کن."
     thumb_url = _thumbnail_url(info)
@@ -184,25 +363,77 @@ async def _send_preview(bot, chat_id: str, info: dict, keypad) -> None:
                     bot.send_image,
                     chat_id=chat_id,
                     image=str(thumb_path),
-                    text=text,
+                    text=_brand(text),
                     inline_keypad=keypad,
                 )
                 return
             except Exception:
                 logger.exception("Rubika preview image send failed; sending text fallback")
-    await _call_api(bot.send_message, chat_id=chat_id, text=text, inline_keypad=keypad)
+    await _send_text(bot, chat_id, text, inline_keypad=keypad)
+
+
+def _rubika_join_settings() -> tuple[str | None, str | None]:
+    config = load_bot_config()
+    channels = config.get("forced_join_channels") or {}
+    links = config.get("forced_join_links") or {}
+    channel = channels.get("rubika")
+    # Backward compatibility: a legacy forced_join_channel is only a Rubika
+    # channel when it is a Rubika GUID (c0...), never a Telegram @username.
+    legacy = config.get("forced_join_channel")
+    if not channel and isinstance(legacy, str) and legacy.startswith("c0"):
+        channel = legacy
+    return (str(channel) if channel else None, str(links.get("rubika") or "") or None)
+
+
+async def _rubika_membership(bot, event) -> tuple[bool, str | None, str | None, bool]:
+    channel, join_link = _rubika_join_settings()
+    if not channel:
+        return True, None, None, False
+    user_id = str(getattr(event, "author_id", "") or "")
+    if not user_id:
+        return False, channel, join_link, True
+    try:
+        method = getattr(bot, "member_is_joined", None) or getattr(bot, "check_join", None)
+        if method is None:
+            raise RuntimeError("MAXRubika متد member_is_joined/check_join را در دسترس قرار نداده است.")
+        result = await _call_api(method, channel, user_id)
+        if isinstance(result, dict):
+            result = _field(result, "is_joined", _field(result, "joined", False))
+        joined = bool(result)
+        await asyncio.to_thread(record_platform_membership, "rubika", user_id, joined, channel)
+        return joined, channel, join_link, False
+    except Exception:
+        logger.exception("Could not verify Rubika required membership")
+        await asyncio.to_thread(record_platform_membership, "rubika", user_id, False, channel)
+        return False, channel, join_link, True
+
+
+async def _prompt_rubika_join(bot, chat_id: str, channel: str | None, join_link: str | None, error: bool = False) -> None:
+    if error:
+        text = "بررسی عضویت در کانال فعلاً ناموفق بود. مطمئن شو ربات در کانال دسترسی لازم را دارد و دوباره تلاش کن."
+    else:
+        text = "برای استفاده از دانلودر ابتدا عضو کانال زیر شو و سپس دکمه بررسی عضویت را بزن."
+    if join_link:
+        text += "\n\nلینک عضویت: " + join_link
+    elif channel:
+        text += "\n\nشناسه کانال: " + channel
+    keypad = {"rows": [{"buttons": [{"id": "rbjoin:check", "type": "Simple", "button_text": "بررسی عضویت"}]}]}
+    await _send_text(bot, chat_id, text, inline_keypad=keypad)
 
 
 async def _handle_link(bot, event, url: str) -> None:
     chat_id = str(getattr(event, "chat_id", "") or "")
-    author_id = str(getattr(event, "author_id", "") or chat_id)
     if not chat_id or not url or not _is_private_event(event):
+        return
+    joined, channel, join_link, join_error = await _rubika_membership(bot, event)
+    if not joined and channel:
+        await _prompt_rubika_join(bot, chat_id, channel, join_link, join_error)
         return
     try:
         profile = await _profile(bot, event)
     except Exception:
         profile = {"username": "", "first_name": "", "last_name": ""}
-    await asyncio.to_thread(record_platform_user, "rubika", author_id)
+    await asyncio.to_thread(_record_rubika_user, author_id, chat_id)
     status = await _reply(event, "در حال دریافت اطلاعات و کیفیت‌های واقعی ویدیو…")
     try:
         info = await asyncio.to_thread(extract_video_info, url)
@@ -237,42 +468,236 @@ async def _handle_link(bot, event, url: str) -> None:
         await _reply(event, friendly_download_error(exc))
 
 
-async def _download_choice(bot, event) -> None:
-    button_id = str(
-        getattr(event, "button_id", None)
-        or getattr(event, "callback_button_id", None)
-        or ""
+def _support_chat_keypad() -> list[list[str]]:
+    return _MAIN_CHAT_KEYPAD
+
+
+def _support_confirmation_keypad(key: str) -> dict:
+    return {
+        "rows": [{
+            "buttons": [
+                {"id": f"rbsup:send:{key}", "type": "Simple", "button_text": "ارسال برای بررسی"},
+                {"id": f"rbsup:cancel:{key}", "type": "Simple", "button_text": "انصراف"},
+            ]
+        }]
+    }
+
+
+async def _start_support(bot, event) -> None:
+    chat_id = str(getattr(event, "chat_id", "") or "")
+    author_id = str(getattr(event, "author_id", "") or "")
+    if not chat_id or not _is_private_event(event):
+        await _reply(event, "ارتباط با پشتیبانی فقط در پیوی ربات امکان‌پذیر است.")
+        return
+    _SUPPORT_WAITING[chat_id] = {"author_id": author_id, "created": time.monotonic()}
+    await _send_text(
+        bot, chat_id,
+        "متن، تصویر یا ویدیوی موردنظرت را ارسال کن تا برای پشتیبانی بفرستم.\nبرای لغو، /cancel را بفرست.",
+        chat_keypad=_CANCEL_CHAT_KEYPAD,
+        resize_keyboard=True,
     )
+
+
+async def _receive_support_content(bot, event, waiting: dict) -> bool:
+    chat_id = str(getattr(event, "chat_id", "") or "")
+    author_id = str(getattr(event, "author_id", "") or "")
+    text = str(getattr(event, "text", "") or "").strip()
+    file_type = str(getattr(event, "file_type", "") or "").casefold()
+    if file_type not in {"image", "video"}:
+        if bool(getattr(event, "is_image", False)):
+            file_type = "image"
+        elif bool(getattr(event, "is_video", False)):
+            file_type = "video"
+    is_media = file_type in {"image", "video"}
+    if not (text and not text.startswith("/") or is_media):
+        await _reply(event, "فقط متن، تصویر یا ویدیو قابل ارسال است. برای لغو /cancel را بفرست.")
+        return True
+    if waiting.get("author_id") and author_id and waiting["author_id"] != author_id:
+        return True
+    source_message_id = _message_id(event)
+    if not source_message_id:
+        await _reply(event, "شناسه پیام دریافت نشد؛ لطفاً محتوایت را یک‌بار دیگر ارسال کن.")
+        return True
+    key = uuid.uuid4().hex[:12]
+    profile = {}
+    try:
+        profile = await _profile(bot, event)
+    except Exception:
+        pass
+    _SUPPORT_PENDING[key] = {
+        "chat_id": chat_id,
+        "author_id": author_id,
+        "message_id": source_message_id,
+        "text": text[:500],
+        "file_type": file_type,
+        "username": profile.get("username") or "",
+        "name": " ".join(x for x in [profile.get("first_name"), profile.get("last_name")] if x).strip() or profile.get("title") or "کاربر روبیکا",
+        "created": time.monotonic(),
+    }
+    _SUPPORT_WAITING.pop(chat_id, None)
+    await _send_text(
+        bot, chat_id,
+        "محتوای شما آماده ارسال برای بررسی پشتیبانی است. ارسال شود؟",
+        inline_keypad=_support_confirmation_keypad(key),
+        chat_keypad=_support_chat_keypad(),
+        resize_keyboard=True,
+    )
+    return True
+
+
+async def _handle_support_callback(bot, event, button_id: str) -> bool:
+    parts = (button_id or "").split(":")
+    if len(parts) != 3 or parts[0] != "rbsup" or parts[1] not in {"send", "cancel"}:
+        return False
+    key = parts[2]
+    pending = _SUPPORT_PENDING.get(key)
+    chat_id = str(getattr(event, "chat_id", "") or "")
+    author_id = str(getattr(event, "author_id", "") or "")
+    if not pending or pending.get("chat_id") != chat_id:
+        await _send_text(bot, chat_id, "این دکمه منقضی شده یا متعلق به گفتگوی دیگری است.")
+        return True
+    if time.monotonic() - float(pending.get("created", 0)) > 3 * 60 * 60:
+        _SUPPORT_PENDING.pop(key, None)
+        await _send_text(bot, chat_id, "مهلت این درخواست تمام شده است؛ لطفاً دوباره از ارتباط با پشتیبانی استفاده کن.")
+        return True
+    if pending.get("author_id") and author_id and pending["author_id"] != author_id:
+        await _send_text(bot, chat_id, "این دکمه برای درخواست کاربر دیگری است.")
+        return True
+    if parts[1] == "cancel":
+        _SUPPORT_PENDING.pop(key, None)
+        await _send_text(bot, chat_id, "درخواست پشتیبانی لغو شد.\nمی‌توانی لینک جدید یا درخواست دیگری بفرستی.", chat_keypad=_support_chat_keypad(), resize_keyboard=True)
+        return True
+
+    if pending.get("processing"):
+        await _send_text(bot, chat_id, "درخواست شما در حال ارسال است؛ لطفاً صبر کن.")
+        return True
+    owner_chat_id = _get_owner_chat_id()
+    if not owner_chat_id:
+        await _send_text(bot, chat_id, "مالک هنوز پیوی ربات روبیکا را فعال نکرده است. مالک باید یک‌بار /start را در روبیکا بفرستد.")
+        return True
+    pending["processing"] = True
+    header = (
+        "📩 درخواست جدید پشتیبانی روبیکا\n"
+        f"نام: {pending.get('name', 'کاربر روبیکا')}\n"
+        f"نام کاربری: @{pending.get('username') or 'ندارد'}\n"
+        f"نوع محتوا: {pending.get('file_type') or 'متن'}\n"
+        f"متن: {pending.get('text') or 'محتوای پیوست‌شده در پیام بعدی است.'}"
+    )
+    try:
+        # Official MAXRubika signature: forward_message(from_chat_id, message_id, to_chat_id).
+        await _call_api(bot.forward_message, pending["chat_id"], pending["message_id"], owner_chat_id)
+        # Keep the branded metadata message last, directly under the forwarded content.
+        await _send_text(bot, owner_chat_id, header)
+    except Exception:
+        pending["processing"] = False
+        logger.exception("Rubika support forwarding failed")
+        await _send_text(bot, chat_id, "ارسال درخواست انجام نشد. لطفاً دوباره تلاش کن؛ محتوایت حذف نشده است.")
+        return True
+    _SUPPORT_PENDING.pop(key, None)
+    await _send_text(
+        bot, chat_id,
+        "✅ درخواستت برای پشتیبانی ارسال شد. می‌توانی پیام یا لینک جدید بفرستی.",
+        chat_keypad=_support_chat_keypad(), resize_keyboard=True,
+    )
+    return True
+
+
+async def _handle_rubika_channel_command(bot, event, text: str) -> bool:
+    """Manage the same data/bot_config.json used by Telegram and its one watcher."""
+    command, _, rest = text.partition(" ")
+    command = command.casefold()
+    if command not in {"/addchannel", "/channels", "/delchannel"}:
+        return False
+    if not await _is_owner(bot, event):
+        await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
+        return True
+    config = await asyncio.to_thread(load_bot_config)
+    channels = config.setdefault("channels", [])
+    if command == "/addchannel":
+        args = rest.split()
+        if len(args) != 2:
+            await _reply(event, "فرمت: /addchannel @Handle slug\nنمونه: /addchannel @Barbari barbari")
+            return True
+        reference, slug = args[0], args[1].lower()
+        if any(item.get("slug") == slug for item in channels):
+            await _reply(event, "این نام پوشه قبلاً ثبت شده است.")
+            return True
+        try:
+            resolved = await asyncio.to_thread(resolve_channel, reference)
+            channels.append({
+                "handle": reference if reference.startswith("@") else resolved.get("title", reference),
+                "slug": slug,
+                "channel_id": resolved["channel_id"],
+                "last_video_id": resolved["last_video_id"],
+                "title": resolved.get("title", reference),
+            })
+            ok, detail = await asyncio.to_thread(save_bot_config, config)
+            await _reply(event, f"{('✅' if ok else '⚠️')} کانال به تنظیم مشترک تلگرام و روبیکا اضافه شد.\n{detail[:350]}")
+        except Exception as exc:
+            logger.exception("Rubika addchannel failed")
+            await _reply(event, "ثبت کانال ناموفق بود: " + str(exc)[:500])
+        return True
+    if command == "/channels":
+        if not channels:
+            await _reply(event, "هیچ کانالی ثبت نشده است.")
+        else:
+            lines = ["کانال‌های مشترک تلگرام و روبیکا:"]
+            for item in channels:
+                lines.append(f"• {item.get('handle', '')} — {item.get('slug', '')} — آخرین ویدیو: {item.get('last_video_id', '-')}")
+            await _reply(event, "\n".join(lines))
+        return True
+    slug = rest.strip().lower()
+    if not slug:
+        await _reply(event, "فرمت: /delchannel barbari")
+        return True
+    before = len(channels)
+    config["channels"] = [item for item in channels if item.get("slug") != slug]
+    if len(config["channels"]) == before:
+        await _reply(event, "کانالی با این نام پیدا نشد.")
+        return True
+    ok, detail = await asyncio.to_thread(save_bot_config, config)
+    await _reply(event, f"{('✅' if ok else '⚠️')} کانال از تنظیم مشترک حذف شد.\n{detail[:350]}")
+    return True
+
+
+async def _download_choice(bot, event) -> None:
+    button_id = _callback_button_id(event)
     parts = button_id.split(":")
     if len(parts) != 4 or parts[0] != "rbdl" or parts[1] not in {"v", "a"}:
+        return
+    chat_id = str(getattr(event, "chat_id", "") or "")
+    author_id = str(getattr(event, "author_id", "") or "")
+    if not chat_id or not _is_private_event(event):
+        return
+    joined, channel, join_link, join_error = await _rubika_membership(bot, event)
+    if not joined and channel:
+        await _prompt_rubika_join(bot, chat_id, channel, join_link, join_error)
         return
     media_type = "video" if parts[1] == "v" else "audio"
     key = parts[2]
     try:
         selected = int(parts[3])
     except ValueError:
-        await _reply(event, "کیفیت انتخاب‌شده معتبر نیست.")
+        await _send_text(bot, chat_id, "کیفیت انتخاب‌شده معتبر نیست.")
         return
     request = _PENDING.get(key)
     if not request or time.monotonic() - request.get("created", 0) > 3 * 60 * 60:
-        await _reply(event, "این پیش‌نمایش منقضی شده است؛ لینک را دوباره بفرست.")
+        await _send_text(bot, chat_id, "این پیش‌نمایش منقضی شده است؛ لینک را دوباره بفرست.")
         return
-    chat_id = str(getattr(event, "chat_id", "") or "")
-    author_id = str(getattr(event, "author_id", "") or "")
-    if chat_id != request["chat_id"] or author_id != request["author_id"]:
-        await _reply(event, "این دکمه متعلق به درخواست کاربر دیگری است.")
+    if chat_id != request["chat_id"] or (author_id and author_id != request["author_id"]):
+        await _send_text(bot, chat_id, "این دکمه متعلق به درخواست کاربر دیگری است.")
         return
     if request.get("processing"):
-        await _reply(event, "این دانلود قبلاً شروع شده است؛ لطفاً صبر کن.")
+        await _send_text(bot, chat_id, "این دانلود قبلاً شروع شده است؛ لطفاً صبر کن.")
         return
     if media_type == "video" and selected not in request.get("sizes", {}):
-        await _reply(event, "این کیفیت در فهرست واقعی ویدیو نیست؛ لینک را دوباره ارسال کن.")
+        await _send_text(bot, chat_id, "این کیفیت در فهرست واقعی ویدیو نیست؛ لینک را دوباره ارسال کن.")
         return
     if media_type == "audio" and selected not in SUPPORTED_AUDIO_QUALITIES:
-        await _reply(event, "کیفیت صوت باید 128 یا 320 باشد.")
+        await _send_text(bot, chat_id, "کیفیت صوت باید 128 یا 320 باشد.")
         return
     request["processing"] = True
-    await _reply(event, "⏳ در حال دانلود و آماده‌سازی فایل…")
+    await _send_text(bot, chat_id, "⏳ در حال دانلود و آماده‌سازی فایل…")
     try:
         with tempfile.TemporaryDirectory(prefix="rubika-youtube-") as tmp:
             if media_type == "video":
@@ -294,19 +719,69 @@ async def _download_choice(bot, event) -> None:
                 description=request.get("description", ""),
                 platform="rubika",
             )
-            caption = f"{request['title'][:350]}\nکیفیت: {quality_label}\n✨️ TLP Downloader Bot"
+            caption = _brand(f"{request['title'][:350]}\nکیفیت: {quality_label}")
             if media_type == "audio":
                 await _call_api(bot.send_music, chat_id=chat_id, music=str(saved_path), text=caption[:2000])
             else:
                 await _call_api(bot.send_video, chat_id=chat_id, video=str(saved_path), text=caption[:2000])
-            await _reply(event, "✅ فایل ارسال شد. می‌توانید لینک جدید ارسال کنید.")
+            await _send_text(bot, chat_id, "✅ فایل ارسال شد. می‌توانید لینک جدید ارسال کنید.")
             if not pushed:
-                await _reply(event, "⚠️ ارسال انجام شد، اما ذخیره دائمی در مخزن اصلی ناموفق بود: " + detail[:300])
+                await _send_text(bot, chat_id, "⚠️ ارسال انجام شد، اما ذخیره دائمی در مخزن اصلی ناموفق بود: " + detail[:300])
         _PENDING.pop(key, None)
     except Exception as exc:
         logger.exception("Rubika download/send failed")
         request["processing"] = False
-        await _reply(event, "❌ دانلود ناموفق بود: " + friendly_download_error(exc)[:700])
+        await _send_text(bot, chat_id, "❌ دانلود ناموفق بود: " + friendly_download_error(exc)[:700])
+
+
+def _broadcast_confirmation_keypad(key: str) -> dict:
+    return {"rows": [{"buttons": [
+        {"id": f"rbbroadcast:send:{key}", "type": "Simple", "button_text": "تأیید و ارسال"},
+        {"id": f"rbbroadcast:cancel:{key}", "type": "Simple", "button_text": "لغو"},
+    ]}]}
+
+
+async def _handle_broadcast_callback(bot, event, button_id: str) -> bool:
+    parts = (button_id or "").split(":")
+    if len(parts) != 3 or parts[0] != "rbbroadcast" or parts[1] not in {"send", "cancel"}:
+        return False
+    key = parts[2]
+    pending = _BROADCAST_PENDING.get(key)
+    chat_id = str(getattr(event, "chat_id", "") or "")
+    if not pending or pending.get("owner_chat_id") != chat_id:
+        await _send_text(bot, chat_id, "این درخواست ارسال همگانی منقضی شده یا معتبر نیست.")
+        return True
+    if not await _is_owner(bot, event):
+        await _send_text(bot, chat_id, "این دکمه فقط برای مالک فعال است.")
+        return True
+    if parts[1] == "cancel":
+        _BROADCAST_PENDING.pop(key, None)
+        await _send_text(bot, chat_id, "ارسال همگانی لغو شد.", chat_keypad=_MAIN_CHAT_KEYPAD)
+        return True
+    if pending.get("processing"):
+        await _send_text(bot, chat_id, "ارسال همگانی در حال اجراست؛ لطفاً صبر کن.")
+        return True
+    pending["processing"] = True
+    state = load_platform_state("rubika")
+    recipients = set()
+    for user in (state.get("users") or {}).values():
+        encrypted = user.get("chat_id_encrypted") if isinstance(user, dict) else None
+        target = _decrypt_owner_chat_id(str(encrypted)) if encrypted else None
+        if target and target != chat_id:
+            recipients.add(target)
+    sent = failed = 0
+    for target in sorted(recipients):
+        try:
+            await _call_api(bot.forward_message, chat_id, pending["message_id"], target)
+            await _send_text(bot, target, "✨️ TLP Downloader Bot")
+            sent += 1
+        except Exception:
+            failed += 1
+            logger.debug("Rubika broadcast failed for a recipient", exc_info=True)
+        await asyncio.sleep(0.04)
+    _BROADCAST_PENDING.pop(key, None)
+    await _send_text(bot, chat_id, f"ارسال همگانی تمام شد.\n✅ موفق: {sent}\n❌ ناموفق: {failed}", chat_keypad=_MAIN_CHAT_KEYPAD)
+    return True
 
 
 def build_rubika_bot(token: str):
@@ -319,17 +794,48 @@ def build_rubika_bot(token: str):
 
     @bot.on_command("start")
     async def start_handler(bot, event):
-        author_id = str(getattr(event, "author_id", "") or getattr(event, "chat_id", ""))
-        if author_id:
-            await asyncio.to_thread(record_platform_user, "rubika", author_id)
-        await _reply(event, "سلام! لینک یوتیوب را بفرست تا تصویر و کیفیت‌های واقعی آن را نمایش بدهم.\n\n✨️ TLP Downloader Bot")
+        chat_id = str(getattr(event, "chat_id", "") or "")
+        author_id = str(getattr(event, "author_id", "") or "")
+        if author_id and chat_id and _is_private_event(event):
+            await asyncio.to_thread(_record_rubika_user, author_id, chat_id)
+        if _is_private_event(event):
+            try:
+                await _is_owner(bot, event)
+            except Exception:
+                logger.exception("Could not remember Rubika owner on /start")
+        await _send_text(
+            bot,
+            str(getattr(event, "chat_id", "")),
+            "سلام! لینک یوتیوب را بفرست تا تصویر و کیفیت‌های واقعی آن را نمایش بدهم.\nبرای ارتباط با پشتیبانی از دکمه پایین استفاده کن.",
+            chat_keypad=_MAIN_CHAT_KEYPAD,
+            resize_keyboard=True,
+        )
 
     @bot.on_command("TLPhelp")
+    @bot.on_command("tlphelp")
     async def help_owner_handler(bot, event):
         if not await _is_owner(bot, event):
             await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
             return
-        await _reply(event, "**راهنمای مالک TLP در روبیکا**\n\n/start — شروع\n/status — آمار کاربران و دانلودها\n/TLPhelp — همین راهنما\nارسال لینک یوتیوب — پیش‌نمایش و انتخاب کیفیت‌های واقعی\nMP3 — کیفیت‌های 128 و 320 kbps\n\nشناسه مالک: @Lord_Phantom\n✨️ TLP Downloader Bot")
+        await _reply(event,
+            "**راهنمای مالک TLP در روبیکا**\n\n"
+            "/start — شروع و نمایش کیبورد\n"
+            "/status — آمار کاربران و دانلودها\n"
+            "/TLPhelp — راهنمای مالک\n"
+            "/sender — ارسال همگانی متن/عکس/ویدیو به کاربران ثبت‌شده\n"
+            "/testallfile — آزمایش خواندن/نوشتن مخزن All-file\n"
+            "/setjoin c0... [لینک] — تنظیم عضویت اجباری روبیکا\n"
+            "/unsetjoin — غیرفعال‌کردن عضویت اجباری روبیکا\n"
+            "/joinstatus — نمایش وضعیت عضویت اجباری دو پلتفرم\n"
+            "/addchannel @Handle slug — افزودن کانال مشترک یوتیوب\n"
+            "/channels — نمایش کانال‌های مشترک\n"
+            "/delchannel slug — حذف کانال\n"
+            "/checkchannels — درخواست بررسی فوری کانال‌های مشترک\n"
+            "ارتباط با پشتیبانی — ثبت پیام، عکس یا ویدیو برای مالک\n"
+            "/cancel — لغو عملیات جاری\n"
+            "ارسال لینک یوتیوب — نمایش پیش‌نمایش و کیفیت‌های واقعی\n"
+            "MP3 — کیفیت‌های 128 و 320 kbps\n\n"
+            "مالک: @Lord_Phantom")
 
     @bot.on_command("status")
     async def status_owner_handler(bot, event):
@@ -338,30 +844,178 @@ def build_rubika_bot(token: str):
             return
         state = await asyncio.to_thread(load_platform_state, "rubika")
         stats = state.get("stats", {})
+        config = await asyncio.to_thread(load_bot_config)
         now = datetime.now(ZoneInfo("Asia/Tehran"))
         jalali = jdatetime.datetime.fromgregorian(datetime=now.replace(tzinfo=None)).strftime("%Y/%m/%d - %H:%M")
-        videos = int(stats.get("video_downloads", 0))
+        videos = int(stats.get("video_downloads", 0)) + int(config.get("channel_archived_count", 0))
         audios = int(stats.get("audio_downloads", 0))
         users = int(stats.get("users", 0))
-        await _reply(event, f"**وضعیت ربات روبیکا**\n\n👥 کاربران ثبت‌شده: {users}\n🎬 ویدیوها: {videos}\n🎵 صوت‌ها: {audios}\n📦 کل دانلودها: {int(stats.get('downloads', 0))}\n🕒 {jalali}\n\n✨️ TLP Downloader Bot")
+        forced = (config.get("forced_join_channels") or {}).get("rubika") or "غیرفعال"
+        await _reply(event, f"**وضعیت ربات روبیکا**\n\n👥 کاربران ثبت‌شده: {users}\n🎬 ویدیوها: {videos}\n🎵 صوت‌ها: {audios}\n📦 کل دانلودها: {int(stats.get('downloads', 0))}\n📺 کانال‌های تحت‌نظر: {len(config.get('channels', []))}\n🔒 عضویت اجباری روبیکا: {forced}\n🕒 {jalali}")
+
+    @bot.on_command("setjoin")
+    async def setjoin_handler(bot, event):
+        if not await _is_owner(bot, event):
+            await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
+            return
+        args = str(getattr(event, "text", "") or "").split()
+        if len(args) not in {2, 3} or not re.fullmatch(r"c0[A-Za-z0-9_-]{20,40}", args[1]):
+            await _reply(event, "فرمت: /setjoin c0CHANNELGUID [https://rubika.ir/ChannelHandle]\nشناسه کانال روبیکا باید با c0 شروع شود.")
+            return
+        channel = args[1]
+        join_link = args[2] if len(args) == 3 and args[2].startswith("https://") else None
+        try:
+            await _call_api(bot.get_chat_info, channel)
+        except Exception as exc:
+            await _reply(event, "کانال روبیکا پیدا نشد یا ربات به آن دسترسی ندارد. ربات را در کانال ادمین کن.\n" + str(exc)[:250])
+            return
+        config = await asyncio.to_thread(load_bot_config)
+        config.setdefault("forced_join_channels", {})["rubika"] = channel
+        if join_link:
+            config.setdefault("forced_join_links", {})["rubika"] = join_link
+        else:
+            config.setdefault("forced_join_links", {}).pop("rubika", None)
+        ok, detail = await asyncio.to_thread(save_bot_config, config)
+        await _reply(event, f"{'✅' if ok else '⚠️'} عضویت اجباری روبیکا روی {channel} تنظیم شد.\n{detail[:300]}")
+
+    @bot.on_command("unsetjoin")
+    async def unsetjoin_handler(bot, event):
+        if not await _is_owner(bot, event):
+            await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
+            return
+        config = await asyncio.to_thread(load_bot_config)
+        config.setdefault("forced_join_channels", {}).pop("rubika", None)
+        config.setdefault("forced_join_links", {}).pop("rubika", None)
+        ok, detail = await asyncio.to_thread(save_bot_config, config)
+        await _reply(event, f"عضویت اجباری روبیکا غیرفعال شد.\n{detail[:300]}")
+
+    @bot.on_command("joinstatus")
+    async def joinstatus_handler(bot, event):
+        if not await _is_owner(bot, event):
+            await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
+            return
+        config = await asyncio.to_thread(load_bot_config)
+        channels = config.get("forced_join_channels") or {}
+        telegram = channels.get("telegram") or config.get("forced_join_channel") or "غیرفعال"
+        rubika = channels.get("rubika") or "غیرفعال"
+        await _reply(event, f"عضویت اجباری\nتلگرام: {telegram}\nروبیکا: {rubika}")
+
+    @bot.on_command("testallfile")
+    async def testallfile_handler(bot, event):
+        if not await _is_owner(bot, event):
+            await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
+            return
+        await _reply(event, "در حال آزمایش اتصال، ساخت فایل و Push به مخزن All-file…")
+        try:
+            ok, detail = await asyncio.to_thread(test_all_file_connection)
+        except Exception as exc:
+            logger.exception("Rubika All-file test failed")
+            ok, detail = False, str(exc)
+        await _reply(event, f"{'✅ آزمایش موفق بود.' if ok else '❌ آزمایش ناموفق بود.'}\n{detail[:600]}")
+
+    @bot.on_command("checkchannels")
+    async def checkchannels_handler(bot, event):
+        if not await _is_owner(bot, event):
+            await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
+            return
+        request_channels_check()
+        await _reply(event, "درخواست بررسی فوری ثبت شد؛ watcher مشترک تلگرام/روبیکا آن را بدون اجرای watcher دوم انجام می‌دهد.")
+
+    @bot.on_command("sender")
+    async def sender_handler(bot, event):
+        if not await _is_owner(bot, event):
+            await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
+            return
+        chat_id = str(getattr(event, "chat_id", "") or "")
+        _BROADCAST_WAITING.add(chat_id)
+        await _send_text(bot, chat_id, "محتوای پیام همگانی (متن، عکس یا ویدیو) را بفرست. برای لغو /cancel را ارسال کن.", chat_keypad=[["لغو /cancel"]])
 
     @bot.on_callback()
     async def callback_handler(bot, event):
-        await _download_choice(bot, event)
+        button_id = _callback_button_id(event)
+        logger.info(
+            "Rubika callback received: update_type=%s button_id=%s chat_id=%s",
+            getattr(event, "update_type", None), button_id, getattr(event, "chat_id", None),
+        )
+        if await _handle_support_callback(bot, event, button_id):
+            return
+        if await _handle_broadcast_callback(bot, event, button_id):
+            return
+        if button_id == "rbjoin:check":
+            joined, channel, join_link, join_error = await _rubika_membership(bot, event)
+            if joined:
+                await _send_text(bot, str(getattr(event, "chat_id", "") or ""), "✅ عضویت تأیید شد. حالا لینک یوتیوب را دوباره بفرست.")
+            else:
+                await _prompt_rubika_join(bot, str(getattr(event, "chat_id", "") or ""), channel, join_link, join_error)
+            return
+        if button_id.startswith("rbdl:"):
+            await _download_choice(bot, event)
+            return
+        logger.warning(
+            "Rubika callback was received but button ID was not recognized: update_type=%s aux_data=%r payload=%r",
+            getattr(event, "update_type", None),
+            getattr(event, "aux_data", None),
+            getattr(event, "callback_payload", None),
+        )
+        chat_id = str(getattr(event, "chat_id", "") or "")
+        if chat_id:
+            await _send_text(bot, chat_id, "دکمه شناسایی نشد. لطفاً لینک را دوباره ارسال کن.")
 
     @bot.on_new_message()
     async def message_handler(bot, event):
-        # Use MAXRubika's dedicated new-message decorator: edits, deletes, and
-        # callbacks can never accidentally trigger a second YouTube request.
+        # MAXRubika new-message handler handles only new messages, not edits/deletes.
         text = str(getattr(event, "text", "") or "").strip()
-        if not text or text.startswith("/"):
+        chat_id = str(getattr(event, "chat_id", "") or "")
+        if not chat_id or not _is_private_event(event):
             return
-        if not _is_private_event(event):
+        author_id = str(getattr(event, "author_id", "") or "")
+        if author_id and text.casefold() != "/start":
+            try:
+                await asyncio.to_thread(_record_rubika_user, author_id, chat_id)
+            except Exception:
+                logger.exception("Could not update Rubika user statistics")
+
+        if text.casefold() in {"ارتباط با پشتیبانی", "پشتیبانی"}:
+            await _start_support(bot, event)
+            return
+        if text.casefold() in {"راهنما", "/help"}:
+            await _reply(event, "لینک ویدیوی یوتیوب را ارسال کن. ابتدا تصویر، عنوان و کیفیت‌های واقعی موجود نمایش داده می‌شود. برای ارتباط با پشتیبانی دکمه پایین را بزن.")
+            return
+        if text.casefold() in {"/cancel", "لغو /cancel", "لغو"}:
+            _BROADCAST_WAITING.discard(chat_id)
+            _SUPPORT_WAITING.pop(chat_id, None)
+            for key, pending in list(_SUPPORT_PENDING.items()):
+                if pending.get("chat_id") == chat_id:
+                    _SUPPORT_PENDING.pop(key, None)
+            await _send_text(bot, chat_id, "عملیات جاری لغو شد.\nمی‌توانی لینک یا درخواست جدید بفرستی.", chat_keypad=_MAIN_CHAT_KEYPAD, resize_keyboard=True)
+            return
+
+        if chat_id in _BROADCAST_WAITING:
+            if text.startswith("/"):
+                await _send_text(bot, chat_id, "لطفاً محتوای پیام همگانی را بفرست یا /cancel را ارسال کن.")
+                return
+            message_id = _message_id(event)
+            if not message_id:
+                await _send_text(bot, chat_id, "شناسه پیام دریافت نشد؛ دوباره ارسال کن یا /cancel را بزن.")
+                return
+            key = uuid.uuid4().hex[:12]
+            _BROADCAST_WAITING.discard(chat_id)
+            _BROADCAST_PENDING[key] = {"owner_chat_id": chat_id, "message_id": message_id, "created": time.monotonic(), "processing": False}
+            await _send_text(bot, chat_id, "این محتوا برای کاربران ثبت‌شده ارسال شود؟", inline_keypad=_broadcast_confirmation_keypad(key))
+            return
+
+        waiting = _SUPPORT_WAITING.get(chat_id)
+        if waiting:
+            await _receive_support_content(bot, event, waiting)
+            return
+
+        if text.startswith("/"):
+            if await _handle_rubika_channel_command(bot, event, text):
+                return
             return
         url = _extract_url(text)
-        if not url:
-            return
-        await _handle_link(bot, event, url)
+        if url:
+            await _handle_link(bot, event, url)
 
     return bot
 

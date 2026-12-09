@@ -54,6 +54,8 @@ def _default_platform_state(platform: str) -> dict[str, Any]:
         "membership_cache": {},
         "settings": {
             "forced_join_channel": None,
+            "forced_join_channels": {},
+            "forced_join_links": {},
             "youtube_channels": [],
         },
         "cache": {"youtube": {}},
@@ -237,11 +239,20 @@ def download_counts() -> tuple[int, int]:
 
 
 def load_bot_config() -> dict[str, Any]:
-    default = {"version": 1, "forced_join_channel": None, "channels": []}
+    default = {"version": 1, "forced_join_channel": None, "forced_join_channels": {}, "forced_join_links": {}, "channels": []}
     with _STORAGE_LOCK:
         config = _read_json(BOT_CONFIG_PATH, default)
         config.setdefault("version", 1)
         config.setdefault("forced_join_channel", None)
+        config.setdefault("forced_join_channels", {})
+        config.setdefault("forced_join_links", {})
+        if not isinstance(config["forced_join_channels"], dict):
+            config["forced_join_channels"] = {}
+        if not isinstance(config["forced_join_links"], dict):
+            config["forced_join_links"] = {}
+        # Migrate the former shared Telegram-only field without losing its value.
+        if config.get("forced_join_channel") and not config["forced_join_channels"].get("telegram"):
+            config["forced_join_channels"]["telegram"] = config["forced_join_channel"]
         config.setdefault("channels", [])
         if not isinstance(config["channels"], list):
             config["channels"] = []
@@ -256,7 +267,13 @@ def _git_run(args: list[str], *, cwd: Path = ROOT, env: dict[str, str] | None = 
 
 
 def commit_current_repo(paths: list[str], message: str) -> tuple[bool, str]:
-    """Commit and push selected paths in the current GitHub Actions checkout."""
+    """Serialize every commit/push from Telegram, Rubika and the watcher."""
+    with _STORAGE_LOCK:
+        return _commit_current_repo_locked(paths, message)
+
+
+def _commit_current_repo_locked(paths: list[str], message: str) -> tuple[bool, str]:
+    """Commit and push selected paths; caller holds the shared repository lock."""
     if not (ROOT / ".git").exists():
         return False, "محیط فعلی مخزن Git نیست؛ فایل فقط در فضای موقت Runner ذخیره شد."
     try:
@@ -296,16 +313,24 @@ def commit_current_repo(paths: list[str], message: str) -> tuple[bool, str]:
 
 
 def save_bot_config(config: dict[str, Any]) -> tuple[bool, str]:
+    """Persist one shared config and mirror the same channel settings to both platform states."""
     with _STORAGE_LOCK:
         _atomic_json(BOT_CONFIG_PATH, config)
-        state = load_platform_state("telegram")
-        state.setdefault("settings", {})["forced_join_channel"] = config.get("forced_join_channel")
-        state["settings"]["youtube_channels"] = [
+        forced_join_channels = config.get("forced_join_channels") or {}
+        forced_join_links = config.get("forced_join_links") or {}
+        shared_channels = [
             {"slug": item.get("slug"), "handle": item.get("handle"), "last_video_id": item.get("last_video_id")}
             for item in (config.get("channels") or []) if isinstance(item, dict)
         ]
-        save_platform_state("telegram", state)
-        return commit_current_repo(["data/bot_config.json"], "به‌روزرسانی تنظیمات ربات و کانال‌های یوتیوب")
+        for platform in ("telegram", "rubika"):
+            state = load_platform_state(platform)
+            settings = state.setdefault("settings", {})
+            settings["forced_join_channel"] = forced_join_channels.get(platform) or (config.get("forced_join_channel") if platform == "telegram" else None)
+            settings["forced_join_channels"] = dict(forced_join_channels)
+            settings["forced_join_links"] = dict(forced_join_links)
+            settings["youtube_channels"] = shared_channels
+            save_platform_state(platform, state)
+        return commit_current_repo(["data/bot_config.json", "state/telegram_state.json", "state/rubika_state.json"], "به‌روزرسانی تنظیمات مشترک دو ربات")
 
 
 def _next_number(records: list[dict[str, Any]]) -> int:

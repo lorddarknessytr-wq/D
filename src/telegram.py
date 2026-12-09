@@ -58,8 +58,14 @@ class BroadcastState(StatesGroup):
     link = State()
     confirmation = State()
 
+
+class SupportState(StatesGroup):
+    waiting_content = State()
+    confirmation = State()
+
 # Pending previews are intentionally in-memory: callback buttons expire with this bot run.
 _pending: dict[str, dict] = {}
+_SUPPORT_SEND_LOCK = asyncio.Lock()
 TELEGRAM_UPLOAD_LIMIT = 48_000_000
 YOUTUBE_LINK_RE = re.compile(r"https?://(?:www\.|m\.)?(?:youtube\.com|youtu\.be)/[^\s<>]+", re.I)
 
@@ -107,7 +113,8 @@ def _join_keyboard(channel: str) -> InlineKeyboardMarkup:
 
 async def _is_joined(bot, user_id: int) -> tuple[bool, str | None]:
     config = load_bot_config()
-    channel = config.get("forced_join_channel")
+    channels = config.get("forced_join_channels") or {}
+    channel = channels.get("telegram") or config.get("forced_join_channel")
     if not channel:
         return True, None
     try:
@@ -561,8 +568,10 @@ async def tlp_help(message: Message) -> None:
         "<b>شروع و استفاده عمومی</b>\n"
         "/start — شروع ربات و ثبت کاربر\n"
         "ارسال لینک یوتیوب — نمایش تصویر، عنوان و فقط کیفیت‌های موجود\n"
+        "ارتباط با پشتیبانی — ارسال متن، تصویر یا ویدیو برای بررسی مالک\n"
         "راهنما — توضیح روش دانلود برای کاربران\n"
-        "دریافت MP3 — انتخاب کیفیت 128 یا 320 کیلوبیت\n\n"
+        "دریافت MP3 — انتخاب کیفیت 128 یا 320 کیلوبیت\n"
+        "/cancel — لغو درخواست پشتیبانی یا عملیات جاری\n\n"
         "<b>مدیریت و آمار</b>\n"
         "/status — تعداد کاربران، کل ویدیوها (شامل آرشیو کانال‌ها)، فایل‌های صوتی و ساعت شمسی\n"
         "/TLPhelp — نمایش همین راهنما (فقط مالک)\n"
@@ -627,7 +636,8 @@ async def set_join(message: Message) -> None:
         )
         return
     config = load_bot_config()
-    config["forced_join_channel"] = channel
+    config.setdefault("forced_join_channels", {})["telegram"] = channel
+    config["forced_join_channel"] = channel  # backward compatibility with earlier versions
     ok, detail = await asyncio.to_thread(save_bot_config, config)
     await message.answer(
         f"عضویت اجباری روی {html.quote(channel)} فعال شد.\n"
@@ -641,6 +651,7 @@ async def unset_join(message: Message) -> None:
         return
     await _remember_owner(message)
     config = load_bot_config()
+    config.setdefault("forced_join_channels", {}).pop("telegram", None)
     config["forced_join_channel"] = None
     ok, detail = await asyncio.to_thread(save_bot_config, config)
     await message.answer(
@@ -653,7 +664,8 @@ async def join_status(message: Message) -> None:
     if not _is_owner(message):
         return
     await _remember_owner(message)
-    channel = load_bot_config().get("forced_join_channel")
+    config = load_bot_config()
+    channel = (config.get("forced_join_channels") or {}).get("telegram") or config.get("forced_join_channel")
     await message.answer(f"کانال عضویت اجباری: <b>{html.quote(channel or 'تنظیم نشده')}</b>")
 
 
@@ -791,7 +803,99 @@ async def cancel_handler(message: Message, state: FSMContext) -> None:
     if await state.get_state() is None:
         return
     await state.clear()
-    await message.answer("عملیات لغو شد.")
+    await message.answer("عملیات لغو شد.", reply_markup=kb.main)
+
+
+@rt.message(F.text.casefold() == "ارتباط با پشتیبانی")
+async def start_support_request(message: Message, state: FSMContext) -> None:
+    if message.chat.type != "private":
+        return
+    await state.clear()
+    await state.set_state(SupportState.waiting_content)
+    await message.answer(
+        "پیام، تصویر یا ویدیوی موردنظرت را برای ارسال به پشتیبانی بفرست.\n"
+        "برای لغو، /cancel را ارسال کن."
+    )
+
+
+@rt.message(SupportState.waiting_content)
+async def receive_support_content(message: Message, state: FSMContext) -> None:
+    if message.chat.type != "private":
+        return
+    if message.text and message.text.strip().casefold() == "/cancel":
+        await state.clear()
+        await message.answer("درخواست ارتباط با پشتیبانی لغو شد.", reply_markup=kb.main)
+        return
+    supported = bool(message.text and message.text.strip() and not message.text.strip().startswith("/")) or bool(message.photo) or bool(message.video)
+    if not supported:
+        await message.answer("فقط متن، تصویر یا ویدیو قابل ارسال است. برای لغو /cancel را بفرست.")
+        return
+    await state.update_data(support_message_id=message.message_id)
+    await state.set_state(SupportState.confirmation)
+    await message.answer(
+        "محتوای شما آماده ارسال برای پشتیبانی است. ارسال شود؟",
+        reply_markup=InlineKeyboardMarkup(inline_keyboard=[
+            [InlineKeyboardButton(text="ارسال برای بررسی", callback_data="support:send")],
+            [InlineKeyboardButton(text="انصراف", callback_data="support:cancel")],
+        ]),
+    )
+
+
+@rt.callback_query(SupportState.confirmation, F.data == "support:send")
+async def confirm_support_request(callback: CallbackQuery, state: FSMContext) -> None:
+    if not callback.from_user or not callback.message:
+        await callback.answer("درخواست معتبر نیست.", show_alert=True)
+        return
+    async with _SUPPORT_SEND_LOCK:
+        data = await state.get_data()
+        source_message_id = data.get("support_message_id")
+        owner_chat_id = get_owner_chat_id()
+        if not owner_chat_id:
+            await callback.answer("ابتدا مالک باید یک‌بار /start را در پیوی ربات بفرستد.", show_alert=True)
+            return
+        if not source_message_id:
+            await callback.answer("این درخواست قبلاً ارسال یا لغو شده است.", show_alert=True)
+            await state.clear()
+            return
+        user = callback.from_user
+        header = (
+            "📩 <b>درخواست جدید پشتیبانی تلگرام</b>\n\n"
+            f"نام: {html.quote(user.full_name)}\n"
+            f"شناسه: <code>{user.id}</code>\n"
+            f"نام کاربری: @{html.quote(user.username or 'ندارد')}"
+        )
+        try:
+            await callback.bot.copy_message(
+                chat_id=owner_chat_id,
+                from_chat_id=callback.message.chat.id,
+                message_id=int(source_message_id),
+            )
+            # The branded metadata follows the copied content as its footer.
+            await callback.bot.send_message(owner_chat_id, header)
+        except Exception:
+            logger.exception("Telegram support request forwarding failed")
+            await callback.answer("ارسال انجام نشد؛ لطفاً دوباره تلاش کن.", show_alert=True)
+            return
+        await state.clear()
+        await callback.answer("برای پشتیبانی ارسال شد.")
+        try:
+            await callback.message.edit_reply_markup(reply_markup=None)
+        except Exception:
+            logger.debug("Could not remove Telegram support confirmation keyboard", exc_info=True)
+        await callback.message.answer("✅ درخواستت برای پشتیبانی ارسال شد. می‌توانی پیام جدیدی بفرستی.", reply_markup=kb.main)
+
+
+@rt.callback_query(SupportState.confirmation, F.data == "support:cancel")
+async def cancel_support_request(callback: CallbackQuery, state: FSMContext) -> None:
+    async with _SUPPORT_SEND_LOCK:
+        await state.clear()
+        await callback.answer("درخواست لغو شد.")
+        if callback.message:
+            try:
+                await callback.message.edit_reply_markup(reply_markup=None)
+            except Exception:
+                logger.debug("Could not remove Telegram support keyboard", exc_info=True)
+            await callback.message.answer("درخواست پشتیبانی لغو شد.", reply_markup=kb.main)
 
 
 @rt.message(Command("testallfile"))
