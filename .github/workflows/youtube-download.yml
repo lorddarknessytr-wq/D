@@ -1,0 +1,61 @@
+name: YouTube Downloader
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "لینک ویدیوی یوتیوب"
+        required: true
+        type: string
+      quality:
+        description: "حداکثر کیفیت دانلود"
+        required: true
+        type: choice
+        default: "720"
+        options:
+          - "144"
+          - "240"
+          - "360"
+          - "480"
+          - "720"
+          - "1080"
+
+permissions:
+  contents: read
+
+jobs:
+  download:
+    name: Download YouTube video
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: دریافت سورس پروژه
+        uses: actions/checkout@v7
+
+      - name: راه‌اندازی Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: نصب FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: نصب کتابخانه‌ها
+        run: python -m pip install --upgrade pip && python -m pip install -r requirements.txt
+
+      - name: دانلود ویدیو
+        env:
+          YOUTUBE_URL: ${{ inputs.url }}
+          VIDEO_QUALITY: ${{ inputs.quality }}
+        run: python -m src.cli_download
+
+      - name: ذخیره ویدیو در GitHub Actions Artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: youtube-video-${{ github.run_id }}
+          path: downloads/*
+          if-no-files-found: error
+          retention-days: 30

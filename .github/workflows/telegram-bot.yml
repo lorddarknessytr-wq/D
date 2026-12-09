@@ -1,0 +1,55 @@
+name: Telegram Bot
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: telegram-bot-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  run-bot:
+    name: Run Telegram bot
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      TOKEN: ${{ secrets.TOKEN }}
+      ADMIN: ${{ secrets.ADMIN }}
+      DB_PATH: data/users.db
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - name: دریافت سورس پروژه
+        uses: actions/checkout@v7
+
+      - name: راه‌اندازی Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: بازیابی دیتابیس کاربران
+        uses: actions/cache@v6
+        with:
+          path: data/users.db
+          key: telegram-users-${{ github.ref_name }}-${{ github.run_id }}
+          restore-keys: |
+            telegram-users-${{ github.ref_name }}-
+
+      - name: نصب FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: نصب کتابخانه‌ها
+        run: python -m pip install --upgrade pip && python -m pip install -r requirements.txt
+
+      - name: بررسی تنظیمات
+        run: |
+          test -n "$TOKEN" || (echo "Secret TOKEN تنظیم نشده است." && exit 1)
+          test -n "$ADMIN" || (echo "Secret ADMIN تنظیم نشده است." && exit 1)
+
+      - name: اجرای ربات تلگرام
+        run: python main.py
