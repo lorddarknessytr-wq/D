@@ -293,3 +293,103 @@ def archive_channel_video(
         if push.returncode != 0:
             raise RuntimeError("ارسال فایل به مخزن All-file ناموفق بود: " + (push.stderr or "")[-500:])
         return str(relative_dir / filename), "ویدیو در مخزن All-file ذخیره شد."
+
+
+
+def test_all_file_connection(
+    repository: str | None = None,
+    token: str | None = None,
+) -> tuple[bool, str]:
+    """Clone All-file, create/update a test file, push it, and verify remote HEAD."""
+    import datetime as _datetime
+
+    repository = (repository or os.getenv("ALL_FILE_REPO") or "").strip()
+    token = (token or os.getenv("ALL_FILE_TOKEN") or "").strip()
+    if not token:
+        return False, "Secret با نام ALL_FILE_TOKEN تنظیم نشده است."
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository or ""):
+        return False, "Secret با نام ALL_FILE_REPO باید به شکل owner/All-file باشد."
+
+    with _STORAGE_LOCK, tempfile.TemporaryDirectory(prefix="all-file-connection-test-") as temp_dir:
+        temp_root = Path(temp_dir)
+        repo_dir = temp_root / "repo"
+        askpass = temp_root / "git-askpass.sh"
+        askpass.write_text(
+            '#!/bin/sh\ncase "$1" in\n  *Username*) echo "x-access-token" ;;\n  *Password*) echo "$ALL_FILE_TOKEN" ;;\n  *) echo "" ;;\nesac\n',
+            encoding="utf-8",
+        )
+        askpass.chmod(0o700)
+        env = _all_file_auth_env(token)
+        env["GIT_ASKPASS"] = str(askpass)
+        env["GIT_TERMINAL_PROMPT"] = "0"
+
+        def run(args: list[str], *, cwd: Path | None = None, timeout: int = 180):
+            return subprocess.run(
+                ["git", *args], cwd=str(cwd or repo_dir), env=env,
+                text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=timeout,
+            )
+
+        def safe_detail(result: subprocess.CompletedProcess[str]) -> str:
+            detail = (result.stderr or result.stdout or "خطای نامشخص").strip()
+            if token:
+                detail = detail.replace(token, "[REDACTED]")
+            return detail[-700:]
+
+        try:
+            clone = run(["clone", "--depth", "1", f"https://github.com/{repository}.git", str(repo_dir)], cwd=temp_root, timeout=240)
+            if clone.returncode != 0:
+                return False, "اتصال/خواندن مخزن All-file ناموفق بود: " + safe_detail(clone)
+
+            branch_result = run(["branch", "--show-current"])
+            branch = (branch_result.stdout or "").strip()
+            if branch_result.returncode != 0 or not branch:
+                return False, "شاخه پیش‌فرض مخزن All-file شناسایی نشد. مخزن باید حداقل یک Commit داشته باشد."
+
+            test_relative = Path("storage") / "TLP-connection-test.txt"
+            test_path = repo_dir / test_relative
+            test_path.parent.mkdir(parents=True, exist_ok=True)
+            now = _datetime.datetime.now(_datetime.timezone.utc).isoformat(timespec="seconds")
+            test_path.write_text(
+                "TLP Downloader Bot - All-file connection test\n"
+                f"Status: write access confirmed\nUTC: {now}\nRepository: {repository}\n",
+                encoding="utf-8",
+            )
+
+            for key, value in (("user.name", "TLP Downloader Bot"), ("user.email", "41898282+github-actions[bot]@users.noreply.github.com")):
+                configured = run(["config", key, value])
+                if configured.returncode != 0:
+                    return False, "تنظیم Git ناموفق بود: " + safe_detail(configured)
+
+            add = run(["add", "-f", "--", str(test_relative)])
+            if add.returncode != 0:
+                return False, "ساخت فایل انجام شد اما git add ناموفق بود: " + safe_detail(add)
+            commit = run(["commit", "-m", "TLP bot: verify All-file repository access"])
+            if commit.returncode != 0:
+                return False, "فایل تست ساخته شد اما Commit ناموفق بود: " + safe_detail(commit)
+
+            local_head = run(["rev-parse", "HEAD"])
+            if local_head.returncode != 0:
+                return False, "Commit ساخته شد اما شناسه آن خوانده نشد: " + safe_detail(local_head)
+            push = run(["push", "origin", f"HEAD:refs/heads/{branch}"], timeout=240)
+            if push.returncode != 0:
+                return False, "خواندن مخزن موفق بود، اما دسترسی نوشتن/Push ناموفق است: " + safe_detail(push)
+
+            remote = run(["ls-remote", "origin", f"refs/heads/{branch}"], timeout=120)
+            if remote.returncode != 0:
+                return False, "Push انجام شد اما تأیید Commit از مخزن راه‌دور ناموفق بود: " + safe_detail(remote)
+            remote_head = (remote.stdout or "").split()[0] if (remote.stdout or "").split() else ""
+            if remote_head != local_head.stdout.strip():
+                return False, "Push اجرا شد اما Commit راه‌دور با Commit آزمایشی یکسان نیست."
+
+            file_url = f"https://github.com/{repository}/blob/{branch}/{test_relative.as_posix()}"
+            return True, (
+                "✅ اتصال خواندن و نوشتن به مخزن All-file موفق است.\n"
+                f"شاخه: {branch}\n"
+                f"فایل آزمایشی ساخته و Push شد: {test_relative.as_posix()}\n"
+                f"لینک فایل: {file_url}"
+            )
+        except subprocess.TimeoutExpired:
+            return False, "آزمایش اتصال به علت پایان زمان مجاز Git متوقف شد."
+        except OSError as exc:
+            message = str(exc).replace(token, "[REDACTED]") if token else str(exc)
+            return False, "اجرای آزمایش مخزن ناموفق بود: " + message[:500]
