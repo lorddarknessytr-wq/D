@@ -8,16 +8,15 @@ from aiogram.types import CallbackQuery, InlineKeyboardButton, InlineKeyboardMar
 from src.Sender.broadcast import BroadcastState
 from src.Sender.utils import show_summary
 from src.db import Database
-from src.user_manager import UserService
+from src.owner import is_owner_user
 
 logger = logging.getLogger(__name__)
 rt = Router()
 db = Database()
-service = UserService(db)
 
 
 def is_admin_message(message: Message) -> bool:
-    return bool(message.from_user and service.is_admin(message.from_user.id))
+    return bool(message.from_user and message.chat.type == "private" and is_owner_user(message.from_user))
 
 
 @rt.message(Command("sender"))
@@ -79,7 +78,7 @@ async def process_link(message: Message, state: FSMContext) -> None:
 
 @rt.callback_query(BroadcastState.confirmation, F.data == "broadcast:yes")
 async def process_send_broadcast(callback_query: CallbackQuery, state: FSMContext):
-    if not callback_query.from_user or not service.is_admin(callback_query.from_user.id):
+    if not callback_query.from_user or not is_owner_user(callback_query.from_user):
         await callback_query.answer("دسترسی ندارید.", show_alert=True)
         return
 
@@ -127,7 +126,7 @@ async def process_send_broadcast(callback_query: CallbackQuery, state: FSMContex
 
 @rt.callback_query(BroadcastState.confirmation, F.data == "broadcast:no")
 async def process_cancel(callback_query: CallbackQuery, state: FSMContext):
-    if not callback_query.from_user or not service.is_admin(callback_query.from_user.id):
+    if not callback_query.from_user or not is_owner_user(callback_query.from_user):
         await callback_query.answer("دسترسی ندارید.", show_alert=True)
         return
     await callback_query.answer("لغو شد.")
