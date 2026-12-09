@@ -20,6 +20,8 @@ jobs:
     timeout-minutes: 350
     env:
       TOKEN: ${{ secrets.TOKEN }}
+      RUBIKA_TOKEN: ${{ secrets.RUBIKA_TOKEN }}
+      RUBIKA_OWNER_USERNAME: ${{ secrets.RUBIKA_OWNER_USERNAME || 'Lord_Phantom' }}
       ADMIN: ${{ secrets.ADMIN }}
       OWNER_USERNAME: ${{ secrets.OWNER_USERNAME || 'TheLord_Darkness' }}
       DB_PATH: data/users.db
@@ -46,7 +48,7 @@ jobs:
           deno-version: v2.x
           cache: true
 
-      - name: بازیابی دیتابیس کاربران
+      - name: بازیابی دیتابیس کاربران تلگرام
         uses: actions/cache@v6
         with:
           path: data/users.db
@@ -91,8 +93,9 @@ jobs:
         run: |
           test -n "$TOKEN" || (echo 'Secret TOKEN تنظیم نشده است.' && exit 1)
           test -n "$OWNER_USERNAME" || (echo 'OWNER_USERNAME تنظیم نشده است.' && exit 1)
+          if [ -z "${RUBIKA_TOKEN:-}" ]; then echo 'هشدار: Secret RUBIKA_TOKEN تنظیم نشده؛ فقط تلگرام اجرا خواهد شد.'; else echo 'ربات روبیکا نیز فعال خواهد شد.'; fi
 
-      - name: اجرای ربات تلگرام و پایش کانال‌ها
+      - name: اجرای هم‌زمان ربات تلگرام، روبیکا و پایش کانال‌ها
         run: python main.py
 
       - name: حذف فایل موقت کوکی
