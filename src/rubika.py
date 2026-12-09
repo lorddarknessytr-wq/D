@@ -62,12 +62,11 @@ def _field(value, name: str, default=None):
 
 
 async def _call_api(target, *args, **kwargs):
-    """MAXRubika supports sync/async methods; normalize both forms safely."""
-    if inspect.iscoroutinefunction(target):
-        return await target(*args, **kwargs)
-    result = await asyncio.to_thread(target, *args, **kwargs)
+    result = target(*args, **kwargs)
+
     if inspect.isawaitable(result):
         return await result
+
     return result
 
 
