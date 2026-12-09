@@ -2,9 +2,12 @@ name: Telegram Bot
 
 on:
   workflow_dispatch:
+  schedule:
+    # Restart before the 6-hour GitHub-hosted runner limit is reached.
+    - cron: '0 */6 * * *'
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: telegram-bot-${{ github.ref }}
@@ -12,22 +15,28 @@ concurrency:
 
 jobs:
   run-bot:
-    name: Run Telegram bot
+    name: Run Telegram bot and YouTube channel watcher
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:
       TOKEN: ${{ secrets.TOKEN }}
       ADMIN: ${{ secrets.ADMIN }}
       DB_PATH: data/users.db
-      PYTHONUNBUFFERED: "1"
+      ALL_FILE_TOKEN: ${{ secrets.ALL_FILE_TOKEN }}
+      ALL_FILE_REPO: ${{ secrets.ALL_FILE_REPO }}
+      BOT_FILE_PREFIX: '@TLP_DownloaderBot'
+      YOUTUBE_CHANNEL_POLL_SECONDS: '600'
+      PYTHONUNBUFFERED: '1'
     steps:
       - name: دریافت سورس پروژه
         uses: actions/checkout@v7
+        with:
+          persist-credentials: true
 
       - name: راه‌اندازی Python
         uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: '3.12'
           cache: pip
 
       - name: راه‌اندازی Deno برای حل چالش‌های YouTube
@@ -62,26 +71,27 @@ jobs:
           import sys
           from pathlib import Path
           path = Path(sys.argv[1])
-          with path.open("r", encoding="utf-8-sig") as stream:
+          with path.open('r', encoding='utf-8-sig') as stream:
               header = stream.readline().strip()
-          if header not in {"# Netscape HTTP Cookie File", "# HTTP Cookie File"}:
-              raise SystemExit("فرمت Secret با نام YOUTUBE_COOKIES معتبر نیست؛ فایل Netscape cookies.txt لازم است.")
+              rest = stream.read()
+          if header not in {'# Netscape HTTP Cookie File', '# HTTP Cookie File'} or not any(line.strip() and not line.lstrip().startswith('#') for line in rest.splitlines()):
+              raise SystemExit('Secret YOUTUBE_COOKIES باید یک فایل Netscape کامل و دارای کوکی واقعی باشد.')
           PY
             echo "YOUTUBE_COOKIES_FILE=$cookie_file" >> "$GITHUB_ENV"
-            echo "کوکی یوتیوب به‌صورت امن آماده شد."
+            echo 'کوکی یوتیوب به‌صورت موقت آماده شد.'
           else
-            echo "::warning::Secret با نام YOUTUBE_COOKIES تنظیم نشده؛ دانلود بدون ورود به یوتیوب امتحان می‌شود."
+            echo 'Secret YOUTUBE_COOKIES تنظیم نشده؛ درخواست بدون کوکی انجام می‌شود.'
           fi
 
       - name: نصب کتابخانه‌ها
         run: python -m pip install --upgrade pip && python -m pip install -r requirements.txt
 
-      - name: بررسی تنظیمات
+      - name: بررسی تنظیمات اصلی
         run: |
-          test -n "$TOKEN" || (echo "Secret TOKEN تنظیم نشده است." && exit 1)
-          test -n "$ADMIN" || (echo "Secret ADMIN تنظیم نشده است." && exit 1)
+          test -n "$TOKEN" || (echo 'Secret TOKEN تنظیم نشده است.' && exit 1)
+          test -n "$ADMIN" || (echo 'Secret ADMIN تنظیم نشده است.' && exit 1)
 
-      - name: اجرای ربات تلگرام
+      - name: اجرای ربات تلگرام و پایش کانال‌ها
         run: python main.py
 
       - name: حذف فایل موقت کوکی

@@ -4,24 +4,18 @@ on:
   workflow_dispatch:
     inputs:
       url:
-        description: "لینک ویدیوی یوتیوب"
+        description: 'لینک ویدیوی یوتیوب'
         required: true
         type: string
       quality:
-        description: "حداکثر کیفیت دانلود"
+        description: 'حداکثر کیفیت دانلود'
         required: true
         type: choice
-        default: "720"
-        options:
-          - "144"
-          - "240"
-          - "360"
-          - "480"
-          - "720"
-          - "1080"
+        default: '720'
+        options: ['144', '240', '360', '480', '720', '1080']
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   download:
@@ -31,11 +25,13 @@ jobs:
     steps:
       - name: دریافت سورس پروژه
         uses: actions/checkout@v7
+        with:
+          persist-credentials: true
 
       - name: راه‌اندازی Python
         uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: '3.12'
           cache: pip
 
       - name: راه‌اندازی Deno برای حل چالش‌های YouTube
@@ -62,31 +58,34 @@ jobs:
           import sys
           from pathlib import Path
           path = Path(sys.argv[1])
-          with path.open("r", encoding="utf-8-sig") as stream:
+          with path.open('r', encoding='utf-8-sig') as stream:
               header = stream.readline().strip()
-          if header not in {"# Netscape HTTP Cookie File", "# HTTP Cookie File"}:
-              raise SystemExit("فرمت Secret با نام YOUTUBE_COOKIES معتبر نیست؛ فایل Netscape cookies.txt لازم است.")
+              rest = stream.read()
+          if header not in {'# Netscape HTTP Cookie File', '# HTTP Cookie File'} or not any(line.strip() and not line.lstrip().startswith('#') for line in rest.splitlines()):
+              raise SystemExit('Secret YOUTUBE_COOKIES باید یک فایل Netscape کامل و دارای کوکی واقعی باشد.')
           PY
             echo "YOUTUBE_COOKIES_FILE=$cookie_file" >> "$GITHUB_ENV"
-            echo "کوکی یوتیوب به‌صورت امن آماده شد."
           else
-            echo "::warning::Secret با نام YOUTUBE_COOKIES تنظیم نشده؛ دانلود بدون ورود به یوتیوب امتحان می‌شود."
+            echo 'Secret YOUTUBE_COOKIES تنظیم نشده؛ درخواست بدون کوکی انجام می‌شود.'
           fi
 
       - name: نصب کتابخانه‌ها
         run: python -m pip install --upgrade pip && python -m pip install -r requirements.txt
 
-      - name: دانلود ویدیو
+      - name: دانلود، نام‌گذاری و ثبت در downloads/data.json
+        id: download
         env:
           YOUTUBE_URL: ${{ inputs.url }}
           VIDEO_QUALITY: ${{ inputs.quality }}
         run: python -m src.cli_download
 
-      - name: ذخیره ویدیو در GitHub Actions Artifact
+      - name: ذخیره ویدیو و data.json به‌صورت Artifact
         uses: actions/upload-artifact@v7
         with:
           name: youtube-video-${{ github.run_id }}
-          path: downloads/*
+          path: |
+            ${{ steps.download.outputs.file_path }}
+            downloads/data.json
           if-no-files-found: error
           retention-days: 30
 
