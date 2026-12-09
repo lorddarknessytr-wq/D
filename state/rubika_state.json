@@ -1,24 +1,46 @@
 {
   "version": 1,
   "platform": "rubika",
-  "updated_at": null,
+  "updated_at": "2026-12-10T00:08:33+03:30",
   "owner_username": "Lord_Phantom",
   "stats": {
-    "users": 0,
-    "messages": 0,
+    "users": 1,
+    "messages": 2,
     "downloads": 0,
     "video_downloads": 0,
     "audio_downloads": 0,
     "membership_checks": 0
   },
-  "users": {},
+  "users": {
+    "6d5668e0bdfc1169ccffe020dd02f0fb": {
+      "first_seen": "2026-12-10T00:08:13+03:30",
+      "messages": 2,
+      "last_seen": "2026-12-10T00:08:28+03:30"
+    }
+  },
   "membership_cache": {},
   "settings": {
     "forced_join_channel": null,
     "youtube_channels": []
   },
   "cache": {
-    "youtube": {}
+    "youtube": {
+      "717c32f447590dfe06227320d3777e84": {
+        "video_id": "g2vA3WH3NkA",
+        "title": "ماینکرفت اما حروف از دنیام حذف میشن😂❌#shorts",
+        "thumbnail": "https://i.ytimg.com/vi/g2vA3WH3NkA/maxresdefault.jpg",
+        "qualities": {
+          "1920": "47 MB",
+          "1280": "29 MB",
+          "1080": "9 MB",
+          "854": "8 MB",
+          "640": "5 MB",
+          "426": "3 MB",
+          "256": "2 MB"
+        },
+        "cached_at": "2026-12-10T00:08:33+03:30"
+      }
+    }
   },
   "recent_downloads": []
 }
