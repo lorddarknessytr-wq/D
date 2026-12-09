@@ -21,6 +21,7 @@ jobs:
     env:
       TOKEN: ${{ secrets.TOKEN }}
       ADMIN: ${{ secrets.ADMIN }}
+      OWNER_USERNAME: ${{ secrets.OWNER_USERNAME || 'TheLord_Darkness' }}
       DB_PATH: data/users.db
       ALL_FILE_TOKEN: ${{ secrets.ALL_FILE_TOKEN }}
       ALL_FILE_REPO: ${{ secrets.ALL_FILE_REPO }}
@@ -89,7 +90,7 @@ jobs:
       - name: بررسی تنظیمات اصلی
         run: |
           test -n "$TOKEN" || (echo 'Secret TOKEN تنظیم نشده است.' && exit 1)
-          test -n "$ADMIN" || (echo 'Secret ADMIN تنظیم نشده است.' && exit 1)
+          test -n "$OWNER_USERNAME" || (echo 'OWNER_USERNAME تنظیم نشده است.' && exit 1)
 
       - name: اجرای ربات تلگرام و پایش کانال‌ها
         run: python main.py
