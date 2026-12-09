@@ -1,3 +1,4 @@
 aiogram==3.34.0
 python-dotenv>=1.0.1,<2.0
 yt-dlp[default]==2026.12.06
+jdatetime>=6.1.1,<7
