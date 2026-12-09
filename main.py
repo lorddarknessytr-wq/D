@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 import asyncio
 import logging
 import sys
@@ -8,8 +10,23 @@ from aiogram.enums import ParseMode
 
 from src.branding import branding_request_middleware
 from src.config import TOKEN, validate_config
+from src.repository import flush_platform_states
+from src.rubika import start_rubika_bot
 from src.telegram import rt as telegram_router
 from src.youtube_channels import watcher_loop
+
+logger = logging.getLogger(__name__)
+
+
+async def _state_flush_loop() -> None:
+    while True:
+        await asyncio.sleep(300)
+        try:
+            ok, detail = await asyncio.to_thread(flush_platform_states)
+            if not ok:
+                logger.warning("State files could not be pushed to GitHub: %s", detail)
+        except Exception:
+            logger.exception("Periodic state persistence failed")
 
 
 async def main() -> None:
@@ -22,16 +39,34 @@ async def main() -> None:
     )
     bot.session.middleware(branding_request_middleware)
     dispatcher.include_router(telegram_router)
+
+    # MAXRubika runs its own polling loop; start it in a dedicated thread so
+    # Telegram's aiogram asyncio loop remains independent and responsive.
+    try:
+        rubika_thread = start_rubika_bot()
+    except Exception:
+        # A Rubika library/token/API problem must never prevent Telegram startup.
+        logger.exception("Rubika could not be initialized; continuing with Telegram")
+        rubika_thread = None
     watcher = asyncio.create_task(watcher_loop(bot), name="youtube-channel-watcher")
+    state_flusher = asyncio.create_task(_state_flush_loop(), name="platform-state-flusher")
     try:
         await bot.delete_webhook(drop_pending_updates=False)
         await dispatcher.start_polling(bot, allowed_updates=dispatcher.resolve_used_update_types())
     finally:
-        watcher.cancel()
+        for task in (watcher, state_flusher):
+            task.cancel()
+        for task in (watcher, state_flusher):
+            try:
+                await task
+            except asyncio.CancelledError:
+                pass
         try:
-            await watcher
-        except asyncio.CancelledError:
-            pass
+            ok, detail = await asyncio.to_thread(flush_platform_states)
+            if not ok:
+                logger.warning("Final state persistence failed: %s", detail)
+        except Exception:
+            logger.exception("Final state persistence failed")
         await bot.session.close()
 
 
