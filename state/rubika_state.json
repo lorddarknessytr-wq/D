@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "platform": "rubika",
+  "updated_at": null,
+  "owner_username": "Lord_Phantom",
+  "stats": {
+    "users": 0,
+    "messages": 0,
+    "downloads": 0,
+    "video_downloads": 0,
+    "audio_downloads": 0,
+    "membership_checks": 0
+  },
+  "users": {},
+  "membership_cache": {},
+  "settings": {
+    "forced_join_channel": null,
+    "youtube_channels": []
+  },
+  "cache": {
+    "youtube": {}
+  },
+  "recent_downloads": []
+}
