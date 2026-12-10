@@ -89,8 +89,21 @@ def _is_rate_limit_error(error: BaseException, messages: list[str]) -> bool:
     )
 
 
-def _run_ytdlp(url: str, *, download: bool, extra_options: dict | None = None) -> dict:
-    """Run yt-dlp with shared throttling and retries for confirmed YouTube 429s.
+def _run_ytdlp(
+    url: str,
+    *,
+    download: bool,
+    extra_options: dict | None = None,
+    video_quality: int | None = None,
+    exact_video_quality: bool = True,
+) -> dict:
+    """Run yt-dlp with shared throttling and resilient format-ID selection.
+
+    When ``video_quality`` is supplied, metadata extraction and the actual
+    download happen inside the same YoutubeDL instance. We then build a
+    selector from the exact format IDs returned by that extraction. This avoids
+    fragile ``[res=...]`` filters and prevents a second YouTube extraction from
+    presenting a different set of formats than the preview did.
 
     YouTube sometimes emits an HTTP 429 warning and then raises the generic
     "This content isn't available" error. Keep the rate-limit signal across
@@ -121,7 +134,37 @@ def _run_ytdlp(url: str, *, download: bool, extra_options: dict | None = None) -
 
         def execute():
             with yt_dlp.YoutubeDL(options) as ydl:
-                return ydl.extract_info(url, download=download)
+                if video_quality is None:
+                    return ydl.extract_info(url, download=download)
+
+                # Extract once. The exact format IDs below are selected from
+                # this very response and downloaded without re-querying YouTube.
+                info = ydl.extract_info(url, download=False)
+                if not isinstance(info, dict):
+                    raise RuntimeError("اطلاعات ویدیوی یوتیوب دریافت نشد.")
+                plan = _select_video_format_plan(
+                    info,
+                    int(video_quality),
+                    exact_quality=bool(exact_video_quality),
+                )
+                selector = str(plan["selector"])
+                try:
+                    ydl.params["format"] = selector
+                    ydl.format_selector = ydl.build_format_selector(selector)
+                    # mp4 is preferred for common YouTube MP4/M4A streams;
+                    # MKV is the safe fallback for incompatible codec pairs.
+                    ydl.params["merge_output_format"] = "mp4/mkv"
+                except Exception as exc:
+                    raise RuntimeError(
+                        f"ساخت انتخاب‌گر فرمت‌های واقعی یوتیوب ناموفق بود: {exc}"
+                    ) from exc
+
+                result = ydl.process_ie_result(info, download=True)
+                if not isinstance(result, dict):
+                    raise RuntimeError("دانلود با فرمت انتخاب‌شده خروجی معتبری نداد.")
+                result["_tlp_selected_resolution"] = int(plan["resolution"])
+                result["_tlp_selected_format_id"] = selector
+                return result
 
         try:
             result = _run_with_youtube_gate(execute)
@@ -311,10 +354,14 @@ def _is_downloadable_format(fmt: dict) -> bool:
 
 
 def _has_video(fmt: dict) -> bool:
+    """Whether a format has a selectable video stream with known dimensions."""
+    width = _safe_number(fmt.get("width"))
+    height = _safe_number(fmt.get("height"))
     return (
         _is_downloadable_format(fmt)
         and fmt.get("vcodec") not in (None, "none", "")
-        and isinstance(fmt.get("height"), (int, float))
+        and width > 0
+        and height > 0
     )
 
 
@@ -323,64 +370,142 @@ def _has_audio(fmt: dict) -> bool:
 
 
 def _display_resolution(fmt: dict) -> int:
-    """Return the shorter video dimension, matching YouTube's 1080p/720p labels.
-
-    Shorts are portrait (for example 1080x1920). Using raw `height` incorrectly
-    labels those formats as 1920p and makes an exact height selector fail.
-    yt-dlp's `res` filter is the smaller of width and height.
-    """
+    """Return the shorter known dimension used for standard portrait/landscape labels."""
     width = _safe_number(fmt.get("width"))
     height = _safe_number(fmt.get("height"))
-    dimensions = [int(round(value)) for value in (width, height) if value > 0]
-    if not dimensions:
+    if width <= 0 or height <= 0:
         return 0
-    return min(dimensions)
+    return min(int(round(width)), int(round(height)))
 
 
-def get_available_quality_sizes(info: dict) -> dict[int, str]:
-    """Return unique, actually selectable short-edge resolutions and size estimates."""
-    formats = [item for item in (info.get("formats") or []) if isinstance(item, dict)]
-    duration = _safe_number(info.get("duration"))
-    audio_only = [f for f in formats if f.get("vcodec") == "none" and _has_audio(f)]
-    best_audio = max(
+def _format_score(fmt: dict) -> tuple:
+    """Prefer higher-bitrate, higher-fps, known-size formats; MP4 wins ties."""
+    return (
+        _safe_number(fmt.get("vbr")) or _safe_number(fmt.get("tbr")),
+        _safe_number(fmt.get("fps")),
+        _format_size(fmt) or 0,
+        1 if str(fmt.get("ext") or "").lower() == "mp4" else 0,
+        str(fmt.get("format_id") or ""),
+    )
+
+
+def _best_audio_format(formats: list[dict]) -> dict | None:
+    audio_only = [
+        fmt for fmt in formats
+        if _is_downloadable_format(fmt)
+        and fmt.get("vcodec") == "none"
+        and _has_audio(fmt)
+    ]
+    return max(
         audio_only,
-        key=lambda f: (_safe_number(f.get("abr")), _format_size(f) or 0),
+        key=lambda fmt: (
+            _safe_number(fmt.get("abr")),
+            _safe_number(fmt.get("tbr")),
+            _format_size(fmt) or 0,
+            1 if str(fmt.get("ext") or "").lower() == "m4a" else 0,
+        ),
         default=None,
     )
 
-    resolutions: set[int] = set()
-    for fmt in formats:
+
+def _select_video_format_plan(
+    info: dict,
+    quality: int,
+    *,
+    exact_quality: bool = True,
+) -> dict:
+    """Choose real format IDs from one extraction; never rely on `[res=...]`.
+
+    yt-dlp documents ``res`` as a format-sort field, while numeric format
+    filters are based on fields such as width and height. Since the UI uses the
+    shorter edge for Shorts, selecting by the exact format IDs is unambiguous.
+    """
+    formats = [item for item in (info.get("formats") or []) if isinstance(item, dict)]
+    video_formats = [fmt for fmt in formats if _has_video(fmt) and fmt.get("format_id")]
+    audio_format = _best_audio_format(formats)
+
+    eligible = []
+    for fmt in video_formats:
         resolution = _display_resolution(fmt)
-        if not _has_video(fmt) or (not _has_audio(fmt) and best_audio is None):
+        if resolution < MIN_VIDEO_HEIGHT or resolution > MAX_VIDEO_HEIGHT:
             continue
-        if MIN_VIDEO_HEIGHT <= resolution <= MAX_VIDEO_HEIGHT:
-            resolutions.add(resolution)
+        if not _has_audio(fmt) and audio_format is None:
+            continue
+        if exact_quality:
+            if resolution != int(quality):
+                continue
+        elif resolution > int(quality):
+            continue
+        eligible.append((resolution, fmt))
+
+    if not eligible:
+        if exact_quality:
+            raise ValueError(
+                f"کیفیت {quality}p در استخراج فعلی یوتیوب وجود ندارد. "
+                "این لینک را دوباره ارسال کن تا فهرست کیفیت‌ها تازه شود."
+            )
+        raise ValueError(
+            f"هیچ فرمت ویدیویی قابل دانلود در کیفیت {quality}p یا پایین‌تر پیدا نشد."
+        )
+
+    actual_resolution = max(resolution for resolution, _ in eligible)
+    resolution_candidates = [fmt for resolution, fmt in eligible if resolution == actual_resolution]
+    chosen_video = max(resolution_candidates, key=_format_score)
+
+    video_id = str(chosen_video.get("format_id") or "").strip()
+    if not video_id:
+        raise ValueError("شناسه فرمت ویدیویی از یوتیوب دریافت نشد.")
+
+    if _has_audio(chosen_video):
+        selector = video_id
+        audio_used = None
+    else:
+        audio_id = str((audio_format or {}).get("format_id") or "").strip()
+        if not audio_id:
+            raise ValueError("برای این کیفیت، جریان صوتی قابل دانلود پیدا نشد.")
+        selector = f"{video_id}+{audio_id}"
+        audio_used = audio_format
+
+    # IDs from YouTube are selector-safe. Reject unexpected characters rather
+    # than accidentally interpreting an ID as selector syntax.
+    if not re.fullmatch(r"[A-Za-z0-9._-]+(?:\+[A-Za-z0-9._-]+)?", selector):
+        raise ValueError("شناسه فرمت یوتیوب دارای قالب ناشناخته است؛ دانلود متوقف شد.")
+
+    return {
+        "resolution": actual_resolution,
+        "video": chosen_video,
+        "audio": audio_used,
+        "selector": selector,
+    }
+
+
+def get_available_quality_sizes(info: dict) -> dict[int, str]:
+    """Return only resolutions for which an exact, ID-based download plan exists."""
+    formats = [item for item in (info.get("formats") or []) if isinstance(item, dict)]
+    duration = _safe_number(info.get("duration"))
+    resolutions = {
+        _display_resolution(fmt)
+        for fmt in formats
+        if _has_video(fmt)
+        and MIN_VIDEO_HEIGHT <= _display_resolution(fmt) <= MAX_VIDEO_HEIGHT
+    }
 
     result: dict[int, str] = {}
     for resolution in sorted(resolutions, reverse=True):
-        candidates = [
-            fmt for fmt in formats
-            if _has_video(fmt)
-            and _display_resolution(fmt) == resolution
-            and (_has_audio(fmt) or best_audio is not None)
-        ]
-        if not candidates:
+        try:
+            plan = _select_video_format_plan(info, resolution, exact_quality=True)
+        except (ValueError, TypeError):
+            # Never show a button unless the same ID-based selector can be built.
             continue
-        chosen = max(
-            candidates,
-            key=lambda fmt: (
-                1 if _has_audio(fmt) else 0,
-                _safe_number(fmt.get("fps")),
-                _safe_number(fmt.get("tbr")),
-                _format_size(fmt) or 0,
-            ),
-        )
+
+        chosen = plan["video"]
         video_bytes = _estimate_bytes(chosen, duration, "tbr")
-        if _has_audio(chosen):
-            total_bytes = video_bytes
-        else:
-            audio_bytes = _estimate_bytes(best_audio, duration, "abr")
+        used_audio = plan.get("audio")
+        if used_audio:
+            audio_bytes = _estimate_bytes(used_audio, duration, "abr")
             total_bytes = video_bytes + audio_bytes if video_bytes and audio_bytes else video_bytes
+        else:
+            total_bytes = video_bytes
         result[resolution] = _human_size(total_bytes)
     return result
 
@@ -452,23 +577,24 @@ def download_video(
     target_dir = Path(output_dir).resolve()
     target_dir.mkdir(parents=True, exist_ok=True)
     options = _common_options()
-    # Exact height is used for user buttons. The channel watcher may opt into
-    # the best available resolution up to its ceiling instead.
-    # `res` means the shorter dimension in yt-dlp. It correctly treats a
-    # portrait 1080x1920 Short as 1080p, not 1920p.
-    format_selector = (
-        f"bv[res={quality}]+ba/b[res={quality}]"
-        if exact_quality else f"bv[res<={quality}]+ba/b[res<={quality}]"
-    )
+    # `format` is intentionally not built from a `[res=...]` filter. The
+    # resolver chooses actual YouTube format IDs inside the same extraction
+    # that is used for downloading, including separate audio/video streams.
     options.update({
-        "format": format_selector,
-        "merge_output_format": "mp4",
+        "format": "bestvideo*",
+        "merge_output_format": "mp4/mkv",
         "outtmpl": str(target_dir / "%(id)s.%(ext)s"),
         "overwrites": True,
     })
     if progress_hook:
         options["progress_hooks"] = [progress_hook]
-    info = _run_ytdlp(normalized_url, download=True, extra_options=options)
+    info = _run_ytdlp(
+        normalized_url,
+        download=True,
+        extra_options=options,
+        video_quality=quality,
+        exact_video_quality=exact_quality,
+    )
     output = _find_output(target_dir, VIDEO_EXTENSIONS, (info or {}).get("id"))
     _validate_media(output, "video")
     return output
