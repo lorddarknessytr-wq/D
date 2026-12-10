@@ -1,4 +1,4 @@
-"""Rubika downloader bot powered by MAXRubika; shares the YouTube engine."""
+"""Rubika downloader bot powered by the official Rubka SDK; shares the YouTube engine."""
 from __future__ import annotations
 
 import asyncio
@@ -58,19 +58,30 @@ _SUPPORT_PENDING: dict[str, dict] = {}
 _BROADCAST_WAITING: set[str] = set()
 _BROADCAST_PENDING: dict[str, dict] = {}
 _BRAND = "**✨️ TLP Downloader Bot**"
-_MAIN_CHAT_KEYPAD = [["ارتباط با پشتیبانی"], ["راهنما"]]
-_CANCEL_CHAT_KEYPAD = [["لغو /cancel"]]
+
+
+def _event_user_id(event) -> str:
+    """Rubka Message and InlineMessage expose sender_id; retain old event fallbacks."""
+    for name in ("sender_id", "author_guid", "author_id", "user_id"):
+        value = getattr(event, name, None)
+        if value:
+            return str(value).strip()
+    raw = getattr(event, "raw_data", None)
+    if isinstance(raw, dict):
+        for name in ("sender_id", "author_guid", "author_id", "user_id"):
+            if raw.get(name):
+                return str(raw[name]).strip()
+    return ""
 
 
 def _is_private_event(event) -> bool:
-    """Use MAXRubika's documented is_user flag and b0 chat-id fallback."""
-    is_user = getattr(event, "is_user", None)
-    if is_user is not None:
-        return bool(is_user)
+    """Use Rubka's Message.is_private/is_user flags with its documented b* fallback."""
+    for name in ("is_private", "is_user"):
+        value = getattr(event, name, None)
+        if value is not None:
+            return bool(value)
     chat_id = str(getattr(event, "chat_id", "") or "")
-    if chat_id.startswith("b0"):
-        return True
-    return bool(getattr(event, "is_pv", False))
+    return chat_id.startswith("b")
 
 
 def _field(value, name: str, default=None):
@@ -82,7 +93,7 @@ def _field(value, name: str, default=None):
 
 
 async def _call_api(target, *args, **kwargs):
-    """Call MAXRubika methods on their owning event loop (never move sessions to threads)."""
+    """Call Rubka async methods on their owning event loop (never move sessions to threads)."""
     result = target(*args, **kwargs)
     if inspect.isawaitable(result):
         return await result
@@ -155,7 +166,7 @@ def _decrypt_owner_chat_id(value: str) -> str | None:
 
 
 def _callback_button_id(event) -> str:
-    """Read callback id from MAXRubika dicts and Rubka-style object attributes."""
+    """Read callback id from Rubka InlineMessage.aux_data and compatible event fields."""
     for name in ("button_id", "callback_button_id"):
         value = _field(event, name)
         if value is not None and not isinstance(value, (dict, list, tuple)):
@@ -232,29 +243,123 @@ def _record_rubika_user(user_id: str, chat_id: str) -> None:
 
 
 def _message_id(event) -> str:
-    return str(getattr(event, "msg_id", None) or getattr(event, "message_id", None) or "")
+    value = getattr(event, "message_id", None) or getattr(event, "msg_id", None)
+    if not value:
+        raw = getattr(event, "raw_data", None)
+        if isinstance(raw, dict):
+            value = raw.get("message_id") or raw.get("msg_id")
+    return str(value or "")
+
+
+def _build_inline_keypad(rows: list[list[tuple[str, str]]]) -> dict:
+    """Build inline buttons with Rubka's official InlineBuilder."""
+    from rubka.button import InlineBuilder
+
+    builder = InlineBuilder()
+    for row in rows:
+        buttons = [builder.button_simple(button_id, label) for button_id, label in row]
+        if buttons:
+            builder.row(*buttons)
+    return builder.build()
+
+
+def _build_chat_keypad(rows: list[list[tuple[str, str]]]) -> dict:
+    """Build reply keyboards with Rubka's official ChatKeypadBuilder."""
+    from rubka.keypad import ChatKeypadBuilder
+
+    builder = ChatKeypadBuilder()
+    for row in rows:
+        buttons = [builder.button(button_id, label) for button_id, label in row]
+        if buttons:
+            builder.row(*buttons)
+    return builder.build(resize_keyboard=True, on_time_keyboard=False)
+
+
+def _main_chat_keypad() -> dict:
+    return _build_chat_keypad([
+        [("support", "ارتباط با پشتیبانی")],
+        [("help", "راهنما")],
+    ])
+
+
+def _cancel_chat_keypad() -> dict:
+    return _build_chat_keypad([[("cancel", "لغو /cancel")]])
 
 
 async def _send_text(bot, chat_id: str, text: str, **kwargs):
+    if kwargs.get("chat_keypad") and "chat_keypad_type" not in kwargs:
+        kwargs["chat_keypad_type"] = "New"
     return await _call_api(bot.send_message, chat_id=chat_id, text=_brand(text), **kwargs)
 
 
 async def _profile(bot, event) -> dict:
+    """Resolve a Rubika profile using documented chat identifiers, with sender fallback."""
     chat_id = str(getattr(event, "chat_id", "") or "")
-    cached = _PROFILE_CACHE.get(chat_id)
+    sender_id = _event_user_id(event)
+    cache_key = chat_id or sender_id
+    cached = _PROFILE_CACHE.get(cache_key)
     if cached and time.monotonic() - cached[0] < _PROFILE_TTL:
         return cached[1]
-    result = await _call_api(bot.get_chat_info, chat_id)
-    data = _field(result, "data", result)
-    chat = _field(data, "chat", None) or _field(data, "user", None) or data
-    username = _field(chat, "username", None) or _field(chat, "user_name", "")
+
+    # Rubka documents get_chat/get_username/get_name as chat_id based methods.
+    # Private messages can expose distinct chat_id (b0...) and sender_id (u0...),
+    # so try the actual chat first, then sender_id as a compatibility fallback.
+    lookup_ids = []
+    for candidate in (chat_id, sender_id):
+        candidate = str(candidate or "").strip()
+        if candidate and candidate not in lookup_ids:
+            lookup_ids.append(candidate)
+
+    chat = {}
+    username = None
+    first_name = ""
+    last_name = ""
+    title = ""
+
+    for lookup_id in lookup_ids:
+        try:
+            result = await _call_api(bot.get_chat, lookup_id)
+            data = _field(result, "data", result)
+            candidate_chat = _field(data, "chat", None) or _field(data, "user", None) or data or {}
+            if candidate_chat:
+                chat = candidate_chat
+                username = _field(chat, "username", None) or _field(chat, "user_name", None)
+                first_name = _field(chat, "first_name", "") or ""
+                last_name = _field(chat, "last_name", "") or ""
+                title = _field(chat, "title", "") or ""
+                if username or first_name or last_name or title:
+                    break
+        except Exception:
+            logger.debug("Rubka get_chat lookup failed for %s", lookup_id, exc_info=True)
+
+    if not username:
+        for lookup_id in lookup_ids:
+            try:
+                username = await _call_api(bot.get_username, lookup_id)
+                if username:
+                    break
+            except Exception:
+                logger.debug("Rubka get_username failed for %s", lookup_id, exc_info=True)
+
+    if not first_name and not title:
+        for lookup_id in lookup_ids:
+            try:
+                display_name = await _call_api(bot.get_name, lookup_id)
+                if display_name:
+                    first_name = str(display_name)
+                    break
+            except Exception:
+                logger.debug("Rubka get_name failed for %s", lookup_id, exc_info=True)
+
+    if not isinstance(username, str):
+        username = _field(username, "username", "") or _field(username, "user_name", "") or ""
     profile = {
         "username": str(username or "").strip().lstrip("@"),
-        "first_name": str(_field(chat, "first_name", "") or ""),
-        "last_name": str(_field(chat, "last_name", "") or ""),
-        "title": str(_field(chat, "title", "") or ""),
+        "first_name": str(first_name),
+        "last_name": str(last_name),
+        "title": str(title),
     }
-    _PROFILE_CACHE[chat_id] = (time.monotonic(), profile)
+    _PROFILE_CACHE[cache_key] = (time.monotonic(), profile)
     return profile
 
 
@@ -262,7 +367,7 @@ async def _is_owner(bot, event) -> bool:
     if not _is_private_event(event):
         return False
     chat_id = str(getattr(event, "chat_id", "") or "")
-    author_id = str(getattr(event, "author_id", "") or "")
+    author_id = _event_user_id(event)
     if author_id and author_id in _OWNER_IDS:
         if chat_id:
             _remember_owner_chat_id(chat_id)
@@ -320,20 +425,13 @@ def _download_thumbnail(url: str, path: Path) -> bool:
 
 
 def _size_keyboard(key: str, sizes: dict[int, str], audio_sizes: dict[int, str]) -> dict:
-    buttons = []
+    buttons: list[tuple[str, str]] = []
     for height in sorted(sizes, reverse=True):
-        buttons.append({
-            "id": f"rbdl:v:{key}:{height}",
-            "type": "Simple",
-            "button_text": f"{height}p | {sizes[height]}"[:64],
-        })
+        buttons.append((f"rbdl:v:{key}:{height}", f"{height}p | {sizes[height]}"[:64]))
     for rate in SUPPORTED_AUDIO_QUALITIES:
-        buttons.append({
-            "id": f"rbdl:a:{key}:{rate}",
-            "type": "Simple",
-            "button_text": f"MP3 {rate} kbps | {audio_sizes.get(rate, 'نامشخص')}"[:64],
-        })
-    return {"rows": [{"buttons": buttons[i:i + 2]} for i in range(0, len(buttons), 2)]}
+        buttons.append((f"rbdl:a:{key}:{rate}", f"MP3 {rate} kbps | {audio_sizes.get(rate, 'نامشخص')}"[:64]))
+    rows = [buttons[index:index + 2] for index in range(0, len(buttons), 2)]
+    return _build_inline_keypad(rows)
 
 
 def _inline_button_count(keypad: dict, prefix: str) -> int:
@@ -362,7 +460,7 @@ async def _send_preview(bot, chat_id: str, info: dict, keypad) -> None:
                 await _call_api(
                     bot.send_image,
                     chat_id=chat_id,
-                    image=str(thumb_path),
+                    path=str(thumb_path),
                     text=_brand(text),
                     inline_keypad=keypad,
                 )
@@ -389,23 +487,37 @@ async def _rubika_membership(bot, event) -> tuple[bool, str | None, str | None, 
     channel, join_link = _rubika_join_settings()
     if not channel:
         return True, None, None, False
-    user_id = str(getattr(event, "author_id", "") or "")
-    if not user_id:
+
+    chat_id = str(getattr(event, "chat_id", "") or "")
+    user_id = _event_user_id(event) or chat_id
+    if not chat_id and not user_id:
         return False, channel, join_link, True
-    try:
-        method = getattr(bot, "member_is_joined", None) or getattr(bot, "check_join", None)
-        if method is None:
-            raise RuntimeError("MAXRubika متد member_is_joined/check_join را در دسترس قرار نداده است.")
-        result = await _call_api(method, channel, user_id)
-        if isinstance(result, dict):
-            result = _field(result, "is_joined", _field(result, "joined", False))
-        joined = bool(result)
-        await asyncio.to_thread(record_platform_membership, "rubika", user_id, joined, channel)
-        return joined, channel, join_link, False
-    except Exception:
-        logger.exception("Could not verify Rubika required membership")
-        await asyncio.to_thread(record_platform_membership, "rubika", user_id, False, channel)
-        return False, channel, join_link, True
+
+    # Rubka reference: check_join(channel_username, chat_id). Some examples use
+    # sender_id, so try chat_id first and sender_id only as a compatibility fallback.
+    candidates = []
+    for candidate in (chat_id, user_id):
+        candidate = str(candidate or "").strip()
+        if candidate and candidate not in candidates:
+            candidates.append(candidate)
+
+    last_error = None
+    for candidate in candidates:
+        try:
+            result = await _call_api(bot.check_join, channel, candidate)
+            if isinstance(result, dict):
+                result = _field(result, "is_joined", _field(result, "joined", _field(result, "is_member", False)))
+            if bool(result):
+                await asyncio.to_thread(record_platform_membership, "rubika", user_id, True, channel)
+                return True, channel, join_link, False
+        except Exception as exc:
+            last_error = exc
+            logger.debug("Rubka check_join failed for identifier %s", candidate, exc_info=True)
+
+    if last_error is not None:
+        logger.error("Rubka required-membership check failed for chat/user identifiers: %s", last_error)
+    await asyncio.to_thread(record_platform_membership, "rubika", user_id, False, channel)
+    return False, channel, join_link, last_error is not None
 
 
 async def _prompt_rubika_join(bot, chat_id: str, channel: str | None, join_link: str | None, error: bool = False) -> None:
@@ -417,13 +529,14 @@ async def _prompt_rubika_join(bot, chat_id: str, channel: str | None, join_link:
         text += "\n\nلینک عضویت: " + join_link
     elif channel:
         text += "\n\nشناسه کانال: " + channel
-    keypad = {"rows": [{"buttons": [{"id": "rbjoin:check", "type": "Simple", "button_text": "بررسی عضویت"}]}]}
+    keypad = _build_inline_keypad([[ ("rbjoin:check", "بررسی عضویت") ]])
     await _send_text(bot, chat_id, text, inline_keypad=keypad)
 
 
 async def _handle_link(bot, event, url: str) -> None:
     chat_id = str(getattr(event, "chat_id", "") or "")
-    if not chat_id or not url or not _is_private_event(event):
+    author_id = _event_user_id(event) or chat_id
+    if not chat_id or not author_id or not url or not _is_private_event(event):
         return
     joined, channel, join_link, join_error = await _rubika_membership(bot, event)
     if not joined and channel:
@@ -433,7 +546,6 @@ async def _handle_link(bot, event, url: str) -> None:
         profile = await _profile(bot, event)
     except Exception:
         profile = {"username": "", "first_name": "", "last_name": ""}
-    await asyncio.to_thread(_record_rubika_user, author_id, chat_id)
     status = await _reply(event, "در حال دریافت اطلاعات و کیفیت‌های واقعی ویدیو…")
     try:
         info = await asyncio.to_thread(extract_video_info, url)
@@ -458,34 +570,32 @@ async def _handle_link(bot, event, url: str) -> None:
             _PENDING.pop(old_key, None)
         keypad = _size_keyboard(key, sizes, audio_sizes)
         await _send_preview(bot, chat_id, info, keypad)
-        if hasattr(status, "message_id"):
+        status_data = _field(status, "data", status)
+        status_message_id = _field(status_data, "message_id", None)
+        if status_message_id:
             try:
-                await _call_api(bot.delete_message, chat_id=chat_id, message_id=status.message_id)
+                await _call_api(bot.delete_message, chat_id=chat_id, message_id=str(status_message_id))
             except Exception:
-                pass
+                logger.debug("Could not remove Rubika metadata status message", exc_info=True)
     except Exception as exc:
         logger.exception("Rubika YouTube metadata error")
         await _reply(event, friendly_download_error(exc))
 
 
-def _support_chat_keypad() -> list[list[str]]:
-    return _MAIN_CHAT_KEYPAD
+def _support_chat_keypad() -> dict:
+    return _main_chat_keypad()
 
 
 def _support_confirmation_keypad(key: str) -> dict:
-    return {
-        "rows": [{
-            "buttons": [
-                {"id": f"rbsup:send:{key}", "type": "Simple", "button_text": "ارسال برای بررسی"},
-                {"id": f"rbsup:cancel:{key}", "type": "Simple", "button_text": "انصراف"},
-            ]
-        }]
-    }
+    return _build_inline_keypad([[
+        (f"rbsup:send:{key}", "ارسال برای بررسی"),
+        (f"rbsup:cancel:{key}", "انصراف"),
+    ]])
 
 
 async def _start_support(bot, event) -> None:
     chat_id = str(getattr(event, "chat_id", "") or "")
-    author_id = str(getattr(event, "author_id", "") or "")
+    author_id = _event_user_id(event) or chat_id
     if not chat_id or not _is_private_event(event):
         await _reply(event, "ارتباط با پشتیبانی فقط در پیوی ربات امکان‌پذیر است.")
         return
@@ -493,20 +603,33 @@ async def _start_support(bot, event) -> None:
     await _send_text(
         bot, chat_id,
         "متن، تصویر یا ویدیوی موردنظرت را ارسال کن تا برای پشتیبانی بفرستم.\nبرای لغو، /cancel را بفرست.",
-        chat_keypad=_CANCEL_CHAT_KEYPAD,
-        resize_keyboard=True,
+        chat_keypad=_cancel_chat_keypad(),
     )
 
 
 async def _receive_support_content(bot, event, waiting: dict) -> bool:
     chat_id = str(getattr(event, "chat_id", "") or "")
-    author_id = str(getattr(event, "author_id", "") or "")
+    author_id = _event_user_id(event) or chat_id
     text = str(getattr(event, "text", "") or "").strip()
+
+    # Rubka Message exposes File.file_name/file_id and derives is_photo/is_video
+    # from the extension. Read both typed properties and raw API fields safely.
+    file_obj = getattr(event, "file", None)
+    raw_file = _field(getattr(event, "raw_data", None), "file", None)
+    file_name = str(
+        _field(file_obj, "file_name", "")
+        or _field(raw_file, "file_name", "")
+    ).casefold()
     file_type = str(getattr(event, "file_type", "") or "").casefold()
     if file_type not in {"image", "video"}:
-        if bool(getattr(event, "is_image", False)):
+        is_image = bool(getattr(event, "is_photo", False) or getattr(event, "is_image", False))
+        is_video = bool(getattr(event, "is_video", False))
+        if not is_image and not is_video:
+            is_image = file_name.endswith((".jpg", ".jpeg", ".png", ".gif", ".webp"))
+            is_video = file_name.endswith((".mp4", ".mov", ".avi", ".mkv", ".webm"))
+        if is_image:
             file_type = "image"
-        elif bool(getattr(event, "is_video", False)):
+        elif is_video:
             file_type = "video"
     is_media = file_type in {"image", "video"}
     if not (text and not text.startswith("/") or is_media):
@@ -540,7 +663,6 @@ async def _receive_support_content(bot, event, waiting: dict) -> bool:
         "محتوای شما آماده ارسال برای بررسی پشتیبانی است. ارسال شود؟",
         inline_keypad=_support_confirmation_keypad(key),
         chat_keypad=_support_chat_keypad(),
-        resize_keyboard=True,
     )
     return True
 
@@ -552,7 +674,7 @@ async def _handle_support_callback(bot, event, button_id: str) -> bool:
     key = parts[2]
     pending = _SUPPORT_PENDING.get(key)
     chat_id = str(getattr(event, "chat_id", "") or "")
-    author_id = str(getattr(event, "author_id", "") or "")
+    author_id = _event_user_id(event) or chat_id
     if not pending or pending.get("chat_id") != chat_id:
         await _send_text(bot, chat_id, "این دکمه منقضی شده یا متعلق به گفتگوی دیگری است.")
         return True
@@ -565,7 +687,7 @@ async def _handle_support_callback(bot, event, button_id: str) -> bool:
         return True
     if parts[1] == "cancel":
         _SUPPORT_PENDING.pop(key, None)
-        await _send_text(bot, chat_id, "درخواست پشتیبانی لغو شد.\nمی‌توانی لینک جدید یا درخواست دیگری بفرستی.", chat_keypad=_support_chat_keypad(), resize_keyboard=True)
+        await _send_text(bot, chat_id, "درخواست پشتیبانی لغو شد.\nمی‌توانی لینک جدید یا درخواست دیگری بفرستی.", chat_keypad=_support_chat_keypad())
         return True
 
     if pending.get("processing"):
@@ -584,7 +706,7 @@ async def _handle_support_callback(bot, event, button_id: str) -> bool:
         f"متن: {pending.get('text') or 'محتوای پیوست‌شده در پیام بعدی است.'}"
     )
     try:
-        # Official MAXRubika signature: forward_message(from_chat_id, message_id, to_chat_id).
+        # Rubka signature: forward_message(from_chat_id, message_id, to_chat_id).
         await _call_api(bot.forward_message, pending["chat_id"], pending["message_id"], owner_chat_id)
         # Keep the branded metadata message last, directly under the forwarded content.
         await _send_text(bot, owner_chat_id, header)
@@ -597,7 +719,7 @@ async def _handle_support_callback(bot, event, button_id: str) -> bool:
     await _send_text(
         bot, chat_id,
         "✅ درخواستت برای پشتیبانی ارسال شد. می‌توانی پیام یا لینک جدید بفرستی.",
-        chat_keypad=_support_chat_keypad(), resize_keyboard=True,
+        chat_keypad=_support_chat_keypad(),
     )
     return True
 
@@ -666,7 +788,7 @@ async def _download_choice(bot, event) -> None:
     if len(parts) != 4 or parts[0] != "rbdl" or parts[1] not in {"v", "a"}:
         return
     chat_id = str(getattr(event, "chat_id", "") or "")
-    author_id = str(getattr(event, "author_id", "") or "")
+    author_id = _event_user_id(event) or chat_id
     if not chat_id or not _is_private_event(event):
         return
     joined, channel, join_link, join_error = await _rubika_membership(bot, event)
@@ -720,10 +842,16 @@ async def _download_choice(bot, event) -> None:
                 platform="rubika",
             )
             caption = _brand(f"{request['title'][:350]}\nکیفیت: {quality_label}")
-            if media_type == "audio":
-                await _call_api(bot.send_music, chat_id=chat_id, music=str(saved_path), text=caption[:2000])
-            else:
-                await _call_api(bot.send_video, chat_id=chat_id, video=str(saved_path), text=caption[:2000])
+            # Rubka 8.1.13 documents send_document(path=...) for generic files.
+            # MP4 and MP3 are sent as generic files with their original names.
+            # Rubka 8.1.13 documents send_document(path=...), not send_video(video=...).
+            await _call_api(
+                bot.send_document,
+                chat_id=chat_id,
+                path=str(saved_path),
+                text=caption[:2000],
+                file_name=Path(saved_path).name,
+            )
             await _send_text(bot, chat_id, "✅ فایل ارسال شد. می‌توانید لینک جدید ارسال کنید.")
             if not pushed:
                 await _send_text(bot, chat_id, "⚠️ ارسال انجام شد، اما ذخیره دائمی در مخزن اصلی ناموفق بود: " + detail[:300])
@@ -735,10 +863,10 @@ async def _download_choice(bot, event) -> None:
 
 
 def _broadcast_confirmation_keypad(key: str) -> dict:
-    return {"rows": [{"buttons": [
-        {"id": f"rbbroadcast:send:{key}", "type": "Simple", "button_text": "تأیید و ارسال"},
-        {"id": f"rbbroadcast:cancel:{key}", "type": "Simple", "button_text": "لغو"},
-    ]}]}
+    return _build_inline_keypad([[
+        (f"rbbroadcast:send:{key}", "تأیید و ارسال"),
+        (f"rbbroadcast:cancel:{key}", "لغو"),
+    ]])
 
 
 async def _handle_broadcast_callback(bot, event, button_id: str) -> bool:
@@ -756,7 +884,7 @@ async def _handle_broadcast_callback(bot, event, button_id: str) -> bool:
         return True
     if parts[1] == "cancel":
         _BROADCAST_PENDING.pop(key, None)
-        await _send_text(bot, chat_id, "ارسال همگانی لغو شد.", chat_keypad=_MAIN_CHAT_KEYPAD)
+        await _send_text(bot, chat_id, "ارسال همگانی لغو شد.", chat_keypad=_main_chat_keypad())
         return True
     if pending.get("processing"):
         await _send_text(bot, chat_id, "ارسال همگانی در حال اجراست؛ لطفاً صبر کن.")
@@ -780,22 +908,32 @@ async def _handle_broadcast_callback(bot, event, button_id: str) -> bool:
             logger.debug("Rubika broadcast failed for a recipient", exc_info=True)
         await asyncio.sleep(0.04)
     _BROADCAST_PENDING.pop(key, None)
-    await _send_text(bot, chat_id, f"ارسال همگانی تمام شد.\n✅ موفق: {sent}\n❌ ناموفق: {failed}", chat_keypad=_MAIN_CHAT_KEYPAD)
+    await _send_text(bot, chat_id, f"ارسال همگانی تمام شد.\n✅ موفق: {sent}\n❌ ناموفق: {failed}", chat_keypad=_main_chat_keypad())
     return True
 
 
 def build_rubika_bot(token: str):
     try:
-        from maxrubika import Bot
+        from rubka import Robot
     except ImportError as exc:
-        raise RuntimeError("کتابخانه MAXRubika نصب نیست؛ maxrubika==1.22.1 را در requirements.txt نصب کن.") from exc
+        raise RuntimeError("کتابخانه Rubka نصب نیست؛ Rubka==8.1.13 را در requirements.txt بررسی کن.") from exc
 
-    bot = Bot(token)
+    # Use Rubka's async Robot. Its official on_message(commands=...) and
+    # on_callback() decorators are used directly; no MAXRubika event adapters.
+    bot = Robot(
+        token=token,
+        safeSendMode=True,
+        max_cache_size=4000,
+        max_msg_age=300,
+        parse_mode="Markdown",
+        retries=3,
+        retry_delay=0.8,
+    )
 
-    @bot.on_command("start")
+    @bot.on_message(commands=["start"])
     async def start_handler(bot, event):
         chat_id = str(getattr(event, "chat_id", "") or "")
-        author_id = str(getattr(event, "author_id", "") or "")
+        author_id = _event_user_id(event) or chat_id
         if author_id and chat_id and _is_private_event(event):
             await asyncio.to_thread(_record_rubika_user, author_id, chat_id)
         if _is_private_event(event):
@@ -807,12 +945,10 @@ def build_rubika_bot(token: str):
             bot,
             str(getattr(event, "chat_id", "")),
             "سلام! لینک یوتیوب را بفرست تا تصویر و کیفیت‌های واقعی آن را نمایش بدهم.\nبرای ارتباط با پشتیبانی از دکمه پایین استفاده کن.",
-            chat_keypad=_MAIN_CHAT_KEYPAD,
-            resize_keyboard=True,
+            chat_keypad=_main_chat_keypad(),
         )
 
-    @bot.on_command("TLPhelp")
-    @bot.on_command("tlphelp")
+    @bot.on_message(commands=["TLPhelp", "tlphelp"])
     async def help_owner_handler(bot, event):
         if not await _is_owner(bot, event):
             await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
@@ -824,6 +960,7 @@ def build_rubika_bot(token: str):
             "/TLPhelp — راهنمای مالک\n"
             "/sender — ارسال همگانی متن/عکس/ویدیو به کاربران ثبت‌شده\n"
             "/testallfile — آزمایش خواندن/نوشتن مخزن All-file\n"
+            "/testbuttons — آزمایش زنده دکمه‌های شیشه‌ای روبیکا\n"
             "/setjoin c0... [لینک] — تنظیم عضویت اجباری روبیکا\n"
             "/unsetjoin — غیرفعال‌کردن عضویت اجباری روبیکا\n"
             "/joinstatus — نمایش وضعیت عضویت اجباری دو پلتفرم\n"
@@ -837,7 +974,7 @@ def build_rubika_bot(token: str):
             "MP3 — کیفیت‌های 128 و 320 kbps\n\n"
             "مالک: @Lord_Phantom")
 
-    @bot.on_command("status")
+    @bot.on_message(commands=["status"])
     async def status_owner_handler(bot, event):
         if not await _is_owner(bot, event):
             await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
@@ -853,7 +990,7 @@ def build_rubika_bot(token: str):
         forced = (config.get("forced_join_channels") or {}).get("rubika") or "غیرفعال"
         await _reply(event, f"**وضعیت ربات روبیکا**\n\n👥 کاربران ثبت‌شده: {users}\n🎬 ویدیوها: {videos}\n🎵 صوت‌ها: {audios}\n📦 کل دانلودها: {int(stats.get('downloads', 0))}\n📺 کانال‌های تحت‌نظر: {len(config.get('channels', []))}\n🔒 عضویت اجباری روبیکا: {forced}\n🕒 {jalali}")
 
-    @bot.on_command("setjoin")
+    @bot.on_message(commands=["setjoin"])
     async def setjoin_handler(bot, event):
         if not await _is_owner(bot, event):
             await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
@@ -865,7 +1002,7 @@ def build_rubika_bot(token: str):
         channel = args[1]
         join_link = args[2] if len(args) == 3 and args[2].startswith("https://") else None
         try:
-            await _call_api(bot.get_chat_info, channel)
+            await _call_api(bot.get_chat, channel)
         except Exception as exc:
             await _reply(event, "کانال روبیکا پیدا نشد یا ربات به آن دسترسی ندارد. ربات را در کانال ادمین کن.\n" + str(exc)[:250])
             return
@@ -878,7 +1015,7 @@ def build_rubika_bot(token: str):
         ok, detail = await asyncio.to_thread(save_bot_config, config)
         await _reply(event, f"{'✅' if ok else '⚠️'} عضویت اجباری روبیکا روی {channel} تنظیم شد.\n{detail[:300]}")
 
-    @bot.on_command("unsetjoin")
+    @bot.on_message(commands=["unsetjoin"])
     async def unsetjoin_handler(bot, event):
         if not await _is_owner(bot, event):
             await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
@@ -889,7 +1026,7 @@ def build_rubika_bot(token: str):
         ok, detail = await asyncio.to_thread(save_bot_config, config)
         await _reply(event, f"عضویت اجباری روبیکا غیرفعال شد.\n{detail[:300]}")
 
-    @bot.on_command("joinstatus")
+    @bot.on_message(commands=["joinstatus"])
     async def joinstatus_handler(bot, event):
         if not await _is_owner(bot, event):
             await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
@@ -900,7 +1037,20 @@ def build_rubika_bot(token: str):
         rubika = channels.get("rubika") or "غیرفعال"
         await _reply(event, f"عضویت اجباری\nتلگرام: {telegram}\nروبیکا: {rubika}")
 
-    @bot.on_command("testallfile")
+    @bot.on_message(commands=["testbuttons"])
+    async def testbuttons_handler(bot, event):
+        if not await _is_owner(bot, event):
+            await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
+            return
+        keypad = _build_inline_keypad([[("rbtst:ping", "✅ آزمایش کلیک دکمه")]])
+        await _send_text(
+            bot,
+            str(getattr(event, "chat_id", "") or ""),
+            "روی دکمه شیشه‌ای زیر بزن. اگر Callback درست برسد، پیام تأیید دریافت می‌کنی.",
+            inline_keypad=keypad,
+        )
+
+    @bot.on_message(commands=["testallfile"])
     async def testallfile_handler(bot, event):
         if not await _is_owner(bot, event):
             await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
@@ -913,7 +1063,7 @@ def build_rubika_bot(token: str):
             ok, detail = False, str(exc)
         await _reply(event, f"{'✅ آزمایش موفق بود.' if ok else '❌ آزمایش ناموفق بود.'}\n{detail[:600]}")
 
-    @bot.on_command("checkchannels")
+    @bot.on_message(commands=["checkchannels"])
     async def checkchannels_handler(bot, event):
         if not await _is_owner(bot, event):
             await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
@@ -921,14 +1071,14 @@ def build_rubika_bot(token: str):
         request_channels_check()
         await _reply(event, "درخواست بررسی فوری ثبت شد؛ watcher مشترک تلگرام/روبیکا آن را بدون اجرای watcher دوم انجام می‌دهد.")
 
-    @bot.on_command("sender")
+    @bot.on_message(commands=["sender"])
     async def sender_handler(bot, event):
         if not await _is_owner(bot, event):
             await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
             return
         chat_id = str(getattr(event, "chat_id", "") or "")
         _BROADCAST_WAITING.add(chat_id)
-        await _send_text(bot, chat_id, "محتوای پیام همگانی (متن، عکس یا ویدیو) را بفرست. برای لغو /cancel را ارسال کن.", chat_keypad=[["لغو /cancel"]])
+        await _send_text(bot, chat_id, "محتوای پیام همگانی (متن، عکس یا ویدیو) را بفرست. برای لغو /cancel را ارسال کن.", chat_keypad=_cancel_chat_keypad())
 
     @bot.on_callback()
     async def callback_handler(bot, event):
@@ -948,6 +1098,13 @@ def build_rubika_bot(token: str):
             else:
                 await _prompt_rubika_join(bot, str(getattr(event, "chat_id", "") or ""), channel, join_link, join_error)
             return
+        if button_id == "rbtst:ping":
+            await _send_text(
+                bot,
+                str(getattr(event, "chat_id", "") or ""),
+                "✅ Callback دکمه شیشه‌ای روبیکا سالم دریافت شد.",
+            )
+            return
         if button_id.startswith("rbdl:"):
             await _download_choice(bot, event)
             return
@@ -961,14 +1118,14 @@ def build_rubika_bot(token: str):
         if chat_id:
             await _send_text(bot, chat_id, "دکمه شناسایی نشد. لطفاً لینک را دوباره ارسال کن.")
 
-    @bot.on_new_message()
+    @bot.on_message()
     async def message_handler(bot, event):
-        # MAXRubika new-message handler handles only new messages, not edits/deletes.
+        # Rubka on_message handles incoming NewMessage updates.
         text = str(getattr(event, "text", "") or "").strip()
         chat_id = str(getattr(event, "chat_id", "") or "")
         if not chat_id or not _is_private_event(event):
             return
-        author_id = str(getattr(event, "author_id", "") or "")
+        author_id = _event_user_id(event) or chat_id
         if author_id and text.casefold() != "/start":
             try:
                 await asyncio.to_thread(_record_rubika_user, author_id, chat_id)
@@ -987,7 +1144,7 @@ def build_rubika_bot(token: str):
             for key, pending in list(_SUPPORT_PENDING.items()):
                 if pending.get("chat_id") == chat_id:
                     _SUPPORT_PENDING.pop(key, None)
-            await _send_text(bot, chat_id, "عملیات جاری لغو شد.\nمی‌توانی لینک یا درخواست جدید بفرستی.", chat_keypad=_MAIN_CHAT_KEYPAD, resize_keyboard=True)
+            await _send_text(bot, chat_id, "عملیات جاری لغو شد.\nمی‌توانی لینک یا درخواست جدید بفرستی.", chat_keypad=_main_chat_keypad())
             return
 
         if chat_id in _BROADCAST_WAITING:
@@ -1025,24 +1182,26 @@ def start_rubika_bot() -> threading.Thread | None:
     if not token:
         logger.warning("RUBIKA_TOKEN تنظیم نشده است؛ اجرای ربات روبیکا رد شد و تلگرام به‌تنهایی فعال می‌ماند.")
         return None
-    # Validate that the dependency exists before creating the worker thread.
+    # Import the official Rubka SDK before starting the worker, so a missing
+    # dependency is reported immediately and Telegram can remain online.
     try:
-        import maxrubika  # noqa: F401
+        import rubka  # noqa: F401
     except ImportError as exc:
-        raise RuntimeError("کتابخانه MAXRubika نصب نیست؛ maxrubika==1.22.1 را در requirements.txt بررسی کن.") from exc
+        raise RuntimeError("کتابخانه Rubka نصب نیست؛ Rubka==8.1.13 را در requirements.txt نصب کن.") from exc
 
     def runner():
         try:
-            # Construct Bot inside its own worker thread so its internal asyncio
-            # resources cannot bind to Telegram's main event loop.
+            # Construct Robot in its own thread. Rubka's async Robot.run()
+            # owns its polling event loop; support both its loop-owning wrapper
+            # and an awaitable return without creating a second event loop.
             bot = build_rubika_bot(token)
-            result = bot.run()  # documented synchronous wrapper around Bot.start()
+            result = bot.run()
             if inspect.isawaitable(result):
                 asyncio.run(result)
         except Exception:
-            logger.exception("MAXRubika bot stopped with an error; Telegram remains active")
+            logger.exception("Rubka bot stopped with an error; Telegram remains active")
 
-    thread = threading.Thread(target=runner, name="maxrubika-bot", daemon=True)
+    thread = threading.Thread(target=runner, name="rubka-bot", daemon=True)
     thread.start()
-    logger.info("MAXRubika bot thread started for @%s", OWNER_USERNAME)
+    logger.info("Rubka bot thread started for @%s", OWNER_USERNAME)
     return thread
