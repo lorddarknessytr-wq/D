@@ -1,11 +1,11 @@
 {
   "version": 1,
   "platform": "telegram",
-  "updated_at": "2026-12-10T18:27:39+03:30",
+  "updated_at": "2026-12-10T20:15:09+03:30",
   "owner_username": "TheLord_Darkness",
   "stats": {
     "users": 1,
-    "messages": 7,
+    "messages": 9,
     "downloads": 2,
     "video_downloads": 2,
     "audio_downloads": 0,
@@ -14,8 +14,8 @@
   "users": {
     "391290e460ab8634800e8d9db83fe357": {
       "first_seen": "2026-12-09T22:43:15+03:30",
-      "messages": 7,
-      "last_seen": "2026-12-10T18:27:22+03:30"
+      "messages": 9,
+      "last_seen": "2026-12-10T20:15:06+03:30"
     }
   },
   "membership_cache": {},
@@ -55,7 +55,7 @@
           "426": "4 MB",
           "256": "3 MB"
         },
-        "cached_at": "2026-12-10T18:27:26+03:30"
+        "cached_at": "2026-12-10T20:15:09+03:30"
       }
     }
   },
