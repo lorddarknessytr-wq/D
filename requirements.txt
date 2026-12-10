@@ -5,3 +5,4 @@ jdatetime>=6.1.1,<7
 cryptography>=41.0
 Pillow>=10.0.0
 maxrubika==1.22.1
+static-ffmpeg==3.0
