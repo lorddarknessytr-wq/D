@@ -5,6 +5,9 @@ import asyncio
 import logging
 import os
 import re
+from html import unescape as html_unescape
+from datetime import datetime
+from zoneinfo import ZoneInfo
 import tempfile
 import threading
 from pathlib import Path
@@ -78,18 +81,34 @@ def resolve_channel(reference: str) -> dict:
         "title": data["title"],
         "last_video_id": latest["id"],
         "last_video_title": latest.get("title") or "",
+        "watch_baseline_version": 3,
+        "watch_started_at": datetime.now(ZoneInfo("Asia/Tehran")).isoformat(timespec="seconds"),
     }
 
 
 async def _notify_owner(bot: Bot, text: str) -> None:
+    """Notify the saved owner in Telegram and, when started, in Rubika PM too."""
+    sent = False
     owner_chat_id = get_owner_chat_id()
-    if not owner_chat_id:
-        logger.warning("Owner chat ID is unknown; owner must send /start to the bot.")
-        return
+    if owner_chat_id:
+        try:
+            await bot.send_message(owner_chat_id, text[:4000])
+            sent = True
+        except Exception:
+            logger.exception("Could not notify Telegram owner about watched channel")
+    else:
+        logger.warning("Telegram owner chat ID is unknown; owner should send /start in Telegram.")
+
     try:
-        await bot.send_message(owner_chat_id, text[:4000])
+        from src.rubika import notify_owner_in_rubika
+        plain = re.sub(r"</?(?:b|code|i|u)>", "", text)
+        plain = html_unescape(plain)
+        rubika_sent = await asyncio.to_thread(notify_owner_in_rubika, plain)
+        sent = sent or rubika_sent
     except Exception:
-        logger.exception("Could not notify owner about watched channel")
+        logger.debug("Rubika owner notification is not available", exc_info=True)
+    if not sent:
+        logger.warning("No owner PM endpoint is available for channel notification.")
 
 
 async def _poll_channels_once_unlocked(bot: Bot) -> None:
@@ -104,8 +123,25 @@ async def _poll_channels_once_unlocked(bot: Bot) -> None:
         if not slug or not channel_id:
             continue
         try:
-            snapshot = await asyncio.to_thread(_extract_channel, channel_id, 20)
+            snapshot = await asyncio.to_thread(_extract_channel, channel_id, 50)
             entries = snapshot["entries"]
+
+            # One-time v2.8 migration: pre-existing subscriptions start at the latest
+            # upload seen after this deployment. This deliberately skips the old backlog.
+            if int(configured.get("watch_baseline_version", 0) or 0) < 3:
+                latest = entries[0]
+                current_config = load_bot_config()
+                for item in current_config.get("channels", []):
+                    if item.get("slug") == slug:
+                        item["last_video_id"] = str(latest.get("id") or "")
+                        item["watch_baseline_version"] = 3
+                        item["watch_started_at"] = datetime.now(ZoneInfo("Asia/Tehran")).isoformat(timespec="seconds")
+                ok, detail = await asyncio.to_thread(save_bot_config, current_config)
+                if not ok:
+                    raise RuntimeError("ثبت نقطه شروع جدید کانال ناموفق بود: " + str(detail)[:300])
+                logger.info("Initialized v2.8 watch-from-now baseline for channel %s at video %s", slug, latest.get("id"))
+                continue
+
             last_seen = configured.get("last_video_id")
             fresh = []
             found_baseline = False
@@ -125,7 +161,18 @@ async def _poll_channels_once_unlocked(bot: Bot) -> None:
                 await asyncio.to_thread(save_bot_config, current_config)
                 continue
             if not found_baseline and len(fresh) == len(entries):
-                logger.info("Baseline for %s is older than the latest page; processing recent unseen entries.", slug)
+                # The checkpoint has fallen outside the latest 50 entries. Avoid
+                # bulk-importing an uncertain backlog; re-anchor at the newest video.
+                latest = entries[0]
+                current_config = load_bot_config()
+                for item in current_config.get("channels", []):
+                    if item.get("slug") == slug:
+                        item["last_video_id"] = str(latest.get("id") or "")
+                ok, detail = await asyncio.to_thread(save_bot_config, current_config)
+                if not ok:
+                    raise RuntimeError("به‌روزرسانی نقطه شروع کانال ناموفق بود: " + str(detail)[:300])
+                logger.warning("Checkpoint for %s fell outside latest 50 entries; reset to newest to avoid uncertain backlog.", slug)
+                continue
 
             # Process oldest first, then newest, so the per-channel numeric filenames follow upload order.
             for entry in reversed(fresh):
@@ -156,22 +203,27 @@ async def _poll_channels_once_unlocked(bot: Bot) -> None:
                 for item in current_config.get("channels", []):
                     if item.get("slug") == slug:
                         item["last_video_id"] = video_id
-                # This video is new relative to the persisted watcher baseline.
-                # Count it even if a previous run had pushed the file but failed
-                # before updating the main repository's configuration.
-                current_config["channel_archived_count"] = int(current_config.get("channel_archived_count", 0)) + 1
-                await asyncio.to_thread(save_bot_config, current_config)
-                await _notify_owner(
-                    bot,
-                    "🆕 <b>ویدیوی جدید از کانال دنبال‌شده</b>\n\n"
-                    f"کانال: {html.quote(configured.get('handle', ''))}\n"
-                    f"بخش آرشیو: <code>{html.quote(slug)}</code>\n"
-                    f"عنوان: {html.quote(title[:350])}\n"
-                    f"لینک: {html.quote(video_url)}\n"
-                    f"مسیر: <code>{html.quote(relative_path)}</code>\n"
-                    f"وضعیت: {html.quote(result)}"
-                    + ("\n\n<b>توضیحات:</b>\n" + html.quote(description[:900]) if description else ""),
-                )
+                # archive_channel_video is idempotent by YouTube video ID. If a
+                # previous run pushed the video but failed before saving config,
+                # don't count or notify about the same video twice.
+                already_archived = "قبلاً در All-file ذخیره شده بود" in str(result)
+                if not already_archived:
+                    current_config["channel_archived_count"] = int(current_config.get("channel_archived_count", 0)) + 1
+                ok, detail = await asyncio.to_thread(save_bot_config, current_config)
+                if not ok:
+                    logger.warning("Could not persist watcher checkpoint for %s/%s: %s", slug, video_id, detail)
+                if not already_archived:
+                    await _notify_owner(
+                        bot,
+                        "🆕 <b>ویدیوی جدید از کانال دنبال‌شده</b>\n\n"
+                        f"کانال: {html.quote(configured.get('handle', ''))}\n"
+                        f"بخش آرشیو: <code>{html.quote(slug)}</code>\n"
+                        f"عنوان: {html.quote(title[:350])}\n"
+                        f"لینک: {html.quote(video_url)}\n"
+                        f"مسیر: <code>{html.quote(relative_path)}</code>\n"
+                        f"وضعیت: {html.quote(result)}"
+                        + ("\n\n<b>توضیحات:</b>\n" + html.quote(description[:900]) if description else ""),
+                    )
         except Exception as exc:
             logger.exception("YouTube channel watcher failed for %s", slug)
             await _notify_owner(
@@ -189,7 +241,6 @@ async def poll_channels_once(bot: Bot) -> None:
 
 async def watcher_loop(bot: Bot) -> None:
     """Single background watcher; can be woken by either platform's /checkchannels."""
-    await asyncio.sleep(30)
     while True:
         await poll_channels_once(bot)
         # threading.Event allows a request from the Rubika worker thread to wake

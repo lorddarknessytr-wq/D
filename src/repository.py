@@ -420,6 +420,10 @@ def archive_channel_video(
 ) -> tuple[str, str]:
     """Clone All-file, save video under storage/youtuber/<slug>/, update data.json."""
     source = Path(source_file)
+    if not source.is_file():
+        raise FileNotFoundError("فایل ویدیویی برای آرشیو پیدا نشد.")
+    if source.stat().st_size <= 0:
+        raise ValueError("فایل ویدیویی خالی است.")
     if not token:
         raise RuntimeError("Secret با نام ALL_FILE_TOKEN تنظیم نشده است.")
     if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository or ""):

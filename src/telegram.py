@@ -701,6 +701,8 @@ async def add_channel(message: Message) -> None:
             "channel_id": resolved["channel_id"],
             "title": resolved["title"],
             "last_video_id": resolved["last_video_id"],
+            "watch_baseline_version": 3,
+            "watch_started_at": datetime.now(ZoneInfo("Asia/Tehran")).isoformat(timespec="seconds"),
         })
         ok, detail = await asyncio.to_thread(save_bot_config, config)
         await message.answer(

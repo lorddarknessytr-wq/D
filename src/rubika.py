@@ -33,6 +33,7 @@ from src.downloader import (
 )
 from src.repository import (
     append_main_download,
+    archive_channel_video,
     cache_platform_video,
     download_counts,
     load_platform_state,
@@ -44,6 +45,7 @@ from src.repository import (
     test_all_file_connection,
 )
 from src.youtube_channels import resolve_channel, request_channels_check
+from src.moderation import moderate_video_file
 
 logger = logging.getLogger("src.rubika")
 OWNER_USERNAME = (os.getenv("RUBIKA_OWNER_USERNAME") or "Lord_Phantom").strip().lstrip("@").casefold()
@@ -57,24 +59,30 @@ _SUPPORT_WAITING: dict[str, dict] = {}
 _SUPPORT_PENDING: dict[str, dict] = {}
 _BROADCAST_WAITING: set[str] = set()
 _BROADCAST_PENDING: dict[str, dict] = {}
+_TEST_UPLOAD_WAITING: dict[str, str] = {}
+_RUBIKA_BOT = None
+_RUBIKA_LOOP = None
 _BRAND = "**✨️ TLP Downloader Bot**"
 
 
 
 def _event_user_id(event) -> str:
-    """MAXRubika identifies the sender as author_id (also exposed as sender_id)."""
-    for name in ("author_id", "sender_id", "user_id"):
-        value = getattr(event, name, None)
+    """Extract sender ID from MAXRubika Bot events and their raw payloads."""
+    for name in ("author_id", "sender_id", "user_id", "author_guid", "sender_guid", "sender"):
+        value = _field(event, name, None)
+        if isinstance(value, dict):
+            value = _field(value, "user_id", None) or _field(value, "guid", None) or _field(value, "id", None)
         if value:
             return str(value).strip()
-    raw = getattr(event, "raw_data", None)
+    raw = _field(event, "raw_data", None)
     if isinstance(raw, dict):
-        for name in ("author_id", "sender_id", "user_id"):
-            if raw.get(name):
-                return str(raw[name]).strip()
+        for name in ("author_id", "sender_id", "user_id", "author_guid", "sender_guid", "sender"):
+            value = raw.get(name)
+            if isinstance(value, dict):
+                value = value.get("user_id") or value.get("guid") or value.get("id")
+            if value:
+                return str(value).strip()
     return ""
-
-
 
 
 def _is_private_event(event) -> bool:
@@ -207,6 +215,22 @@ def _get_owner_chat_id() -> str | None:
     return _OWNER_CHAT_ID
 
 
+def notify_owner_in_rubika(text: str, timeout: float = 20.0) -> bool:
+    """Send watcher notifications to the saved owner PM from the Rubika bot loop."""
+    loop = _RUBIKA_LOOP
+    bot = _RUBIKA_BOT
+    chat_id = _get_owner_chat_id()
+    if not loop or loop.is_closed() or bot is None or not chat_id:
+        return False
+    try:
+        future = asyncio.run_coroutine_threadsafe(_send_text(bot, chat_id, text[:3500]), loop)
+        future.result(timeout=timeout)
+        return True
+    except Exception:
+        logger.exception("Could not send watcher notification to Rubika owner")
+        return False
+
+
 def _rubika_user_digest(user_id: str) -> str:
     secret = (os.getenv("RUBIKA_TOKEN") or os.getenv("STATE_HASH_SALT") or "TLP-state").encode("utf-8")
     return hmac.new(secret, str(user_id).encode("utf-8"), hashlib.sha256).hexdigest()[:32]
@@ -236,6 +260,104 @@ def _message_id(event) -> str:
         if isinstance(raw, dict):
             value = raw.get("message_id") or raw.get("msg_id")
     return str(value or "")
+
+
+def _is_video_event(event) -> bool:
+    file_type = str(_field(event, "file_type", "") or "").casefold()
+    file_name = str(_field(event, "file_name", "") or "").casefold()
+    mime_type = str(_field(event, "mime_type", "") or _field(event, "file_mime_type", "") or "").casefold()
+    raw = _field(event, "raw_data", None)
+    if isinstance(raw, dict):
+        file_type = file_type or str(raw.get("file_type") or "").casefold()
+        file_name = file_name or str(raw.get("file_name") or "").casefold()
+        mime_type = mime_type or str(raw.get("mime_type") or raw.get("file_mime_type") or "").casefold()
+    return (
+        bool(_field(event, "is_video", False))
+        or file_type in {"video", "videofile"}
+        or mime_type.startswith("video/")
+        or file_name.endswith((".mp4", ".m4v", ".mov", ".mkv", ".webm", ".avi", ".3gp", ".mpeg", ".mpg"))
+    )
+
+
+def _rubika_file_path(download_result, target_dir: Path) -> Path | None:
+    """Normalize documented Bot.download_file result and tolerate response wrappers."""
+    candidates = [download_result, _field(download_result, "data", None), _field(download_result, "result", None)]
+    for item in candidates:
+        raw = _field(item, "file_path", None) or _field(item, "path", None)
+        if raw:
+            path = Path(str(raw))
+            if not path.is_absolute():
+                path = target_dir / path
+            if path.is_file():
+                return path
+    files = [item for item in target_dir.rglob("*") if item.is_file()]
+    if len(files) == 1:
+        return files[0]
+    return None
+
+
+async def _handle_owner_test_upload(bot, event, slug: str) -> None:
+    """Receive exactly one owner video and archive it in All-file/storage/youtuber/<slug>."""
+    chat_id = str(_field(event, "chat_id", "") or "")
+    file_id = str(_field(event, "file_id", "") or "")
+    file_name = str(_field(event, "file_name", "owner-test-video.mp4") or "owner-test-video.mp4")
+    reported_size = _field(event, "file_size", None)
+    try:
+        if reported_size and int(reported_size) > 95 * 1024 * 1024:
+            await _send_text(bot, chat_id, "حجم ویدیو از محدودیت ۹۵ مگابایت GitHub بیشتر است؛ فایل کوچک‌تری بفرست یا /cancel را بزن.")
+            return
+    except (TypeError, ValueError):
+        pass
+    if not file_id:
+        await _send_text(bot, chat_id, "شناسه فایل ویدیو از روبیکا دریافت نشد؛ دوباره ویدیو را بفرست یا /cancel را بزن.")
+        return
+    suffix = Path(file_name).suffix.lower()
+    if suffix not in {".mp4", ".m4v", ".mov", ".mkv", ".webm", ".avi", ".3gp", ".mpeg", ".mpg"}:
+        suffix = ".mp4"
+    stem = re.sub(r"[^A-Za-z0-9_-]+", "_", Path(file_name).stem).strip("_")[:60] or "owner-test-video"
+    await _send_text(bot, chat_id, f"⏳ ویدیو دریافت شد؛ در حال انتقال به All-file/storage/youtuber/{slug}/ …")
+    try:
+        with tempfile.TemporaryDirectory(prefix="rubika-owner-test-") as tmp:
+            tmp_dir = Path(tmp)
+            downloaded = await _call_api(
+                bot.download_file,
+                file_id,
+                name=stem,
+                path=str(tmp_dir),
+                save_as=True,
+            )
+            source = _rubika_file_path(downloaded, tmp_dir)
+            if source is None:
+                raise RuntimeError("MAXRubika پاسخ file_path معتبر برای فایل دانلودشده برنگرداند.")
+            if source.stat().st_size <= 0:
+                raise RuntimeError("فایل دریافتی خالی است.")
+            if source.stat().st_size > 95 * 1024 * 1024:
+                raise ValueError("حجم ویدیو از سقف ۹۵ مگابایت GitHub بیشتر است.")
+            # Keep a known video suffix even if the platform returns a generic .bin/.tmp path.
+            allowed_suffixes = {".mp4", ".m4v", ".mov", ".mkv", ".webm", ".avi", ".3gp", ".mpeg", ".mpg"}
+            if source.suffix.lower() not in allowed_suffixes:
+                renamed = source.with_suffix(suffix)
+                source.rename(renamed)
+                source = renamed
+            relative, detail = await asyncio.to_thread(
+                archive_channel_video,
+                source,
+                repository=os.getenv("ALL_FILE_REPO", ""),
+                token=os.getenv("ALL_FILE_TOKEN", ""),
+                slug=slug,
+                channel_handle="@Lord_Phantom (Rubika test upload)",
+                channel_title="آپلود آزمایشی مالک روبیکا",
+                video_id="rubika-owner-test-" + uuid.uuid4().hex,
+                title=file_name[:300],
+                url="rubika-owner-upload://manual-test",
+                upload_date=datetime.now(ZoneInfo("Asia/Tehran")).strftime("%Y%m%d"),
+                description="Uploaded manually by the Rubika bot owner for All-file connection testing.",
+            )
+        await _send_text(bot, chat_id, f"✅ آپلود آزمایشی موفق بود.\nمسیر: {relative}\n{detail}")
+        logger.info("Rubika owner test video archived: %s", relative)
+    except Exception as exc:
+        logger.exception("Rubika owner test video upload failed")
+        await _send_text(bot, chat_id, "❌ آپلود ویدیوی آزمایشی ناموفق بود: " + str(exc)[:650])
 
 
 
@@ -536,6 +658,10 @@ async def _handle_link(bot, event, url: str) -> None:
         profile = await _profile(bot, event)
     except Exception:
         profile = {"username": "", "first_name": "", "last_name": "", "title": ""}
+    try:
+        owner_request = await _is_owner(bot, event)
+    except Exception:
+        owner_request = bool(author_id and author_id in _OWNER_IDS)
 
     status = await _reply(bot, event, "در حال دریافت اطلاعات و کیفیت‌های واقعی ویدیو…")
     try:
@@ -560,6 +686,7 @@ async def _handle_link(bot, event, url: str) -> None:
             "processing": False,
             "username": profile.get("username") or "",
             "name": " ".join(x for x in [profile.get("first_name"), profile.get("last_name")] if x).strip() or profile.get("title") or "کاربر روبیکا",
+            "is_owner": bool(owner_request),
         }
         cutoff = time.monotonic() - 3 * 60 * 60
         for old_key in [k for k, value in _PENDING.items() if value.get("created", 0) < cutoff]:
@@ -738,6 +865,8 @@ async def _handle_rubika_channel_command(bot, event, text: str) -> bool:
                 "channel_id": resolved["channel_id"],
                 "last_video_id": resolved["last_video_id"],
                 "title": resolved.get("title", reference),
+                "watch_baseline_version": 3,
+                "watch_started_at": datetime.now(ZoneInfo("Asia/Tehran")).isoformat(timespec="seconds"),
             })
             ok, detail = await asyncio.to_thread(save_bot_config, config)
             await _reply(bot, event, f"{('✅' if ok else '⚠️')} کانال به تنظیم مشترک تلگرام و روبیکا اضافه شد.\n{detail[:350]}")
@@ -818,7 +947,23 @@ async def _download_choice(bot, event) -> None:
                 output = await asyncio.to_thread(download_audio, request["url"], tmp, selected)
                 quality_label = f"MP3 {selected} kbps"
                 file_type = "Music"
+            # Screen videos before storing or sending them to ordinary Rubika users.
+            # The owner can still test the pipeline without the public-user filter.
             requester_username = request.get("username") or "RubikaUser"
+            if media_type == "video" and not bool(request.get("is_owner", False)):
+                await _send_text(bot, chat_id, "🛡 در حال بررسی محتوای تصویری ویدیو پیش از ارسال…")
+                allowed, moderation_detail = await asyncio.to_thread(moderate_video_file, output)
+                if not allowed:
+                    _PENDING.pop(key, None)
+                    await _send_text(
+                        bot,
+                        chat_id,
+                        "⛔ این ویدیو از بررسی محتوایی عبور نکرد یا بررسی کامل نشد؛ برای ایمنی به روبیکا ارسال نشد.\n"
+                        + moderation_detail,
+                        chat_keypad=_main_chat_keypad(),
+                    )
+                    return
+                logger.info("Rubika video passed OpenModerate screening: %s", request.get("url"))
             saved_path, record, pushed, detail = await asyncio.to_thread(
                 append_main_download,
                 output,
@@ -909,6 +1054,7 @@ def _owner_help_text() -> str:
         "/TLPhelp — راهنمای مالک\n"
         "/sender — ارسال همگانی متن/عکس/ویدیو\n"
         "/testallfile — آزمایش مخزن All-file\n"
+        "/testupload [slug] — ارسال یک ویدیوی تستی مالک به All-file\n"
         "/testbuttons — آزمایش کی‌پد معمولی روبیکا\n"
         "/rubikadiag — بررسی اتصال و نسخه کتابخانه\n"
         "/setjoin c0... [لینک] — تنظیم عضویت اجباری\n"
@@ -935,7 +1081,7 @@ async def _run_owner_command(bot, event, text: str) -> bool:
             await _send_text(bot, chat_id, "سلام! لینک یوتیوب را بفرست تا تصویر و کیفیت‌های واقعی قابل دانلود را نمایش بدهم.\nبرای ارتباط با پشتیبانی از کی‌پد پایین استفاده کن.", chat_keypad=_main_chat_keypad())
         return True
 
-    if command in {"/tlphelp", "/status", "/rubikadiag", "/testbuttons", "/testallfile", "/setjoin", "/unsetjoin", "/joinstatus", "/checkchannels", "/sender", "/addchannel", "/channels", "/delchannel"}:
+    if command in {"/tlphelp", "/status", "/rubikadiag", "/testbuttons", "/testallfile", "/testupload", "/setjoin", "/unsetjoin", "/joinstatus", "/checkchannels", "/sender", "/addchannel", "/channels", "/delchannel"}:
         if not await _is_owner(bot, event):
             await _reply(bot, event, "این دستور فقط برای مالک ربات فعال است.")
             return True
@@ -965,10 +1111,25 @@ async def _run_owner_command(bot, event, text: str) -> bool:
             status = _field(me, "status", None)
             if status and str(status).upper() not in {"OK", "SUCCESS"}:
                 raise RuntimeError(f"پاسخ getMe: {status}; {str(me)[:300]}")
-            probe = [["تست کی‌پد روبیکا"]]
-            if not probe or probe[0][0] != "تست کی‌پد روبیکا":
-                raise RuntimeError("ساختار ChatKeypad نامعتبر است.")
-            await _reply(bot, event, f"✅ تشخیص MAXRubika موفق بود.\nنسخه: {version}\ngetMe: {status or 'پاسخ دریافت شد'}\nPolling: فعال\nChatKeypad: آماده\nInline keypad: غیرفعال؛ انتخاب‌ها با کی‌پد معمولی انجام می‌شوند.")
+            try:
+                moderation_version = package_version("openmoderate")
+                cache_dir = Path(os.getenv("OPENMODERATE_CACHE_DIR", ".cache/openmoderate"))
+                model_ready = (cache_dir / ".tlp-model-ready").is_file()
+                moderation_status = (
+                    f"نصب است ({moderation_version})؛ کش مدل آماده است."
+                    if model_ready else
+                    f"نصب است ({moderation_version})؛ مدل هنوز آماده/کش نشده است."
+                )
+            except Exception:
+                moderation_status = "نصب نیست؛ ارسال ویدیوی کاربران عادی مسدود می‌شود تا فیلتر ایمنی فعال شود."
+            await _reply(
+                bot,
+                event,
+                f"✅ تشخیص MAXRubika موفق بود.\\nنسخه: {version}\\ngetMe: {status or 'پاسخ دریافت شد'}"
+                f"\\nPolling: فعال\\nHandler پیام: on_message"
+                f"\\nکی‌پد: ChatKeypad ساده (انتخاب با پیام متنی)"
+                f"\\nOpenModerate: {moderation_status}",
+            )
         except Exception as exc:
             logger.exception("MAXRubika diagnostic failed")
             await _reply(bot, event, "❌ تشخیص روبیکا ناموفق بود: " + str(exc)[:500])
@@ -992,6 +1153,21 @@ async def _run_owner_command(bot, event, text: str) -> bool:
             logger.exception("Rubika All-file test failed")
             ok, detail = False, str(exc)
         await _reply(bot, event, f"{'✅ آزمایش موفق بود.' if ok else '❌ آزمایش ناموفق بود.'}\n{detail[:600]}")
+        return True
+
+    if command == "/testupload":
+        args = rest.split()
+        slug = (args[0] if args else "barbari").strip().lower()
+        if not re.fullmatch(r"[a-z0-9_-]{1,48}", slug):
+            await _reply(bot, event, "نام پوشه معتبر نیست. نمونه: /testupload barbari")
+            return True
+        _TEST_UPLOAD_WAITING[chat_id] = slug
+        await _send_text(
+            bot,
+            chat_id,
+            f"یک ویدیو بفرست تا فقط همان یک فایل در All-file/storage/youtuber/{slug}/ آپلود شود.\nبرای لغو /cancel را بفرست.",
+            chat_keypad=_cancel_chat_keypad(),
+        )
         return True
 
     if command == "/setjoin":
@@ -1102,18 +1278,28 @@ def build_rubika_bot(token: str):
 
     @bot.middleware()
     async def diagnostic_middleware(bot, event, call_next):
+        global _RUBIKA_LOOP
         try:
+            _RUBIKA_LOOP = asyncio.get_running_loop()
             logger.info(
-                "MAXRubika update: type=%s chat=%s author=%s button=%s text=%s",
+                "MAXRubika update received: type=%s chat=%s author=%s text=%s",
                 getattr(event, "update_type", None),
                 getattr(event, "chat_id", None),
                 _event_user_id(event),
-                _callback_button_id(event),
                 str(getattr(event, "text", "") or "")[:100],
             )
         except Exception:
             logger.debug("MAXRubika middleware logging failed", exc_info=True)
-        await call_next()
+        try:
+            await call_next()
+        except Exception:
+            logger.exception("MAXRubika update handler failed (type=%s chat=%s)", getattr(event, "update_type", None), getattr(event, "chat_id", None))
+            chat_id = str(getattr(event, "chat_id", "") or "")
+            if chat_id:
+                try:
+                    await _send_text(bot, chat_id, "❌ پردازش پیام با خطا مواجه شد. جزئیات در لاگ Actions ثبت شده است.")
+                except Exception:
+                    logger.exception("Could not send Rubika handler error notice")
 
     @bot.on_callback()
     async def callback_handler(bot, event):
@@ -1144,12 +1330,18 @@ def build_rubika_bot(token: str):
         if chat_id:
             await _send_text(bot, chat_id, "دکمه شناسایی نشد. لطفاً لینک را دوباره ارسال کن.")
 
-    @bot.on_new_message()
+    @bot.on_message()
     async def message_handler(bot, event):
-        update_type = str(getattr(event, "update_type", "NewMessage") or "NewMessage")
-        if update_type != "NewMessage":
+        global _RUBIKA_LOOP
+        _RUBIKA_LOOP = asyncio.get_running_loop()
+        # Bot.on_message() receives NewMessage, UpdatedMessage, RemovedMessage
+        # and InlineMessage. Only a new private message should enter the
+        # conversation state machine; callbacks have their own handler.
+        update_type = str(_field(event, "update_type", "") or "").replace("_", "").casefold()
+        if update_type and update_type not in {"newmessage", "message"}:
+            logger.debug("Ignoring non-new Rubika update in message handler: %s", update_type)
             return
-        chat_id = str(getattr(event, "chat_id", "") or "")
+        chat_id = str(_field(event, "chat_id", "") or "")
         if not chat_id or not _is_private_event(event):
             return
         author_id = _event_user_id(event)
@@ -1190,6 +1382,7 @@ def build_rubika_bot(token: str):
             return
         if text.casefold() in {"/cancel", "لغو /cancel", "لغو"}:
             _BROADCAST_WAITING.discard(chat_id)
+            _TEST_UPLOAD_WAITING.pop(chat_id, None)
             _SUPPORT_WAITING.pop(chat_id, None)
             for key, pending in list(_SUPPORT_PENDING.items()):
                 if pending.get("chat_id") == chat_id:
@@ -1201,6 +1394,15 @@ def build_rubika_bot(token: str):
             handled = await _run_owner_command(bot, event, text)
             if not handled:
                 await _send_text(bot, chat_id, "دستور شناخته نشد. برای راهنما /help را بفرست.")
+            return
+
+        test_slug = _TEST_UPLOAD_WAITING.get(chat_id)
+        if test_slug:
+            if _is_video_event(event):
+                _TEST_UPLOAD_WAITING.pop(chat_id, None)  # exactly one media item per command
+                await _handle_owner_test_upload(bot, event, test_slug)
+            else:
+                await _send_text(bot, chat_id, "فقط یک فایل ویدیویی بفرست. برای لغو /cancel را ارسال کن.", chat_keypad=_cancel_chat_keypad())
             return
 
         if text.casefold() in {"تأیید و ارسال", "ارسال همگانی", "انصراف"}:
@@ -1237,18 +1439,12 @@ def build_rubika_bot(token: str):
         if url:
             await _handle_link(bot, event, url)
 
-    @bot.on_start()
-    async def startup_notice(bot):
-        logger.info("MAXRubika bot startup event received.")
-
-    @bot.on_shutdown()
-    async def shutdown_notice(bot):
-        logger.info("MAXRubika bot shutdown event received.")
 
     return bot
 
 
 def start_rubika_bot() -> threading.Thread | None:
+    """Start MAXRubika Bot through its documented long-polling entry point."""
     token = (os.getenv("RUBIKA_TOKEN") or "").strip()
     if not token:
         logger.warning("RUBIKA_TOKEN تنظیم نشده است؛ فقط تلگرام اجرا می‌شود.")
@@ -1260,28 +1456,44 @@ def start_rubika_bot() -> threading.Thread | None:
         installed_version = package_version("maxrubika")
         if installed_version != "1.22.1":
             raise RuntimeError(f"نسخه MAXRubika باید 1.22.1 باشد؛ نسخه نصب‌شده: {installed_version}")
-        for required in ("on_new_message", "on_callback", "middleware", "on_start", "on_shutdown", "start", "send_message", "send_file", "send_image", "get_me", "get_chat_info", "check_join", "forward_message", "delete_message"):
-            if not hasattr(_Bot, required):
-                raise RuntimeError(f"متد موردنیاز MAXRubika وجود ندارد: {required}")
-        logger.info("MAXRubika preflight passed: version=%s; Polling; standard chat keypad enabled", installed_version)
+        # These are the only methods required to start the documented polling Bot.
+        # Optional feature methods are validated when used, so one missing optional
+        # alias cannot prevent the entire Rubika process from starting.
+        required = ("on_message", "on_callback", "middleware", "start", "send_message")
+        missing = [name for name in required if not hasattr(_Bot, name)]
+        if missing:
+            raise RuntimeError("متدهای مستند Bot در MAXRubika وجود ندارند: " + ", ".join(missing))
     except Exception as exc:
         raise RuntimeError(f"راه‌اندازی MAXRubika ناموفق بود: {exc}") from exc
 
     def runner():
+        global _RUBIKA_BOT, _RUBIKA_LOOP
+
         async def serve():
+            global _RUBIKA_BOT, _RUBIKA_LOOP
             bot = build_rubika_bot(token)
-            me = await _call_api(bot.get_me)
-            status = _field(me, "status", None)
-            if status and str(status).upper() not in {"OK", "SUCCESS"}:
-                raise RuntimeError(f"Rubika getMe failed: {status}; {str(me)[:400]}")
-            logger.info("MAXRubika getMe succeeded; entering native long polling.")
-            # MAXRubika documents start() as async and supports polling without webhook.
-            await bot.start(poll_interval=0.15)
+            _RUBIKA_BOT = bot
+            # MAXRubika's documented async polling API is await bot.start().
+            # Owning the loop here also lets the Telegram watcher safely submit
+            # Rubika owner notifications through run_coroutine_threadsafe.
+            _RUBIKA_LOOP = asyncio.get_running_loop()
+            logger.info(
+                "MAXRubika %s initialized; Bot.on_message/on_callback registered; starting native polling with await bot.start().",
+                installed_version,
+            )
+            # Do not call get_me before start(): MAXRubika opens/manages its
+            # async HTTP session as part of the polling lifecycle. Diagnostics
+            # can call get_me later, from this already-running event loop.
+            await bot.start()
+            logger.warning("MAXRubika bot.start() returned; Rubika polling stopped.")
 
         try:
             asyncio.run(serve())
         except Exception:
             logger.exception("MAXRubika bot stopped with an error; Telegram remains active")
+        finally:
+            _RUBIKA_BOT = None
+            _RUBIKA_LOOP = None
 
     thread = threading.Thread(target=runner, name="maxrubika-bot", daemon=True)
     thread.start()
