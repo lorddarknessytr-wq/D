@@ -1276,6 +1276,27 @@ def build_rubika_bot(token: str):
 
     bot = Bot(token)
 
+    # MAXRubika 1.22.1 attaches its decorator bridge to the Bot *instance*.
+    # Checking these names on the Bot class is incorrect and caused a false
+    # startup failure even when the constructed object supports the API.
+    required_instance_methods = (
+        "on_message",
+        "on_callback",
+        "middleware",
+        "start",
+        "send_message",
+    )
+    missing_instance_methods = [
+        name
+        for name in required_instance_methods
+        if not callable(getattr(bot, name, None))
+    ]
+    if missing_instance_methods:
+        raise RuntimeError(
+            "MAXRubika Bot instance فاقد متدهای لازم است: "
+            + ", ".join(missing_instance_methods)
+        )
+
     @bot.middleware()
     async def diagnostic_middleware(bot, event, call_next):
         global _RUBIKA_LOOP
@@ -1444,7 +1465,7 @@ def build_rubika_bot(token: str):
 
 
 def start_rubika_bot() -> threading.Thread | None:
-    """Start MAXRubika Bot through its documented long-polling entry point."""
+    """Start MAXRubika Bot through its documented async long-polling entry point."""
     token = (os.getenv("RUBIKA_TOKEN") or "").strip()
     if not token:
         logger.warning("RUBIKA_TOKEN تنظیم نشده است؛ فقط تلگرام اجرا می‌شود.")
@@ -1456,13 +1477,12 @@ def start_rubika_bot() -> threading.Thread | None:
         installed_version = package_version("maxrubika")
         if installed_version != "1.22.1":
             raise RuntimeError(f"نسخه MAXRubika باید 1.22.1 باشد؛ نسخه نصب‌شده: {installed_version}")
-        # These are the only methods required to start the documented polling Bot.
-        # Optional feature methods are validated when used, so one missing optional
-        # alias cannot prevent the entire Rubika process from starting.
-        required = ("on_message", "on_callback", "middleware", "start", "send_message")
-        missing = [name for name in required if not hasattr(_Bot, name)]
-        if missing:
-            raise RuntimeError("متدهای مستند Bot در MAXRubika وجود ندارند: " + ", ".join(missing))
+        # Do not inspect decorator methods on the Bot class here. In MAXRubika
+        # 1.22.1 the decorator bridge is exposed by the constructed Bot instance.
+        # build_rubika_bot() validates those bound methods immediately after
+        # constructing the instance, before registering any handlers.
+        if not callable(_Bot):
+            raise RuntimeError("کلاس Bot در MAXRubika قابل ساخت نیست.")
     except Exception as exc:
         raise RuntimeError(f"راه‌اندازی MAXRubika ناموفق بود: {exc}") from exc
 
