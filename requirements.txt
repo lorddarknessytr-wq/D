@@ -4,3 +4,4 @@ yt-dlp[default]==2026.12.06
 jdatetime>=6.1.1,<7
 Rubka==8.1.13
 cryptography>=41.0
+Pillow>=10.0.0
