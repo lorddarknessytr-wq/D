@@ -1,22 +1,22 @@
 {
   "version": 1,
   "platform": "rubika",
-  "updated_at": "2026-12-10T23:46:26+03:30",
+  "updated_at": "2026-12-11T01:40:58+03:30",
   "owner_username": "Lord_Phantom",
   "stats": {
     "users": 1,
-    "messages": 41,
-    "downloads": 4,
-    "video_downloads": 4,
+    "messages": 44,
+    "downloads": 5,
+    "video_downloads": 5,
     "audio_downloads": 0,
     "membership_checks": 0
   },
   "users": {
     "6d5668e0bdfc1169ccffe020dd02f0fb": {
       "first_seen": "2026-12-10T00:08:13+03:30",
-      "messages": 41,
-      "last_seen": "2026-12-10T23:46:12+03:30",
-      "chat_id_encrypted": "gAAAAABrGwiMtWXZUY4wZ6r2M6fpZURQk1M50w8bTFdjs0uxFoYOsCCwK9gZorkMjAqrHlHfS3yPEZ_B2Rp_tEKOnAQ5-pbP64BB6vtfNxTzLTfmUvKGBrA4XEl0k2NdnD-8vXcQoesc"
+      "messages": 44,
+      "last_seen": "2026-12-11T01:40:40+03:30",
+      "chat_id_encrypted": "gAAAAABrGyNg7i9VfVLwBC4kj1jTKoGb-Ca__Ysisx8U0IfzX_jbN5SVhYRmaEMbJwfu8kyfO8G0X3ugFEdT8asKPVFJDA50X8HLZiwyRYqKYH6JLpxh8IqDppiQbIZWelwDQBvyrRrt"
     }
   },
   "membership_cache": {},
@@ -25,7 +25,7 @@
     "youtube_channels": [],
     "forced_join_channels": {},
     "forced_join_links": {},
-    "owner_chat_id_encrypted": "gAAAAABrGwh3Wf-6Kff4rPLQ394KWWu_wa0Bkr6bvD0ksXGC84XK4PUEqTjJ84zOp68Ex1ZSM2uhLfO6ZTGR07YzLQ318s4luSgrIj2cAwjIUigQJkh8zuvxbKyOrySFEg6J-r_l2jA4"
+    "owner_chat_id_encrypted": "gAAAAABrGyNGCmYNdJA5OL5ehI9Wqi_INWAeOMmSjNHE6cBQaTqX8A3S8SwjFcwMtcUKOWq6XV_Vv6B7J4HZP8-35YrXlbFJXfGMw8D3qBaLBzGA9nEaETRfq4ZHmI7MkkbRrF4RShts"
   },
   "cache": {
     "youtube": {
@@ -64,15 +64,15 @@
         "title": "ماینکرفت اما باید رنگ بلاک ها رو حدس بزنم😂🎨#shorts",
         "thumbnail": "https://i.ytimg.com/vi/UuRxDRZlfqg/maxresdefault.jpg",
         "qualities": {
-          "1080": "52 MB",
-          "720": "32 MB",
-          "608": "10 MB",
+          "1080": "28 MB",
+          "720": "16 MB",
+          "608": "11 MB",
           "480": "9 MB",
-          "360": "7 MB",
+          "360": "6 MB",
           "240": "4 MB",
           "144": "3 MB"
         },
-        "cached_at": "2026-12-10T23:46:01+03:30"
+        "cached_at": "2026-12-11T01:40:25+03:30"
       },
       "4700356d3bc349f77b781c3eea20dbff": {
         "video_id": "ST_gs6SGmLE",
@@ -119,6 +119,13 @@
       "quality": "480p",
       "type": "video",
       "date": "2026-12-10T23:46:26+03:30"
+    },
+    {
+      "file": "@TLP_DownloaderBot-13.mp4",
+      "title": "ماینکرفت اما باید رنگ بلاک ها رو حدس بزنم😂🎨#shorts",
+      "quality": "240p",
+      "type": "video",
+      "date": "2026-12-11T01:40:58+03:30"
     }
   ]
 }
