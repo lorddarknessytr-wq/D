@@ -234,7 +234,7 @@ def _run_ytdlp(
                 try:
                     ydl.params["format"] = selector
                     ydl.format_selector = ydl.build_format_selector(selector)
-                    ydl.params["merge_output_format"] = "mp4/mkv"
+                    ydl.params["merge_output_format"] = "mkv"
                 except Exception as exc:
                     raise RuntimeError(
                         f"ساخت انتخاب‌گر فرمت‌های واقعی یوتیوب ناموفق بود: {exc}"
@@ -340,6 +340,9 @@ def _common_options() -> dict:
         "concurrent_fragment_downloads": 1,
         "extractor_args": {"youtube": {"formats": ["duplicate"]}},
     }
+    ffmpeg_bin = _resolve_binary("ffmpeg")
+    if ffmpeg_bin:
+        options["ffmpeg_location"] = str(Path(ffmpeg_bin).parent)
     force_ipv4 = (os.getenv("YOUTUBE_FORCE_IPV4", "1") or "1").strip().casefold()
     if force_ipv4 not in {"0", "false", "no", "off"}:
         # Equivalent to yt-dlp's --force-ipv4 switch.
@@ -421,6 +424,41 @@ def _format_size(fmt: dict) -> int | None:
         return int(value) if value else None
     except (TypeError, ValueError):
         return None
+
+
+
+
+# Delivery encoding targets. Files are normalized to H.264/AAC MP4 so they
+# play reliably in Telegram, Rubika and common Android video players.
+_VIDEO_MAXRATE_KBPS = {
+    144: 140, 240: 240, 360: 420, 480: 650, 540: 800,
+    720: 1200, 1080: 2200, 1440: 3600, 2160: 6500, 4320: 12000,
+}
+
+def _resolve_binary(name: str) -> str | None:
+    """Prefer the project-local library directory, then an explicit env path, then PATH."""
+    env_name = f"{name.upper()}_BINARY"
+    candidates = []
+    configured = (os.getenv(env_name) or "").strip()
+    if configured:
+        candidates.append(Path(configured).expanduser())
+    project_library = Path(__file__).resolve().parents[1] / "library" / "bin" / name
+    candidates.append(project_library)
+    for candidate in candidates:
+        try:
+            if candidate.is_file() and os.access(candidate, os.X_OK):
+                return str(candidate.resolve())
+        except OSError:
+            continue
+    return shutil.which(name)
+
+def _target_video_bitrate_kbps(resolution: int) -> int:
+    """Return a conservative delivery bitrate to avoid unnecessarily huge bot uploads."""
+    quality = int(resolution)
+    available = sorted(_VIDEO_MAXRATE_KBPS)
+    lower_or_equal = [value for value in available if value <= quality]
+    key = lower_or_equal[-1] if lower_or_equal else available[0]
+    return _VIDEO_MAXRATE_KBPS[key]
 
 
 def _human_size(size: int | None) -> str:
@@ -634,13 +672,11 @@ def get_available_quality_sizes(info: dict) -> dict[int, str]:
             continue
 
         chosen = plan["video"]
-        video_bytes = _estimate_bytes(chosen, duration, "tbr")
-        used_audio = plan.get("audio")
-        if used_audio:
-            audio_bytes = _estimate_bytes(used_audio, duration, "abr")
-            total_bytes = video_bytes + audio_bytes if video_bytes and audio_bytes else video_bytes
-        else:
-            total_bytes = video_bytes
+        video_bytes = int(duration * _target_video_bitrate_kbps(plan["resolution"]) * 1000 / 8) if duration > 0 else None
+        has_audio = _has_audio(chosen) or bool(plan.get("audio"))
+        audio_kbps = (96 if plan["resolution"] <= 480 else 128) if has_audio else 0
+        audio_bytes = int(duration * audio_kbps * 1000 / 8) if duration > 0 and audio_kbps else 0
+        total_bytes = (video_bytes + audio_bytes) if video_bytes else _estimate_bytes(chosen, duration, "tbr")
         result[resolution] = _human_size(total_bytes)
     return result
 
@@ -671,31 +707,147 @@ def _find_output(target_dir: Path, extensions: set[str], video_id: str | None = 
     return output
 
 
-def _validate_media(path: Path, media_type: str) -> None:
-    """Reject empty/invalid files instead of returning a broken 20 MB container."""
-    ffprobe = shutil.which("ffprobe")
+def _probe_media(path: Path) -> dict:
+    ffprobe = _resolve_binary("ffprobe")
     if not ffprobe:
-        return
+        raise RuntimeError(
+            "FFprobe پیدا نشد. فایل‌های FFmpeg باید در library/bin یا PATH قرار داشته باشند."
+        )
     result = subprocess.run(
-        [ffprobe, "-v", "error", "-show_entries", "stream=codec_type", "-show_entries", "format=duration", "-of", "json", str(path)],
-        text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=30,
+        [
+            ffprobe, "-v", "error",
+            "-show_entries", "format=format_name,duration,size",
+            "-show_entries", "stream=codec_type,codec_name,pix_fmt,width,height",
+            "-of", "json", str(path),
+        ],
+        text=True,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        timeout=45,
     )
     if result.returncode != 0:
-        raise RuntimeError("بررسی سلامت فایل دانلودشده ناموفق بود؛ فایل ناقص یا خراب است.")
+        detail = (result.stderr or "").strip().replace("\n", " ")[:350]
+        raise RuntimeError(f"FFprobe فایل را معتبر تشخیص نداد: {detail}")
     try:
         data = json.loads(result.stdout or "{}")
     except json.JSONDecodeError as exc:
-        raise RuntimeError("اطلاعات سلامت فایل قابل‌خواندن نیست.") from exc
-    stream_types = {item.get("codec_type") for item in data.get("streams", [])}
-    expected = "audio" if media_type == "audio" else "video"
-    if expected not in stream_types:
-        raise RuntimeError("فایل دانلودشده جریان صوتی/تصویری معتبر ندارد و برای ارسال استفاده نشد.")
+        raise RuntimeError("پاسخ FFprobe قابل‌خواندن نیست؛ فایل ویدیو احتمالاً ناقص است.") from exc
+    streams = data.get("streams") or []
+    if not streams:
+        raise RuntimeError("فایل دریافت‌شده هیچ جریان رسانه‌ای معتبری ندارد.")
     try:
         duration = float((data.get("format") or {}).get("duration") or 0)
     except (TypeError, ValueError):
         duration = 0
     if duration <= 0:
-        raise RuntimeError("مدت فایل دانلودشده صفر یا نامعتبر است؛ فایل ناقص است.")
+        raise RuntimeError("مدت فایل دریافت‌شده صفر یا نامعتبر است.")
+    return data
+
+
+def _validate_media(path: Path, media_type: str) -> None:
+    data = _probe_media(path)
+    streams = data.get("streams") or []
+    if media_type == "audio":
+        if not any(item.get("codec_type") == "audio" for item in streams):
+            raise RuntimeError("فایل صوتی جریان صوتی معتبر ندارد.")
+        return
+    if not any(item.get("codec_type") == "video" for item in streams):
+        raise RuntimeError("فایل ویدیویی جریان تصویری معتبر ندارد.")
+
+
+def _normalize_video_for_delivery(source: Path, resolution: int) -> Path:
+    """Encode every downloaded video as a compact, broadly playable H.264/AAC MP4."""
+    ffmpeg = _resolve_binary("ffmpeg")
+    if not ffmpeg:
+        raise RuntimeError(
+            "FFmpeg پیدا نشد؛ فایل اصلی برای جلوگیری از ارسال ویدیوی ناسازگار ارسال نشد. "
+            "FFmpeg را در library/bin/ffmpeg قرار بده."
+        )
+    source = source.resolve()
+    if not source.is_file() or source.stat().st_size < 5_000:
+        raise RuntimeError("فایل موقت یوتیوب ناقص یا بیش از حد کوچک است.")
+
+    source_size = source.stat().st_size
+    source_probe = _probe_media(source)
+    source_streams = source_probe.get("streams") or []
+    video_stream = next((item for item in source_streams if item.get("codec_type") == "video"), None)
+    if not video_stream:
+        raise RuntimeError("فایل دانلودشده فاقد جریان ویدیویی است.")
+    has_audio = any(item.get("codec_type") == "audio" for item in source_streams)
+
+    quality = max(90, min(4320, int(resolution)))
+    video_rate = _target_video_bitrate_kbps(quality)
+    audio_rate = 96 if quality <= 480 else 128
+    final_path = source.with_suffix(".mp4")
+    temp_path = source.parent / f".{source.stem}.tlp-normalized.mp4"
+    temp_path.unlink(missing_ok=True)
+
+    command = [
+        ffmpeg, "-hide_banner", "-loglevel", "error", "-y",
+        "-i", str(source),
+        "-map", "0:v:0",
+    ]
+    if has_audio:
+        command += ["-map", "0:a:0"]
+    command += [
+        "-sn", "-dn",
+        "-c:v", "libx264",
+        "-preset", "veryfast",
+        "-crf", "25",
+        "-maxrate", f"{video_rate}k",
+        "-bufsize", f"{video_rate * 2}k",
+        "-pix_fmt", "yuv420p",
+        "-profile:v", "main",
+        "-tag:v", "avc1",
+    ]
+    if has_audio:
+        command += ["-c:a", "aac", "-b:a", f"{audio_rate}k", "-ac", "2"]
+    command += [
+        "-map_metadata", "-1",
+        "-movflags", "+faststart",
+        "-max_muxing_queue_size", "2048",
+        "-f", "mp4",
+        str(temp_path),
+    ]
+    duration = float((source_probe.get("format") or {}).get("duration") or 0)
+    timeout = max(180, min(2400, int(duration * 5 + 120)))
+    result = subprocess.run(
+        command,
+        text=True,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        timeout=timeout,
+    )
+    if result.returncode != 0 or not temp_path.is_file() or temp_path.stat().st_size < 5_000:
+        temp_path.unlink(missing_ok=True)
+        detail = (result.stderr or "").strip().replace("\n", " ")[:500]
+        raise RuntimeError(f"تبدیل ویدیو به MP4 سازگار ناموفق بود؛ فایل ارسال نشد. {detail}")
+
+    normalized_probe = _probe_media(temp_path)
+    normalized_streams = normalized_probe.get("streams") or []
+    normalized_video = next((item for item in normalized_streams if item.get("codec_type") == "video"), None)
+    normalized_audio = next((item for item in normalized_streams if item.get("codec_type") == "audio"), None)
+    format_name = str((normalized_probe.get("format") or {}).get("format_name") or "")
+    if (
+        not normalized_video
+        or normalized_video.get("codec_name") != "h264"
+        or normalized_video.get("pix_fmt") != "yuv420p"
+        or "mp4" not in format_name
+        or (has_audio and (not normalized_audio or normalized_audio.get("codec_name") != "aac"))
+    ):
+        temp_path.unlink(missing_ok=True)
+        raise RuntimeError("خروجی نهایی استاندارد H.264/AAC MP4 نشد؛ برای جلوگیری از ارسال فایل خراب، ارسال متوقف شد.")
+
+    # Replace only after the output passed ffprobe validation. Never leave the
+    # original AV1/VP9/SABR container as the file delivered to chat clients.
+    os.replace(temp_path, final_path)
+    if source != final_path:
+        source.unlink(missing_ok=True)
+    logger.info(
+        "Video normalized for delivery: resolution=%sp size=%s -> %s bytes; H.264/AAC MP4 faststart",
+        quality, source_probe.get("format", {}).get("size") or source_size, final_path.stat().st_size,
+    )
+    return final_path
 
 
 def download_video(
@@ -717,7 +869,7 @@ def download_video(
     # that is used for downloading, including separate audio/video streams.
     options.update({
         "format": "bestvideo*",
-        "merge_output_format": "mp4/mkv",
+        "merge_output_format": "mkv",
         "outtmpl": str(target_dir / "%(id)s.%(ext)s"),
         "overwrites": True,
     })
@@ -731,8 +883,10 @@ def download_video(
         exact_video_quality=exact_quality,
     )
     output = _find_output(target_dir, VIDEO_EXTENSIONS, (info or {}).get("id"))
-    _validate_media(output, "video")
-    return output
+    actual_quality = int((info or {}).get("_tlp_selected_resolution") or quality)
+    normalized = _normalize_video_for_delivery(output, actual_quality)
+    _validate_media(normalized, "video")
+    return normalized
 
 
 def download_audio(url: str, output_dir: str | Path, quality: int = 128, progress_hook=None) -> Path:
