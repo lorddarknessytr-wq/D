@@ -265,7 +265,7 @@ def _build_inline_keypad(rows: list[list[tuple[str, str]]]) -> dict:
 
 def _build_chat_keypad(rows: list[list[tuple[str, str]]]) -> dict:
     """Build reply keyboards with Rubka's official ChatKeypadBuilder."""
-    from rubka.keypad import ChatKeypadBuilder
+    from rubka.button import ChatKeypadBuilder
 
     builder = ChatKeypadBuilder()
     for row in rows:
@@ -915,8 +915,15 @@ async def _handle_broadcast_callback(bot, event, button_id: str) -> bool:
 def build_rubika_bot(token: str):
     try:
         from rubka import Robot
+    except ModuleNotFoundError as exc:
+        missing = exc.name or "نامشخص"
+        if missing == "PIL":
+            detail = "وابستگی Pillow نصب نیست؛ Pillow>=10.0.0 را در requirements.txt قرار بده."
+        else:
+            detail = f"ماژول وابسته {missing} نصب نیست؛ نصب Rubka==8.1.13 و وابستگی‌های requirements.txt را بررسی کن."
+        raise RuntimeError(detail) from exc
     except ImportError as exc:
-        raise RuntimeError("کتابخانه Rubka نصب نیست؛ Rubka==8.1.13 را در requirements.txt بررسی کن.") from exc
+        raise RuntimeError(f"بارگذاری Rubka 8.1.13 ناموفق بود: {exc}") from exc
 
     # Use Rubka's async Robot. Its official on_message(commands=...) and
     # on_callback() decorators are used directly; no MAXRubika event adapters.
@@ -947,6 +954,45 @@ def build_rubika_bot(token: str):
             "سلام! لینک یوتیوب را بفرست تا تصویر و کیفیت‌های واقعی آن را نمایش بدهم.\nبرای ارتباط با پشتیبانی از دکمه پایین استفاده کن.",
             chat_keypad=_main_chat_keypad(),
         )
+
+    @bot.on_message(commands=["rubikadiag"])
+    async def rubikadiag_handler(bot, event):
+        if not await _is_owner(bot, event):
+            await _reply(event, "این دستور فقط برای مالک ربات فعال است.")
+            return
+        try:
+            from importlib.metadata import version as package_version
+            from rubka import Robot as _Robot
+            from rubka.button import InlineBuilder, ChatKeypadBuilder
+            from PIL import Image as _PILImage
+
+            inline_builder = InlineBuilder()
+            inline = inline_builder.row(
+                inline_builder.button_simple("rubikadiag", "آزمایش")
+            ).build()
+            chat_builder = ChatKeypadBuilder()
+            chat = chat_builder.row(
+                chat_builder.button("rubikadiag", "آزمایش")
+            ).build()
+            if not inline.get("rows") or not chat.get("rows"):
+                raise RuntimeError("ساختار یکی از کی‌پدها خالی است.")
+            me = await _call_api(bot.get_me)
+            api_status = str(_field(me, "status", "نامشخص"))
+            if api_status != "OK":
+                raise RuntimeError(f"پاسخ getMe روبیکا: {api_status}")
+            installed = package_version("Rubka")
+            await _reply(
+                event,
+                "✅ آزمایش Rubka موفق بود.\n"
+                f"نسخه: {installed}\n"
+                f"getMe: {api_status}\n"
+                "InlineBuilder: سالم\n"
+                "ChatKeypadBuilder: سالم\n"
+                "Pillow: سالم"
+            )
+        except Exception as exc:
+            logger.exception("Rubka SDK diagnostic failed")
+            await _reply(event, "❌ آزمایش Rubka ناموفق بود: " + str(exc)[:500])
 
     @bot.on_message(commands=["TLPhelp", "tlphelp"])
     async def help_owner_handler(bot, event):
@@ -1180,24 +1226,72 @@ def build_rubika_bot(token: str):
 def start_rubika_bot() -> threading.Thread | None:
     token = (os.getenv("RUBIKA_TOKEN") or "").strip()
     if not token:
-        logger.warning("RUBIKA_TOKEN تنظیم نشده است؛ اجرای ربات روبیکا رد شد و تلگرام به‌تنهایی فعال می‌ماند.")
+        logger.warning("RUBIKA_TOKEN تنظیم نشده است؛ فقط تلگرام اجرا می‌شود.")
         return None
-    # Import the official Rubka SDK before starting the worker, so a missing
-    # dependency is reported immediately and Telegram can remain online.
+
+    # Validate the exact Rubka SDK surface before spawning the worker. This
+    # catches transitive import errors (for example missing Pillow) accurately.
     try:
-        import rubka  # noqa: F401
-    except ImportError as exc:
-        raise RuntimeError("کتابخانه Rubka نصب نیست؛ Rubka==8.1.13 را در requirements.txt نصب کن.") from exc
+        from importlib.metadata import version as package_version
+        from rubka import Robot as _Robot
+        from rubka.button import InlineBuilder, ChatKeypadBuilder
+        from PIL import Image as _PILImage
+
+        inline_builder = InlineBuilder()
+        inline_probe = inline_builder.row(
+            inline_builder.button_simple("preflight", "test")
+        ).build()
+        chat_builder = ChatKeypadBuilder()
+        chat_probe = chat_builder.row(
+            chat_builder.button("preflight", "test")
+        ).build()
+        if not inline_probe.get("rows") or not chat_probe.get("rows"):
+            raise RuntimeError("Rubka keyboard builders returned an empty structure.")
+        installed_version = package_version("Rubka")
+        logger.info(
+            "Rubka SDK preflight passed: version=%s InlineBuilder=OK ChatKeypadBuilder=OK Pillow=OK",
+            installed_version,
+        )
+        if installed_version != "8.1.13":
+            logger.warning("Expected Rubka 8.1.13 but found %s", installed_version)
+    except ModuleNotFoundError as exc:
+        missing = exc.name or "نامشخص"
+        if missing == "PIL":
+            detail = "Pillow نصب نشده است؛ Pillow>=10.0.0 را در requirements.txt بررسی کن."
+        else:
+            detail = f"ماژول وابسته {missing} نصب نشده است؛ requirements.txt را بررسی کن."
+        raise RuntimeError(detail) from exc
+    except Exception as exc:
+        raise RuntimeError(f"آزمون اولیه کتابخانه Rubka ناموفق بود: {exc}") from exc
 
     def runner():
+        bot = None
         try:
-            # Construct Robot in its own thread. Rubka's async Robot.run()
-            # owns its polling event loop; support both its loop-owning wrapper
-            # and an awaitable return without creating a second event loop.
             bot = build_rubika_bot(token)
-            result = bot.run()
-            if inspect.isawaitable(result):
-                asyncio.run(result)
+
+            async def serve():
+                try:
+                    # Authenticate before polling, using the same asyncio loop and
+                    # aiohttp session that will be used by bot.run().
+                    me = await _call_api(bot.get_me)
+                    status = str(_field(me, "status", "نامشخص"))
+                    if status != "OK":
+                        raise RuntimeError(f"Rubika getMe failed: {status}; response={str(me)[:500]}")
+                    logger.info("Rubika getMe authentication succeeded.")
+
+                    # Rubka's official async Robot.run() returns a Task when called
+                    # inside an active loop. Await that Task; do not create a second loop.
+                    result = bot.run(sleep_time=0.15)
+                    if inspect.isawaitable(result):
+                        await result
+                finally:
+                    close_method = getattr(bot, "close", None)
+                    if close_method:
+                        close_result = close_method()
+                        if inspect.isawaitable(close_result):
+                            await close_result
+
+            asyncio.run(serve())
         except Exception:
             logger.exception("Rubka bot stopped with an error; Telegram remains active")
 
