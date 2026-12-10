@@ -1,22 +1,22 @@
 {
   "version": 1,
   "platform": "rubika",
-  "updated_at": "2026-12-10T13:42:00+03:30",
+  "updated_at": "2026-12-10T20:30:39+03:30",
   "owner_username": "Lord_Phantom",
   "stats": {
     "users": 1,
-    "messages": 17,
-    "downloads": 0,
-    "video_downloads": 0,
+    "messages": 23,
+    "downloads": 2,
+    "video_downloads": 2,
     "audio_downloads": 0,
     "membership_checks": 0
   },
   "users": {
     "6d5668e0bdfc1169ccffe020dd02f0fb": {
       "first_seen": "2026-12-10T00:08:13+03:30",
-      "messages": 17,
-      "last_seen": "2026-12-10T13:42:00+03:30",
-      "chat_id_encrypted": "gAAAAABrGnrwj6Z5J9kk9Qp0c189YqRA1qrpbIqjZ5dcB1BEeqpbZDkCuzMAk6GvM7PJ110w2XBdFurAwKBvKzT1GWPWILyxYlcsVyS6ob8Wm3UKuueolsWwKLvQ9ggcY6avGB-vpedD"
+      "messages": 23,
+      "last_seen": "2026-12-10T20:30:33+03:30",
+      "chat_id_encrypted": "gAAAAABrGtqxLOaLIIoFbo2MPDuRnpCicQKw09qF8khi4h7QaOoJD5fuJO9TzcIyo_1-C9Y2Wpyn7rXNE4w6O4Ca_W4injZUvwoPyjNwMT6ZQd_-meKRZUd6bP5-5k-EOSfCWmrUVLcb"
     }
   },
   "membership_cache": {},
@@ -25,7 +25,7 @@
     "youtube_channels": [],
     "forced_join_channels": {},
     "forced_join_links": {},
-    "owner_chat_id_encrypted": "gAAAAABrGnrvT9o7DXDhioRqC2QOtg-1Sv9_pZ-fik30Bwz4Vwu5ynbGbXeJf0wisjWZkZNWLgcuyyxpzYHsac0ME7bxKKxhTSAjDn-Bka-5LnjEdCixfx5tShdSnz4mN8cjfNBC6AIB"
+    "owner_chat_id_encrypted": "gAAAAABrGtqnginYf0Y6qAgxwni_P87aIxMowPMoV34rL8F7aHBjBpLn0YRQfWI3CVWs8N5PW-i61C9mzKi7TL7Utg7C4y4BtzM9ubwyJ6gM4IogIuMU5so9jP-D65rwXceI8lfWmEZK"
   },
   "cache": {
     "youtube": {
@@ -43,8 +43,53 @@
           "256": "2 MB"
         },
         "cached_at": "2026-12-10T13:39:29+03:30"
+      },
+      "88f353c6ad87eee4763e4ec0d91ee369": {
+        "video_id": "UkC5Z_hjxrM",
+        "title": "مطمئنم اول میشدیم💔💔",
+        "thumbnail": "https://i.ytimg.com/vi/UkC5Z_hjxrM/maxresdefault.jpg",
+        "qualities": {
+          "1920": "6 MB",
+          "1280": "3 MB",
+          "1080": "2 MB",
+          "854": "2 MB",
+          "640": "2 MB",
+          "426": "821 KB",
+          "256": "627 KB"
+        },
+        "cached_at": "2026-12-10T20:29:20+03:30"
+      },
+      "022c6ebe85cf093fe23d81f9b295ba39": {
+        "video_id": "UuRxDRZlfqg",
+        "title": "ماینکرفت اما باید رنگ بلاک ها رو حدس بزنم😂🎨#shorts",
+        "thumbnail": "https://i.ytimg.com/vi/UuRxDRZlfqg/maxresdefault.jpg",
+        "qualities": {
+          "1920": "52 MB",
+          "1280": "32 MB",
+          "1080": "10 MB",
+          "854": "9 MB",
+          "640": "7 MB",
+          "426": "4 MB",
+          "256": "3 MB"
+        },
+        "cached_at": "2026-12-10T20:30:26+03:30"
       }
     }
   },
-  "recent_downloads": []
+  "recent_downloads": [
+    {
+      "file": "@TLP_DownloaderBot-6.mp4",
+      "title": "مطمئنم اول میشدیم💔💔",
+      "quality": "426p",
+      "type": "video",
+      "date": "2026-12-10T20:29:44+03:30"
+    },
+    {
+      "file": "@TLP_DownloaderBot-7.mp4",
+      "title": "ماینکرفت اما باید رنگ بلاک ها رو حدس بزنم😂🎨#shorts",
+      "quality": "256p",
+      "type": "video",
+      "date": "2026-12-10T20:30:39+03:30"
+    }
+  ]
 }
