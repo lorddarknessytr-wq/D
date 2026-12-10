@@ -1,11 +1,11 @@
 {
   "version": 1,
   "platform": "rubika",
-  "updated_at": "2026-12-10T22:55:00+03:30",
+  "updated_at": "2026-12-10T22:55:24+03:30",
   "owner_username": "Lord_Phantom",
   "stats": {
     "users": 1,
-    "messages": 34,
+    "messages": 35,
     "downloads": 3,
     "video_downloads": 3,
     "audio_downloads": 0,
@@ -14,9 +14,9 @@
   "users": {
     "6d5668e0bdfc1169ccffe020dd02f0fb": {
       "first_seen": "2026-12-10T00:08:13+03:30",
-      "messages": 34,
-      "last_seen": "2026-12-10T22:54:51+03:30",
-      "chat_id_encrypted": "gAAAAABrGvyDwEJcQkUNFlXIYLGIUhZjV1LURXUIuZyuQ1RlVW-68mZqzIcV66Faf4U3tVE4CgV9riDwl3mxhCUX8sHrpBcVZdGZdwaNup_Sw-IFuGdhL3Fi_1pVSYq53xVox2TS4f7q"
+      "messages": 35,
+      "last_seen": "2026-12-10T22:55:24+03:30",
+      "chat_id_encrypted": "gAAAAABrGvykKSxHNBQ_NmyR3vxtNox1IqEqU_oyfLQqyG_cBL3aDZSTYKwAmPZc2GKYAW5wqu4p2jCuYQohWvCYpGHG0tlwf5J9TCUy8Q9TdZXHg2SpJfSATLRDJscI4tCcDBKy5X17"
     }
   },
   "membership_cache": {},
