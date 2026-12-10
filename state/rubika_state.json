@@ -1,22 +1,22 @@
 {
   "version": 1,
   "platform": "rubika",
-  "updated_at": "2026-12-10T20:30:39+03:30",
+  "updated_at": "2026-12-10T21:12:19+03:30",
   "owner_username": "Lord_Phantom",
   "stats": {
     "users": 1,
-    "messages": 23,
-    "downloads": 2,
-    "video_downloads": 2,
+    "messages": 26,
+    "downloads": 3,
+    "video_downloads": 3,
     "audio_downloads": 0,
     "membership_checks": 0
   },
   "users": {
     "6d5668e0bdfc1169ccffe020dd02f0fb": {
       "first_seen": "2026-12-10T00:08:13+03:30",
-      "messages": 23,
-      "last_seen": "2026-12-10T20:30:33+03:30",
-      "chat_id_encrypted": "gAAAAABrGtqxLOaLIIoFbo2MPDuRnpCicQKw09qF8khi4h7QaOoJD5fuJO9TzcIyo_1-C9Y2Wpyn7rXNE4w6O4Ca_W4injZUvwoPyjNwMT6ZQd_-meKRZUd6bP5-5k-EOSfCWmrUVLcb"
+      "messages": 26,
+      "last_seen": "2026-12-10T21:12:13+03:30",
+      "chat_id_encrypted": "gAAAAABrGuR1h6rHwGjbe_4mYNGGg4MN65ggXutLpi2apzAKTX-qzAxHcUp_6Af5-b1N_TJyWRr5PaeqdWh85ZtV_6aHZRdTaz56166UT6P0jUYSjTIbY0wpde_IIfg2UmHBHOmOnKJU"
     }
   },
   "membership_cache": {},
@@ -25,7 +25,7 @@
     "youtube_channels": [],
     "forced_join_channels": {},
     "forced_join_links": {},
-    "owner_chat_id_encrypted": "gAAAAABrGtqnginYf0Y6qAgxwni_P87aIxMowPMoV34rL8F7aHBjBpLn0YRQfWI3CVWs8N5PW-i61C9mzKi7TL7Utg7C4y4BtzM9ubwyJ6gM4IogIuMU5so9jP-D65rwXceI8lfWmEZK"
+    "owner_chat_id_encrypted": "gAAAAABrGuRUZD4fcH-u_AVyxSjp7vAeIgCATtpqDAwSXU_ebUqYa8dFrg25DtvsCv0c3es_-pCpREfuWPg61kdZaU2LVdwXwbpXLPdSkDyxPW1WsgP1wtLKxoMe7xMrRERbmtS7GaFf"
   },
   "cache": {
     "youtube": {
@@ -73,6 +73,21 @@
           "256": "3 MB"
         },
         "cached_at": "2026-12-10T20:30:26+03:30"
+      },
+      "4700356d3bc349f77b781c3eea20dbff": {
+        "video_id": "ST_gs6SGmLE",
+        "title": "ماینکرفت ولی هر بلاکی رو نقاشی کنم میرم کنارش😂🎨#shorts",
+        "thumbnail": "https://i.ytimg.com/vi/ST_gs6SGmLE/maxresdefault.jpg",
+        "qualities": {
+          "1920": "35 MB",
+          "1280": "23 MB",
+          "1080": "7 MB",
+          "854": "6 MB",
+          "640": "6 MB",
+          "426": "3 MB",
+          "256": "2 MB"
+        },
+        "cached_at": "2026-12-10T21:11:43+03:30"
       }
     }
   },
@@ -90,6 +105,13 @@
       "quality": "256p",
       "type": "video",
       "date": "2026-12-10T20:30:39+03:30"
+    },
+    {
+      "file": "@TLP_DownloaderBot-8.mp4",
+      "title": "ماینکرفت ولی هر بلاکی رو نقاشی کنم میرم کنارش😂🎨#shorts",
+      "quality": "1080p",
+      "type": "video",
+      "date": "2026-12-10T21:12:19+03:30"
     }
   ]
 }
