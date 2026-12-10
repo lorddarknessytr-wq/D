@@ -1,11 +1,11 @@
 {
   "version": 1,
   "platform": "rubika",
-  "updated_at": "2026-12-10T21:12:19+03:30",
+  "updated_at": "2026-12-10T21:56:02+03:30",
   "owner_username": "Lord_Phantom",
   "stats": {
     "users": 1,
-    "messages": 26,
+    "messages": 29,
     "downloads": 3,
     "video_downloads": 3,
     "audio_downloads": 0,
@@ -14,9 +14,9 @@
   "users": {
     "6d5668e0bdfc1169ccffe020dd02f0fb": {
       "first_seen": "2026-12-10T00:08:13+03:30",
-      "messages": 26,
-      "last_seen": "2026-12-10T21:12:13+03:30",
-      "chat_id_encrypted": "gAAAAABrGuR1h6rHwGjbe_4mYNGGg4MN65ggXutLpi2apzAKTX-qzAxHcUp_6Af5-b1N_TJyWRr5PaeqdWh85ZtV_6aHZRdTaz56166UT6P0jUYSjTIbY0wpde_IIfg2UmHBHOmOnKJU"
+      "messages": 29,
+      "last_seen": "2026-12-10T21:56:02+03:30",
+      "chat_id_encrypted": "gAAAAABrGu66KtavyFG0P7nRxZVTxFhFQLzIl7xtq7rhVhluXyYdl_BIpNjEoJhVaH2Jub2m7dciD8_onKV0MIqV3WM8JriHD3MFaVhge_vsmCNERESmwgx3egSnORpiIZQI-MkKH7N1"
     }
   },
   "membership_cache": {},
@@ -25,7 +25,7 @@
     "youtube_channels": [],
     "forced_join_channels": {},
     "forced_join_links": {},
-    "owner_chat_id_encrypted": "gAAAAABrGuRUZD4fcH-u_AVyxSjp7vAeIgCATtpqDAwSXU_ebUqYa8dFrg25DtvsCv0c3es_-pCpREfuWPg61kdZaU2LVdwXwbpXLPdSkDyxPW1WsgP1wtLKxoMe7xMrRERbmtS7GaFf"
+    "owner_chat_id_encrypted": "gAAAAABrGu666CjgGoASVDsFH5vO84W0jku8wQSk5xE5uvAioYRdfabgBfYVkbIUWvP3MkI-BqAbtRhAFtg7zHrjWCewn6OYIH8k-dfuyMgfIBRtTfTVF4r4FhfyFW-QVXr1BdWDuoqD"
   },
   "cache": {
     "youtube": {
