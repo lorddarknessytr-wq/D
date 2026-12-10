@@ -35,6 +35,14 @@ class YouTubeRateLimitError(RuntimeError):
     """Raised when YouTube explicitly rate-limits the GitHub runner."""
 
 
+class YouTubeNetworkError(RuntimeError):
+    """Raised when the runner cannot reach YouTube's media CDN after fallback attempts."""
+
+
+class YouTubeSabrUnavailableError(YouTubeNetworkError):
+    """Raised when the SABR fallback build has no usable fallback format for the selected quality."""
+
+
 class _YtDlpLogCollector:
     """Capture yt-dlp warnings so a 429 followed by a generic error is recognized."""
 
@@ -89,6 +97,39 @@ def _is_rate_limit_error(error: BaseException, messages: list[str]) -> bool:
     )
 
 
+def _is_transient_network_error(error: BaseException, messages: list[str]) -> bool:
+    """Detect connection failures to googlevideo/CDN that may be fixed by SABR fallback."""
+    text = "\n".join([str(error or ""), *messages]).casefold()
+    markers = (
+        "network is unreachable",
+        "errno 101",
+        "no route to host",
+        "failed to establish a new connection",
+        "connection reset by peer",
+        "connection aborted",
+        "remote end closed connection",
+        "connect timeout",
+        "connection timed out",
+        "read timed out",
+        "temporary failure in name resolution",
+        "failed to resolve",
+        "name or service not known",
+    )
+    return any(marker in text for marker in markers)
+
+
+def _extend_youtube_cooldown(seconds: float, reason: str) -> None:
+    """Extend the shared pause used by Telegram, Rubika and the channel watcher."""
+    global _YOUTUBE_COOLDOWN_UNTIL
+    delay = max(0.0, min(180.0, float(seconds)))
+    with _YOUTUBE_OPERATION_LOCK:
+        _YOUTUBE_COOLDOWN_UNTIL = max(
+            _YOUTUBE_COOLDOWN_UNTIL,
+            time.monotonic() + delay,
+        )
+    logger.warning("YouTube shared cooldown %.1fs (%s)", delay, reason)
+
+
 def _run_ytdlp(
     url: str,
     *,
@@ -97,40 +138,73 @@ def _run_ytdlp(
     video_quality: int | None = None,
     exact_video_quality: bool = True,
 ) -> dict:
-    """Run yt-dlp with shared throttling and resilient format-ID selection.
+    """Run yt-dlp with throttling, IPv4, and a YouTube SABR CDN fallback.
 
-    When ``video_quality`` is supplied, metadata extraction and the actual
-    download happen inside the same YoutubeDL instance. We then build a
-    selector from the exact format IDs returned by that extraction. This avoids
-    fragile ``[res=...]`` filters and prevents a second YouTube extraction from
-    presenting a different set of formats than the preview did.
-
-    YouTube sometimes emits an HTTP 429 warning and then raises the generic
-    "This content isn't available" error. Keep the rate-limit signal across
-    attempts so that a later generic error does not cancel the retry sequence.
+    GitHub-hosted runners can sometimes receive a valid YouTube format URL but
+    fail to reach its primary googlevideo host (Errno 101 / Network is
+    unreachable). The SABR-enabled yt-dlp build can use YouTube's fallback
+    media hosts. The first attempt keeps normal HTTPS formats; after a network
+    failure, the same requested resolution is retried with protocol=sabr.
     """
-    global _YOUTUBE_COOLDOWN_UNTIL
     try:
-        retry_count = int(os.getenv("YOUTUBE_RATE_LIMIT_RETRIES", "2"))
+        rate_retry_count = int(os.getenv("YOUTUBE_RATE_LIMIT_RETRIES", "2"))
     except (TypeError, ValueError):
-        retry_count = 2
-    retry_count = max(0, min(3, retry_count))
+        rate_retry_count = 2
+    rate_retry_count = max(0, min(3, rate_retry_count))
+
     try:
-        base_backoff = float(os.getenv("YOUTUBE_RATE_LIMIT_BACKOFF", "20"))
+        network_retry_count = int(os.getenv("YOUTUBE_NETWORK_RETRIES", "1"))
     except (TypeError, ValueError):
-        base_backoff = 20.0
-    base_backoff = max(5.0, min(90.0, base_backoff))
+        network_retry_count = 1
+    network_retry_count = max(0, min(2, network_retry_count))
+
+    try:
+        rate_backoff = float(os.getenv("YOUTUBE_RATE_LIMIT_BACKOFF", "20"))
+    except (TypeError, ValueError):
+        rate_backoff = 20.0
+    rate_backoff = max(5.0, min(90.0, rate_backoff))
+
+    try:
+        network_backoff = float(os.getenv("YOUTUBE_NETWORK_BACKOFF", "8"))
+    except (TypeError, ValueError):
+        network_backoff = 8.0
+    network_backoff = max(2.0, min(45.0, network_backoff))
 
     last_error: BaseException | None = None
     all_warnings: list[str] = []
-    rate_limit_seen = False
+    rate_retries_used = 0
+    network_retries_used = 0
+    sabr_fallback_used = False
 
-    for attempt in range(retry_count + 1):
+    while True:
         collector = _YtDlpLogCollector()
         options = _common_options()
         options["logger"] = collector
         if extra_options:
             options.update(extra_options)
+
+        # The SABR-enabled extractor needs duplicate formats exposed so a
+        # second pass can select the same resolution from YouTube's fallback
+        # protocol. Keep this setting even if another call supplied extractor
+        # arguments, while preserving its other YouTube arguments.
+        extractor_args = options.setdefault("extractor_args", {})
+        youtube_args = extractor_args.setdefault("youtube", {})
+        current_formats = youtube_args.get("formats")
+        if isinstance(current_formats, str):
+            current_formats = [current_formats]
+        elif not isinstance(current_formats, (list, tuple)):
+            current_formats = []
+        youtube_args["formats"] = list(dict.fromkeys([*current_formats, "duplicate"]))
+
+        if sabr_fallback_used:
+            options["prefer_free_formats"] = False
+            if video_quality is None and download:
+                current_selector = str(options.get("format") or "bestaudio/best")
+                if "protocol=sabr" not in current_selector:
+                    if current_selector == "bestaudio/best":
+                        options["format"] = "bestaudio[protocol=sabr]/bestaudio/best"
+                    else:
+                        options["format"] = f"({current_selector})[protocol=sabr]/({current_selector})"
 
         def execute():
             with yt_dlp.YoutubeDL(options) as ydl:
@@ -142,17 +216,24 @@ def _run_ytdlp(
                 info = ydl.extract_info(url, download=False)
                 if not isinstance(info, dict):
                     raise RuntimeError("اطلاعات ویدیوی یوتیوب دریافت نشد.")
-                plan = _select_video_format_plan(
-                    info,
-                    int(video_quality),
-                    exact_quality=bool(exact_video_quality),
-                )
+                try:
+                    plan = _select_video_format_plan(
+                        info,
+                        int(video_quality),
+                        exact_quality=bool(exact_video_quality),
+                        preferred_protocol="sabr" if sabr_fallback_used else None,
+                    )
+                except ValueError as exc:
+                    if sabr_fallback_used:
+                        raise YouTubeSabrUnavailableError(
+                            f"CDN اصلی یوتیوب در دسترس نبود و برای کیفیت {video_quality}p فرمت جایگزین SABR پیدا نشد. {exc}"
+                        ) from exc
+                    raise
+
                 selector = str(plan["selector"])
                 try:
                     ydl.params["format"] = selector
                     ydl.format_selector = ydl.build_format_selector(selector)
-                    # mp4 is preferred for common YouTube MP4/M4A streams;
-                    # MKV is the safe fallback for incompatible codec pairs.
                     ydl.params["merge_output_format"] = "mp4/mkv"
                 except Exception as exc:
                     raise RuntimeError(
@@ -164,6 +245,7 @@ def _run_ytdlp(
                     raise RuntimeError("دانلود با فرمت انتخاب‌شده خروجی معتبری نداد.")
                 result["_tlp_selected_resolution"] = int(plan["resolution"])
                 result["_tlp_selected_format_id"] = selector
+                result["_tlp_download_protocol"] = "sabr" if sabr_fallback_used else "https-or-native"
                 return result
 
         try:
@@ -175,35 +257,45 @@ def _run_ytdlp(
             last_error = exc
             attempt_warnings = list(collector.messages)
             all_warnings.extend(attempt_warnings)
-            if _is_rate_limit_error(exc, attempt_warnings):
-                rate_limit_seen = True
 
-            if not rate_limit_seen:
+            if _is_rate_limit_error(exc, attempt_warnings):
+                if rate_retries_used >= rate_retry_count:
+                    warning_text = " | ".join(all_warnings[-5:])
+                    raise YouTubeRateLimitError(
+                        "YouTube درخواست‌های سرور GitHub Actions را موقتاً محدود کرده است "
+                        f"(HTTP 429). {str(exc)[:220]} {warning_text[:500]}"
+                    ) from exc
+                rate_retries_used += 1
+                delay = min(120.0, rate_backoff * (2 ** (rate_retries_used - 1)))
+                _extend_youtube_cooldown(delay, "HTTP 429")
+                continue
+
+            if isinstance(exc, YouTubeSabrUnavailableError):
                 raise
 
-            if attempt < retry_count:
-                delay = min(120.0, base_backoff * (2 ** attempt))
-                # Pause the shared gate, not only this caller. Telegram, Rubika
-                # and the channel watcher must all respect the same cooldown.
-                with _YOUTUBE_OPERATION_LOCK:
-                    _YOUTUBE_COOLDOWN_UNTIL = max(
-                        _YOUTUBE_COOLDOWN_UNTIL,
-                        time.monotonic() + delay,
+            if _is_transient_network_error(exc, attempt_warnings):
+                if not sabr_fallback_used:
+                    sabr_fallback_used = True
+                    logger.warning(
+                        "Primary YouTube googlevideo connection failed; retrying the same quality with YouTube SABR fallback."
                     )
-                logger.warning(
-                    "YouTube rate-limit response detected; global cooldown/retry %s/%s for %.1f seconds",
-                    attempt + 1, retry_count, delay,
-                )
-                continue
-            break
+                    _extend_youtube_cooldown(network_backoff, "primary googlevideo host unreachable; switch to SABR")
+                    continue
 
-    warning_text = " | ".join(all_warnings[-5:])
-    detail = str(last_error or "HTTP 429")[:220]
-    raise YouTubeRateLimitError(
-        "YouTube درخواست‌های سرور GitHub Actions را موقتاً محدود کرده است "
-        f"(HTTP 429). پس از چند تلاش با مکث نیز موفق نشدیم. {detail} "
-        + (warning_text[:500] if warning_text else "")
-    ) from last_error
+                if network_retries_used < network_retry_count:
+                    network_retries_used += 1
+                    delay = min(60.0, network_backoff * (2 ** network_retries_used))
+                    _extend_youtube_cooldown(delay, "SABR media connection retry")
+                    continue
+
+                detail = str(exc or "Network is unreachable").replace("\n", " ")[:300]
+                raise YouTubeNetworkError(
+                    "سرور اصلی فایل یوتیوب قابل‌دسترسی نبود و مسیر جایگزین SABR هم پس از تلاش مجدد وصل نشد. "
+                    "این خطا از مسیر شبکه Runner به CDN یوتیوب است، نه انتخاب کیفیت. "
+                    f"جزئیات: {detail}"
+                ) from exc
+
+            raise
 
 
 def _youtube_cookie_file() -> str | None:
@@ -237,17 +329,27 @@ def _common_options() -> dict:
         "noplaylist": True,
         "restrictfilenames": True,
         "continuedl": True,
+        # Keep per-URL retries short so a dead primary googlevideo host does
+        # not stall for minutes before the SABR fallback is attempted.
         "socket_timeout": 30,
-        "retries": 3,
-        "fragment_retries": 3,
+        "retries": 1,
+        "fragment_retries": 2,
         "extractor_retries": 2,
         "file_access_retries": 2,
         "sleep_interval_requests": max(0.0, min(5.0, request_sleep)),
         "concurrent_fragment_downloads": 1,
+        "extractor_args": {"youtube": {"formats": ["duplicate"]}},
     }
+    force_ipv4 = (os.getenv("YOUTUBE_FORCE_IPV4", "1") or "1").strip().casefold()
+    if force_ipv4 not in {"0", "false", "no", "off"}:
+        # Equivalent to yt-dlp's --force-ipv4 switch.
+        options["source_address"] = "0.0.0.0"
     cookie_file = _youtube_cookie_file()
     if cookie_file:
         options["cookiefile"] = cookie_file
+    proxy = (os.getenv("YOUTUBE_PROXY") or "").strip()
+    if proxy:
+        options["proxy"] = proxy
     return options
 
 
@@ -268,6 +370,14 @@ def friendly_download_error(error: BaseException) -> str:
         return (
             "یوتیوب درخواست دانلود از سرور GitHub Actions را مشکوک تشخیص داده است. "
             "کوکی تازه و کامل YOUTUBE_COOKIES را بررسی کن؛ IP سرور GitHub نیز ممکن است محدود شده باشد."
+        )
+    if isinstance(error, YouTubeNetworkError) or any(
+        phrase in message for phrase in ("network is unreachable", "errno 101", "no route to host", "failed to establish a new connection")
+    ):
+        return (
+            "اتصال Runner گیت‌هاب به سرورهای فایل یوتیوب (googlevideo) برقرار نشد. "
+            "ربات ابتدا IPv4 و سپس مسیر جایگزین SABR را امتحان کرد. اگر این خطا تکرار شود، محدودیت از مسیر شبکه GitHub به CDN یوتیوب است؛ "
+            "برای دانلود پایدار باید Runner با مسیر شبکه قابل‌دسترسی یا یک پروکسی معتبر در Secret با نام YOUTUBE_PROXY استفاده شود."
         )
     if "requested format is not available" in message:
         return "کیفیت انتخاب‌شده در حال حاضر در دسترس نیست. لینک را دوباره بفرست تا کیفیت‌های واقعی ویدیو شناسایی شوند."
@@ -381,6 +491,7 @@ def _display_resolution(fmt: dict) -> int:
 def _format_score(fmt: dict) -> tuple:
     """Prefer higher-bitrate, higher-fps, known-size formats; MP4 wins ties."""
     return (
+        1 if str(fmt.get("protocol") or "").lower() != "sabr" else 0,
         _safe_number(fmt.get("vbr")) or _safe_number(fmt.get("tbr")),
         _safe_number(fmt.get("fps")),
         _format_size(fmt) or 0,
@@ -389,13 +500,18 @@ def _format_score(fmt: dict) -> tuple:
     )
 
 
-def _best_audio_format(formats: list[dict]) -> dict | None:
+def _best_audio_format(formats: list[dict], preferred_protocol: str | None = None) -> dict | None:
     audio_only = [
         fmt for fmt in formats
         if _is_downloadable_format(fmt)
         and fmt.get("vcodec") == "none"
         and _has_audio(fmt)
+        and (preferred_protocol is None or str(fmt.get("protocol") or "").lower() == preferred_protocol)
     ]
+    if preferred_protocol is None:
+        non_sabr = [fmt for fmt in audio_only if str(fmt.get("protocol") or "").lower() != "sabr"]
+        if non_sabr:
+            audio_only = non_sabr
     return max(
         audio_only,
         key=lambda fmt: (
@@ -413,6 +529,7 @@ def _select_video_format_plan(
     quality: int,
     *,
     exact_quality: bool = True,
+    preferred_protocol: str | None = None,
 ) -> dict:
     """Choose real format IDs from one extraction; never rely on `[res=...]`.
 
@@ -421,8 +538,17 @@ def _select_video_format_plan(
     shorter edge for Shorts, selecting by the exact format IDs is unambiguous.
     """
     formats = [item for item in (info.get("formats") or []) if isinstance(item, dict)]
-    video_formats = [fmt for fmt in formats if _has_video(fmt) and fmt.get("format_id")]
-    audio_format = _best_audio_format(formats)
+    video_formats = [
+        fmt for fmt in formats
+        if _has_video(fmt)
+        and fmt.get("format_id")
+        and (preferred_protocol is None or str(fmt.get("protocol") or "").lower() == preferred_protocol)
+    ]
+    if preferred_protocol is None:
+        non_sabr = [fmt for fmt in video_formats if str(fmt.get("protocol") or "").lower() != "sabr"]
+        if non_sabr:
+            video_formats = non_sabr
+    audio_format = _best_audio_format(formats, preferred_protocol=preferred_protocol)
 
     eligible = []
     for fmt in video_formats:
@@ -456,19 +582,28 @@ def _select_video_format_plan(
     if not video_id:
         raise ValueError("شناسه فرمت ویدیویی از یوتیوب دریافت نشد.")
 
+    def _protocol_filter(fmt: dict) -> str:
+        protocol = str(fmt.get("protocol") or "").strip().lower()
+        if protocol and re.fullmatch(r"[A-Za-z0-9._-]+", protocol):
+            return f"[protocol={protocol}]"
+        return ""
+
+    video_protocol_filter = _protocol_filter(chosen_video)
     if _has_audio(chosen_video):
-        selector = video_id
+        selector = f"{video_id}{video_protocol_filter}"
         audio_used = None
     else:
         audio_id = str((audio_format or {}).get("format_id") or "").strip()
         if not audio_id:
             raise ValueError("برای این کیفیت، جریان صوتی قابل دانلود پیدا نشد.")
-        selector = f"{video_id}+{audio_id}"
+        audio_protocol_filter = _protocol_filter(audio_format or {})
+        selector = f"{video_id}{video_protocol_filter}+{audio_id}{audio_protocol_filter}"
         audio_used = audio_format
 
-    # IDs from YouTube are selector-safe. Reject unexpected characters rather
-    # than accidentally interpreting an ID as selector syntax.
-    if not re.fullmatch(r"[A-Za-z0-9._-]+(?:\+[A-Za-z0-9._-]+)?", selector):
+    # Exact IDs plus each stream's actual protocol prevent duplicate HTTPS/SABR
+    # format IDs from selecting the wrong transport.
+    id_pattern = r"[A-Za-z0-9._-]+(?:\[protocol=[A-Za-z0-9._-]+\])?"
+    if not re.fullmatch(id_pattern + r"(?:\+" + id_pattern + r")?", selector):
         raise ValueError("شناسه فرمت یوتیوب دارای قالب ناشناخته است؛ دانلود متوقف شد.")
 
     return {
