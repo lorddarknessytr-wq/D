@@ -12,11 +12,10 @@ import tempfile
 import threading
 from pathlib import Path
 
-import yt_dlp
 from aiogram import Bot, html
 
 from src.owner import get_owner_chat_id
-from src.downloader import _common_options, download_video, extract_video_info
+from src.downloader import _run_ytdlp, download_video, extract_video_info
 from src.repository import archive_channel_video, load_bot_config, save_bot_config
 
 logger = logging.getLogger(__name__)
@@ -44,15 +43,18 @@ def _channel_url(reference: str) -> str:
 
 def _extract_channel(reference: str, limit: int = 10) -> dict:
     url = _channel_url(reference)
-    options = _common_options()
-    options.update({
-        "extract_flat": "in_playlist",
-        "skip_download": True,
-        "playlistend": limit,
-        "ignoreerrors": True,
-    })
-    with yt_dlp.YoutubeDL(options) as ydl:
-        info = ydl.extract_info(url, download=False)
+    # Channel polling uses the same process-wide throttle and 429 backoff as
+    # user downloads, so Telegram, Rubika and the watcher share one request gate.
+    info = _run_ytdlp(
+        url,
+        download=False,
+        extra_options={
+            "extract_flat": "in_playlist",
+            "skip_download": True,
+            "playlistend": limit,
+            "ignoreerrors": False,
+        },
+    )
     if not isinstance(info, dict):
         raise RuntimeError("اطلاعات کانال یوتیوب دریافت نشد.")
     entries = [entry for entry in (info.get("entries") or []) if isinstance(entry, dict) and entry.get("id")]

@@ -1,9 +1,13 @@
 """YouTube metadata, exact available quality selection, and media download helpers."""
 
 import json
+import logging
 import os
+import re
 import shutil
 import subprocess
+import threading
+import time
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -18,6 +22,145 @@ SUPPORTED_AUDIO_QUALITIES = (128, 320)
 VIDEO_EXTENSIONS = {".mp4", ".mkv", ".webm", ".mov", ".m4v"}
 AUDIO_EXTENSIONS = {".mp3", ".m4a", ".opus", ".webm", ".wav"}
 COOKIE_FILE_ENV = "YOUTUBE_COOKIES_FILE"
+logger = logging.getLogger("src.downloader")
+
+# Both Telegram and Rubika import this module in the same process. A single
+# process-wide gate therefore throttles requests from both bots together.
+_YOUTUBE_OPERATION_LOCK = threading.Lock()
+_YOUTUBE_LAST_OPERATION_AT = 0.0
+_YOUTUBE_COOLDOWN_UNTIL = 0.0
+
+
+class YouTubeRateLimitError(RuntimeError):
+    """Raised when YouTube explicitly rate-limits the GitHub runner."""
+
+
+class _YtDlpLogCollector:
+    """Capture yt-dlp warnings so a 429 followed by a generic error is recognized."""
+
+    def __init__(self) -> None:
+        self.messages: list[str] = []
+
+    def debug(self, message: str) -> None:
+        # yt-dlp debug output is intentionally suppressed in normal bot logs.
+        return
+
+    def info(self, message: str) -> None:
+        return
+
+    def warning(self, message: str) -> None:
+        text = str(message)
+        self.messages.append(text)
+        logger.warning("yt-dlp: %s", text)
+
+    def error(self, message: str) -> None:
+        text = str(message)
+        self.messages.append(text)
+        logger.error("yt-dlp: %s", text)
+
+
+def _run_with_youtube_gate(operation):
+    """Serialize all yt-dlp jobs and enforce both spacing and global 429 cooldown."""
+    global _YOUTUBE_LAST_OPERATION_AT
+    try:
+        minimum_gap = float(os.getenv("YOUTUBE_MIN_REQUEST_INTERVAL", "10"))
+    except (TypeError, ValueError):
+        minimum_gap = 10.0
+    minimum_gap = max(2.0, min(60.0, minimum_gap))
+
+    with _YOUTUBE_OPERATION_LOCK:
+        now = time.monotonic()
+        next_allowed_at = max(
+            _YOUTUBE_LAST_OPERATION_AT + minimum_gap,
+            _YOUTUBE_COOLDOWN_UNTIL,
+        )
+        wait_for = next_allowed_at - now
+        if wait_for > 0:
+            logger.info("YouTube request throttle/cooldown: waiting %.1f seconds", wait_for)
+            time.sleep(wait_for)
+        _YOUTUBE_LAST_OPERATION_AT = time.monotonic()
+        return operation()
+
+
+def _is_rate_limit_error(error: BaseException, messages: list[str]) -> bool:
+    text = "\n".join([str(error or ""), *messages]).casefold()
+    return bool(
+        re.search(r"http error\s*429|\b429\b|too many requests", text)
+    )
+
+
+def _run_ytdlp(url: str, *, download: bool, extra_options: dict | None = None) -> dict:
+    """Run yt-dlp with shared throttling and retries for confirmed YouTube 429s.
+
+    YouTube sometimes emits an HTTP 429 warning and then raises the generic
+    "This content isn't available" error. Keep the rate-limit signal across
+    attempts so that a later generic error does not cancel the retry sequence.
+    """
+    global _YOUTUBE_COOLDOWN_UNTIL
+    try:
+        retry_count = int(os.getenv("YOUTUBE_RATE_LIMIT_RETRIES", "2"))
+    except (TypeError, ValueError):
+        retry_count = 2
+    retry_count = max(0, min(3, retry_count))
+    try:
+        base_backoff = float(os.getenv("YOUTUBE_RATE_LIMIT_BACKOFF", "20"))
+    except (TypeError, ValueError):
+        base_backoff = 20.0
+    base_backoff = max(5.0, min(90.0, base_backoff))
+
+    last_error: BaseException | None = None
+    all_warnings: list[str] = []
+    rate_limit_seen = False
+
+    for attempt in range(retry_count + 1):
+        collector = _YtDlpLogCollector()
+        options = _common_options()
+        options["logger"] = collector
+        if extra_options:
+            options.update(extra_options)
+
+        def execute():
+            with yt_dlp.YoutubeDL(options) as ydl:
+                return ydl.extract_info(url, download=download)
+
+        try:
+            result = _run_with_youtube_gate(execute)
+            if not isinstance(result, dict):
+                raise RuntimeError("اطلاعات ویدیو از یوتیوب دریافت نشد.")
+            return result
+        except Exception as exc:
+            last_error = exc
+            attempt_warnings = list(collector.messages)
+            all_warnings.extend(attempt_warnings)
+            if _is_rate_limit_error(exc, attempt_warnings):
+                rate_limit_seen = True
+
+            if not rate_limit_seen:
+                raise
+
+            if attempt < retry_count:
+                delay = min(120.0, base_backoff * (2 ** attempt))
+                # Pause the shared gate, not only this caller. Telegram, Rubika
+                # and the channel watcher must all respect the same cooldown.
+                with _YOUTUBE_OPERATION_LOCK:
+                    _YOUTUBE_COOLDOWN_UNTIL = max(
+                        _YOUTUBE_COOLDOWN_UNTIL,
+                        time.monotonic() + delay,
+                    )
+                logger.warning(
+                    "YouTube rate-limit response detected; global cooldown/retry %s/%s for %.1f seconds",
+                    attempt + 1, retry_count, delay,
+                )
+                continue
+            break
+
+    warning_text = " | ".join(all_warnings[-5:])
+    detail = str(last_error or "HTTP 429")[:220]
+    raise YouTubeRateLimitError(
+        "YouTube درخواست‌های سرور GitHub Actions را موقتاً محدود کرده است "
+        f"(HTTP 429). پس از چند تلاش با مکث نیز موفق نشدیم. {detail} "
+        + (warning_text[:500] if warning_text else "")
+    ) from last_error
 
 
 def _youtube_cookie_file() -> str | None:
@@ -41,12 +184,23 @@ def _youtube_cookie_file() -> str | None:
 
 
 def _common_options() -> dict:
+    try:
+        request_sleep = float(os.getenv("YOUTUBE_SLEEP_INTERVAL_REQUESTS", "2"))
+    except (TypeError, ValueError):
+        request_sleep = 1.0
     options = {
         "quiet": True,
         "no_warnings": False,
         "noplaylist": True,
         "restrictfilenames": True,
         "continuedl": True,
+        "socket_timeout": 30,
+        "retries": 3,
+        "fragment_retries": 3,
+        "extractor_retries": 2,
+        "file_access_retries": 2,
+        "sleep_interval_requests": max(0.0, min(5.0, request_sleep)),
+        "concurrent_fragment_downloads": 1,
     }
     cookie_file = _youtube_cookie_file()
     if cookie_file:
@@ -56,6 +210,17 @@ def _common_options() -> dict:
 
 def friendly_download_error(error: BaseException) -> str:
     message = str(error or "").casefold()
+    if isinstance(error, YouTubeRateLimitError) or "http 429" in message or "too many requests" in message:
+        return (
+            "یوتیوب به‌دلیل تعداد درخواست‌ها، IP سرور GitHub Actions را موقتاً محدود کرده است. "
+            "ربات چند بار با فاصله تلاش کرد اما محدودیت باقی ماند. چند دقیقه صبر کن و همان لینک را دوباره بفرست؛ "
+            "ارسال پیاپی لینک‌ها این محدودیت را شدیدتر می‌کند."
+        )
+    if "this content isn’t available" in message or "this content isn't available" in message:
+        return (
+            "یوتیوب این ویدیو را برای سرور دانلود در دسترس قرار نداده است. "
+            "ممکن است ویدیو خصوصی، حذف‌شده، محدود جغرافیایی یا موقتاً تحت محدودیت درخواست باشد."
+        )
     if any(phrase in message for phrase in ("sign in to confirm", "confirm you’re not a bot", "confirm you're not a bot", "not a bot")):
         return (
             "یوتیوب درخواست دانلود از سرور GitHub Actions را مشکوک تشخیص داده است. "
@@ -90,13 +255,11 @@ def normalize_youtube_url(url: str) -> str:
 def extract_video_info(url: str) -> dict:
     """Get title, thumbnail, description, duration, and the real available formats."""
     normalized = normalize_youtube_url(url)
-    options = _common_options()
-    options.update({"skip_download": True, "extract_flat": False, "ignoreerrors": False})
-    with yt_dlp.YoutubeDL(options) as ydl:
-        info = ydl.extract_info(normalized, download=False)
-    if not isinstance(info, dict):
-        raise RuntimeError("اطلاعات ویدیو از یوتیوب دریافت نشد.")
-    return info
+    return _run_ytdlp(
+        normalized,
+        download=False,
+        extra_options={"skip_download": True, "extract_flat": False, "ignoreerrors": False},
+    )
 
 
 def _format_size(fmt: dict) -> int | None:
@@ -305,8 +468,7 @@ def download_video(
     })
     if progress_hook:
         options["progress_hooks"] = [progress_hook]
-    with yt_dlp.YoutubeDL(options) as ydl:
-        info = ydl.extract_info(normalized_url, download=True)
+    info = _run_ytdlp(normalized_url, download=True, extra_options=options)
     output = _find_output(target_dir, VIDEO_EXTENSIONS, (info or {}).get("id"))
     _validate_media(output, "video")
     return output
@@ -331,8 +493,7 @@ def download_audio(url: str, output_dir: str | Path, quality: int = 128, progres
     })
     if progress_hook:
         options["progress_hooks"] = [progress_hook]
-    with yt_dlp.YoutubeDL(options) as ydl:
-        info = ydl.extract_info(normalized_url, download=True)
+    info = _run_ytdlp(normalized_url, download=True, extra_options=options)
     output = _find_output(target_dir, AUDIO_EXTENSIONS, (info or {}).get("id"))
     _validate_media(output, "audio")
     return output
