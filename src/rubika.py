@@ -92,12 +92,71 @@ def _is_private_event(event) -> bool:
 
 
 
+def _find_plain_field(node, name: str):
+    """Search raw dict/list payloads without constructing MAXRubika Data subclasses."""
+    stack = [node]
+    while stack:
+        current = stack.pop()
+        if isinstance(current, dict):
+            if name in current:
+                return current[name], True
+            # Preserve the same depth-first preference used by MAXRubika Data.find_keys.
+            for child in reversed(tuple(current.values())):
+                if isinstance(child, (dict, list)):
+                    stack.append(child)
+        elif isinstance(current, list):
+            for child in reversed(current):
+                if isinstance(child, (dict, list)):
+                    stack.append(child)
+    return None, False
+
+
 def _field(value, name: str, default=None):
+    """Safely read MAXRubika Data, MessageResult, dict, or ordinary object fields.
+
+    MAXRubika's Data.__getattr__ converts nested dicts into ``self.__class__``.
+    That is unsafe for MessageResult because its constructor requires bot,
+    chat_id and message_id. Read the raw ``_data`` mapping first and never let
+    a broken dynamic property abort message handling.
+    """
     if value is None:
         return default
     if isinstance(value, dict):
         return value.get(name, default)
-    return getattr(value, name, default)
+
+    # MAXRubika Data subclasses keep the original JSON in _data. Bypass their
+    # __getattr__/conversion logic and return ordinary Python values directly.
+    try:
+        raw_data = object.__getattribute__(value, "_data")
+    except Exception:
+        raw_data = None
+    if isinstance(raw_data, (dict, list)):
+        found, exists = _find_plain_field(raw_data, name)
+        if exists:
+            return found
+
+    # MessageResult and event wrappers may expose real attributes/slots.
+    try:
+        return object.__getattribute__(value, name)
+    except Exception:
+        pass
+
+    # Compatibility fallback for non-MAXRubika wrappers with dynamic fields.
+    try:
+        return getattr(value, name)
+    except Exception:
+        return default
+
+
+def _message_result_id(result) -> str:
+    """Extract a sent-message id without touching MAXRubika's unsafe .data wrapper."""
+    for field_name in ("message_id", "msg_id"):
+        value = _field(result, field_name, None)
+        if value:
+            return str(value)
+    raw = _field(result, "_data", None)
+    value, found = _find_plain_field(raw, "message_id") if isinstance(raw, (dict, list)) else (None, False)
+    return str(value) if found and value else ""
 
 
 async def _call_api(target, *args, **kwargs):
@@ -693,11 +752,13 @@ async def _handle_link(bot, event, url: str) -> None:
             _PENDING.pop(old_key, None)
         keypad = _size_keyboard(key, sizes, audio_sizes)
         await _send_preview(bot, chat_id, info, keypad, sizes, audio_sizes)
-        status_id = _field(_field(status, "data", status), "message_id", None) or _field(status, "message_id", None)
+        status_id = _message_result_id(status)
         if status_id:
             try:
-                await _call_api(bot.delete_message, chat_id=chat_id, message_id=str(status_id))
+                await _call_api(bot.delete_message, chat_id=chat_id, message_id=status_id)
             except Exception:
+                # Failure to remove the temporary status message must never turn
+                # a successfully-built preview into a failed YouTube request.
                 logger.debug("Could not remove MAXRubika metadata status message", exc_info=True)
     except Exception as exc:
         logger.exception("MAXRubika YouTube metadata error")
@@ -897,6 +958,100 @@ async def _handle_rubika_channel_command(bot, event, text: str) -> bool:
     return True
 
 
+_TRANSIENT_RUBIKA_UPLOAD_MARKERS = (
+    "server_error", "server error", "badgateway", "bad gateway",
+    "timeout", "timed out", "temporarily unavailable",
+    "http_500", "http_502", "http_503", "http_504",
+    "status 500", "status 502", "status 503", "status 504",
+)
+
+
+def _is_transient_rubika_upload_error(exc: BaseException) -> bool:
+    text = f"{type(exc).__name__}: {exc}".casefold()
+    return isinstance(exc, (TimeoutError, asyncio.TimeoutError, ConnectionError, OSError)) or any(
+        marker in text for marker in _TRANSIENT_RUBIKA_UPLOAD_MARKERS
+    )
+
+
+async def _upload_rubika_file_id(bot, file_path: Path, file_type: str, request: dict) -> str:
+    """Upload once, cache file_id in the pending request, and retry transient 5xx/timeouts.
+
+    MAXRubika 1.22.1's send_file() raises ServerError immediately for HTTP 500,
+    rather than retrying it. Retrying the upload step with a fresh upload URL is
+    therefore necessary. Once file_id exists, subsequent send retries reuse it
+    and do not upload the same video again.
+    """
+    existing = str(request.get("rubika_uploaded_file_id") or "").strip()
+    if existing:
+        return existing
+    if not file_path.is_file() or file_path.stat().st_size <= 0:
+        raise FileNotFoundError("فایل خروجی برای آپلود روبیکا وجود ندارد یا خالی است.")
+
+    last_error = None
+    delays = (2, 5, 10)
+    for attempt in range(len(delays) + 1):
+        try:
+            upload_url = await _call_api(bot.request_send_file, file_type=file_type)
+            if not isinstance(upload_url, str) or not upload_url.startswith(("http://", "https://")):
+                raise RuntimeError("روبیکا آدرس آپلود معتبر برنگرداند.")
+            file_id = await _call_api(
+                bot.upload_file,
+                url=upload_url,
+                file=str(file_path),
+                file_name=file_path.name,
+            )
+            if not file_id:
+                raise RuntimeError("آپلود روبیکا موفق به دریافت file_id نشد.")
+            request["rubika_uploaded_file_id"] = str(file_id)
+            logger.info(
+                "Rubika upload completed: type=%s bytes=%s attempt=%s",
+                file_type, file_path.stat().st_size, attempt + 1,
+            )
+            return str(file_id)
+        except Exception as exc:
+            last_error = exc
+            if attempt >= len(delays) or not _is_transient_rubika_upload_error(exc):
+                raise
+            wait = delays[attempt]
+            logger.warning(
+                "Rubika media upload failed (%s/%s): %s; retrying in %ss",
+                attempt + 1, len(delays) + 1, type(exc).__name__, wait,
+            )
+            await asyncio.sleep(wait)
+    raise RuntimeError("آپلود روبیکا پس از چند تلاش ناموفق بود.") from last_error
+
+
+async def _send_uploaded_rubika_media(
+    bot, chat_id: str, file_id: str, file_type: str, file_name: str, caption: str
+):
+    """Send an already-uploaded file via MAXRubika's media-specific method."""
+    if file_type == "Video":
+        sender = getattr(bot, "send_video", None)
+        if callable(sender):
+            return await _call_api(
+                sender, chat_id=chat_id, file_id=file_id,
+                text=caption[:2000], file_name=file_name,
+            )
+    elif file_type == "Music":
+        sender = getattr(bot, "send_music", None)
+        if callable(sender):
+            return await _call_api(
+                sender, chat_id=chat_id, file_id=file_id,
+                text=caption[:2000], file_name=file_name,
+            )
+
+    # Older compatible builds may expose send_file only. Since file_id is
+    # already uploaded, this fallback does not transfer the media again.
+    return await _call_api(
+        bot.send_file,
+        chat_id=chat_id,
+        file_id=file_id,
+        file_type=file_type,
+        text=caption[:2000],
+        file_name=file_name,
+    )
+
+
 
 async def _download_choice(bot, event) -> None:
     button_id = _callback_button_id(event)
@@ -938,62 +1093,102 @@ async def _download_choice(bot, event) -> None:
     request["processing"] = True
     await _send_text(bot, chat_id, "⏳ در حال دانلود و آماده‌سازی فایل…")
     try:
-        with tempfile.TemporaryDirectory(prefix="rubika-youtube-") as tmp:
-            if media_type == "video":
-                output = await asyncio.to_thread(download_video, request["url"], selected, tmp)
-                quality_label = f"{selected}p"
-                file_type = "Video"
-            else:
-                output = await asyncio.to_thread(download_audio, request["url"], tmp, selected)
-                quality_label = f"MP3 {selected} kbps"
-                file_type = "Music"
-            # Screen videos before storing or sending them to ordinary Rubika users.
-            # The owner can still test the pipeline without the public-user filter.
-            requester_username = request.get("username") or "RubikaUser"
-            if media_type == "video" and not bool(request.get("is_owner", False)):
-                await _send_text(bot, chat_id, "🛡 در حال بررسی محتوای تصویری ویدیو پیش از ارسال…")
-                allowed, moderation_detail = await asyncio.to_thread(moderate_video_file, output)
-                if not allowed:
-                    _PENDING.pop(key, None)
-                    await _send_text(
-                        bot,
-                        chat_id,
-                        "⛔ این ویدیو از بررسی محتوایی عبور نکرد یا بررسی کامل نشد؛ برای ایمنی به روبیکا ارسال نشد.\n"
-                        + moderation_detail,
-                        chat_keypad=_main_chat_keypad(),
-                    )
-                    return
-                logger.info("Rubika video passed OpenModerate screening: %s", request.get("url"))
-            saved_path, record, pushed, detail = await asyncio.to_thread(
-                append_main_download,
-                output,
-                title=request["title"],
-                url=request["url"],
-                requester_username=requester_username,
-                requester_name=request.get("name") or "کاربر روبیکا",
-                quality=quality_label,
-                media_type=media_type,
-                description=request.get("description", ""),
-                platform="rubika",
-            )
-            caption = _brand(f"{request['title'][:350]}\nکیفیت: {quality_label}")
-            # MAXRubika's documented generic media sender: send_file(file=..., file_type=...).
-            await _call_api(
-                bot.send_file,
+        # If a previous send attempt failed after the file was archived, reuse
+        # that persistent copy. This prevents duplicate downloads/data.json rows.
+        cached_path = Path(str(request.get("saved_path") or "")) if request.get("saved_path") else None
+        cached_valid = bool(cached_path and cached_path.is_file() and cached_path.stat().st_size > 0)
+
+        if cached_valid:
+            saved_path = cached_path
+            quality_label = str(request.get("saved_quality") or (f"{selected}p" if media_type == "video" else f"MP3 {selected} kbps"))
+            file_type = str(request.get("saved_file_type") or ("Video" if media_type == "video" else "Music"))
+            record = request.get("saved_record") or {}
+            pushed = bool(request.get("saved_pushed", True))
+            detail = str(request.get("saved_detail") or "")
+        else:
+            with tempfile.TemporaryDirectory(prefix="rubika-youtube-") as tmp:
+                if media_type == "video":
+                    output = await asyncio.to_thread(download_video, request["url"], selected, tmp)
+                    quality_label = f"{selected}p"
+                    file_type = "Video"
+                else:
+                    output = await asyncio.to_thread(download_audio, request["url"], tmp, selected)
+                    quality_label = f"MP3 {selected} kbps"
+                    file_type = "Music"
+
+                # Screen videos before storing/sending to ordinary Rubika users.
+                if media_type == "video" and not bool(request.get("is_owner", False)):
+                    await _send_text(bot, chat_id, "🛡 در حال بررسی محتوای تصویری ویدیو پیش از ارسال…")
+                    allowed, moderation_detail = await asyncio.to_thread(moderate_video_file, output)
+                    if not allowed:
+                        _PENDING.pop(key, None)
+                        await _send_text(
+                            bot,
+                            chat_id,
+                            "⛔ این ویدیو از بررسی محتوایی عبور نکرد یا بررسی کامل نشد؛ برای ایمنی به روبیکا ارسال نشد.\n"
+                            + moderation_detail,
+                            chat_keypad=_main_chat_keypad(),
+                        )
+                        return
+                    logger.info("Rubika video passed OpenModerate screening: %s", request.get("url"))
+
+                requester_username = request.get("username") or "RubikaUser"
+                saved_path, record, pushed, detail = await asyncio.to_thread(
+                    append_main_download,
+                    output,
+                    title=request["title"],
+                    url=request["url"],
+                    requester_username=requester_username,
+                    requester_name=request.get("name") or "کاربر روبیکا",
+                    quality=quality_label,
+                    media_type=media_type,
+                    description=request.get("description", ""),
+                    platform="rubika",
+                )
+                request["saved_path"] = str(saved_path)
+                request["saved_quality"] = quality_label
+                request["saved_file_type"] = file_type
+                request["saved_record"] = record
+                request["saved_pushed"] = bool(pushed)
+                request["saved_detail"] = str(detail)
+
+        caption = _brand(f"{request['title'][:350]}\nکیفیت: {quality_label}")
+        if not request.get("delivery_sent"):
+            file_id = await _upload_rubika_file_id(bot, saved_path, file_type, request)
+            await _send_uploaded_rubika_media(
+                bot,
                 chat_id=chat_id,
-                file=str(saved_path),
+                file_id=file_id,
                 file_type=file_type,
-                text=caption[:2000],
                 file_name=Path(saved_path).name,
+                caption=caption,
             )
-            await _send_text(bot, chat_id, "✅ فایل ارسال شد. می‌توانید لینک جدید ارسال کنید.", chat_keypad=_main_chat_keypad())
-            if not pushed:
-                await _send_text(bot, chat_id, "⚠️ ارسال انجام شد، اما ذخیره دائمی در مخزن اصلی ناموفق بود: " + detail[:300])
+            # Mark delivery before sending the follow-up text to avoid sending
+            # the media twice if the confirmation message itself fails.
+            request["delivery_sent"] = True
+            logger.info("Rubika media delivery succeeded: chat=%s file=%s", chat_id, Path(saved_path).name)
+
+        await _send_text(bot, chat_id, "✅ فایل ارسال شد. می‌توانید لینک جدید ارسال کنید.", chat_keypad=_main_chat_keypad())
+        if not pushed:
+            await _send_text(bot, chat_id, "⚠️ ارسال انجام شد، اما ذخیره دائمی در مخزن اصلی ناموفق بود: " + detail[:300])
         _PENDING.pop(key, None)
     except Exception as exc:
         logger.exception("MAXRubika download/send failed")
         request["processing"] = False
-        await _send_text(bot, chat_id, "❌ دانلود ناموفق بود: " + friendly_download_error(exc)[:700], chat_keypad=_main_chat_keypad())
+        if _is_transient_rubika_upload_error(exc):
+            error_text = (
+                "سرور آپلود روبیکا موقتاً خطا داد یا پاسخ نداد. فایل دانلودشده در مخزن اصلی حفظ شده است؛ "
+                "همان کیفیت را دوباره انتخاب کن تا بدون دانلود مجدد، آپلود دوباره امتحان شود."
+            )
+        else:
+            error_text = friendly_download_error(exc)
+        await _send_text(
+            bot,
+            chat_id,
+            "❌ دانلود یا ارسال ناموفق بود: " + error_text[:700]
+            + "\nبا انتخاب دوباره همان کیفیت، فایل تکراری در downloads/data.json ثبت نمی‌شود.",
+            chat_keypad=_main_chat_keypad(),
+        )
 
 
 
@@ -1274,7 +1469,7 @@ def build_rubika_bot(token: str):
         missing = getattr(exc, "name", None) or str(exc)
         raise RuntimeError(f"MAXRubika 1.22.1 نصب یا بارگذاری نشده است: {missing}") from exc
 
-    bot = Bot(token)
+    bot = Bot(token, timeout=90, max_retries=5)
 
     # MAXRubika 1.22.1 attaches its decorator bridge to the Bot *instance*.
     # Checking these names on the Bot class is incorrect and caused a false

@@ -159,13 +159,23 @@ def _has_audio(fmt: dict) -> bool:
     return _is_downloadable_format(fmt) and fmt.get("acodec") not in (None, "none", "")
 
 
-def get_available_quality_sizes(info: dict) -> dict[int, str]:
-    """Return all actual, selectable video heights found in this video's formats.
+def _display_resolution(fmt: dict) -> int:
+    """Return the shorter video dimension, matching YouTube's 1080p/720p labels.
 
-    Unlike a fixed 144/240/360/... list, this also includes uncommon heights
-    (e.g. 540p, 1440p or 2160p) when yt-dlp exposes a valid video stream and
-    either that stream has audio or a separate audio stream is available.
+    Shorts are portrait (for example 1080x1920). Using raw `height` incorrectly
+    labels those formats as 1920p and makes an exact height selector fail.
+    yt-dlp's `res` filter is the smaller of width and height.
     """
+    width = _safe_number(fmt.get("width"))
+    height = _safe_number(fmt.get("height"))
+    dimensions = [int(round(value)) for value in (width, height) if value > 0]
+    if not dimensions:
+        return 0
+    return min(dimensions)
+
+
+def get_available_quality_sizes(info: dict) -> dict[int, str]:
+    """Return unique, actually selectable short-edge resolutions and size estimates."""
     formats = [item for item in (info.get("formats") or []) if isinstance(item, dict)]
     duration = _safe_number(info.get("duration"))
     audio_only = [f for f in formats if f.get("vcodec") == "none" and _has_audio(f)]
@@ -175,34 +185,31 @@ def get_available_quality_sizes(info: dict) -> dict[int, str]:
         default=None,
     )
 
-    heights: set[int] = set()
+    resolutions: set[int] = set()
     for fmt in formats:
+        resolution = _display_resolution(fmt)
         if not _has_video(fmt) or (not _has_audio(fmt) and best_audio is None):
             continue
-        try:
-            height = int(round(float(fmt.get("height") or 0)))
-        except (TypeError, ValueError):
-            continue
-        if MIN_VIDEO_HEIGHT <= height <= MAX_VIDEO_HEIGHT:
-            heights.add(height)
+        if MIN_VIDEO_HEIGHT <= resolution <= MAX_VIDEO_HEIGHT:
+            resolutions.add(resolution)
 
     result: dict[int, str] = {}
-    for height in sorted(heights, reverse=True):
+    for resolution in sorted(resolutions, reverse=True):
         candidates = [
-            f for f in formats
-            if _has_video(f)
-            and int(round(float(f.get("height") or 0))) == height
-            and (_has_audio(f) or best_audio is not None)
+            fmt for fmt in formats
+            if _has_video(fmt)
+            and _display_resolution(fmt) == resolution
+            and (_has_audio(fmt) or best_audio is not None)
         ]
         if not candidates:
             continue
         chosen = max(
             candidates,
-            key=lambda f: (
-                1 if _has_audio(f) else 0,
-                _safe_number(f.get("fps")),
-                _safe_number(f.get("tbr")),
-                _format_size(f) or 0,
+            key=lambda fmt: (
+                1 if _has_audio(fmt) else 0,
+                _safe_number(fmt.get("fps")),
+                _safe_number(fmt.get("tbr")),
+                _format_size(fmt) or 0,
             ),
         )
         video_bytes = _estimate_bytes(chosen, duration, "tbr")
@@ -211,7 +218,7 @@ def get_available_quality_sizes(info: dict) -> dict[int, str]:
         else:
             audio_bytes = _estimate_bytes(best_audio, duration, "abr")
             total_bytes = video_bytes + audio_bytes if video_bytes and audio_bytes else video_bytes
-        result[height] = _human_size(total_bytes)
+        result[resolution] = _human_size(total_bytes)
     return result
 
 
@@ -284,9 +291,11 @@ def download_video(
     options = _common_options()
     # Exact height is used for user buttons. The channel watcher may opt into
     # the best available resolution up to its ceiling instead.
+    # `res` means the shorter dimension in yt-dlp. It correctly treats a
+    # portrait 1080x1920 Short as 1080p, not 1920p.
     format_selector = (
-        f"bv[height={quality}]+ba/b[height={quality}]"
-        if exact_quality else f"bv[height<={quality}]+ba/b[height<={quality}]"
+        f"bv[res={quality}]+ba/b[res={quality}]"
+        if exact_quality else f"bv[res<={quality}]+ba/b[res<={quality}]"
     )
     options.update({
         "format": format_selector,
