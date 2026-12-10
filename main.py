@@ -40,7 +40,7 @@ async def main() -> None:
     bot.session.middleware(branding_request_middleware)
     dispatcher.include_router(telegram_router)
 
-    # MAXRubika runs its own polling loop; start it in a dedicated thread so
+    # Rubka runs its own polling loop; start it in a dedicated thread so
     # Telegram's aiogram asyncio loop remains independent and responsive.
     try:
         rubika_thread = start_rubika_bot()
