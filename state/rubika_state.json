@@ -1,22 +1,22 @@
 {
   "version": 1,
   "platform": "rubika",
-  "updated_at": "2026-12-11T01:40:58+03:30",
+  "updated_at": "2026-12-11T07:22:17+03:30",
   "owner_username": "Lord_Phantom",
   "stats": {
     "users": 1,
-    "messages": 44,
-    "downloads": 5,
-    "video_downloads": 5,
+    "messages": 47,
+    "downloads": 6,
+    "video_downloads": 6,
     "audio_downloads": 0,
     "membership_checks": 0
   },
   "users": {
     "6d5668e0bdfc1169ccffe020dd02f0fb": {
       "first_seen": "2026-12-10T00:08:13+03:30",
-      "messages": 44,
-      "last_seen": "2026-12-11T01:40:40+03:30",
-      "chat_id_encrypted": "gAAAAABrGyNg7i9VfVLwBC4kj1jTKoGb-Ca__Ysisx8U0IfzX_jbN5SVhYRmaEMbJwfu8kyfO8G0X3ugFEdT8asKPVFJDA50X8HLZiwyRYqKYH6JLpxh8IqDppiQbIZWelwDQBvyrRrt"
+      "messages": 47,
+      "last_seen": "2026-12-11T07:22:00+03:30",
+      "chat_id_encrypted": "gAAAAABrG3Ng5SOvKJAfdGC8N8m_iOrT9QFtpOY9LghhsOPfC4pKHjc1BCw0jNUNeLJgsP6cOC1eampV1egcCmWQhE1AcC_FFGiEqPHOa2U9doW8Gy69CFqWHkKf283n-pEGGFVsGwfv"
     }
   },
   "membership_cache": {},
@@ -25,7 +25,7 @@
     "youtube_channels": [],
     "forced_join_channels": {},
     "forced_join_links": {},
-    "owner_chat_id_encrypted": "gAAAAABrGyNGCmYNdJA5OL5ehI9Wqi_INWAeOMmSjNHE6cBQaTqX8A3S8SwjFcwMtcUKOWq6XV_Vv6B7J4HZP8-35YrXlbFJXfGMw8D3qBaLBzGA9nEaETRfq4ZHmI7MkkbRrF4RShts"
+    "owner_chat_id_encrypted": "gAAAAABrG3NE9GX-8wjZ6aUTiY9ImhjfK5vQSRZUG8gzp8kWFbKyWwCgQ2_mnLuYdEsN00Dws17FkfBsQxZwvju5nThgXWZsrKjPmoB28qMBxfb41-0rck4g3Du96cnqpP2jRMNyk3Qa"
   },
   "cache": {
     "youtube": {
@@ -72,7 +72,7 @@
           "240": "4 MB",
           "144": "3 MB"
         },
-        "cached_at": "2026-12-11T01:40:25+03:30"
+        "cached_at": "2026-12-11T07:21:44+03:30"
       },
       "4700356d3bc349f77b781c3eea20dbff": {
         "video_id": "ST_gs6SGmLE",
@@ -126,6 +126,13 @@
       "quality": "240p",
       "type": "video",
       "date": "2026-12-11T01:40:58+03:30"
+    },
+    {
+      "file": "@TLP_DownloaderBot-14.mp4",
+      "title": "ماینکرفت اما باید رنگ بلاک ها رو حدس بزنم😂🎨#shorts",
+      "quality": "240p",
+      "type": "video",
+      "date": "2026-12-11T07:22:17+03:30"
     }
   ]
 }
