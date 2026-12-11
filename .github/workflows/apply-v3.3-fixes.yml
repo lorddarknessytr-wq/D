@@ -1,0 +1,61 @@
+name: Apply TLP v3.3 Fixes
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tlp-v3.3-patch-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  patch:
+    name: Patch current repository source safely
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout current branch
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
+          persist-credentials: true
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12.16'
+
+      - name: Apply v3.3 changes to existing source
+        run: python tools/apply_v3_3_fixes.py
+
+      - name: Run offline patch regression tests
+        run: python tools/test_v3_3_fixes.py
+
+      - name: Validate project Python syntax
+        run: python -m compileall -q main.py src tools
+
+      - name: Validate workflow YAML and shell blocks
+        shell: bash
+        run: |
+          set -euo pipefail
+          ruby -e 'require "yaml"; ARGV.each { |path| YAML.load_file(path, aliases: true); puts "YAML OK: #{path}" }' \
+            .github/workflows/telegram-bot.yml \
+            .github/workflows/youtube-download.yml
+          git diff --check
+
+      - name: Commit and push patched project files
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/rubika.py src/moderation.py src/youtube_channels.py \
+            .github/workflows/telegram-bot.yml .github/workflows/youtube-download.yml \
+            .gitignore README.md library/README.md
+          if git diff --cached --quiet; then
+            echo "No source changes were necessary; repository already has the v3.3 fixes."
+            exit 0
+          fi
+          git commit -m "Fix Rubika upload, moderation, channel resolution and library cache"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
