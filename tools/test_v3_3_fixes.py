@@ -64,6 +64,28 @@ def moderate_video_file(path):
 
 
 def run() -> None:
+    # Regression for sparse repositories: .gitignore/README and the generated
+    # workflow files are optional inputs and must be bootstrapped by the patcher.
+    with tempfile.TemporaryDirectory(prefix="tlp-v331-sparse-") as directory:
+        sparse_root = Path(directory)
+        build_fixture(sparse_root)
+        (sparse_root / ".gitignore").unlink()
+        (sparse_root / "README.md").unlink()
+        (sparse_root / ".github/workflows/telegram-bot.yml").unlink()
+        (sparse_root / ".github/workflows/youtube-download.yml").unlink()
+        original_root = patcher.ROOT
+        patcher.ROOT = sparse_root
+        try:
+            patcher.main()
+        finally:
+            patcher.ROOT = original_root
+        generated_ignore = (sparse_root / ".gitignore").read_text(encoding="utf-8")
+        generated_readme = (sparse_root / "README.md").read_text(encoding="utf-8")
+        assert "library/*" in generated_ignore and ".env" in generated_ignore
+        assert "نسخه ۳.۳" in generated_readme
+        assert (sparse_root / ".github/workflows/telegram-bot.yml").is_file()
+        assert (sparse_root / ".github/workflows/youtube-download.yml").is_file()
+
     with tempfile.TemporaryDirectory(prefix="tlp-v33-test-") as directory:
         root = Path(directory)
         build_fixture(root)

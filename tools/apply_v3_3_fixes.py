@@ -1096,8 +1096,24 @@ def patch_youtube_channels() -> None:
 
 
 def patch_gitignore_and_library() -> None:
-    ignore = read_required(".gitignore")
-    lines = ignore.rstrip().splitlines() if ignore.strip() else []
+    # A minimal project checkout may not have a .gitignore yet. Bootstrap it
+    # safely instead of aborting; preserve every existing rule when present.
+    ignore_path = ROOT / ".gitignore"
+    if ignore_path.is_file():
+        ignore = ignore_path.read_text(encoding="utf-8")
+        lines = ignore.rstrip().splitlines() if ignore.strip() else []
+    else:
+        lines = [
+            "# Python bytecode and local virtual environments",
+            "__pycache__/",
+            "*.py[cod]",
+            ".venv/",
+            "venv/",
+            "# Local secrets and environment files",
+            ".env",
+            ".env.*",
+            "!.env.example",
+        ]
     additions = (
         "# Cached runtime assets are saved/restored by GitHub Actions under library/.",
         "library/*",
@@ -1120,9 +1136,12 @@ def patch_workflows() -> None:
 
 def update_readme() -> None:
     path = ROOT / "README.md"
-    if not path.is_file():
-        return
-    text = path.read_text(encoding="utf-8")
+    # README is documentation, not a prerequisite for patching the bot.
+    # Create a small project landing page when the repository has none.
+    if path.is_file():
+        text = path.read_text(encoding="utf-8")
+    else:
+        text = "# TLP Downloader\n\nربات دانلود و مدیریت ویدیو برای تلگرام و روبیکا.\n"
     heading = "## نسخه ۳.۳ — اصلاح آپلود روبیکا، فیلتر محتوا، کانال و library"
     if heading in text:
         return
@@ -1137,10 +1156,6 @@ def main() -> None:
         "src/youtube_channels.py",
         "requirements.txt",
         "requirements-rubika.txt",
-        ".github/workflows/telegram-bot.yml",
-        ".github/workflows/youtube-download.yml",
-        ".gitignore",
-        "README.md",
     )
     for name in required_files:
         read_required(name)
