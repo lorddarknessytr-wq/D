@@ -200,8 +200,22 @@ jobs:
             if command -v ffmpeg >/dev/null 2>&1 && command -v ffprobe >/dev/null 2>&1; then
               echo "FFmpeg روی Runner موجود است؛ دانلود/نصب سیستمی رد و فقط در library کپی می‌شود."
             else
-              sudo apt-get update
-              sudo apt-get install -y ffmpeg
+              echo "FFmpeg/FFprobe are missing; preparing Ubuntu-only-safe APT update."
+              # The hosted Ubuntu image may contain a broken Microsoft feed that
+              # returns HTTP 403. TLP does not install anything from that feed.
+              # Disable only source-definition files that actually reference it.
+              while IFS= read -r -d '' source_file; do
+                if sudo grep -qiE 'packages\.microsoft\.com' "$source_file"; then
+                  echo "Temporarily disabling unrelated Microsoft APT source: $source_file"
+                  sudo mv "$source_file" "${source_file}.disabled-tlp"
+                fi
+              done < <(sudo find /etc/apt -maxdepth 3 -type f \
+                \( -name '*.list' -o -name '*.sources' -o -name 'sources.list' \) -print0)
+
+              # Retry Ubuntu repository metadata downloads; Microsoft sources are
+              # now excluded, while the standard Ubuntu repositories stay enabled.
+              sudo apt-get -o Acquire::Retries=3 -o Acquire::https::Timeout=30 update
+              sudo apt-get install -y --no-install-recommends ffmpeg
             fi
             install -m 0755 "$(command -v ffmpeg)" library/bin/ffmpeg
             install -m 0755 "$(command -v ffprobe)" library/bin/ffprobe
