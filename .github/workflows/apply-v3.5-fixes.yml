@@ -1,0 +1,57 @@
+name: Apply TLP v3.5 Quality and Rubika Fixes
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tlp-v3.5-patch-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  patch:
+    name: Fix YouTube formats, channel resolver and Rubika diagnostics
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout current branch
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
+          persist-credentials: true
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12.16'
+
+      - name: Apply focused v3.5 patches
+        run: python tools/apply_v3_5_fixes.py
+
+      - name: Run offline regression tests
+        run: python tools/test_v3_5_fixes.py
+
+      - name: Validate Python sources
+        run: python -m compileall -q main.py src tools
+
+      - name: Validate diff
+        shell: bash
+        run: |
+          set -euo pipefail
+          git diff --check
+          git status --short
+
+      - name: Commit and push source changes only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/downloader.py src/youtube_channels.py src/rubika.py src/moderation.py
+          if git diff --cached --quiet; then
+            echo "No changes: v3.5 source fixes are already applied."
+            exit 0
+          fi
+          git commit -m "Restore full YouTube qualities and fix Rubika delivery diagnostics"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
