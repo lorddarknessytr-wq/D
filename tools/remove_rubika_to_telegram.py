@@ -430,11 +430,12 @@ def delete_retired_code_and_installers() -> None:
 
 
 def verify_clean_tree() -> list[str]:
+    # Validate executable/runtime files only. README files may legitimately
+    # retain historical migration notes; they are documentation, not imports,
+    # dependencies, configuration or active workflows.
     candidates: list[Path] = [
         ROOT / "main.py",
         ROOT / "requirements.txt",
-        ROOT / "README.md",
-        ROOT / "library/README.md",
         ROOT / ".gitignore",
     ]
     for folder in (ROOT / "src", ROOT / "tests"):
