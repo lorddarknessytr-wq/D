@@ -1,21 +1,21 @@
 {
   "version": 1,
   "platform": "telegram",
-  "updated_at": "2026-12-11T01:35:22+03:30",
+  "updated_at": "2026-12-12T10:11:45+03:30",
   "owner_username": "TheLord_Darkness",
   "stats": {
     "users": 1,
-    "messages": 20,
-    "downloads": 5,
+    "messages": 21,
+    "downloads": 6,
     "video_downloads": 5,
-    "audio_downloads": 0,
+    "audio_downloads": 1,
     "membership_checks": 0
   },
   "users": {
     "391290e460ab8634800e8d9db83fe357": {
       "first_seen": "2026-12-09T22:43:15+03:30",
-      "messages": 20,
-      "last_seen": "2026-12-11T01:34:40+03:30"
+      "messages": 21,
+      "last_seen": "2026-12-12T10:10:00+03:30"
     }
   },
   "membership_cache": {},
@@ -47,15 +47,9 @@
         "title": "ماینکرفت اما باید رنگ بلاک ها رو حدس بزنم😂🎨#shorts",
         "thumbnail": "https://i.ytimg.com/vi/UuRxDRZlfqg/maxresdefault.jpg",
         "qualities": {
-          "1080": "28 MB",
-          "720": "16 MB",
-          "608": "11 MB",
-          "480": "9 MB",
-          "360": "6 MB",
-          "240": "4 MB",
-          "144": "3 MB"
+          "360": "7 MB"
         },
-        "cached_at": "2026-12-11T01:34:51+03:30"
+        "cached_at": "2026-12-12T10:10:20+03:30"
       },
       "4700356d3bc349f77b781c3eea20dbff": {
         "video_id": "ST_gs6SGmLE",
@@ -109,6 +103,13 @@
       "quality": "480p",
       "type": "video",
       "date": "2026-12-11T01:35:22+03:30"
+    },
+    {
+      "file": "@TLP_DownloaderBot-15.mp3",
+      "title": "ماینکرفت اما باید رنگ بلاک ها رو حدس بزنم😂🎨#shorts",
+      "quality": "MP3 / 128 kbps",
+      "type": "audio",
+      "date": "2026-12-12T10:11:45+03:30"
     }
   ]
 }
