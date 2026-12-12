@@ -1,7 +1,7 @@
 {
   "version": 1,
   "platform": "telegram",
-  "updated_at": "2026-12-12T11:42:23+03:30",
+  "updated_at": "2026-12-12T13:16:37+03:30",
   "owner_username": "TheLord_Darkness",
   "stats": {
     "users": 1,
@@ -20,7 +20,7 @@
   },
   "membership_cache": {},
   "settings": {
-    "forced_join_channel": null,
+    "forced_join_channel": "@TLP_Apps",
     "youtube_channels": [
       {
         "slug": "barbarii",
@@ -28,7 +28,9 @@
         "last_video_id": "l-EWn7w6RK0"
       }
     ],
-    "forced_join_channels": {},
+    "forced_join_channels": {
+      "telegram": "@TLP_Apps"
+    },
     "forced_join_links": {}
   },
   "cache": {

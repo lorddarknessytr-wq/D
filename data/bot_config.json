@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "forced_join_channel": null,
+  "forced_join_channel": "@TLP_Apps",
   "channels": [
     {
       "slug": "barbarii",
@@ -13,6 +13,8 @@
     }
   ],
   "owner_chat_id": 7379949679,
-  "forced_join_channels": {},
+  "forced_join_channels": {
+    "telegram": "@TLP_Apps"
+  },
   "forced_join_links": {}
 }
