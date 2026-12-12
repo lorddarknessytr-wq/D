@@ -1,11 +1,11 @@
 {
   "version": 1,
   "platform": "rubika",
-  "updated_at": "2026-12-11T07:22:17+03:30",
+  "updated_at": "2026-12-12T10:18:25+03:30",
   "owner_username": "Lord_Phantom",
   "stats": {
     "users": 1,
-    "messages": 47,
+    "messages": 48,
     "downloads": 6,
     "video_downloads": 6,
     "audio_downloads": 0,
@@ -14,9 +14,9 @@
   "users": {
     "6d5668e0bdfc1169ccffe020dd02f0fb": {
       "first_seen": "2026-12-10T00:08:13+03:30",
-      "messages": 47,
-      "last_seen": "2026-12-11T07:22:00+03:30",
-      "chat_id_encrypted": "gAAAAABrG3Ng5SOvKJAfdGC8N8m_iOrT9QFtpOY9LghhsOPfC4pKHjc1BCw0jNUNeLJgsP6cOC1eampV1egcCmWQhE1AcC_FFGiEqPHOa2U9doW8Gy69CFqWHkKf283n-pEGGFVsGwfv"
+      "messages": 48,
+      "last_seen": "2026-12-12T10:18:06+03:30",
+      "chat_id_encrypted": "gAAAAABrHO4m9fHh7t5GwFszau-yC6Q2X7jY-XnNI5yTw_bT1Cgy1HIbvaCVf3AwhTKCKo5j2sxv4nw3qwtIxM9RUYxkm9awLFaJ7hP4288vUsE5XoAYF6difhdxpILy5LA4_TAUsn9H"
     }
   },
   "membership_cache": {},
@@ -25,7 +25,7 @@
     "youtube_channels": [],
     "forced_join_channels": {},
     "forced_join_links": {},
-    "owner_chat_id_encrypted": "gAAAAABrG3NE9GX-8wjZ6aUTiY9ImhjfK5vQSRZUG8gzp8kWFbKyWwCgQ2_mnLuYdEsN00Dws17FkfBsQxZwvju5nThgXWZsrKjPmoB28qMBxfb41-0rck4g3Du96cnqpP2jRMNyk3Qa"
+    "owner_chat_id_encrypted": "gAAAAABrHO4nHs5hgxSCsUomXHxsTPfks-wiggUCUHzjvq_cAIbGJ5vnsSUxuXkbXt5A4pqDYomXraBJbVGRUj0OXHKZOIluFdibK9FjoJ2csTE4EVFOxHELMtmdVYHs0YApZRchy5jh"
   },
   "cache": {
     "youtube": {
@@ -64,15 +64,9 @@
         "title": "ماینکرفت اما باید رنگ بلاک ها رو حدس بزنم😂🎨#shorts",
         "thumbnail": "https://i.ytimg.com/vi/UuRxDRZlfqg/maxresdefault.jpg",
         "qualities": {
-          "1080": "28 MB",
-          "720": "16 MB",
-          "608": "11 MB",
-          "480": "9 MB",
-          "360": "6 MB",
-          "240": "4 MB",
-          "144": "3 MB"
+          "360": "7 MB"
         },
-        "cached_at": "2026-12-11T07:21:44+03:30"
+        "cached_at": "2026-12-12T10:18:25+03:30"
       },
       "4700356d3bc349f77b781c3eea20dbff": {
         "video_id": "ST_gs6SGmLE",
