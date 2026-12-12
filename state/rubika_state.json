@@ -1,11 +1,11 @@
 {
   "version": 1,
   "platform": "rubika",
-  "updated_at": "2026-12-12T10:42:39+03:30",
+  "updated_at": "2026-12-12T11:37:22+03:30",
   "owner_username": "Lord_Phantom",
   "stats": {
     "users": 1,
-    "messages": 52,
+    "messages": 54,
     "downloads": 6,
     "video_downloads": 6,
     "audio_downloads": 0,
@@ -14,9 +14,9 @@
   "users": {
     "6d5668e0bdfc1169ccffe020dd02f0fb": {
       "first_seen": "2026-12-10T00:08:13+03:30",
-      "messages": 52,
-      "last_seen": "2026-12-12T10:42:39+03:30",
-      "chat_id_encrypted": "gAAAAABrHPPnWj_DaltxS5_uMIlRPGUdpOe9gkRmuUouJnT3Nhi-IlvGLyqkJPQscbJuRByJgdva_8RQpS1batMUDC9NAVVqCj9K5mEYo6GlfdWRMg_ejSv_WyO52VjNaySjUfkHshgY"
+      "messages": 54,
+      "last_seen": "2026-12-12T11:37:09+03:30",
+      "chat_id_encrypted": "gAAAAABrHQCt3bhLZcmeuw41tN176NkSIB2vQipIe3Bbj0MHJxJxiaKMpXM9eVrmzwC5bJQ0RubZ8cbP7HLukH2fk2U5udnPOK6voZKYIrtBFuG471BlM0i5-clcXd9XFNB4Qj0lOfs3"
     }
   },
   "membership_cache": {},
@@ -25,7 +25,7 @@
     "youtube_channels": [],
     "forced_join_channels": {},
     "forced_join_links": {},
-    "owner_chat_id_encrypted": "gAAAAABrHO4nHs5hgxSCsUomXHxsTPfks-wiggUCUHzjvq_cAIbGJ5vnsSUxuXkbXt5A4pqDYomXraBJbVGRUj0OXHKZOIluFdibK9FjoJ2csTE4EVFOxHELMtmdVYHs0YApZRchy5jh"
+    "owner_chat_id_encrypted": "gAAAAABrHQCtfib2WIskOkgZ7W9fHvKmzZkYU_bXF_K49JpqJXvr_GKvZt7DKGF40LkWBwQ4YLCpeSM0mMUGoUmEMRs8sY6I80vTNVXVm7ioWb9qLvo5K42UVwHF6Ygb6C1KwS_vH93n"
   },
   "cache": {
     "youtube": {
@@ -64,9 +64,15 @@
         "title": "ماینکرفت اما باید رنگ بلاک ها رو حدس بزنم😂🎨#shorts",
         "thumbnail": "https://i.ytimg.com/vi/UuRxDRZlfqg/maxresdefault.jpg",
         "qualities": {
-          "360": "7 MB"
+          "1080": "52 MB",
+          "720": "32 MB",
+          "608": "10 MB",
+          "480": "9 MB",
+          "360": "6 MB",
+          "240": "4 MB",
+          "144": "3 MB"
         },
-        "cached_at": "2026-12-12T10:18:25+03:30"
+        "cached_at": "2026-12-12T11:37:22+03:30"
       },
       "4700356d3bc349f77b781c3eea20dbff": {
         "video_id": "ST_gs6SGmLE",
@@ -82,6 +88,22 @@
           "144": "2 MB"
         },
         "cached_at": "2026-12-10T22:50:33+03:30"
+      },
+      "75f8352f490687a9acf255edd7589b8d": {
+        "video_id": "AwlTdnXUqhI",
+        "title": "Tiem - Pistol (Official Music Video)",
+        "thumbnail": "https://i.ytimg.com/vi_webp/AwlTdnXUqhI/maxresdefault.webp",
+        "qualities": {
+          "2026": "255 MB",
+          "1350": "91 MB",
+          "1012": "41 MB",
+          "676": "18 MB",
+          "450": "10 MB",
+          "338": "7 MB",
+          "224": "5 MB",
+          "136": "3 MB"
+        },
+        "cached_at": "2026-12-12T11:36:32+03:30"
       }
     }
   },
