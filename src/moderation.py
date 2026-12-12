@@ -56,4 +56,16 @@ def moderate_video_file(path: str | Path) -> tuple[bool, str]:
         return False, "نتیجه بررسی محتوایی قابل‌اعتماد نبود؛ برای ایمنی ارسال نشد."
     except Exception as exc:
         logger.exception("OpenModerate video screening failed")
-        return False, f"سامانه بررسی محتوا در دسترس نبود؛ برای ایمنی ارسال نشد ({type(exc).__name__})."
+        detail = " ".join(str(exc or "").replace("\r", " ").replace("\n", " ").split())
+        for key in ("RUBIKA_TOKEN", "TOKEN", "ALL_FILE_TOKEN", "YOUTUBE_COOKIES", "YOUTUBE_PROXY"):
+            secret = (os.getenv(key) or "").strip()
+            if secret and len(secret) >= 6:
+                detail = detail.replace(secret, "[REDACTED]")
+        if not detail:
+            detail = "جزئیات خطا از کتابخانه دریافت نشد."
+        detail = detail[:500]
+        logger.error("OpenModerate failure detail: %s: %s", type(exc).__name__, detail)
+        return False, (
+            "سامانه بررسی محتوای ویدیو خطا داد؛ برای ایمنی فایل ارسال نشد. "
+            f"نوع خطا: {type(exc).__name__}. جزئیات: {detail}"
+        )

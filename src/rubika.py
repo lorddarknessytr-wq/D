@@ -973,13 +973,41 @@ def _is_transient_rubika_upload_error(exc: BaseException) -> bool:
     )
 
 
-async def _upload_rubika_file_id(bot, file_path: Path, file_type: str, request: dict) -> str:
-    """Upload once, cache file_id in the pending request, and retry transient 5xx/timeouts.
+def _safe_rubika_exception_detail(exc: BaseException, limit: int = 420) -> str:
+    detail = f"{type(exc).__name__}: {str(exc or '').strip()}"
+    for key in ("RUBIKA_TOKEN", "TOKEN", "ALL_FILE_TOKEN", "YOUTUBE_COOKIES", "YOUTUBE_PROXY"):
+        secret = (os.getenv(key) or "").strip()
+        if secret and len(secret) >= 6:
+            detail = detail.replace(secret, "[REDACTED]")
+    detail = " ".join(detail.replace("\r", " ").replace("\n", " ").split())
+    return detail[:limit] or type(exc).__name__
 
-    MAXRubika 1.22.1's send_file() raises ServerError immediately for HTTP 500,
-    rather than retrying it. Retrying the upload step with a fresh upload URL is
-    therefore necessary. Once file_id exists, subsequent send retries reuse it
-    and do not upload the same video again.
+
+def _rubika_error_for_user(exc: BaseException) -> str:
+    detail = _safe_rubika_exception_detail(exc)
+    lowered = detail.casefold()
+    if "server_error" in lowered or "server error" in lowered or "http_500" in lowered:
+        explanation = "سرور آپلود روبیکا خطای داخلی ۵۰۰ (SERVER_ERROR) برگرداند. فایل دانلودشده حفظ شده؛ همان کیفیت را دوباره انتخاب کن تا آپلود دوباره امتحان شود."
+    elif "badgateway" in lowered or "bad gateway" in lowered or "http_502" in lowered:
+        explanation = "درگاه آپلود روبیکا موقتاً پاسخ معتبر نداد (۵۰۲). فایل در مخزن محلی حفظ شده؛ همان کیفیت را دوباره انتخاب کن."
+    elif "timeout" in lowered or "timed out" in lowered:
+        explanation = "ارسال فایل به روبیکا از مهلت پاسخ گذشت (Timeout). فایل دانلودشده حفظ شده؛ همان کیفیت را دوباره انتخاب کن."
+    elif "unexpected keyword argument 'url'" in lowered:
+        explanation = "ناسازگاری پارامترهای UploadFile در MAXRubika؛ این نسخه اصلاح شده و نباید دیگر رخ دهد."
+    else:
+        try:
+            friendly = friendly_download_error(exc)
+        except Exception:
+            friendly = "عملیات دانلود یا ارسال روبیکا ناموفق بود."
+        explanation = str(friendly or "عملیات دانلود یا ارسال روبیکا ناموفق بود.")
+    return f"{explanation}\nجزئیات فنی: {detail}"
+
+
+async def _upload_rubika_file_id(bot, file_path: Path, file_type: str, request: dict) -> str:
+    """Upload with the documented MAXRubika 1.22.1 signature.
+
+    Bot.upload_file() requests its own upload URL internally. Passing `url=`
+    here is invalid and caused the exact TypeError in the uploaded log.
     """
     existing = str(request.get("rubika_uploaded_file_id") or "").strip()
     if existing:
@@ -987,21 +1015,22 @@ async def _upload_rubika_file_id(bot, file_path: Path, file_type: str, request: 
     if not file_path.is_file() or file_path.stat().st_size <= 0:
         raise FileNotFoundError("فایل خروجی برای آپلود روبیکا وجود ندارد یا خالی است.")
 
-    last_error = None
-    delays = (2, 5, 10)
+    last_error: BaseException | None = None
+    delays = (2, 5, 10, 20)
     for attempt in range(len(delays) + 1):
         try:
-            upload_url = await _call_api(bot.request_send_file, file_type=file_type)
-            if not isinstance(upload_url, str) or not upload_url.startswith(("http://", "https://")):
-                raise RuntimeError("روبیکا آدرس آپلود معتبر برنگرداند.")
+            # Correct API: upload_file internally calls request_send_file.
             file_id = await _call_api(
                 bot.upload_file,
-                url=upload_url,
                 file=str(file_path),
                 file_name=file_path.name,
+                file_type=file_type,
             )
+            if isinstance(file_id, dict):
+                file_id = (file_id.get("file_id") or
+                           (file_id.get("data") or {}).get("file_id"))
             if not file_id:
-                raise RuntimeError("آپلود روبیکا موفق به دریافت file_id نشد.")
+                raise RuntimeError("MAXRubika upload_file شناسه file_id برنگرداند.")
             request["rubika_uploaded_file_id"] = str(file_id)
             logger.info(
                 "Rubika upload completed: type=%s bytes=%s attempt=%s",
@@ -1015,7 +1044,7 @@ async def _upload_rubika_file_id(bot, file_path: Path, file_type: str, request: 
             wait = delays[attempt]
             logger.warning(
                 "Rubika media upload failed (%s/%s): %s; retrying in %ss",
-                attempt + 1, len(delays) + 1, type(exc).__name__, wait,
+                attempt + 1, len(delays) + 1, _safe_rubika_exception_detail(exc, 220), wait,
             )
             await asyncio.sleep(wait)
     raise RuntimeError("آپلود روبیکا پس از چند تلاش ناموفق بود.") from last_error
@@ -1024,24 +1053,7 @@ async def _upload_rubika_file_id(bot, file_path: Path, file_type: str, request: 
 async def _send_uploaded_rubika_media(
     bot, chat_id: str, file_id: str, file_type: str, file_name: str, caption: str
 ):
-    """Send an already-uploaded file via MAXRubika's media-specific method."""
-    if file_type == "Video":
-        sender = getattr(bot, "send_video", None)
-        if callable(sender):
-            return await _call_api(
-                sender, chat_id=chat_id, file_id=file_id,
-                text=caption[:2000], file_name=file_name,
-            )
-    elif file_type == "Music":
-        sender = getattr(bot, "send_music", None)
-        if callable(sender):
-            return await _call_api(
-                sender, chat_id=chat_id, file_id=file_id,
-                text=caption[:2000], file_name=file_name,
-            )
-
-    # Older compatible builds may expose send_file only. Since file_id is
-    # already uploaded, this fallback does not transfer the media again.
+    """Send the pre-uploaded media by file_id; do not upload it a second time."""
     return await _call_api(
         bot.send_file,
         chat_id=chat_id,
@@ -1050,8 +1062,6 @@ async def _send_uploaded_rubika_media(
         text=caption[:2000],
         file_name=file_name,
     )
-
-
 
 async def _download_choice(bot, event) -> None:
     button_id = _callback_button_id(event)
@@ -1116,8 +1126,8 @@ async def _download_choice(bot, event) -> None:
                     quality_label = f"MP3 {selected} kbps"
                     file_type = "Music"
 
-                # Screen videos before storing/sending to ordinary Rubika users.
-                if media_type == "video" and not bool(request.get("is_owner", False)):
+                # Screen every Rubika video, including owner requests; errors fail closed.
+                if media_type == "video":
                     await _send_text(bot, chat_id, "🛡 در حال بررسی محتوای تصویری ویدیو پیش از ارسال…")
                     allowed, moderation_detail = await asyncio.to_thread(moderate_video_file, output)
                     if not allowed:
@@ -1175,21 +1185,14 @@ async def _download_choice(bot, event) -> None:
     except Exception as exc:
         logger.exception("MAXRubika download/send failed")
         request["processing"] = False
-        if _is_transient_rubika_upload_error(exc):
-            error_text = (
-                "سرور آپلود روبیکا موقتاً خطا داد یا پاسخ نداد. فایل دانلودشده در مخزن اصلی حفظ شده است؛ "
-                "همان کیفیت را دوباره انتخاب کن تا بدون دانلود مجدد، آپلود دوباره امتحان شود."
-            )
-        else:
-            error_text = friendly_download_error(exc)
+        error_text = _rubika_error_for_user(exc)
         await _send_text(
             bot,
             chat_id,
-            "❌ دانلود یا ارسال ناموفق بود: " + error_text[:700]
-            + "\nبا انتخاب دوباره همان کیفیت، فایل تکراری در downloads/data.json ثبت نمی‌شود.",
+            "❌ دانلود یا ارسال ناموفق بود:\n" + error_text[:1100]
+            + "\n\nبا انتخاب دوباره همان کیفیت، فایل از مخزن محلی استفاده می‌شود و رکورد تکراری ساخته نمی‌شود.",
             chat_keypad=_main_chat_keypad(),
         )
-
 
 
 

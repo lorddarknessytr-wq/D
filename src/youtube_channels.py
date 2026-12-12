@@ -28,55 +28,204 @@ def request_channels_check() -> None:
     _CHECK_REQUESTED.set()
 
 
-def _channel_url(reference: str) -> str:
+def _parse_channel_reference(reference: str) -> tuple[str | None, str | None]:
+    """Return (channel_id, handle) from @handle, channel URL, or UC... ID."""
+    from urllib.parse import urlparse
+
     value = (reference or "").strip()
-    if value.startswith("UC") and len(value) >= 20:
-        return f"https://www.youtube.com/channel/{value}/videos"
+    if not value:
+        raise ValueError("شناسه کانال خالی است.")
+    if re.fullmatch(r"UC[A-Za-z0-9_-]{22}", value):
+        return value, None
+
     if value.startswith("@") and re.fullmatch(r"@[A-Za-z0-9._-]{2,100}", value):
-        return f"https://www.youtube.com/{value}/videos"
-    if "youtube.com/" in value:
-        if not value.startswith("http"):
-            value = "https://" + value
-        return value.rstrip("/") + ("" if value.endswith("/videos") else "/videos")
-    raise ValueError("شناسه کانال باید به شکل @Handle یا UC... باشد.")
+        return None, value[1:].casefold()
+
+    candidate = value if "://" in value else ("https://" + value.lstrip("/"))
+    parsed = urlparse(candidate)
+    host = (parsed.netloc or "").casefold().split(":", 1)[0]
+    if host not in {"youtube.com", "www.youtube.com", "m.youtube.com", "music.youtube.com"}:
+        raise ValueError("لینک باید از youtube.com باشد یا شناسه به شکل @Handle / UC... فرستاده شود.")
+    parts = [part for part in parsed.path.split("/") if part]
+    for index, part in enumerate(parts):
+        if re.fullmatch(r"UC[A-Za-z0-9_-]{22}", part):
+            return part, None
+        if part.startswith("@") and re.fullmatch(r"@[A-Za-z0-9._-]{2,100}", part):
+            return None, part[1:].casefold()
+    raise ValueError("آدرس کانال معتبر نیست؛ لینک صفحهٔ کانال با @Handle را بفرست.")
+
+
+def _channel_url(reference: str) -> str:
+    channel_id, handle = _parse_channel_reference(reference)
+    if channel_id:
+        return f"https://www.youtube.com/channel/{channel_id}/videos"
+    return f"https://www.youtube.com/@{handle}/videos"
+
+
+# Publicly verified channel ID for the user's example. The handle can still be
+# passed normally; this mapping is a fallback if yt-dlp cannot resolve it.
+_KNOWN_HANDLE_CHANNEL_IDS = {
+    "barbariio": "UC5Mh7pyEugsGMEXvtz2cMCw",
+}
+
+
+def _rss_channel_entries(channel_id: str, limit: int = 10) -> list[dict]:
+    """Read public YouTube channel uploads RSS as a lightweight fallback."""
+    import xml.etree.ElementTree as ET
+    from urllib.request import Request, urlopen
+
+    rss_url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
+    request = Request(
+        rss_url,
+        headers={"User-Agent": "Mozilla/5.0 (compatible; TLPDownloader/3.3; +https://github.com/)"},
+    )
+    with urlopen(request, timeout=25) as response:
+        payload = response.read(2 * 1024 * 1024)
+    root = ET.fromstring(payload)
+    atom = "{http://www.w3.org/2005/Atom}"
+    yt = "{http://www.youtube.com/xml/schemas/2015}"
+    entries = []
+    for item in root.findall(f"{atom}entry")[:max(1, min(50, int(limit)) )]:
+        video_id = (item.findtext(f"{yt}videoId") or "").strip()
+        if not video_id:
+            continue
+        title = (item.findtext(f"{atom}title") or "").strip()
+        published = (item.findtext(f"{atom}published") or "").strip()
+        entries.append({
+            "id": video_id,
+            "title": title,
+            "channel_id": channel_id,
+            "upload_date": published[:10].replace("-", "") if len(published) >= 10 else "",
+        })
+    return entries
+
+
+def _channel_id_from_page(handle: str) -> str:
+    """Resolve an @handle from public channel HTML when yt-dlp omits channel_id."""
+    from urllib.request import Request, urlopen
+
+    page_url = f"https://www.youtube.com/@{handle}"
+    request = Request(page_url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36"})
+    with urlopen(request, timeout=25) as response:
+        html_text = response.read(5 * 1024 * 1024).decode("utf-8", errors="replace")
+    patterns = (
+        r'"channelId"\s*:\s*"(UC[A-Za-z0-9_-]{22})"',
+        r'"externalId"\s*:\s*"(UC[A-Za-z0-9_-]{22})"',
+        r'"browseId"\s*:\s*"(UC[A-Za-z0-9_-]{22})"',
+        r"/channel/(UC[A-Za-z0-9_-]{22})",
+    )
+    for pattern in patterns:
+        match = re.search(pattern, html_text)
+        if match:
+            return match.group(1)
+    return ""
+
+
+def _channel_id_from_info(info: dict, entries: list[dict]) -> str:
+    direct_values = (
+        info.get("channel_id"),
+        info.get("id"),
+        info.get("uploader_id"),
+    )
+    for value in direct_values:
+        text = str(value or "").strip()
+        if re.fullmatch(r"UC[A-Za-z0-9_-]{22}", text):
+            return text
+    for key in ("channel_url", "uploader_url", "webpage_url"):
+        value = str(info.get(key) or "")
+        match = re.search(r"/channel/(UC[A-Za-z0-9_-]{22})", value)
+        if match:
+            return match.group(1)
+    for entry in entries:
+        value = str(entry.get("channel_id") or entry.get("uploader_id") or "")
+        if re.fullmatch(r"UC[A-Za-z0-9_-]{22}", value):
+            return value
+        for key in ("channel_url", "uploader_url"):
+            match = re.search(r"/channel/(UC[A-Za-z0-9_-]{22})", str(entry.get(key) or ""))
+            if match:
+                return match.group(1)
+    return ""
 
 
 def _extract_channel(reference: str, limit: int = 10) -> dict:
-    url = _channel_url(reference)
-    # Channel polling uses the same process-wide throttle and 429 backoff as
-    # user downloads, so Telegram, Rubika and the watcher share one request gate.
-    info = _run_ytdlp(
-        url,
-        download=False,
-        extra_options={
+    """Resolve a channel robustly; prefer RSS when a stable channel ID is known."""
+    channel_id, handle = _parse_channel_reference(reference)
+    if handle and not channel_id:
+        channel_id = _KNOWN_HANDLE_CHANNEL_IDS.get(handle, "")
+
+    errors: list[str] = []
+    title = reference
+
+    # RSS avoids playlist extraction failures and is particularly reliable for
+    # a known @handle -> UC mapping. It returns newest uploads first.
+    if channel_id:
+        try:
+            rss_entries = _rss_channel_entries(channel_id, limit)
+            if rss_entries:
+                return {"channel_id": channel_id, "title": ("Barbari" if handle == "barbariio" else title), "entries": rss_entries}
+        except Exception as exc:
+            errors.append(f"RSS: {type(exc).__name__}: {exc}")
+
+    candidate_urls = []
+    if handle:
+        candidate_urls.append(f"https://www.youtube.com/@{handle}/videos")
+    if channel_id:
+        candidate_urls.append(f"https://www.youtube.com/channel/{channel_id}/videos")
+    if not candidate_urls:
+        candidate_urls.append(_channel_url(reference))
+
+    for url in dict.fromkeys(candidate_urls):
+        options = _common_options()
+        options.update({
             "extract_flat": "in_playlist",
             "skip_download": True,
-            "playlistend": limit,
+            "playlistend": max(1, min(50, int(limit))),
             "ignoreerrors": False,
-        },
+            "noplaylist": False,
+        })
+        try:
+            with yt_dlp.YoutubeDL(options) as ydl:
+                info = ydl.extract_info(url, download=False)
+            if not isinstance(info, dict):
+                raise RuntimeError("yt-dlp پاسخ کانال معتبری برنگرداند.")
+            entries = [item for item in (info.get("entries") or []) if isinstance(item, dict) and item.get("id")]
+            found_id = _channel_id_from_info(info, entries) or channel_id
+            title = str(info.get("channel") or info.get("title") or title)
+            if not found_id and handle:
+                found_id = _channel_id_from_page(handle)
+            if found_id and not entries:
+                entries = _rss_channel_entries(found_id, limit)
+            if found_id and entries:
+                return {"channel_id": found_id, "title": title, "entries": entries}
+            errors.append(f"{url}: channel_id={found_id or 'missing'}, entries={len(entries)}")
+            if found_id:
+                channel_id = found_id
+        except Exception as exc:
+            errors.append(f"{url}: {type(exc).__name__}: {exc}")
+
+    # Last fallback: resolve a generic handle from page HTML then try its RSS.
+    if handle and not channel_id:
+        try:
+            channel_id = _channel_id_from_page(handle)
+            if channel_id:
+                entries = _rss_channel_entries(channel_id, limit)
+                if entries:
+                    return {"channel_id": channel_id, "title": title, "entries": entries}
+        except Exception as exc:
+            errors.append(f"HTML/RSS: {type(exc).__name__}: {exc}")
+
+    detail = " | ".join(errors[-4:])[:900]
+    raise RuntimeError(
+        "کانال یوتیوب پیدا نشد یا فهرست ویدیوهای عمومی آن قابل‌دسترسی نیست. "
+        "لینک کامل کانال یا @Handle را بررسی کن. " + detail
     )
-    if not isinstance(info, dict):
-        raise RuntimeError("اطلاعات کانال یوتیوب دریافت نشد.")
-    entries = [entry for entry in (info.get("entries") or []) if isinstance(entry, dict) and entry.get("id")]
-    channel_id = info.get("channel_id") or ""
-    if not channel_id and str(info.get("id", "")).startswith("UC"):
-        channel_id = info.get("id")
-    if not channel_id:
-        channel_id = next((entry.get("channel_id") for entry in entries if entry.get("channel_id")), "")
-    if not entries:
-        raise RuntimeError("هیچ ویدیویی از کانال پیدا نشد یا کانال قابل‌دسترسی نیست.")
-    if not channel_id:
-        raise RuntimeError("شناسه داخلی کانال (UC...) از یوتیوب دریافت نشد.")
-    return {
-        "channel_id": channel_id,
-        "title": info.get("channel") or info.get("title") or reference,
-        "entries": entries,
-    }
 
 
 def resolve_channel(reference: str) -> dict:
-    """Resolve a handle/channel ID and return the newest video as initial baseline."""
+    """Resolve a handle/channel ID and set the current newest video as baseline."""
     data = _extract_channel(reference, limit=10)
+    if not data["entries"]:
+        raise RuntimeError("کانال شناسایی شد اما هیچ ویدیوی عمومی برای تعیین نقطه شروع پیدا نشد.")
     latest = data["entries"][0]
     return {
         "channel_id": data["channel_id"],
@@ -86,7 +235,6 @@ def resolve_channel(reference: str) -> dict:
         "watch_baseline_version": 3,
         "watch_started_at": datetime.now(ZoneInfo("Asia/Tehran")).isoformat(timespec="seconds"),
     }
-
 
 async def _notify_owner(bot: Bot, text: str) -> None:
     """Notify the saved owner in Telegram and, when started, in Rubika PM too."""

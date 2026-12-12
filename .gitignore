@@ -1,0 +1,13 @@
+# Python bytecode and local virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+# Cached runtime assets are saved/restored by GitHub Actions under library/.
+library/*
+!library/
+!library/README.md

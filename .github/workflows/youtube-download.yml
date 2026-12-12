@@ -20,8 +20,16 @@ permissions:
 jobs:
   download:
     name: Download YouTube video
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 120
+    env:
+      PYTHONUNBUFFERED: '1'
+      PIP_CACHE_DIR: ${{ github.workspace }}/library/pip-cache
+      DENO_DIR: ${{ github.workspace }}/library/deno-cache
+      FFMPEG_BINARY: ${{ github.workspace }}/library/bin/ffmpeg
+      FFPROBE_BINARY: ${{ github.workspace }}/library/bin/ffprobe
+      YOUTUBE_PROXY: ${{ secrets.YOUTUBE_PROXY }}
+
     steps:
       - name: دریافت سورس پروژه
         uses: actions/checkout@v7
@@ -31,19 +39,179 @@ jobs:
       - name: راه‌اندازی Python
         uses: actions/setup-python@v7
         with:
-          python-version: '3.12'
-          cache: pip
+          python-version: '3.12.16'
 
-      - name: راه‌اندازی Deno برای حل چالش‌های YouTube
+      - name: ایجاد پوشه library
+        run: mkdir -p library/bin library/pip-cache library/deno-cache
+
+      - name: بازیابی محیط دانلودر نصب‌شده از library
+        id: python-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            library/venv-download
+            library/pip-cache
+          key: tlp-v33-python-download-${{ runner.os }}-ubuntu24-py312.16-${{ hashFiles('requirements.txt') }}-${{ github.run_id }}
+          restore-keys: |
+            tlp-v33-python-download-${{ runner.os }}-ubuntu24-py312.16-${{ hashFiles('requirements.txt') }}-
+
+      - name: بررسی نسخه‌ها و نصب فقط در صورت نیاز
+        id: python-install
+        shell: bash
+        run: |
+          set -euo pipefail
+          VENV="$GITHUB_WORKSPACE/library/venv-download"
+          MARKER="$VENV/.tlp-installed"
+          HASH="$(sha256sum requirements.txt | awk '{print $1}')"
+          READY=false
+          if [ -x "$VENV/bin/python" ] && [ -f "$MARKER" ] && [ "$(cat "$MARKER")" = "$HASH" ]; then
+            if "$VENV/bin/python" - <<'PY'
+          import importlib.metadata as m
+          import aiogram, yt_dlp, jdatetime, cryptography, PIL
+          assert m.version('yt-dlp') == '2026.12.06'
+          PY
+            then READY=true; fi
+          fi
+          if [ "$READY" = true ]; then
+            echo "کتابخانه‌های دانلودر و نسخه‌ها تأیید شدند؛ نصب مجدد رد شد."
+            echo "save_required=false" >> "$GITHUB_OUTPUT"
+          else
+            rm -rf "$VENV"
+            python -m venv "$VENV"
+            "$VENV/bin/python" -m pip install --upgrade pip
+            "$VENV/bin/python" -m pip install -r requirements.txt
+            "$VENV/bin/python" -m pip check
+            "$VENV/bin/python" - <<'PY'
+          import importlib.metadata as m
+          import aiogram, yt_dlp, jdatetime, cryptography, PIL
+          assert m.version('yt-dlp') == '2026.12.06'
+          PY
+            printf '%s' "$HASH" > "$MARKER"
+            echo "save_required=true" >> "$GITHUB_OUTPUT"
+          fi
+          echo "$VENV/bin" >> "$GITHUB_PATH"
+
+      - name: ذخیره فوری کتابخانه‌های دانلودر در library
+        if: ${{ steps.python-install.outputs.save_required == 'true' }}
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            library/venv-download
+            library/pip-cache
+          key: tlp-v33-python-download-${{ runner.os }}-ubuntu24-py312.16-${{ hashFiles('requirements.txt') }}-${{ github.run_id }}
+
+      - name: بازیابی FFmpeg و FFprobe از library
+        id: ffmpeg-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            library/bin/ffmpeg
+            library/bin/ffprobe
+            library/bin/.ffmpeg-version
+            library/bin/.ffprobe-version
+          key: tlp-v33-ffmpeg-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            tlp-v33-ffmpeg-${{ runner.os }}-
+
+      - name: نصب FFmpeg فقط اگر در library موجود نباشد
+        id: ffmpeg-install
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p library/bin
+          if [ -x library/bin/ffmpeg ] && [ -x library/bin/ffprobe ] \
+             && [ -s library/bin/.ffmpeg-version ] && [ -s library/bin/.ffprobe-version ] \
+             && [ "$(library/bin/ffmpeg -version 2>/dev/null | head -n 1)" = "$(cat library/bin/.ffmpeg-version)" ] \
+             && [ "$(library/bin/ffprobe -version 2>/dev/null | head -n 1)" = "$(cat library/bin/.ffprobe-version)" ]; then
+            echo "نسخه‌های FFmpeg و FFprobe با نشانگر نصب در library تطبیق دارند؛ نصب رد شد."
+            echo "save_required=false" >> "$GITHUB_OUTPUT"
+          else
+            if command -v ffmpeg >/dev/null 2>&1 && command -v ffprobe >/dev/null 2>&1; then
+              echo "FFmpeg روی Runner موجود است؛ نصب سیستمی رد و فقط در library کپی می‌شود."
+            else
+              sudo apt-get update
+              sudo apt-get install -y ffmpeg
+            fi
+            install -m 0755 "$(command -v ffmpeg)" library/bin/ffmpeg
+            install -m 0755 "$(command -v ffprobe)" library/bin/ffprobe
+            library/bin/ffmpeg -version | head -n 1 | tee library/bin/.ffmpeg-version
+            library/bin/ffprobe -version | head -n 1 | tee library/bin/.ffprobe-version
+            echo "save_required=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: ذخیره فوری FFmpeg و FFprobe در library
+        if: ${{ steps.ffmpeg-install.outputs.save_required == 'true' }}
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            library/bin/ffmpeg
+            library/bin/ffprobe
+            library/bin/.ffmpeg-version
+            library/bin/.ffprobe-version
+          key: tlp-v33-ffmpeg-${{ runner.os }}-${{ github.run_id }}
+
+      - name: بازیابی Deno از library
+        id: deno-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            library/bin/deno
+            library/bin/.deno-version
+            library/deno-cache
+          key: tlp-v33-deno-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            tlp-v33-deno-${{ runner.os }}-
+
+      - name: بررسی نسخه Deno موجود در library
+        id: deno-check
+        shell: bash
+        run: |
+          mkdir -p library/bin library/deno-cache
+          if [ -x library/bin/deno ] && [ -s library/bin/.deno-version ] \
+             && [ "$(library/bin/deno --version 2>/dev/null | head -n 1)" = "$(cat library/bin/.deno-version)" ] \
+             && library/bin/deno --version 2>/dev/null | head -n 1 | grep -Eq '^deno 2\.'; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: نصب Deno فقط در صورت نیاز
+        if: ${{ steps.deno-check.outputs.ready != 'true' }}
         uses: denoland/setup-deno@v2
         with:
           deno-version: v2.x
-          cache: true
 
-      - name: نصب FFmpeg
+      - name: ذخیره فوری Deno در library
+        id: deno-install
+        shell: bash
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg
+          set -euo pipefail
+          if [ "${{ steps.deno-check.outputs.ready }}" = "true" ]; then
+            echo "save_required=false" >> "$GITHUB_OUTPUT"
+          else
+            install -m 0755 "$(command -v deno)" library/bin/deno
+            library/bin/deno --version | head -n 1 | tee library/bin/.deno-version
+            echo "save_required=true" >> "$GITHUB_OUTPUT"
+          fi
+          echo "$GITHUB_WORKSPACE/library/bin" >> "$GITHUB_PATH"
+
+      - name: ذخیره کش Deno بلافاصله پس از نصب
+        if: ${{ steps.deno-install.outputs.save_required == 'true' }}
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            library/bin/deno
+            library/bin/.deno-version
+            library/deno-cache
+          key: tlp-v33-deno-${{ runner.os }}-${{ github.run_id }}
+
+      - name: بازیابی دیتابیس کاربران تلگرام
+        uses: actions/cache@v6
+        with:
+          path: data/users.db
+          key: telegram-users-${{ github.ref_name }}-${{ github.run_id }}
+          restore-keys: |
+            telegram-users-${{ github.ref_name }}-
 
       - name: آماده‌سازی امن کوکی یوتیوب (اختیاری)
         env:
@@ -69,15 +237,12 @@ jobs:
             echo 'Secret YOUTUBE_COOKIES تنظیم نشده؛ درخواست بدون کوکی انجام می‌شود.'
           fi
 
-      - name: نصب کتابخانه‌ها
-        run: python -m pip install --upgrade pip && python -m pip install -r requirements.txt
-
       - name: دانلود، نام‌گذاری و ثبت در downloads/data.json
         id: download
         env:
           YOUTUBE_URL: ${{ inputs.url }}
           VIDEO_QUALITY: ${{ inputs.quality }}
-        run: python -m src.cli_download
+        run: '"$GITHUB_WORKSPACE/library/venv-download/bin/python" -m src.cli_download'
 
       - name: ذخیره ویدیو و data.json به‌صورت Artifact
         uses: actions/upload-artifact@v7
