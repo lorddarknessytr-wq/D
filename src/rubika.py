@@ -235,25 +235,26 @@ def _decrypt_owner_chat_id(value: str) -> str | None:
 
 
 def _callback_button_id(event) -> str:
-    """MAXRubika 1.22.1 exposes callback IDs as event.button_id."""
+    """Read MAXRubika button IDs from top-level and nested event payloads."""
     for name in ("button_id", "callback_button_id"):
         value = _field(event, name)
         if value is not None and not isinstance(value, (dict, list, tuple)):
             text = str(value).strip()
             if text:
                 return text
-    for container_name in ("callback_payload", "callback_data", "aux_data"):
+    for container_name in ("callback_payload", "callback_data", "aux_data", "event_data"):
         container = _field(event, container_name)
         for key in ("button_id", "callback_button_id", "id"):
             value = _field(container, key)
-            if value is not None:
+            if value is None and isinstance(container, (dict, list)):
+                value, exists = _find_plain_field(container, key)
+                if not exists:
+                    value = None
+            if value is not None and not isinstance(value, (dict, list, tuple)):
                 text = str(value).strip()
                 if text:
                     return text
     return ""
-
-
-
 def _remember_owner_chat_id(chat_id: str) -> None:
     global _OWNER_CHAT_ID
     _OWNER_CHAT_ID = str(chat_id)
@@ -577,19 +578,22 @@ def _download_thumbnail(url: str, path: Path) -> bool:
 
 
 
-def _size_keyboard(key: str, sizes: dict[int, str], audio_sizes: dict[int, str]) -> list[list[str]]:
-    """Use the ordinary MAXRubika chat keypad: taps arrive as new-message text."""
-    labels = [f"{height}p | {sizes[height]}" for height in sorted(sizes, reverse=True)]
-    labels.extend(
-        f"MP3 {rate} kbps | {audio_sizes[rate]}"
+def _size_keyboard(key: str, sizes: dict[int, str], audio_sizes: dict[int, str]):
+    """Build a bottom chat-keypad with stable per-preview callback IDs.
+
+    MAXRubika supports (visible_text, button_id, button_type) tuples in
+    chat_keypad. Explicit IDs avoid relying on the client echoing button text.
+    """
+    buttons = [
+        (f"{height}p | {sizes[height]}", f"rbdl:v:{key}:{height}", "Simple")
+        for height in sorted(sizes, reverse=True)
+    ]
+    buttons.extend(
+        (f"MP3 {rate} kbps | {audio_sizes[rate]}", f"rbdl:a:{key}:{rate}", "Simple")
         for rate in SUPPORTED_AUDIO_QUALITIES if rate in audio_sizes
     )
-    rows = [labels[index:index + 2] for index in range(0, len(labels), 2)]
-    return rows or [["راهنما"], ["ارتباط با پشتیبانی"]]
-
-
-
-
+    rows = [buttons[index:index + 2] for index in range(0, len(buttons), 2)]
+    return rows or [[("راهنما", None, "Simple")], [("ارتباط با پشتیبانی", None, "Simple")]]
 
 def _inline_button_count(keypad, prefix: str) -> int:
     count = 0
@@ -613,13 +617,6 @@ async def _send_preview(bot, chat_id: str, info: dict, keypad, sizes: dict[int, 
     lines = [f"**{title[:350]}**"]
     if duration:
         lines.append(f"مدت: {minutes}:{seconds:02d}")
-    lines.append("\nکیفیت‌های واقعاً قابل دانلود:")
-    for height in sorted(sizes, reverse=True):
-        lines.append(f"{height}p | {sizes[height]}")
-    for rate in SUPPORTED_AUDIO_QUALITIES:
-        if rate in audio_sizes:
-            lines.append(f"MP3 {rate} kbps | {audio_sizes[rate]}")
-    lines.append("\nیکی از گزینه‌های کی‌پد پایین را انتخاب کن؛ دکمه‌ها به‌صورت پیام متنی دریافت می‌شوند.")
     text = "\n".join(lines)
     thumb_url = _thumbnail_url(info)
     with tempfile.TemporaryDirectory(prefix="rubika-thumb-") as tmp:
@@ -984,7 +981,8 @@ async def _handle_rubika_channel_command(bot, event, text: str) -> bool:
 
 _TRANSIENT_RUBIKA_UPLOAD_MARKERS = (
     "server_error", "server error", "badgateway", "bad gateway",
-    "timeout", "timed out", "temporarily unavailable",
+    "timeout", "timed out", "temporarily unavailable", "server disconnected",
+    "remoteprotocolerror", "connection reset by peer", "connection aborted", "transport error",
     "http_500", "http_502", "http_503", "http_504",
     "status 500", "status 502", "status 503", "status 504",
 )
@@ -1014,6 +1012,8 @@ def _rubika_error_for_user(exc: BaseException) -> str:
         explanation = "سرور آپلود روبیکا خطای داخلی ۵۰۰ (SERVER_ERROR) برگرداند. فایل دانلودشده حفظ شده؛ همان کیفیت را دوباره انتخاب کن تا آپلود دوباره امتحان شود."
     elif "badgateway" in lowered or "bad gateway" in lowered or "http_502" in lowered:
         explanation = "درگاه آپلود روبیکا موقتاً پاسخ معتبر نداد (۵۰۲). فایل در مخزن محلی حفظ شده؛ همان کیفیت را دوباره انتخاب کن."
+    elif "server disconnected" in lowered or "remoteprotocolerror" in lowered:
+        explanation = "ارتباط با سرور روبیکا هنگام ارسال قطع شد. فایل ذخیره شده است؛ همان کیفیت را دوباره انتخاب کن تا ارسال با همان فایل ادامه یابد."
     elif "timeout" in lowered or "timed out" in lowered:
         explanation = "ارسال فایل به روبیکا از مهلت پاسخ گذشت (Timeout). فایل دانلودشده حفظ شده؛ همان کیفیت را دوباره انتخاب کن."
     elif "unexpected keyword argument 'url'" in lowered:
@@ -1028,22 +1028,18 @@ def _rubika_error_for_user(exc: BaseException) -> str:
 
 
 async def _upload_rubika_file_id(bot, file_path: Path, file_type: str, request: dict) -> str:
-    """Upload with the documented MAXRubika 1.22.1 signature.
-
-    Bot.upload_file() requests its own upload URL internally. Passing `url=`
-    here is invalid and caused the exact TypeError in the uploaded log.
-    """
+    """Upload through MAXRubika's public upload_file(file=...) API and cache its file_id."""
     existing = str(request.get("rubika_uploaded_file_id") or "").strip()
     if existing:
         return existing
+    file_path = Path(file_path)
     if not file_path.is_file() or file_path.stat().st_size <= 0:
         raise FileNotFoundError("فایل خروجی برای آپلود روبیکا وجود ندارد یا خالی است.")
 
-    last_error: BaseException | None = None
+    last_error = None
     delays = (2, 5, 10, 20)
     for attempt in range(len(delays) + 1):
         try:
-            # Correct API: upload_file internally calls request_send_file.
             file_id = await _call_api(
                 bot.upload_file,
                 file=str(file_path),
@@ -1051,8 +1047,8 @@ async def _upload_rubika_file_id(bot, file_path: Path, file_type: str, request: 
                 file_type=file_type,
             )
             if isinstance(file_id, dict):
-                file_id = (file_id.get("file_id") or
-                           (file_id.get("data") or {}).get("file_id"))
+                data = file_id.get("data") or {}
+                file_id = file_id.get("file_id") or (data.get("file_id") if isinstance(data, dict) else None)
             if not file_id:
                 raise RuntimeError("MAXRubika upload_file شناسه file_id برنگرداند.")
             request["rubika_uploaded_file_id"] = str(file_id)
@@ -1065,11 +1061,13 @@ async def _upload_rubika_file_id(bot, file_path: Path, file_type: str, request: 
             last_error = exc
             if attempt >= len(delays) or not _is_transient_rubika_upload_error(exc):
                 raise
+            detail = f"{type(exc).__name__}: {str(exc or '')}".replace("\n", " ")[:220]
+            for secret_name in ("RUBIKA_TOKEN", "TOKEN", "ALL_FILE_TOKEN"):
+                secret = (os.getenv(secret_name) or "").strip()
+                if secret:
+                    detail = detail.replace(secret, "[REDACTED]")
             wait = delays[attempt]
-            logger.warning(
-                "Rubika media upload failed (%s/%s): %s; retrying in %ss",
-                attempt + 1, len(delays) + 1, _safe_rubika_exception_detail(exc, 220), wait,
-            )
+            logger.warning("Rubika media upload failed (%s/%s): %s; retrying in %ss", attempt + 1, len(delays) + 1, detail, wait)
             await asyncio.sleep(wait)
     raise RuntimeError("آپلود روبیکا پس از چند تلاش ناموفق بود.") from last_error
 
@@ -1077,7 +1075,17 @@ async def _upload_rubika_file_id(bot, file_path: Path, file_type: str, request: 
 async def _send_uploaded_rubika_media(
     bot, chat_id: str, file_id: str, file_type: str, file_name: str, caption: str
 ):
-    """Send the pre-uploaded media by file_id; do not upload it a second time."""
+    """Use MAXRubika's media-specific sender with a file_id, then generic fallback."""
+    method_name = "send_video" if file_type == "Video" else "send_music" if file_type == "Music" else "send_file"
+    sender = getattr(bot, method_name, None)
+    if callable(sender):
+        return await _call_api(
+            sender,
+            chat_id=chat_id,
+            file_id=file_id,
+            text=caption[:2000],
+            file_name=file_name,
+        )
     return await _call_api(
         bot.send_file,
         chat_id=chat_id,
@@ -1086,6 +1094,7 @@ async def _send_uploaded_rubika_media(
         text=caption[:2000],
         file_name=file_name,
     )
+
 
 async def _download_choice(bot, event) -> None:
     button_id = _callback_button_id(event)
@@ -1115,7 +1124,7 @@ async def _download_choice(bot, event) -> None:
         await _send_text(bot, chat_id, "این دکمه متعلق به درخواست کاربر دیگری است.")
         return
     if request.get("processing"):
-        await _send_text(bot, chat_id, "این دانلود قبلاً شروع شده است؛ لطفاً صبر کن.")
+        logger.info("Ignoring duplicate Rubika quality selection while request is processing: key=%s", key)
         return
     if media_type == "video" and selected not in request.get("sizes", {}):
         await _send_text(bot, chat_id, "این کیفیت در فهرست واقعی ویدیو نیست؛ لینک را دوباره ارسال کن.")
@@ -1129,7 +1138,10 @@ async def _download_choice(bot, event) -> None:
         "Rubika delivery selected: media_type=%s quality=%s",
         media_type, selected,
     )
-    await _send_text(bot, chat_id, "⏳ در حال دانلود و آماده‌سازی فایل…")
+    try:
+        await _send_text(bot, chat_id, "⏳ در حال دانلود و آماده‌سازی فایل…")
+    except Exception:
+        logger.warning("Could not send Rubika download-progress message; continuing the media job.", exc_info=True)
     try:
         # If a previous send attempt failed after the file was archived, reuse
         # that persistent copy. This prevents duplicate downloads/data.json rows.
@@ -1229,13 +1241,16 @@ async def _download_choice(bot, event) -> None:
         logger.exception("MAXRubika download/send failed")
         request["processing"] = False
         error_text = _rubika_error_for_user(exc)
-        await _send_text(
-            bot,
-            chat_id,
-            "❌ دانلود یا ارسال ناموفق بود:\n" + error_text[:1100]
-            + "\n\nبا انتخاب دوباره همان کیفیت، فایل از مخزن محلی استفاده می‌شود و رکورد تکراری ساخته نمی‌شود.",
-            chat_keypad=_main_chat_keypad(),
-        )
+        try:
+            await _send_text(
+                bot,
+                chat_id,
+                "❌ دانلود یا ارسال ناموفق بود:\n" + error_text[:1100]
+                + "\n\nبا انتخاب دوباره همان کیفیت، فایل از مخزن محلی استفاده می‌شود و رکورد تکراری ساخته نمی‌شود.",
+                chat_keypad=_main_chat_keypad(),
+            )
+        except Exception:
+            logger.exception("Could not report Rubika media delivery failure because the API connection is unavailable.")
 
 
 
@@ -1467,44 +1482,62 @@ async def _run_owner_command(bot, event, text: str) -> bool:
 
 
 async def _handle_text_quality_fallback(bot, event, text: str) -> bool:
-    """Resolve ordinary chat-keypad button text to the latest pending request."""
-    chat_id = str(getattr(event, "chat_id", "") or "")
+    """Resolve old text-style keypad presses and typed quality labels safely."""
+    chat_id = str(_field(event, "chat_id", "") or "")
     author_id = _event_user_id(event)
-    normalized = re.sub(r"\s+", "", (text or "").strip().lower())
+    raw = str(text or "").strip().casefold()
+    # Accept Persian/Arabic numerals copied from localized Rubika clients.
+    raw = raw.translate(str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩", "01234567890123456789"))
+    normalized = re.sub(r"[\s\u200c\u200f\u202a-\u202e]+", "", raw)
+    if not chat_id or not normalized:
+        return False
+
+    video_match = re.match(r"^(\d{2,4})p(?:\||$)", normalized)
+    audio_match = re.match(r"^(?:mp3)?(128|320)(?:kbps)?(?:\||$)", normalized)
+    if not video_match and not audio_match:
+        return False
+
     candidates = sorted(
-        ((key, request) for key, request in _PENDING.items()
-         if request.get("chat_id") == chat_id and request.get("author_id") == author_id),
+        (
+            (key, request) for key, request in _PENDING.items()
+            if request.get("chat_id") == chat_id
+            and (not author_id or not request.get("author_id") or str(request.get("author_id")) == author_id)
+        ),
         key=lambda item: item[1].get("created", 0),
         reverse=True,
     )
     if not candidates:
-        return False
+        logger.warning("Rubika quality text received without an active preview: %s", normalized[:40])
+        await _send_text(bot, chat_id, "این پیش‌نمایش فعال نیست؛ لینک یوتیوب را دوباره بفرست.")
+        return True
+
     for key, request in candidates:
-        video_match = re.match(r"^(\d{3,4})p(?:\||$)", normalized)
         if video_match:
             height = int(video_match.group(1))
             if height in request.get("sizes", {}):
+                logger.info("Rubika text keypad selection resolved: video=%sp key=%s", height, key)
                 await _download_choice(bot, _EventButton(event, f"rbdl:v:{key}:{height}"))
                 return True
-        audio_match = re.match(r"^mp3(128|320)(?:kbps)?(?:\||$)", normalized)
-        if not audio_match:
-            audio_match = re.match(r"^(128|320)(?:kbps)?(?:\||$)", normalized)
-        if audio_match:
+        elif audio_match:
             rate = int(audio_match.group(1))
             if rate in request.get("audio_sizes", {}):
+                logger.info("Rubika text keypad selection resolved: audio=%s kbps key=%s", rate, key)
                 await _download_choice(bot, _EventButton(event, f"rbdl:a:{key}:{rate}"))
                 return True
-    return False
 
+    logger.warning("Rubika quality selection did not match active options: %s", normalized[:40])
+    await _send_text(bot, chat_id, "این کیفیت در پیش‌نمایش فعال وجود ندارد؛ لینک را دوباره بفرست.")
+    return True
 
 
 class _EventButton:
-    """Small event adapter used only for the text-quality fallback."""
+    """Adapter for legacy text-keypad messages."""
     def __init__(self, original, button_id: str):
         self._original = original
         self.button_id = button_id
-        self.chat_id = getattr(original, "chat_id", "")
-        self.author_id = getattr(original, "author_id", None) or getattr(original, "sender_id", None)
+        self.chat_id = str(_field(original, "chat_id", "") or "")
+        self.author_id = _event_user_id(original)
+        self.sender_id = self.author_id
         self.update_type = "InlineMessage"
 
 
@@ -1544,11 +1577,13 @@ def build_rubika_bot(token: str):
         try:
             _RUBIKA_LOOP = asyncio.get_running_loop()
             logger.info(
-                "MAXRubika update received: type=%s chat=%s author=%s text=%s",
-                getattr(event, "update_type", None),
-                getattr(event, "chat_id", None),
+                "MAXRubika update received: type=%s event_type=%s button_id=%s chat=%s author=%s text=%s",
+                _field(event, "update_type", None),
+                _field(event, "event_type", None),
+                _callback_button_id(event),
+                _field(event, "chat_id", None),
                 _event_user_id(event),
-                str(getattr(event, "text", "") or "")[:100],
+                str(_field(event, "text", "") or "")[:100],
             )
         except Exception:
             logger.debug("MAXRubika middleware logging failed", exc_info=True)
@@ -1569,7 +1604,12 @@ def build_rubika_bot(token: str):
         chat_id = str(getattr(event, "chat_id", "") or "")
         logger.info("MAXRubika callback received: button_id=%s chat_id=%s", button_id, chat_id)
         if not button_id:
-            logger.error("MAXRubika callback event has no button_id: %r", event)
+            callback_text = str(_field(event, "text", "") or "").strip()
+            if callback_text and await _handle_text_quality_fallback(bot, event, callback_text):
+                return
+            logger.warning("MAXRubika callback has no button_id or recognized quality text: %r", event)
+            return
+        if not button_id.startswith("rbdl:") and await _handle_text_quality_fallback(bot, event, button_id):
             return
         if await _handle_support_callback(bot, event, button_id):
             return
@@ -1596,18 +1636,31 @@ def build_rubika_bot(token: str):
     async def message_handler(bot, event):
         global _RUBIKA_LOOP
         _RUBIKA_LOOP = asyncio.get_running_loop()
-        # Bot.on_message() receives NewMessage, UpdatedMessage, RemovedMessage
-        # and InlineMessage. Only a new private message should enter the
-        # conversation state machine; callbacks have their own handler.
         update_type = str(_field(event, "update_type", "") or "").replace("_", "").casefold()
+        chat_id = str(_field(event, "chat_id", "") or "")
+        inbound_text = str(_field(event, "text", "") or "").strip()
+        inbound_button_id = _callback_button_id(event)
+
+        # MAXRubika can surface keypad actions through either decorator.
+        if inbound_button_id.startswith("rbdl:"):
+            logger.info("Rubika quality button received through on_message: %s", inbound_button_id)
+            await _download_choice(bot, event)
+            return
+        if update_type in {"inlinemessage", "eventdata"}:
+            if inbound_text and await _handle_text_quality_fallback(bot, event, inbound_text):
+                return
+            logger.debug("Ignoring non-conversation Rubika update in message handler: %s", update_type)
+            return
         if update_type and update_type not in {"newmessage", "message"}:
             logger.debug("Ignoring non-new Rubika update in message handler: %s", update_type)
             return
-        chat_id = str(_field(event, "chat_id", "") or "")
         if not chat_id or not _is_private_event(event):
             return
         author_id = _event_user_id(event)
-        text = str(getattr(event, "text", "") or "").strip()
+        text = inbound_text
+        # Chat-keypad selections arrive as text; resolve before other waiting states.
+        if text and await _handle_text_quality_fallback(bot, event, text):
+            return
 
         if author_id:
             try:
@@ -1694,9 +1747,6 @@ def build_rubika_bot(token: str):
             await _receive_support_content(bot, event, waiting)
             return
 
-        if await _handle_text_quality_fallback(bot, event, text):
-            return
-
         url = _extract_url(text)
         if url:
             await _handle_link(bot, event, url)
@@ -1732,21 +1782,45 @@ def start_rubika_bot() -> threading.Thread | None:
 
         async def serve():
             global _RUBIKA_BOT, _RUBIKA_LOOP
-            bot = build_rubika_bot(token)
-            _RUBIKA_BOT = bot
-            # MAXRubika's documented async polling API is await bot.start().
-            # Owning the loop here also lets the Telegram watcher safely submit
-            # Rubika owner notifications through run_coroutine_threadsafe.
-            _RUBIKA_LOOP = asyncio.get_running_loop()
-            logger.info(
-                "MAXRubika %s initialized; Bot.on_message/on_callback registered; starting native polling with await bot.start().",
-                installed_version,
-            )
-            # Do not call get_me before start(): MAXRubika opens/manages its
-            # async HTTP session as part of the polling lifecycle. Diagnostics
-            # can call get_me later, from this already-running event loop.
-            await bot.start()
-            logger.warning("MAXRubika bot.start() returned; Rubika polling stopped.")
+            retry_delay = 2.0
+            while True:
+                bot = None
+                try:
+                    bot = build_rubika_bot(token)
+                    _RUBIKA_BOT = bot
+                    _RUBIKA_LOOP = asyncio.get_running_loop()
+                    logger.info(
+                        "MAXRubika %s initialized; handlers registered; starting native polling.",
+                        installed_version,
+                    )
+                    await bot.start()
+                    logger.warning("MAXRubika bot.start() returned; polling will reconnect.")
+                except asyncio.CancelledError:
+                    raise
+                except Exception as exc:
+                    error_text = f"{type(exc).__name__}: {exc}".casefold()
+                    fatal_auth = any(marker in error_text for marker in (
+                        "unauthorized", "invalid token", "token is invalid", "authentication failed",
+                    ))
+                    if fatal_auth:
+                        logger.error("MAXRubika polling stopped because credentials were rejected: %s", str(exc)[:300])
+                        break
+                    logger.exception("MAXRubika polling disconnected; reconnecting in %.1fs", retry_delay)
+                finally:
+                    if bot is not None:
+                        closer = getattr(bot, "close", None) or getattr(bot, "disconnect", None)
+                        if callable(closer):
+                            try:
+                                close_result = closer()
+                                if inspect.isawaitable(close_result):
+                                    await close_result
+                            except Exception:
+                                logger.debug("MAXRubika connection cleanup failed", exc_info=True)
+                    if _RUBIKA_BOT is bot:
+                        _RUBIKA_BOT = None
+                await asyncio.sleep(retry_delay)
+                retry_delay = min(60.0, retry_delay * 2.0)
+
 
         try:
             asyncio.run(serve())
