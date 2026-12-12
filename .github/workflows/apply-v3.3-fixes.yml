@@ -3,8 +3,10 @@ name: Apply TLP v3.3 Fixes
 on:
   workflow_dispatch:
 
+# The workflow-capable PAT is used by checkout for git push.
+# GITHUB_TOKEN cannot create/update files under .github/workflows.
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: tlp-v3.3-patch-${{ github.ref }}
@@ -15,10 +17,22 @@ jobs:
     name: Patch current repository source safely
     runs-on: ubuntu-24.04
     steps:
-      - name: Checkout current branch
+      - name: بررسی Secret مخصوص تغییر Workflowها
+        shell: bash
+        env:
+          WORKFLOW_TOKEN: ${{ secrets.WORKFLOW_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${WORKFLOW_TOKEN:-}" ]; then
+            echo "::error::Secret با نام WORKFLOW_TOKEN تنظیم نشده است. یک Fine-grained PAT با دسترسی Contents و Workflows روی همین مخزن بساز و در Settings > Secrets and variables > Actions ذخیره کن."
+            exit 1
+          fi
+
+      - name: Checkout current branch using workflow-capable token
         uses: actions/checkout@v7
         with:
           ref: ${{ github.ref }}
+          token: ${{ secrets.WORKFLOW_TOKEN }}
           persist-credentials: true
 
       - name: Setup Python
