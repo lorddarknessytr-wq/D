@@ -46,6 +46,7 @@ from src.repository import (
 )
 from src.youtube_channels import resolve_channel, request_channels_check
 from src.moderation import moderate_video_file
+from src.thumbnail import download_youtube_thumbnail
 
 logger = logging.getLogger("src.rubika")
 OWNER_USERNAME = (os.getenv("RUBIKA_OWNER_USERNAME") or "Lord_Phantom").strip().lstrip("@").casefold()
@@ -623,7 +624,7 @@ async def _send_preview(bot, chat_id: str, info: dict, keypad, sizes: dict[int, 
     thumb_url = _thumbnail_url(info)
     with tempfile.TemporaryDirectory(prefix="rubika-thumb-") as tmp:
         thumb_path = Path(tmp) / "thumbnail.jpg"
-        if await asyncio.to_thread(_download_thumbnail, thumb_url, thumb_path):
+        if await asyncio.to_thread(download_youtube_thumbnail, info, thumb_path):
             try:
                 await _call_api(
                     bot.send_image,
@@ -762,7 +763,30 @@ async def _handle_link(bot, event, url: str) -> None:
                 logger.debug("Could not remove MAXRubika metadata status message", exc_info=True)
     except Exception as exc:
         logger.exception("MAXRubika YouTube metadata error")
-        await _reply(bot, event, friendly_download_error(exc))
+        error_text = friendly_download_error(exc)
+        status_id = _message_result_id(status)
+        if status_id:
+            try:
+                await _call_api(bot.delete_message, chat_id=chat_id, message_id=status_id)
+            except Exception:
+                logger.debug("Could not remove MAXRubika metadata error status message", exc_info=True)
+        try:
+            with tempfile.TemporaryDirectory(prefix="rubika-thumb-fallback-") as tmp:
+                thumb_path = Path(tmp) / "thumbnail.jpg"
+                if await asyncio.to_thread(download_youtube_thumbnail, url, thumb_path):
+                    try:
+                        await _call_api(
+                            bot.send_image,
+                            chat_id=chat_id,
+                            image=str(thumb_path),
+                            text=_brand(error_text),
+                        )
+                        return
+                    except Exception:
+                        logger.exception("MAXRubika fallback thumbnail send failed")
+        except Exception:
+            logger.exception("Could not retrieve fallback YouTube thumbnail after metadata failure")
+        await _reply(bot, event, error_text)
 
 
 

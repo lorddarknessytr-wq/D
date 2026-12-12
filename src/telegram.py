@@ -36,6 +36,7 @@ from src.downloader import (
     friendly_download_error,
     normalize_youtube_url,
 )
+from src.thumbnail import download_youtube_thumbnail
 from src.owner import get_owner_chat_id, is_owner_user, remember_owner_chat_id
 from src.progress_file import ProgressFSInputFile
 from src.registration import register_private_user
@@ -280,7 +281,7 @@ async def receive_youtube_link(message: Message) -> None:
         try:
             with tempfile.TemporaryDirectory(prefix="yt-thumb-") as tmp:
                 thumb_path = Path(tmp) / "thumbnail.jpg"
-                if await asyncio.to_thread(_download_thumbnail, _thumbnail_url(info), thumb_path):
+                if await asyncio.to_thread(download_youtube_thumbnail, info, thumb_path):
                     await message.answer_photo(
                         photo=FSInputFile(thumb_path),
                         caption=caption,
@@ -297,7 +298,23 @@ async def receive_youtube_link(message: Message) -> None:
             pass
     except Exception as exc:
         logger.exception("Could not inspect YouTube video")
-        await status.edit_text(html.quote(friendly_download_error(exc)))
+        error_text = friendly_download_error(exc)
+        try:
+            with tempfile.TemporaryDirectory(prefix="yt-thumb-fallback-") as tmp:
+                thumb_path = Path(tmp) / "thumbnail.jpg"
+                if await asyncio.to_thread(download_youtube_thumbnail, url, thumb_path):
+                    try:
+                        await status.delete()
+                    except Exception:
+                        pass
+                    await message.answer_photo(
+                        photo=FSInputFile(thumb_path),
+                        caption=html.quote(error_text),
+                    )
+                    return
+        except Exception:
+            logger.exception("Could not retrieve fallback YouTube thumbnail after metadata failure")
+        await status.edit_text(html.quote(error_text))
 
 
 @rt.callback_query(F.data == "join:check")
@@ -447,19 +464,22 @@ async def _download_and_send(
                 )
             else:
                 video_caption = f"<b>{title_caption}</b>\nکیفیت: {media_quality}"
-                try:
-                    await call.message.answer_video(
-                        video=upload_file,
-                        caption=video_caption,
-                        supports_streaming=True,
-                    )
-                except Exception:
-                    logger.exception("Telegram video upload failed; trying document upload")
-                    # A new input-file instance reopens the saved file for fallback upload.
-                    await call.message.answer_document(
-                        document=ProgressFSInputFile(saved_path, upload_progress),
-                        caption=video_caption,
-                    )
+                if saved_path.suffix.casefold() == ".mp4":
+                    try:
+                        await call.message.answer_video(
+                            video=upload_file,
+                            caption=video_caption,
+                            supports_streaming=True,
+                        )
+                    except Exception:
+                        logger.exception("Telegram MP4 video upload failed; retrying as document")
+                        await call.message.answer_document(
+                            document=ProgressFSInputFile(saved_path, upload_progress),
+                            caption=video_caption,
+                        )
+                else:
+                    logger.info("Sending native %s media as a Telegram document", saved_path.suffix)
+                    await call.message.answer_document(document=upload_file, caption=video_caption)
 
             await display.update(100, "آپلود کامل شد ✅", force=True)
             await _notify_owner(

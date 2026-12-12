@@ -88,6 +88,7 @@ jobs:
           import aiogram, yt_dlp, jdatetime, cryptography, PIL, maxrubika
           assert m.version('maxrubika') == '1.22.1'
           assert m.version('yt-dlp') == '2026.12.06'
+          assert m.version('bgutil-ytdlp-pot-provider') == '2.0.2'
           PY
             then READY=true; fi
           fi
@@ -106,6 +107,7 @@ jobs:
           import aiogram, yt_dlp, jdatetime, cryptography, PIL, maxrubika
           assert m.version('maxrubika') == '1.22.1'
           assert m.version('yt-dlp') == '2026.12.06'
+          assert m.version('bgutil-ytdlp-pot-provider') == '2.0.2'
           PY
             printf '%s' "$HASH" > "$MARKER"
             echo "save_required=true" >> "$GITHUB_OUTPUT"
@@ -275,6 +277,62 @@ jobs:
             library/deno-cache
           key: tlp-v33-deno-${{ runner.os }}-${{ github.run_id }}
 
+      - name: بازیابی کش PO Token Provider از library
+        id: bgutil-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: library/bgutil-pot-provider
+          key: tlp-bgutil-pot-2.0.2-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            tlp-bgutil-pot-2.0.2-${{ runner.os }}-
+      - name: نصب PO Token Provider فقط در صورت نبود نسخه سالم
+        id: bgutil-install
+        shell: bash
+        run: |
+          set -euo pipefail
+          ROOT="$GITHUB_WORKSPACE/library/bgutil-pot-provider"
+          MARKER="$ROOT/.tlp-ready"
+          if [ -f "$MARKER" ] && [ "$(cat "$MARKER")" = "2.0.2" ] && [ -d "$ROOT/server/node_modules" ]; then
+            echo "save_required=false" >> "$GITHUB_OUTPUT"
+            echo "PO Token Provider 2.0.2 از library بازیابی شد؛ نصب رد شد."
+          else
+            rm -rf "$ROOT"
+            git clone --depth 1 --single-branch --branch 2.0.2 https://github.com/Brainicism/bgutil-ytdlp-pot-provider.git "$ROOT"
+            (cd "$ROOT/server" && "$GITHUB_WORKSPACE/library/bin/deno" install --allow-scripts=npm:canvas --frozen)
+            printf '2.0.2\n' > "$MARKER"
+            echo "save_required=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: ذخیره فوری PO Token Provider و وابستگی‌های Deno
+        if: ${{ steps.bgutil-install.outputs.save_required == 'true' }}
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            library/bgutil-pot-provider
+            library/deno-cache
+          key: tlp-bgutil-pot-2.0.2-${{ runner.os }}-${{ github.run_id }}
+      - name: راه‌اندازی سرویس محلی PO Token
+        shell: bash
+        run: |
+          set -euo pipefail
+          ROOT="$GITHUB_WORKSPACE/library/bgutil-pot-provider"
+          LOG="$RUNNER_TEMP/bgutil-pot-provider.log"
+          if ! python -c 'import socket; s=socket.create_connection(("127.0.0.1",4416),timeout=1); s.close()' 2>/dev/null; then
+            (cd "$ROOT/server/node_modules" && nohup "$GITHUB_WORKSPACE/library/bin/deno" run --allow-env --allow-net --allow-ffi=. --allow-read=. ../src/main.ts > "$LOG" 2>&1 < /dev/null &)
+          fi
+          READY=false
+          for attempt in $(seq 1 30); do
+            if python -c 'import socket; s=socket.create_connection(("127.0.0.1",4416),timeout=1); s.close()' 2>/dev/null; then
+              READY=true
+              break
+            fi
+            sleep 1
+          done
+          if [ "$READY" != true ]; then
+            echo "PO Token local service did not start. Provider log follows:"
+            cat "$LOG" 2>/dev/null || true
+            exit 1
+          fi
+          echo "PO Token local service is ready on 127.0.0.1:4416"
       - name: بازیابی وزن‌های OpenModerate از library
         if: ${{ env.RUBIKA_TOKEN != '' }}
         id: model-cache

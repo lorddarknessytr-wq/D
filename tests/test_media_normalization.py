@@ -11,30 +11,30 @@ import src.downloader as downloader
 
 class MediaNormalizationTests(unittest.TestCase):
     @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "ffmpeg/ffprobe unavailable")
-    def test_video_is_normalized_to_playable_h264_aac_mp4_and_size_is_bounded(self):
+    def test_source_webm_container_and_codecs_are_preserved(self):
         with tempfile.TemporaryDirectory() as temp:
             folder = Path(temp)
             source = folder / "sample.webm"
             subprocess.run([
                 shutil.which("ffmpeg"), "-hide_banner", "-loglevel", "error", "-y",
-                "-f", "lavfi", "-i", "testsrc2=size=720x1280:rate=30",
-                "-f", "lavfi", "-i", "sine=frequency=1000:sample_rate=44100",
-                "-t", "5", "-c:v", "libvpx-vp9", "-b:v", "2500k",
-                "-c:a", "libopus", "-b:a", "128k", str(source),
+                "-f", "lavfi", "-i", "testsrc2=size=320x240:rate=15",
+                "-f", "lavfi", "-i", "sine=frequency=1000:sample_rate=32000",
+                "-t", "2", "-c:v", "libvpx-vp9", "-deadline", "realtime", "-cpu-used", "8",
+                "-b:v", "300k", "-c:a", "libopus", "-b:a", "64k", str(source),
             ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
             original_size = source.stat().st_size
-            normalized = downloader._normalize_video_for_delivery(source, 720)
-            self.assertEqual(normalized.suffix, ".mp4")
-            self.assertTrue(normalized.is_file())
-            probe = downloader._probe_media(normalized)
+            original_bytes = source.read_bytes()
+            delivered = downloader._normalize_video_for_delivery(source, 240)
+            self.assertEqual(delivered, source.resolve())
+            self.assertTrue(source.is_file())
+            self.assertEqual(source.stat().st_size, original_size)
+            self.assertEqual(source.read_bytes(), original_bytes)
+            probe = downloader._probe_media(delivered)
             video = next(s for s in probe["streams"] if s.get("codec_type") == "video")
             audio = next(s for s in probe["streams"] if s.get("codec_type") == "audio")
-            self.assertEqual(video.get("codec_name"), "h264")
-            self.assertEqual(video.get("pix_fmt"), "yuv420p")
-            self.assertEqual(audio.get("codec_name"), "aac")
-            self.assertIn("mp4", (probe.get("format") or {}).get("format_name", ""))
-            self.assertFalse(source.exists())
-            self.assertLess(normalized.stat().st_size, original_size)
+            self.assertEqual(video.get("codec_name"), "vp9")
+            self.assertEqual(audio.get("codec_name"), "opus")
+            self.assertIn("webm", (probe.get("format") or {}).get("format_name", ""))
 
     @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "ffmpeg/ffprobe unavailable")
     def test_audio_only_mp3_remains_valid(self):
@@ -57,9 +57,9 @@ class MediaNormalizationTests(unittest.TestCase):
             ],
         }
         sizes = downloader.get_available_quality_sizes(info)
-        # A one-minute 720p delivery encode is around 10 MB, not 41 MB.
+        # The chooser now estimates the original video and audio stream sizes.
         self.assertIn(720, sizes)
-        self.assertNotEqual(sizes[720], downloader._human_size(41_000_000))
+        self.assertEqual(sizes[720], downloader._human_size(41_000_000))
 
 
 if __name__ == "__main__":

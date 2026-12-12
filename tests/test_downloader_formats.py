@@ -140,6 +140,7 @@ class YouTubeNetworkFallbackTests(unittest.TestCase):
             options = _common_options()
         self.assertEqual(options.get("source_address"), "0.0.0.0")
         self.assertIn("duplicate", options["extractor_args"]["youtube"]["formats"])
+        self.assertIn("mweb", options["extractor_args"]["youtube"]["player_client"])
         self.assertEqual(options["retries"], 1)
 
     def test_network_unreachable_is_detected(self):

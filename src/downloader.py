@@ -19,7 +19,7 @@ SUPPORTED_QUALITIES = (144, 240, 360, 480, 720, 1080, 1440, 2160, 4320)
 MIN_VIDEO_HEIGHT = 90
 MAX_VIDEO_HEIGHT = 4320
 SUPPORTED_AUDIO_QUALITIES = (128, 320)
-VIDEO_EXTENSIONS = {".mp4", ".mkv", ".webm", ".mov", ".m4v"}
+VIDEO_EXTENSIONS = {".mp4", ".mkv", ".webm", ".mov", ".m4v", ".avi", ".3gp", ".mpeg", ".mpg", ".ts", ".m2ts", ".mts", ".flv", ".ogv", ".wmv", ".vob"}
 AUDIO_EXTENSIONS = {".mp3", ".m4a", ".opus", ".webm", ".wav"}
 COOKIE_FILE_ENV = "YOUTUBE_COOKIES_FILE"
 logger = logging.getLogger("src.downloader")
@@ -41,6 +41,10 @@ class YouTubeNetworkError(RuntimeError):
 
 class YouTubeSabrUnavailableError(YouTubeNetworkError):
     """Raised when the SABR fallback build has no usable fallback format for the selected quality."""
+
+
+class YouTubeAccessRestrictedError(RuntimeError):
+    """YouTube exposed thumbnails but withheld actual media streams (403/PO-token/IP restriction)."""
 
 
 class _YtDlpLogCollector:
@@ -234,7 +238,17 @@ def _run_ytdlp(
                 try:
                     ydl.params["format"] = selector
                     ydl.format_selector = ydl.build_format_selector(selector)
-                    ydl.params["merge_output_format"] = "mkv"
+                    video_ext = str((plan.get("video") or {}).get("ext") or "").lower()
+                    audio_ext = str((plan.get("audio") or {}).get("ext") or "").lower()
+                    if not audio_ext:
+                        merge_ext = video_ext or "mkv"
+                    elif video_ext == "webm" and audio_ext in {"webm", "opus"}:
+                        merge_ext = "webm"
+                    elif video_ext in {"mp4", "m4v"} and audio_ext in {"mp4", "m4a"}:
+                        merge_ext = "mp4"
+                    else:
+                        merge_ext = "mkv"
+                    ydl.params["merge_output_format"] = merge_ext
                 except Exception as exc:
                     raise RuntimeError(
                         f"ساخت انتخاب‌گر فرمت‌های واقعی یوتیوب ناموفق بود: {exc}"
@@ -257,6 +271,16 @@ def _run_ytdlp(
             last_error = exc
             attempt_warnings = list(collector.messages)
             all_warnings.extend(attempt_warnings)
+            diagnostic_text = "\n".join([str(exc), *all_warnings]).casefold()
+            if (
+                not _is_rate_limit_error(exc, attempt_warnings)
+                and ("only images are available" in diagnostic_text or "requested format is not available" in diagnostic_text)
+                and any(token in diagnostic_text for token in ("403", "forbidden", "failed to extract any player response"))
+            ):
+                detail = " | ".join(all_warnings[-5:])[:700]
+                raise YouTubeAccessRestrictedError(
+                    "YouTube returned thumbnails but no actual media stream (HTTP 403/PO-token/IP restriction). " + detail
+                ) from exc
 
             if _is_rate_limit_error(exc, attempt_warnings):
                 if rate_retries_used >= rate_retry_count:
@@ -319,6 +343,7 @@ def _youtube_cookie_file() -> str | None:
 
 
 def _common_options() -> dict:
+    """Shared yt-dlp options with an automatic PO-token-capable client set."""
     try:
         request_sleep = float(os.getenv("YOUTUBE_SLEEP_INTERVAL_REQUESTS", "2"))
     except (TypeError, ValueError):
@@ -329,8 +354,6 @@ def _common_options() -> dict:
         "noplaylist": True,
         "restrictfilenames": True,
         "continuedl": True,
-        # Keep per-URL retries short so a dead primary googlevideo host does
-        # not stall for minutes before the SABR fallback is attempted.
         "socket_timeout": 30,
         "retries": 1,
         "fragment_retries": 2,
@@ -338,14 +361,20 @@ def _common_options() -> dict:
         "file_access_retries": 2,
         "sleep_interval_requests": max(0.0, min(5.0, request_sleep)),
         "concurrent_fragment_downloads": 1,
-        "extractor_args": {"youtube": {"formats": ["duplicate"]}},
+        # mweb is the recommended PO-token client. tv/web_safari are kept as
+        # alternate clients in case YouTube changes which endpoints are served.
+        "extractor_args": {
+            "youtube": {
+                "formats": ["duplicate"],
+                "player_client": ["mweb", "tv", "web_safari"],
+            }
+        },
     }
     ffmpeg_bin = _resolve_binary("ffmpeg")
     if ffmpeg_bin:
         options["ffmpeg_location"] = str(Path(ffmpeg_bin).parent)
     force_ipv4 = (os.getenv("YOUTUBE_FORCE_IPV4", "1") or "1").strip().casefold()
     if force_ipv4 not in {"0", "false", "no", "off"}:
-        # Equivalent to yt-dlp's --force-ipv4 switch.
         options["source_address"] = "0.0.0.0"
     cookie_file = _youtube_cookie_file()
     if cookie_file:
@@ -356,13 +385,31 @@ def _common_options() -> dict:
     return options
 
 
+
 def friendly_download_error(error: BaseException) -> str:
     message = str(error or "").casefold()
+    # A final 403/thumbnail-only response can contain an earlier 429 warning;
+    # classify the final typed exception first so the user sees the right cause.
+    if isinstance(error, YouTubeAccessRestrictedError):
+        return (
+            "یوتیوب اطلاعات تصویر بندانگشتی را داده اما جریان واقعی ویدیو را به Runner نداده است (HTTP 403/محدودیت دسترسی). "
+            "سرویس PO Token در این نسخه فعال شده است؛ بااین‌حال PO Token محدودیت IP سرورهای دیتاسنتری را تضمینی رفع نمی‌کند. "
+            "در صورت تکرار، کوکی کامل و معتبر YOUTUBE_COOKIES و یک YOUTUBE_PROXY پایدار را بررسی کن."
+        )
     if isinstance(error, YouTubeRateLimitError) or "http 429" in message or "too many requests" in message:
         return (
-            "یوتیوب به‌دلیل تعداد درخواست‌ها، IP سرور GitHub Actions را موقتاً محدود کرده است. "
-            "ربات چند بار با فاصله تلاش کرد اما محدودیت باقی ماند. چند دقیقه صبر کن و همان لینک را دوباره بفرست؛ "
-            "ارسال پیاپی لینک‌ها این محدودیت را شدیدتر می‌کند."
+            "یوتیوب IP سرور GitHub Actions را موقتاً محدود کرده است (HTTP 429). "
+            "درخواست‌های پیاپی را متوقف کن و پس از چند دقیقه دوباره امتحان کن. "
+            "اگر تکرار شد، یک YOUTUBE_PROXY معتبر در Secrets تنظیم کن؛ تغییر پسوند فایل این خطا را حل نمی‌کند."
+        )
+    if (
+        ("only images are available" in message or "requested format is not available" in message)
+        and any(token in message for token in ("403", "forbidden", "po token", "player response"))
+    ):
+        return (
+            "یوتیوب اطلاعات تصویر بندانگشتی را داده اما جریان واقعی ویدیو را به Runner نداده است (HTTP 403/محدودیت دسترسی). "
+            "سرویس PO Token در این نسخه فعال شده است؛ بااین‌حال PO Token محدودیت IP سرورهای دیتاسنتری را تضمینی رفع نمی‌کند. "
+            "در صورت تکرار، کوکی کامل و معتبر YOUTUBE_COOKIES و یک YOUTUBE_PROXY پایدار را بررسی کن."
         )
     if "this content isn’t available" in message or "this content isn't available" in message:
         return (
@@ -371,29 +418,29 @@ def friendly_download_error(error: BaseException) -> str:
         )
     if any(phrase in message for phrase in ("sign in to confirm", "confirm you’re not a bot", "confirm you're not a bot", "not a bot")):
         return (
-            "یوتیوب درخواست دانلود از سرور GitHub Actions را مشکوک تشخیص داده است. "
-            "کوکی تازه و کامل YOUTUBE_COOKIES را بررسی کن؛ IP سرور GitHub نیز ممکن است محدود شده باشد."
+            "یوتیوب درخواست Runner را مشکوک تشخیص داده است. کوکی تازه و کامل YOUTUBE_COOKIES را بررسی کن؛ "
+            "IP سرور GitHub نیز ممکن است محدود شده باشد و در آن حالت YOUTUBE_PROXY لازم است."
         )
     if isinstance(error, YouTubeNetworkError) or any(
         phrase in message for phrase in ("network is unreachable", "errno 101", "no route to host", "failed to establish a new connection")
     ):
         return (
-            "اتصال Runner گیت‌هاب به سرورهای فایل یوتیوب (googlevideo) برقرار نشد. "
-            "ربات ابتدا IPv4 و سپس مسیر جایگزین SABR را امتحان کرد. اگر این خطا تکرار شود، محدودیت از مسیر شبکه GitHub به CDN یوتیوب است؛ "
-            "برای دانلود پایدار باید Runner با مسیر شبکه قابل‌دسترسی یا یک پروکسی معتبر در Secret با نام YOUTUBE_PROXY استفاده شود."
+            "اتصال Runner گیت‌هاب به سرورهای فایل یوتیوب برقرار نشد. مسیر جایگزین SABR هم امتحان شده است؛ "
+            "برای دانلود پایدار، مسیر شبکه قابل‌دسترسی یا یک YOUTUBE_PROXY معتبر لازم است."
         )
     if "requested format is not available" in message:
-        return "کیفیت انتخاب‌شده در حال حاضر در دسترس نیست. لینک را دوباره بفرست تا کیفیت‌های واقعی ویدیو شناسایی شوند."
+        return "کیفیت درخواستی در پاسخ فعلی یوتیوب موجود نیست؛ لینک را دوباره بفرست تا کیفیت‌های تازه بررسی شوند."
     if "n challenge solving failed" in message or "javascript challenge" in message:
-        return "حل چالش JavaScript یوتیوب ناموفق بود؛ نصب Deno و بسته yt-dlp-ejs را در Workflow بررسی کن."
+        return "حل چالش JavaScript یوتیوب ناموفق بود؛ نسخه Deno و بسته‌های yt-dlp-ejs را در Workflow بررسی کن."
     if "po token" in message or "proof of origin" in message:
-        return "یوتیوب برای این جریان PO Token می‌خواهد؛ کوکی به‌تنهایی همیشه کافی نیست."
+        return "یوتیوب برای این جریان PO Token می‌خواهد؛ ارائه‌دهنده خودکار فعال است اما محدودیت IP را تضمینی رفع نمی‌کند."
     if "cookie" in message and ("invalid" in message or "format" in message):
         return "فایل کوکی معتبر نیست؛ باید فایل کامل Netscape باشد و فقط سرصفحه خالی نباشد."
     if "ffmpeg" in message or "postprocessor" in message:
-        return "برای تبدیل یا ادغام صدا و تصویر، FFmpeg در Runner در دسترس نیست یا اجرای آن خطا داده است."
+        return "برای ادغام جریان جداگانه صدا و تصویر، FFmpeg در Runner در دسترس نیست یا اجرای آن خطا داده است."
     detail = str(error or "خطای نامشخص").strip().replace("\n", " ")[:220]
     return f"دانلود ناموفق بود. جزئیات: {detail}"
+
 
 
 def normalize_youtube_url(url: str) -> str:
@@ -409,13 +456,26 @@ def normalize_youtube_url(url: str) -> str:
 
 
 def extract_video_info(url: str) -> dict:
-    """Get title, thumbnail, description, duration, and the real available formats."""
+    """Get metadata, and reject thumbnail-only responses as access failures."""
     normalized = normalize_youtube_url(url)
-    return _run_ytdlp(
+    info = _run_ytdlp(
         normalized,
         download=False,
         extra_options={"skip_download": True, "extract_flat": False, "ignoreerrors": False},
     )
+    formats = [item for item in (info.get("formats") or []) if isinstance(item, dict)]
+    has_stream = any(
+        _is_downloadable_format(item)
+        and item.get("vcodec") not in (None, "none", "")
+        for item in formats
+    )
+    if not has_stream:
+        raise YouTubeAccessRestrictedError(
+            "YouTube returned thumbnail/storyboard data but no downloadable video stream. "
+            "The likely causes are HTTP 403, missing PO token, or a datacenter-IP restriction."
+        )
+    return info
+
 
 
 def _format_size(fmt: dict) -> int | None:
@@ -653,7 +713,7 @@ def _select_video_format_plan(
 
 
 def get_available_quality_sizes(info: dict) -> dict[int, str]:
-    """Return only resolutions for which an exact, ID-based download plan exists."""
+    """Estimate using real source stream sizes instead of a forced MP4 bitrate."""
     formats = [item for item in (info.get("formats") or []) if isinstance(item, dict)]
     duration = _safe_number(info.get("duration"))
     resolutions = {
@@ -662,23 +722,25 @@ def get_available_quality_sizes(info: dict) -> dict[int, str]:
         if _has_video(fmt)
         and MIN_VIDEO_HEIGHT <= _display_resolution(fmt) <= MAX_VIDEO_HEIGHT
     }
-
     result: dict[int, str] = {}
     for resolution in sorted(resolutions, reverse=True):
         try:
             plan = _select_video_format_plan(info, resolution, exact_quality=True)
         except (ValueError, TypeError):
-            # Never show a button unless the same ID-based selector can be built.
             continue
-
-        chosen = plan["video"]
-        video_bytes = int(duration * _target_video_bitrate_kbps(plan["resolution"]) * 1000 / 8) if duration > 0 else None
-        has_audio = _has_audio(chosen) or bool(plan.get("audio"))
-        audio_kbps = (96 if plan["resolution"] <= 480 else 128) if has_audio else 0
-        audio_bytes = int(duration * audio_kbps * 1000 / 8) if duration > 0 and audio_kbps else 0
-        total_bytes = (video_bytes + audio_bytes) if video_bytes else _estimate_bytes(chosen, duration, "tbr")
+        video_fmt = plan["video"]
+        if _has_audio(video_fmt):
+            total_bytes = _estimate_bytes(video_fmt, duration, "tbr")
+            if total_bytes is None:
+                total_bytes = _estimate_bytes(video_fmt, duration, "vbr")
+        else:
+            video_bytes = _estimate_bytes(video_fmt, duration, "vbr")
+            audio_bytes = _estimate_bytes(plan.get("audio"), duration, "abr")
+            known_parts = [value for value in (video_bytes, audio_bytes) if value]
+            total_bytes = sum(known_parts) if known_parts else _estimate_bytes(video_fmt, duration, "tbr")
         result[resolution] = _human_size(total_bytes)
     return result
+
 
 
 def estimate_quality_sizes(info: dict) -> dict[int, str]:
@@ -756,98 +818,24 @@ def _validate_media(path: Path, media_type: str) -> None:
 
 
 def _normalize_video_for_delivery(source: Path, resolution: int) -> Path:
-    """Encode every downloaded video as a compact, broadly playable H.264/AAC MP4."""
-    ffmpeg = _resolve_binary("ffmpeg")
-    if not ffmpeg:
-        raise RuntimeError(
-            "FFmpeg پیدا نشد؛ فایل اصلی برای جلوگیری از ارسال ویدیوی ناسازگار ارسال نشد. "
-            "FFmpeg را در library/bin/ffmpeg قرار بده."
-        )
-    source = source.resolve()
+    """Preserve the original container and codecs; never transcode downloaded video."""
+    source = Path(source).resolve()
     if not source.is_file() or source.stat().st_size < 5_000:
         raise RuntimeError("فایل موقت یوتیوب ناقص یا بیش از حد کوچک است.")
-
-    source_size = source.stat().st_size
-    source_probe = _probe_media(source)
-    source_streams = source_probe.get("streams") or []
-    video_stream = next((item for item in source_streams if item.get("codec_type") == "video"), None)
-    if not video_stream:
-        raise RuntimeError("فایل دانلودشده فاقد جریان ویدیویی است.")
-    has_audio = any(item.get("codec_type") == "audio" for item in source_streams)
-
-    quality = max(90, min(4320, int(resolution)))
-    video_rate = _target_video_bitrate_kbps(quality)
-    audio_rate = 96 if quality <= 480 else 128
-    final_path = source.with_suffix(".mp4")
-    temp_path = source.parent / f".{source.stem}.tlp-normalized.mp4"
-    temp_path.unlink(missing_ok=True)
-
-    command = [
-        ffmpeg, "-hide_banner", "-loglevel", "error", "-y",
-        "-i", str(source),
-        "-map", "0:v:0",
-    ]
-    if has_audio:
-        command += ["-map", "0:a:0"]
-    command += [
-        "-sn", "-dn",
-        "-c:v", "libx264",
-        "-preset", "veryfast",
-        "-crf", "25",
-        "-maxrate", f"{video_rate}k",
-        "-bufsize", f"{video_rate * 2}k",
-        "-pix_fmt", "yuv420p",
-        "-profile:v", "main",
-        "-tag:v", "avc1",
-    ]
-    if has_audio:
-        command += ["-c:a", "aac", "-b:a", f"{audio_rate}k", "-ac", "2"]
-    command += [
-        "-map_metadata", "-1",
-        "-movflags", "+faststart",
-        "-max_muxing_queue_size", "2048",
-        "-f", "mp4",
-        str(temp_path),
-    ]
-    duration = float((source_probe.get("format") or {}).get("duration") or 0)
-    timeout = max(180, min(2400, int(duration * 5 + 120)))
-    result = subprocess.run(
-        command,
-        text=True,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        timeout=timeout,
-    )
-    if result.returncode != 0 or not temp_path.is_file() or temp_path.stat().st_size < 5_000:
-        temp_path.unlink(missing_ok=True)
-        detail = (result.stderr or "").strip().replace("\n", " ")[:500]
-        raise RuntimeError(f"تبدیل ویدیو به MP4 سازگار ناموفق بود؛ فایل ارسال نشد. {detail}")
-
-    normalized_probe = _probe_media(temp_path)
-    normalized_streams = normalized_probe.get("streams") or []
-    normalized_video = next((item for item in normalized_streams if item.get("codec_type") == "video"), None)
-    normalized_audio = next((item for item in normalized_streams if item.get("codec_type") == "audio"), None)
-    format_name = str((normalized_probe.get("format") or {}).get("format_name") or "")
-    if (
-        not normalized_video
-        or normalized_video.get("codec_name") != "h264"
-        or normalized_video.get("pix_fmt") != "yuv420p"
-        or "mp4" not in format_name
-        or (has_audio and (not normalized_audio or normalized_audio.get("codec_name") != "aac"))
-    ):
-        temp_path.unlink(missing_ok=True)
-        raise RuntimeError("خروجی نهایی استاندارد H.264/AAC MP4 نشد؛ برای جلوگیری از ارسال فایل خراب، ارسال متوقف شد.")
-
-    # Replace only after the output passed ffprobe validation. Never leave the
-    # original AV1/VP9/SABR container as the file delivered to chat clients.
-    os.replace(temp_path, final_path)
-    if source != final_path:
-        source.unlink(missing_ok=True)
+    probe = _probe_media(source)
+    streams = probe.get("streams") or []
+    video = next((item for item in streams if item.get("codec_type") == "video"), None)
+    if not video:
+        raise RuntimeError("فایل دانلودشده فاقد جریان ویدیویی معتبر است.")
+    audio = next((item for item in streams if item.get("codec_type") == "audio"), None)
+    format_name = str((probe.get("format") or {}).get("format_name") or "unknown")
     logger.info(
-        "Video normalized for delivery: resolution=%sp size=%s -> %s bytes; H.264/AAC MP4 faststart",
-        quality, source_probe.get("format", {}).get("size") or source_size, final_path.stat().st_size,
+        "Native video preserved: resolution=%sp container=%s video_codec=%s audio_codec=%s size=%s",
+        int(resolution), format_name, video.get("codec_name") or "unknown",
+        (audio or {}).get("codec_name") or "none", source.stat().st_size,
     )
-    return final_path
+    return source
+
 
 
 def download_video(
