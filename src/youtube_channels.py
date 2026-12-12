@@ -262,6 +262,33 @@ async def _notify_owner(bot: Bot, text: str) -> None:
         logger.warning("No owner PM endpoint is available for channel notification.")
 
 
+def _is_permanently_unavailable_video_error(error: BaseException) -> bool:
+    """Return True only for explicit, non-transient YouTube availability errors.
+
+    Do not classify generic HTTP 403/429, timeouts, or disconnected sockets as
+    permanent: those should remain retryable on the next channel poll.
+    """
+    message = str(error or "").casefold().replace("’", "'").replace("‘", "'")
+    permanent_markers = (
+        "this content isn't available",
+        "this content is not available",
+        "this video is unavailable",
+        "video unavailable",
+        "this video has been removed",
+        "video has been removed",
+        "the uploader has made this video unavailable",
+        "this is a private video",
+        "private video",
+        "members-only content",
+        "members only content",
+        "join this channel to get access",
+        "not available in your country",
+        "video has been terminated",
+        "account associated with this video has been terminated",
+    )
+    return any(marker in message for marker in permanent_markers)
+
+
 async def _poll_channels_once_unlocked(bot: Bot) -> None:
     config = load_bot_config()
     channels = list(config.get("channels") or [])
@@ -276,10 +303,10 @@ async def _poll_channels_once_unlocked(bot: Bot) -> None:
         try:
             snapshot = await asyncio.to_thread(_extract_channel, channel_id, 50)
             entries = snapshot["entries"]
-
-            # One-time v2.8 migration: pre-existing subscriptions start at the latest
-            # upload seen after this deployment. This deliberately skips the old backlog.
+            # One-time baseline migration: start watching from the latest upload.
             if int(configured.get("watch_baseline_version", 0) or 0) < 3:
+                if not entries:
+                    continue
                 latest = entries[0]
                 current_config = load_bot_config()
                 for item in current_config.get("channels", []):
@@ -290,7 +317,7 @@ async def _poll_channels_once_unlocked(bot: Bot) -> None:
                 ok, detail = await asyncio.to_thread(save_bot_config, current_config)
                 if not ok:
                     raise RuntimeError("ثبت نقطه شروع جدید کانال ناموفق بود: " + str(detail)[:300])
-                logger.info("Initialized v2.8 watch-from-now baseline for channel %s at video %s", slug, latest.get("id"))
+                logger.info("Initialized channel watch baseline for %s at video %s", slug, latest.get("id"))
                 continue
 
             last_seen = configured.get("last_video_id")
@@ -301,62 +328,94 @@ async def _poll_channels_once_unlocked(bot: Bot) -> None:
                     found_baseline = True
                     break
                 fresh.append(entry)
+
             if not last_seen:
-                # Defensive: a watcher without a baseline should not download channel history.
-                latest = entries[0]
-                latest_id = latest.get("id")
-                current_config = load_bot_config()
-                for item in current_config.get("channels", []):
-                    if item.get("slug") == slug:
-                        item["last_video_id"] = latest_id
-                await asyncio.to_thread(save_bot_config, current_config)
-                continue
-            if not found_baseline and len(fresh) == len(entries):
-                # The checkpoint has fallen outside the latest 50 entries. Avoid
-                # bulk-importing an uncertain backlog; re-anchor at the newest video.
-                latest = entries[0]
-                current_config = load_bot_config()
-                for item in current_config.get("channels", []):
-                    if item.get("slug") == slug:
-                        item["last_video_id"] = str(latest.get("id") or "")
-                ok, detail = await asyncio.to_thread(save_bot_config, current_config)
-                if not ok:
-                    raise RuntimeError("به‌روزرسانی نقطه شروع کانال ناموفق بود: " + str(detail)[:300])
-                logger.warning("Checkpoint for %s fell outside latest 50 entries; reset to newest to avoid uncertain backlog.", slug)
+                # Defensive: do not unexpectedly import channel history.
+                if entries:
+                    latest_id = str(entries[0].get("id") or "")
+                    current_config = load_bot_config()
+                    for item in current_config.get("channels", []):
+                        if item.get("slug") == slug:
+                            item["last_video_id"] = latest_id
+                    await asyncio.to_thread(save_bot_config, current_config)
                 continue
 
-            # Process oldest first, then newest, so the per-channel numeric filenames follow upload order.
+            if not found_baseline and len(fresh) == len(entries):
+                # The checkpoint fell outside the latest 50 entries: re-anchor
+                # instead of importing an uncertain backlog.
+                if entries:
+                    latest = entries[0]
+                    current_config = load_bot_config()
+                    for item in current_config.get("channels", []):
+                        if item.get("slug") == slug:
+                            item["last_video_id"] = str(latest.get("id") or "")
+                    ok, detail = await asyncio.to_thread(save_bot_config, current_config)
+                    if not ok:
+                        raise RuntimeError("به‌روزرسانی نقطه شروع کانال ناموفق بود: " + str(detail)[:300])
+                    logger.warning("Checkpoint for %s fell outside latest 50 entries; reset to newest.", slug)
+                continue
+
+            # Oldest first. A permanently unavailable item is checkpointed and
+            # skipped individually, so it cannot block later uploads forever.
             for entry in reversed(fresh):
-                video_id = str(entry.get("id") or "")
+                video_id = str(entry.get("id") or "").strip()
                 if not video_id:
                     continue
                 video_url = f"https://www.youtube.com/watch?v={video_id}"
-                info = await asyncio.to_thread(extract_video_info, video_url)
-                title = str(info.get("title") or entry.get("title") or video_id)
-                description = str(info.get("description") or "")
-                with tempfile.TemporaryDirectory(prefix=f"youtuber-{slug}-") as tmp:
-                    file_path = await asyncio.to_thread(download_video, video_url, 1080, tmp, exact_quality=False)
-                    relative_path, result = await asyncio.to_thread(
-                        archive_channel_video,
-                        file_path,
-                        repository=os.getenv("ALL_FILE_REPO", ""),
-                        token=os.getenv("ALL_FILE_TOKEN", ""),
-                        slug=slug,
-                        channel_handle=configured.get("handle", ""),
-                        channel_title=configured.get("title", snapshot.get("title", "")),
-                        video_id=video_id,
-                        title=title,
-                        url=video_url,
-                        upload_date=str(info.get("upload_date") or ""),
-                        description=description,
+
+                try:
+                    info = await asyncio.to_thread(extract_video_info, video_url)
+                    title = str(info.get("title") or entry.get("title") or video_id)
+                    description = str(info.get("description") or "")
+                    with tempfile.TemporaryDirectory(prefix=f"youtuber-{slug}-") as tmp:
+                        file_path = await asyncio.to_thread(download_video, video_url, 1080, tmp, exact_quality=False)
+                        relative_path, result = await asyncio.to_thread(
+                            archive_channel_video,
+                            file_path,
+                            repository=os.getenv("ALL_FILE_REPO", ""),
+                            token=os.getenv("ALL_FILE_TOKEN", ""),
+                            slug=slug,
+                            channel_handle=configured.get("handle", ""),
+                            channel_title=configured.get("title", snapshot.get("title", "")),
+                            video_id=video_id,
+                            title=title,
+                            url=video_url,
+                            upload_date=str(info.get("upload_date") or ""),
+                            description=description,
+                        )
+                except Exception as video_exc:
+                    if _is_permanently_unavailable_video_error(video_exc):
+                        current_config = load_bot_config()
+                        for item in current_config.get("channels", []):
+                            if item.get("slug") == slug:
+                                item["last_video_id"] = video_id
+                        ok, detail = await asyncio.to_thread(save_bot_config, current_config)
+                        if not ok:
+                            raise RuntimeError(
+                                f"ویدیوی غیرقابل‌دسترسی {video_id} شناسایی شد اما ثبت نقطه بررسی ناموفق بود: {detail}"
+                            ) from video_exc
+                        logger.info(
+                            "Skipped permanently unavailable YouTube upload %s for channel %s; watcher checkpoint advanced.",
+                            video_id,
+                            slug,
+                        )
+                        continue
+
+                    # Keep transient/network/storage failures retryable. Do not
+                    # advance the checkpoint: the next poll can retry this item.
+                    logger.exception("Could not archive YouTube upload %s for channel %s", video_id, slug)
+                    await _notify_owner(
+                        bot,
+                        f"⚠️ ذخیره ویدیوی جدید کانال {html.quote(str(configured.get('handle', slug)))} ناموفق بود:\n"
+                        f"شناسه: <code>{html.quote(video_id)}</code>\n"
+                        f"{html.quote(str(video_exc)[:800])}",
                     )
+                    break
+
                 current_config = load_bot_config()
                 for item in current_config.get("channels", []):
                     if item.get("slug") == slug:
                         item["last_video_id"] = video_id
-                # archive_channel_video is idempotent by YouTube video ID. If a
-                # previous run pushed the video but failed before saving config,
-                # don't count or notify about the same video twice.
                 already_archived = "قبلاً در All-file ذخیره شده بود" in str(result)
                 if not already_archived:
                     current_config["channel_archived_count"] = int(current_config.get("channel_archived_count", 0)) + 1
@@ -382,8 +441,6 @@ async def _poll_channels_once_unlocked(bot: Bot) -> None:
                 f"⚠️ بررسی کانال {html.quote(str(configured.get('handle', slug)))} ناموفق بود:\n"
                 f"{html.quote(str(exc)[:900])}",
             )
-
-
 async def poll_channels_once(bot: Bot) -> None:
     """Serialize manual checks and the background watcher to avoid duplicate archives."""
     async with _POLL_LOCK:
