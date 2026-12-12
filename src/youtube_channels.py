@@ -175,17 +175,18 @@ def _extract_channel(reference: str, limit: int = 10) -> dict:
         candidate_urls.append(_channel_url(reference))
 
     for url in dict.fromkeys(candidate_urls):
-        options = _common_options()
-        options.update({
-            "extract_flat": "in_playlist",
-            "skip_download": True,
-            "playlistend": max(1, min(50, int(limit))),
-            "ignoreerrors": False,
-            "noplaylist": False,
-        })
         try:
-            with yt_dlp.YoutubeDL(options) as ydl:
-                info = ydl.extract_info(url, download=False)
+            info = _run_ytdlp(
+                url,
+                download=False,
+                extra_options={
+                    "extract_flat": "in_playlist",
+                    "skip_download": True,
+                    "playlistend": max(1, min(50, int(limit))),
+                    "ignoreerrors": False,
+                    "noplaylist": False,
+                },
+            )
             if not isinstance(info, dict):
                 raise RuntimeError("yt-dlp پاسخ کانال معتبری برنگرداند.")
             entries = [item for item in (info.get("entries") or []) if isinstance(item, dict) and item.get("id")]

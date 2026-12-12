@@ -361,12 +361,9 @@ def _common_options() -> dict:
         "file_access_retries": 2,
         "sleep_interval_requests": max(0.0, min(5.0, request_sleep)),
         "concurrent_fragment_downloads": 1,
-        # mweb is the recommended PO-token client. tv/web_safari are kept as
-        # alternate clients in case YouTube changes which endpoints are served.
         "extractor_args": {
             "youtube": {
                 "formats": ["duplicate"],
-                "player_client": ["mweb", "tv", "web_safari"],
             }
         },
     }
@@ -456,28 +453,40 @@ def normalize_youtube_url(url: str) -> str:
 
 
 def extract_video_info(url: str) -> dict:
-    """Get metadata, and reject thumbnail-only responses as access failures."""
+    """Extract metadata and log the actual video/audio formats returned by YouTube."""
     normalized = normalize_youtube_url(url)
     info = _run_ytdlp(
         normalized,
         download=False,
         extra_options={"skip_download": True, "extract_flat": False, "ignoreerrors": False},
     )
+    if not isinstance(info, dict):
+        raise RuntimeError("اطلاعات ویدیوی یوتیوب دریافت نشد.")
     formats = [item for item in (info.get("formats") or []) if isinstance(item, dict)]
-    has_stream = any(
-        _is_downloadable_format(item)
-        and item.get("vcodec") not in (None, "none", "")
-        for item in formats
+    video_formats = [
+        item for item in formats
+        if _is_downloadable_format(item) and item.get("vcodec") not in (None, "none", "")
+    ]
+    audio_formats = [
+        item for item in formats
+        if _is_downloadable_format(item)
+        and item.get("vcodec") in (None, "none", "")
+        and item.get("acodec") not in (None, "none", "")
+    ]
+    resolutions = sorted(
+        {_display_resolution(item) for item in video_formats if _display_resolution(item) > 0},
+        reverse=True,
     )
-    if not has_stream:
+    logger.info(
+        "YouTube formats discovered: total=%s video=%s audio_only=%s resolutions=%s",
+        len(formats), len(video_formats), len(audio_formats), resolutions,
+    )
+    if not video_formats:
         raise YouTubeAccessRestrictedError(
-            "YouTube returned thumbnail/storyboard data but no downloadable video stream. "
-            "The likely causes are HTTP 403, missing PO token, or a datacenter-IP restriction."
+            "YouTube returned thumbnail/storyboard metadata but no downloadable video stream. "
+            "Possible causes: HTTP 403, missing PO token, sign-in restriction, or datacenter-IP blocking."
         )
     return info
-
-
-
 def _format_size(fmt: dict) -> int | None:
     value = fmt.get("filesize") or fmt.get("filesize_approx")
     try:
@@ -488,8 +497,7 @@ def _format_size(fmt: dict) -> int | None:
 
 
 
-# Delivery encoding targets. Files are normalized to H.264/AAC MP4 so they
-# play reliably in Telegram, Rubika and common Android video players.
+# Delivery preserves the original YouTube container and codecs; no video transcoding is performed.
 _VIDEO_MAXRATE_KBPS = {
     144: 140, 240: 240, 360: 420, 480: 650, 540: 800,
     720: 1200, 1080: 2200, 1440: 3600, 2160: 6500, 4320: 12000,
@@ -728,16 +736,28 @@ def get_available_quality_sizes(info: dict) -> dict[int, str]:
             plan = _select_video_format_plan(info, resolution, exact_quality=True)
         except (ValueError, TypeError):
             continue
-        video_fmt = plan["video"]
-        if _has_audio(video_fmt):
-            total_bytes = _estimate_bytes(video_fmt, duration, "tbr")
+        video_format = plan["video"]
+        audio_format = plan.get("audio")
+        if _has_audio(video_format):
+            total_bytes = _estimate_bytes(video_format, duration, "tbr")
             if total_bytes is None:
-                total_bytes = _estimate_bytes(video_fmt, duration, "vbr")
+                total_bytes = _estimate_bytes(video_format, duration, "vbr")
         else:
-            video_bytes = _estimate_bytes(video_fmt, duration, "vbr")
-            audio_bytes = _estimate_bytes(plan.get("audio"), duration, "abr")
-            known_parts = [value for value in (video_bytes, audio_bytes) if value]
-            total_bytes = sum(known_parts) if known_parts else _estimate_bytes(video_fmt, duration, "tbr")
+            video_bytes = _estimate_bytes(video_format, duration, "vbr")
+            audio_bytes = _estimate_bytes(audio_format, duration, "abr")
+            if video_bytes is not None and audio_bytes is not None:
+                total_bytes = video_bytes + audio_bytes
+            else:
+                # Do not present a partial audio-only/video-only estimate as a
+                # total size. Use combined bitrate only when yt-dlp exposes it.
+                combined_bitrate = (
+                    _safe_number(video_format.get("tbr"))
+                    + _safe_number((audio_format or {}).get("tbr"))
+                )
+                total_bytes = (
+                    int(duration * combined_bitrate * 1000 / 8)
+                    if duration > 0 and combined_bitrate > 0 else None
+                )
         result[resolution] = _human_size(total_bytes)
     return result
 

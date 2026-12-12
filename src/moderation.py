@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import logging
 import os
+import time
 from functools import lru_cache
 from pathlib import Path
 
@@ -32,13 +33,22 @@ def moderate_video_file(path: str | Path) -> tuple[bool, str]:
 
         fps = float(os.getenv("OPENMODERATE_VIDEO_FPS", "4.0"))
         max_seconds = int(os.getenv("OPENMODERATE_MAX_VIDEO_SECONDS", "1800"))
-        result = _moderator().analyze_video(
+        load_started = time.monotonic()
+        logger.info("OpenModerate model loading started: bytes=%s", video.stat().st_size)
+        moderator = _moderator()
+        scan_started = time.monotonic()
+        logger.info(
+            "OpenModerate model ready in %.1fs; frame analysis starting at fps=%s max_duration=%s",
+            scan_started - load_started, max(0.5, min(4.0, fps)), max_seconds,
+        )
+        result = moderator.analyze_video(
             str(video),
             fps=max(0.5, min(4.0, fps)),
             min_frames=1,
             max_duration=max_seconds,
             stop_on_violation=True,
         )
+        logger.info("OpenModerate frame analysis returned in %.1fs", time.monotonic() - scan_started)
         truncated = result.get("truncated", False) if isinstance(result, dict) else getattr(result, "truncated", False)
         if bool(truncated):
             return False, "بررسی ویدیو کامل نشد؛ برای ایمنی ارسال نشد."

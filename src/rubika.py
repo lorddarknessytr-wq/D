@@ -1125,6 +1125,10 @@ async def _download_choice(bot, event) -> None:
         return
 
     request["processing"] = True
+    logger.info(
+        "Rubika delivery selected: media_type=%s quality=%s",
+        media_type, selected,
+    )
     await _send_text(bot, chat_id, "⏳ در حال دانلود و آماده‌سازی فایل…")
     try:
         # If a previous send attempt failed after the file was archived, reuse
@@ -1142,18 +1146,28 @@ async def _download_choice(bot, event) -> None:
         else:
             with tempfile.TemporaryDirectory(prefix="rubika-youtube-") as tmp:
                 if media_type == "video":
+                    logger.info("Rubika video download started: quality=%sp", selected)
                     output = await asyncio.to_thread(download_video, request["url"], selected, tmp)
+                    logger.info("Rubika video download completed: bytes=%s extension=%s", output.stat().st_size, output.suffix.lower())
                     quality_label = f"{selected}p"
                     file_type = "Video"
                 else:
+                    logger.info("Rubika audio download started: quality=%s kbps", selected)
                     output = await asyncio.to_thread(download_audio, request["url"], tmp, selected)
+                    logger.info("Rubika audio download completed: bytes=%s extension=%s", output.stat().st_size, output.suffix.lower())
                     quality_label = f"MP3 {selected} kbps"
                     file_type = "Music"
 
                 # Screen every Rubika video, including owner requests; errors fail closed.
                 if media_type == "video":
                     await _send_text(bot, chat_id, "🛡 در حال بررسی محتوای تصویری ویدیو پیش از ارسال…")
+                    moderation_started = time.monotonic()
+                    logger.info("Rubika OpenModerate screening started: bytes=%s", output.stat().st_size)
                     allowed, moderation_detail = await asyncio.to_thread(moderate_video_file, output)
+                    logger.info(
+                        "Rubika OpenModerate screening returned: allowed=%s elapsed=%.1fs detail=%s",
+                        allowed, time.monotonic() - moderation_started, str(moderation_detail)[:160],
+                    )
                     if not allowed:
                         _PENDING.pop(key, None)
                         await _send_text(
@@ -1188,7 +1202,12 @@ async def _download_choice(bot, event) -> None:
 
         caption = _brand(f"{request['title'][:350]}\nکیفیت: {quality_label}")
         if not request.get("delivery_sent"):
+            logger.info(
+                "Rubika media upload starting: type=%s bytes=%s extension=%s",
+                file_type, Path(saved_path).stat().st_size, Path(saved_path).suffix.lower(),
+            )
             file_id = await _upload_rubika_file_id(bot, saved_path, file_type, request)
+            logger.info("Rubika media upload returned file_id; sending media message now.")
             await _send_uploaded_rubika_media(
                 bot,
                 chat_id=chat_id,
