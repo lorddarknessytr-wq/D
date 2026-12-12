@@ -1,13 +1,13 @@
 {
   "version": 1,
   "platform": "telegram",
-  "updated_at": "2026-12-13T01:42:38+03:30",
+  "updated_at": "2026-12-13T01:42:44+03:30",
   "owner_username": "TheLord_Darkness",
   "stats": {
     "users": 2,
     "messages": 26,
-    "downloads": 6,
-    "video_downloads": 5,
+    "downloads": 7,
+    "video_downloads": 6,
     "audio_downloads": 1,
     "membership_checks": 7
   },
@@ -149,6 +149,13 @@
       "quality": "MP3 / 128 kbps",
       "type": "audio",
       "date": "2026-12-12T10:11:45+03:30"
+    },
+    {
+      "file": "@TLP_DownloaderBot-16.mkv",
+      "title": "عجیب ترین خطای دید ماینکرفت💀🌈#shorts",
+      "quality": "1080p",
+      "type": "video",
+      "date": "2026-12-13T01:42:44+03:30"
     }
   ]
 }
