@@ -1,0 +1,45 @@
+name: Apply YouTube Unavailable Video Fix
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tlp-channel-unavailable-fix-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.WORKFLOW_TOKEN }}
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Patch channel watcher
+        run: python tools/fix_unavailable_channel_videos.py
+
+      - name: Run regression tests
+        run: python -m unittest tools/test_unavailable_channel_videos.py -v
+
+      - name: Commit change
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/youtube_channels.py
+          if git diff --cached --quiet; then
+            echo "No source changes to commit."
+          else
+            git commit -m "Skip permanently unavailable YouTube channel uploads"
+            git push origin HEAD:${GITHUB_REF_NAME}
+          fi
