@@ -1,21 +1,21 @@
 {
   "version": 1,
   "platform": "telegram",
-  "updated_at": "2026-12-13T01:42:44+03:30",
+  "updated_at": "2026-12-13T01:56:47+03:30",
   "owner_username": "TheLord_Darkness",
   "stats": {
     "users": 2,
-    "messages": 26,
+    "messages": 27,
     "downloads": 7,
     "video_downloads": 6,
     "audio_downloads": 1,
-    "membership_checks": 7
+    "membership_checks": 8
   },
   "users": {
     "391290e460ab8634800e8d9db83fe357": {
       "first_seen": "2026-12-09T22:43:15+03:30",
-      "messages": 23,
-      "last_seen": "2026-12-13T01:42:01+03:30"
+      "messages": 24,
+      "last_seen": "2026-12-13T01:56:38+03:30"
     },
     "1cc532d4cfa37f38dcb58030e6767d5f": {
       "first_seen": "2026-12-12T13:17:12+03:30",
@@ -32,7 +32,7 @@
     "391290e460ab8634800e8d9db83fe357": {
       "joined": true,
       "channel": "@TLP_Apps",
-      "checked_at": "2026-12-13T01:42:24+03:30"
+      "checked_at": "2026-12-13T01:56:38+03:30"
     }
   },
   "settings": {
@@ -104,6 +104,21 @@
           "144": "527 KB"
         },
         "cached_at": "2026-12-13T01:42:19+03:30"
+      },
+      "f70554166daf4bbe7b31eceea6f0015f": {
+        "video_id": "X1mO-7swMcQ",
+        "title": "ماینکرفت ولی با جعبه های کانتر😂🌈#shorts",
+        "thumbnail": "https://i.ytimg.com/vi/X1mO-7swMcQ/maxresdefault.jpg",
+        "qualities": {
+          "1080": "39 MB",
+          "720": "24 MB",
+          "608": "7 MB",
+          "480": "7 MB",
+          "360": "7 MB",
+          "240": "3 MB",
+          "144": "2 MB"
+        },
+        "cached_at": "2026-12-13T01:56:47+03:30"
       }
     }
   },
