@@ -1,6 +1,18 @@
 {
   "version": 1,
   "forced_join_channel": null,
-  "channels": [],
-  "owner_chat_id": 7379949679
+  "channels": [
+    {
+      "slug": "barbarii",
+      "handle": "@barbariio",
+      "channel_id": "UC5Mh7pyEugsGMEXvtz2cMCw",
+      "title": "Barbari",
+      "last_video_id": "l-EWn7w6RK0",
+      "watch_baseline_version": 3,
+      "watch_started_at": "2026-12-12T11:42:23+03:30"
+    }
+  ],
+  "owner_chat_id": 7379949679,
+  "forced_join_channels": {},
+  "forced_join_links": {}
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "platform": "telegram",
-  "updated_at": "2026-12-12T10:11:45+03:30",
+  "updated_at": "2026-12-12T11:42:23+03:30",
   "owner_username": "TheLord_Darkness",
   "stats": {
     "users": 1,
@@ -21,7 +21,13 @@
   "membership_cache": {},
   "settings": {
     "forced_join_channel": null,
-    "youtube_channels": [],
+    "youtube_channels": [
+      {
+        "slug": "barbarii",
+        "handle": "@barbariio",
+        "last_video_id": "l-EWn7w6RK0"
+      }
+    ],
     "forced_join_channels": {},
     "forced_join_links": {}
   },
