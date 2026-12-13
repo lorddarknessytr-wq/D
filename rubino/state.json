@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T16:58:49+00:00",
-  "paused": true,
-  "pause_reason": "نتیجهٔ انتشار یک ویدیو نامشخص است؛ ابتدا صفحه روبینو را بررسی کن.",
+  "updated_at": "2026-12-13T17:01:44+00:00",
+  "paused": false,
+  "pause_reason": null,
   "batch_count": 0,
-  "resume_token": "16ef23f77be84136b5d127a6cb80f9b4",
-  "seen_resume_token": "16ef23f77be84136b5d127a6cb80f9b4",
+  "resume_token": "e6633d6c0dda448cac853b58921fceb6",
+  "seen_resume_token": "e6633d6c0dda448cac853b58921fceb6",
   "jobs": {
     "f243aa213d3d4affad5ccff0d11765ff": {
       "status": "unknown",
