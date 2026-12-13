@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T13:11:33+00:00",
+  "updated_at": "2026-12-13T13:16:06+00:00",
   "global": {
     "preferred_quality": 1080,
     "batch_limit": 8,
@@ -36,6 +36,21 @@
       "quality": 1920,
       "post_format": "Reels",
       "created_at": "2026-12-13T13:11:33+00:00"
+    },
+    {
+      "id": "3e7ad65beac542e1b629580f13fe0a5d",
+      "type": "upload_video",
+      "status": "queued",
+      "account_id": "320ebbfde6",
+      "youtube_url": "https://www.youtube.com/watch?v=lGx5uf4ga9Y",
+      "youtube_id": "lGx5uf4ga9Y",
+      "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
+      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "channel_slug": "barbariio",
+      "channel_handle": "@Barbariio",
+      "quality": 1080,
+      "post_format": "Reels",
+      "created_at": "2026-12-13T13:16:06+00:00"
     }
   ],
   "resume_token": null
