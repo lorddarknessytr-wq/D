@@ -1,0 +1,37 @@
+--- a/.github/workflows/telegram-bot.yml
++++ b/.github/workflows/telegram-bot.yml
+@@ -14,10 +14,8 @@
+   run-bot:
+-    name: Run Telegram and Rubika bots
++    name: Run Telegram bot and GitHub Rubino preparation
+     runs-on: ubuntu-24.04
+     timeout-minutes: 350
+     env:
+       TOKEN: ${{ secrets.TOKEN }}
+-      RUBIKA_TOKEN: ${{ secrets.RUBIKA_TOKEN }}
+-      RUBIKA_OWNER_USERNAME: ${{ secrets.RUBIKA_OWNER_USERNAME || 'Lord_Phantom' }}
+       ADMIN: ${{ secrets.ADMIN }}
+       OWNER_USERNAME: ${{ secrets.OWNER_USERNAME || 'TheLord_Darkness' }}
+@@ -41,4 +39,4 @@
+       OPENMODERATE_MAX_VIDEO_SECONDS: '1800'
+       OPENMODERATE_MAX_VIDEO_BYTES: '104857600'
+-      BOT_MODE: ${{ secrets.RUBIKA_TOKEN != '' && 'rubika' || 'telegram' }}
++      BOT_MODE: 'telegram'
+     steps:
+@@ -45,4 +43,5 @@
+       - name: دریافت سورس پروژه
+         uses: actions/checkout@v7
+         with:
++          fetch-depth: 0
+           persist-credentials: true
+@@ -427,8 +426,8 @@
+       - name: بررسی تنظیمات اصلی
+         run: |
+           test -n "$TOKEN" || (echo 'Secret TOKEN تنظیم نشده است.' && exit 1)
+           test -n "$OWNER_USERNAME" || (echo 'OWNER_USERNAME تنظیم نشده است.' && exit 1)
+-          if [ -z "${RUBIKA_TOKEN:-}" ]; then echo 'ربات روبیکا فعال نیست؛ فقط تلگرام اجرا خواهد شد.'; else echo 'تلگرام و روبیکا فعال هستند.'; fi
++          echo 'فقط Telegram و GitHub Actions فعال هستند؛ پردازش و انتشار Rubino در Runflare انجام می‌شود.'
+ 
+-      - name: اجرای ربات‌ها و پایش کانال‌ها با Python داخل library
++      - name: اجرای ربات تلگرام و آماده‌سازی ویدیوهای روبینو در GitHub Actions
+         run: '"$GITHUB_WORKSPACE/library/venv-bot/bin/python" main.py'

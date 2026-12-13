@@ -17,8 +17,8 @@ from aiogram.enums import ParseMode
 from src.branding import branding_request_middleware
 from src.config import TOKEN, validate_config
 from src.repository import flush_platform_states
-from src.rubika import start_rubika_bot
 from src.rubino_control import router as rubino_router
+from src.rubino_admin import router as rubino_admin_router
 from src.rubino_progress import rubino_status_loop, run_pipeline_with_progress
 from src.rubino_pipeline import rubino_dispatch_loop
 from src.telegram import rt as telegram_router
@@ -48,16 +48,13 @@ async def main() -> None:
     )
     bot.session.middleware(branding_request_middleware)
 
-    # Keep the existing owner-only Rubino router and general Telegram router.
+    # All queue, channel, quality, caption and recovery management runs in
+    # Telegram + GitHub Actions. Runflare is the only Rubino publishing worker.
+    # The old src.rubika module is retained in the repository for compatibility,
+    # but its independent MAXRubika polling thread is intentionally not started.
+    dispatcher.include_router(rubino_admin_router)
     dispatcher.include_router(rubino_router)
     dispatcher.include_router(telegram_router)
-
-    # Preserve the existing independent MAXRubika polling thread.
-    try:
-        rubika_thread = start_rubika_bot()
-    except Exception:
-        logger.exception("Rubika could not be initialized; continuing with Telegram")
-        rubika_thread = None
 
     watcher = asyncio.create_task(watcher_loop(bot), name="youtube-channel-watcher")
     state_flusher = asyncio.create_task(_state_flush_loop(), name="platform-state-flusher")
