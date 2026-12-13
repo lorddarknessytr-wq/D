@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T13:11:52+00:00",
+  "updated_at": "2026-12-13T13:12:29+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8,10 +8,11 @@
   "seen_resume_token": null,
   "jobs": {
     "d60a986eb03a4fc3bf49b6f1507941b1": {
-      "status": "downloading",
+      "status": "failed",
       "created_at": "2026-12-13T13:11:52+00:00",
       "event_key": "d60a986eb03a4fc3bf49b6f1507941b1",
-      "updated_at": "2026-12-13T13:11:52+00:00"
+      "updated_at": "2026-12-13T13:12:29+00:00",
+      "error": "DownloadError: ERROR: [youtube] lGx5uf4ga9Y: Unable to download API page: [Errno 104] Connection reset by peer (caused by TransportError('[Errno 104] Connection reset by peer'))"
     }
   },
   "channels": {}
