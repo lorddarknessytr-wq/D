@@ -183,7 +183,7 @@ def _extract_channel(reference: str, limit: int = 10) -> dict:
                     "extract_flat": "in_playlist",
                     "skip_download": True,
                     "playlistend": max(1, min(50, int(limit))),
-                    "ignoreerrors": False,
+                    "ignoreerrors": True,
                     "noplaylist": False,
                 },
             )
