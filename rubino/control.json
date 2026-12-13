@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T16:00:23+00:00",
+  "updated_at": "2026-12-13T16:01:01+00:00",
   "global": {
     "preferred_quality": 1080,
     "batch_limit": 8,
@@ -37,5 +37,5 @@
     }
   ],
   "jobs": [],
-  "resume_token": null
+  "resume_token": "16ef23f77be84136b5d127a6cb80f9b4"
 }
