@@ -1,5 +1,13 @@
 {
   "version": 1,
-  "channels": {},
-  "updated_at": null
+  "channels": {
+    "77d50e6c88:UC5Mh7pyEugsGMEXvtz2cMCw": {
+      "last_video_id": null,
+      "seed_video_id": "a_ubfDu-kEg",
+      "last_scan": 1797177624.7943974,
+      "warned_seed_missing": false,
+      "last_error": "RuntimeError: yt-dlp فهرست کانال را دریافت نکرد."
+    }
+  },
+  "updated_at": "2026-12-13T16:00:25+00:00"
 }
