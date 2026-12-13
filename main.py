@@ -13,6 +13,7 @@ from src.config import TOKEN, validate_config
 from src.repository import flush_platform_states
 from src.rubika import start_rubika_bot
 from src.rubino_control import router as rubino_router, rubino_status_loop
+from src.rubino_pipeline import rubino_dispatch_loop
 from src.telegram import rt as telegram_router
 from src.youtube_channels import watcher_loop
 
@@ -58,13 +59,14 @@ async def main() -> None:
     watcher = asyncio.create_task(watcher_loop(bot), name="youtube-channel-watcher")
     state_flusher = asyncio.create_task(_state_flush_loop(), name="platform-state-flusher")
     rubino_status = asyncio.create_task(rubino_status_loop(bot), name="rubino-status-forwarder")
+    rubino_dispatch = asyncio.create_task(rubino_dispatch_loop(bot), name="rubino-github-preparation")
     try:
         await bot.delete_webhook(drop_pending_updates=False)
         await dispatcher.start_polling(bot, allowed_updates=dispatcher.resolve_used_update_types())
     finally:
-        for task in (watcher, state_flusher, rubino_status):
+        for task in (watcher, state_flusher, rubino_status, rubino_dispatch):
             task.cancel()
-        for task in (watcher, state_flusher, rubino_status):
+        for task in (watcher, state_flusher, rubino_status, rubino_dispatch):
             try:
                 await task
             except asyncio.CancelledError:

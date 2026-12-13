@@ -1,0 +1,12 @@
+TLP Downloader Rubino GitHub-side preparation patch v1.2.0
+
+Files:
+- main.py (replace root file; integrates the two new Rubino loops)
+- src/rubino_control.py (owner-only Telegram Rubino panel, settings and queue)
+- src/rubino_pipeline.py (GitHub Actions YouTube metadata/download/caption/archive pipeline)
+- tests/test_rubino_pipeline.py (pipeline tests)
+- rubino/*.json (initial templates only; preserve live files already in the repository)
+- INSTALL_FA.md (Persian installation and migration instructions)
+
+No workflow change is included because current telegram-bot.yml already has contents: write,
+persist-credentials: true and starts main.py. Do not upload actual tokens, cookies or sessions.
