@@ -1,4 +1,4 @@
-TLP Downloader repository reliability update v1.3.0
+TLP Downloader repository reliability update v1.3.1
 
 This update is based on the complete D-main source tree. It fixes GitHub-side YouTube channel scanning and Rubino queue dispatch, aligns the Actions workflow with the Telegram + GitHub preparation architecture, and archives legacy mutating patch workflows.
 
@@ -8,12 +8,14 @@ Changed runtime/configuration files:
 - src/downloader.py
 - src/rubino_control.py
 - src/youtube_channels.py
-- requirements.txt
-- .github/workflows/telegram-bot.yml
+- requirements.txt (yt-dlp pinned to the exact commit verified in the failed Actions log)
+- .github/workflows/telegram-bot.yml (yt-dlp version check aligned to 2026.12.12)
+- .github/workflows/youtube-download.yml (same dependency/version check fix)
 
 Changed tests/documentation:
 - tests/test_rubino_reliability.py
 - tests/test_main_architecture.py
+- tests/test_actions_dependency_lock.py
 - README.md
 - library/README.md
 - PATCH_MANIFEST.txt

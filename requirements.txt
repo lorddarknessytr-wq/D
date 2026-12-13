@@ -1,6 +1,6 @@
 aiogram==3.34.0
 python-dotenv>=1.0.1,<2.0
-yt-dlp[default,pin] @ git+https://github.com/coletdjnz/yt-dlp-dev@feat/youtube/sabr
+yt-dlp[default,pin] @ git+https://github.com/coletdjnz/yt-dlp-dev@886098f1a983c3224469f9a56cfb92d7cb4fab99
 jdatetime>=6.1.1,<7
 cryptography>=41.0
 Pillow>=10.0.0
