@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T18:29:19+00:00",
+  "updated_at": "2026-12-13T20:52:46+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
-  "resume_token": "729387f42b214d04821e19d11dfc4259",
-  "seen_resume_token": "729387f42b214d04821e19d11dfc4259",
+  "resume_token": "38ce143760044b0bbdc354f509b67872",
+  "seen_resume_token": "38ce143760044b0bbdc354f509b67872",
   "jobs": {
     "f243aa213d3d4affad5ccff0d11765ff": {
       "status": "unknown",
@@ -28,5 +28,6 @@
   "channels": {},
   "upload_timestamps": [],
   "pause_reason_code": null,
-  "pause_until": null
+  "pause_until": null,
+  "applied_recovery_actions": []
 }
