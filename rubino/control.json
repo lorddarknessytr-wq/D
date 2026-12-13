@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T17:06:33+00:00",
+  "updated_at": "2026-12-13T17:08:06+00:00",
   "global": {
     "preferred_quality": 1080,
     "batch_limit": 8,
@@ -87,5 +87,5 @@
       "prepare_error": "DownloadError: ERROR: [youtube] a_ubfDu-kEg: Video unavailable. This content isn’t available."
     }
   ],
-  "resume_token": "e6633d6c0dda448cac853b58921fceb6"
+  "resume_token": "202560d2a72943a98fa37fd5e05c252a"
 }
