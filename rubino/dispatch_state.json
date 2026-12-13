@@ -4,10 +4,10 @@
     "77d50e6c88:UC5Mh7pyEugsGMEXvtz2cMCw": {
       "last_video_id": null,
       "seed_video_id": "a_ubfDu-kEg",
-      "last_scan": 1797180555.5938125,
+      "last_scan": 1797180677.3492942,
       "warned_seed_missing": false,
       "last_error": "RuntimeError: yt-dlp فهرست کانال را دریافت نکرد."
     }
   },
-  "updated_at": "2026-12-13T16:49:16+00:00"
+  "updated_at": "2026-12-13T16:51:17+00:00"
 }
