@@ -1,0 +1,14 @@
+diff --git a/src/youtube_channels.py b/src/youtube_channels.py
+--- a/src/youtube_channels.py
++++ b/src/youtube_channels.py
+@@ -167,7 +167,9 @@ def _extract_channel(reference: str, limit: int = 10) -> dict:
+                 extra_options={
+                     "extract_flat": "in_playlist",
+                     "skip_download": True,
+                     "playlistend": max(1, min(50, int(limit))),
+-                    "ignoreerrors": False,
++                    # Skip an unavailable/deleted video inside the playlist;
++                    # it must not abort checking every other upload in channel.
++                    "ignoreerrors": True,
+                     "noplaylist": False,
+                 },
