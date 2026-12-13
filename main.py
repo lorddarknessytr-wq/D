@@ -12,6 +12,7 @@ from src.branding import branding_request_middleware
 from src.config import TOKEN, validate_config
 from src.repository import flush_platform_states
 from src.rubika import start_rubika_bot
+from src.rubino_control import router as rubino_router, rubino_status_loop
 from src.telegram import rt as telegram_router
 from src.youtube_channels import watcher_loop
 
@@ -38,6 +39,11 @@ async def main() -> None:
         default=DefaultBotProperties(parse_mode=ParseMode.HTML),
     )
     bot.session.middleware(branding_request_middleware)
+
+    # Register the owner-only Rubino router before the general Telegram router
+    # so its FSM handlers receive the owner's replies first. This does not
+    # replace any existing Telegram or Rubika handlers.
+    dispatcher.include_router(rubino_router)
     dispatcher.include_router(telegram_router)
 
     # MAXRubika runs native long polling on its own event loop/thread so
@@ -48,15 +54,17 @@ async def main() -> None:
         # A Rubika library/token/API problem must never prevent Telegram startup.
         logger.exception("Rubika could not be initialized; continuing with Telegram")
         rubika_thread = None
+
     watcher = asyncio.create_task(watcher_loop(bot), name="youtube-channel-watcher")
     state_flusher = asyncio.create_task(_state_flush_loop(), name="platform-state-flusher")
+    rubino_status = asyncio.create_task(rubino_status_loop(bot), name="rubino-status-forwarder")
     try:
         await bot.delete_webhook(drop_pending_updates=False)
         await dispatcher.start_polling(bot, allowed_updates=dispatcher.resolve_used_update_types())
     finally:
-        for task in (watcher, state_flusher):
+        for task in (watcher, state_flusher, rubino_status):
             task.cancel()
-        for task in (watcher, state_flusher):
+        for task in (watcher, state_flusher, rubino_status):
             try:
                 await task
             except asyncio.CancelledError:
