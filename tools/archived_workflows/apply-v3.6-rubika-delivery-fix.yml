@@ -1,0 +1,54 @@
+name: Apply TLP v3.6 Rubika Delivery Fix
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tlp-v36-rubika-delivery-fix
+  cancel-in-progress: false
+
+jobs:
+  apply-fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout main with repository token
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.WORKFLOW_TOKEN }}
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Apply source-only Rubika fix
+        run: python tools/apply_v3_6_rubika_delivery_fix.py
+
+      - name: Run offline regression tests
+        run: python tools/test_v3_6_rubika_delivery_fix.py
+
+      - name: Validate Python and diff
+        run: |
+          python -m compileall -q src tools
+          git diff --check
+
+      - name: Commit and push only src/rubika.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.WORKFLOW_TOKEN }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/rubika.py
+          if git diff --cached --quiet; then
+            echo "src/rubika.py already contains the v3.6 fix."
+            exit 0
+          fi
+          git commit -m "Fix Rubika quality keypad and resilient delivery polling"
+          git push origin HEAD:main

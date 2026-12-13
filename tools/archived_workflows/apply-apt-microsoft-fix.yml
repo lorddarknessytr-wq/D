@@ -1,0 +1,72 @@
+name: Apply TLP APT Microsoft Repository Fix
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tlp-apt-microsoft-fix-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  patch:
+    name: Patch FFmpeg installation in both workflows
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check required repository token
+        env:
+          WORKFLOW_TOKEN: ${{ secrets.WORKFLOW_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "${WORKFLOW_TOKEN:-}" ]; then
+            echo "Secret WORKFLOW_TOKEN is missing. It must have Contents: Read and write and Workflows: Read and write for this repository."
+            exit 1
+          fi
+
+      - name: Checkout current branch
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
+          token: ${{ secrets.WORKFLOW_TOKEN }}
+          persist-credentials: true
+
+      - name: Validate patch script
+        run: python -m py_compile tools/fix_microsoft_apt_source.py
+
+      - name: Run hotfix regression tests
+        run: python tools/fix_microsoft_apt_source.py --self-test
+
+      - name: Apply Microsoft APT source fix
+        run: python tools/fix_microsoft_apt_source.py
+
+      - name: Verify both workflows are patched
+        run: python tools/fix_microsoft_apt_source.py --check
+
+      - name: Validate workflow YAML and diff
+        shell: bash
+        run: |
+          set -euo pipefail
+          ruby -e 'require "yaml"; ARGV.each { |f| YAML.load_file(f, aliases: true); puts "YAML syntax OK: #{f}" }' \
+            .github/workflows/telegram-bot.yml \
+            .github/workflows/youtube-download.yml \
+            .github/workflows/apply-apt-microsoft-fix.yml
+          git diff --check
+          git status --short
+
+      - name: Commit and push only the two patched workflows
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/workflows/telegram-bot.yml .github/workflows/youtube-download.yml
+          if git diff --cached --quiet; then
+            echo "Both workflow files are already fixed; no commit is necessary."
+            exit 0
+          fi
+          git commit -m "Fix FFmpeg APT update when Microsoft feed returns 403"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
