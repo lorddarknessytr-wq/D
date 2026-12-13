@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T20:52:27+00:00",
+  "updated_at": "2026-12-13T20:57:19+00:00",
   "global": {
     "preferred_quality": 1080,
     "batch_limit": 8,
@@ -85,6 +85,22 @@
       "created_at": "2026-12-13T17:05:53+00:00",
       "prepare_attempts": 1,
       "prepare_error": "DownloadError: ERROR: [youtube] a_ubfDu-kEg: Video unavailable. This content isn’t available."
+    },
+    {
+      "id": "18d55251e169478f9391d6dc148a0281",
+      "type": "upload_video",
+      "status": "queued",
+      "account_id": "77d50e6c88",
+      "youtube_url": "https://www.youtube.com/watch?v=a_ubfDu-kEg",
+      "youtube_id": "a_ubfDu-kEg",
+      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
+      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "channel_slug": "barbariio",
+      "channel_handle": "@Barbariio",
+      "quality": 1080,
+      "post_format": "Reels",
+      "publish_mode": "post",
+      "created_at": "2026-12-13T20:57:19+00:00"
     }
   ],
   "resume_token": "38ce143760044b0bbdc354f509b67872"
