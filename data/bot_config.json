@@ -7,7 +7,7 @@
       "handle": "@barbariio",
       "channel_id": "UC5Mh7pyEugsGMEXvtz2cMCw",
       "title": "Barbari",
-      "last_video_id": "SAAhucI4pbk",
+      "last_video_id": "lGx5uf4ga9Y",
       "watch_baseline_version": 3,
       "watch_started_at": "2026-12-12T11:42:23+03:30"
     }
@@ -16,5 +16,6 @@
   "forced_join_channels": {
     "telegram": "@TLP_Apps"
   },
-  "forced_join_links": {}
+  "forced_join_links": {},
+  "channel_archived_count": 1
 }
