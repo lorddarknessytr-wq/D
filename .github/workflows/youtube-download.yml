@@ -68,7 +68,7 @@ jobs:
             if "$VENV/bin/python" - <<'PY'
           import importlib.metadata as m
           import aiogram, yt_dlp, jdatetime, cryptography, PIL
-          assert m.version('yt-dlp') == '2026.12.06'
+          assert m.version('yt-dlp') == '2026.12.12'
           assert m.version('bgutil-ytdlp-pot-provider') == '2.0.2'
           PY
             then READY=true; fi
@@ -85,7 +85,7 @@ jobs:
             "$VENV/bin/python" - <<'PY'
           import importlib.metadata as m
           import aiogram, yt_dlp, jdatetime, cryptography, PIL
-          assert m.version('yt-dlp') == '2026.12.06'
+          assert m.version('yt-dlp') == '2026.12.12'
           assert m.version('bgutil-ytdlp-pot-provider') == '2.0.2'
           PY
             printf '%s' "$HASH" > "$MARKER"
