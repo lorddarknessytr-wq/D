@@ -1,13 +1,28 @@
 {
   "version": 1,
-  "updated_at": null,
+  "updated_at": "2026-12-13T15:59:34+00:00",
   "global": {
     "preferred_quality": 1080,
     "batch_limit": 8,
     "post_format": "Reels",
     "publish_mode": "post"
   },
-  "accounts": [],
+  "accounts": [
+    {
+      "id": "77d50e6c88",
+      "name": "@BarBariio_yt",
+      "username": "@BarBariio_yt",
+      "slug": "barbariio_yt",
+      "enabled": true,
+      "settings": {
+        "quality": 1080,
+        "format": "Reels",
+        "publish_mode": "post"
+      },
+      "channels": [],
+      "created_at": "2026-12-13T15:59:34+00:00"
+    }
+  ],
   "jobs": [],
   "resume_token": null
 }
