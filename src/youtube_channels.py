@@ -5,7 +5,6 @@ import asyncio
 import logging
 import os
 import re
-from html import unescape as html_unescape
 from datetime import datetime
 from zoneinfo import ZoneInfo
 import tempfile
@@ -238,28 +237,15 @@ def resolve_channel(reference: str) -> dict:
     }
 
 async def _notify_owner(bot: Bot, text: str) -> None:
-    """Notify the saved owner in Telegram and, when started, in Rubika PM too."""
-    sent = False
+    """Notify the saved owner in Telegram; Runflare handles Rubino publishing."""
     owner_chat_id = get_owner_chat_id()
-    if owner_chat_id:
-        try:
-            await bot.send_message(owner_chat_id, text[:4000])
-            sent = True
-        except Exception:
-            logger.exception("Could not notify Telegram owner about watched channel")
-    else:
+    if not owner_chat_id:
         logger.warning("Telegram owner chat ID is unknown; owner should send /start in Telegram.")
-
+        return
     try:
-        from src.rubika import notify_owner_in_rubika
-        plain = re.sub(r"</?(?:b|code|i|u)>", "", text)
-        plain = html_unescape(plain)
-        rubika_sent = await asyncio.to_thread(notify_owner_in_rubika, plain)
-        sent = sent or rubika_sent
+        await bot.send_message(owner_chat_id, text[:4000])
     except Exception:
-        logger.debug("Rubika owner notification is not available", exc_info=True)
-    if not sent:
-        logger.warning("No owner PM endpoint is available for channel notification.")
+        logger.exception("Could not notify Telegram owner about watched channel")
 
 
 def _is_permanently_unavailable_video_error(error: BaseException) -> bool:

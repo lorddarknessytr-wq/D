@@ -24,8 +24,8 @@ AUDIO_EXTENSIONS = {".mp3", ".m4a", ".opus", ".webm", ".wav"}
 COOKIE_FILE_ENV = "YOUTUBE_COOKIES_FILE"
 logger = logging.getLogger("src.downloader")
 
-# Both Telegram and Rubika import this module in the same process. A single
-# process-wide gate therefore throttles requests from both bots together.
+# Telegram's channel watcher and GitHub-side Rubino preparation share this
+# process. A single process-wide gate throttles all of their YouTube requests.
 _YOUTUBE_OPERATION_LOCK = threading.Lock()
 _YOUTUBE_LAST_OPERATION_AT = 0.0
 _YOUTUBE_COOLDOWN_UNTIL = 0.0
@@ -123,7 +123,7 @@ def _is_transient_network_error(error: BaseException, messages: list[str]) -> bo
 
 
 def _extend_youtube_cooldown(seconds: float, reason: str) -> None:
-    """Extend the shared pause used by Telegram, Rubika and the channel watcher."""
+    """Extend the shared pause used by Telegram and GitHub-side channel/pipeline jobs."""
     global _YOUTUBE_COOLDOWN_UNTIL
     delay = max(0.0, min(180.0, float(seconds)))
     with _YOUTUBE_OPERATION_LOCK:

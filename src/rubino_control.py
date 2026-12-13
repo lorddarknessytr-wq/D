@@ -276,7 +276,7 @@ def _preview_text(draft: dict) -> str:
         f"<b>قالب پست:</b> {html.quote(str(draft.get('post_format') or 'Reels')) if draft.get('publish_mode', 'post') == 'post' else 'برای استوری کاربرد ندارد'}\n"
         f"<b>کانال:</b> {html.quote(str(draft.get('channel_handle') or '-'))}\n"
         f"<b>لینک یوتیوب:</b> {html.quote(str(draft.get('youtube_url') or '-'))}\n\n"
-        + ("متن نهایی فقط در پست به‌عنوان کپشن ثبت می‌شود." if draft.get("publish_mode", "post") == "post" else "نکته: API فعلی MAXRubika برای استوری فیلد کپشن ندارد؛ متن در آرشیو GitHub ثبت می‌شود اما روی استوری نمایش داده نمی‌شود.")
+        + ("متن نهایی فقط در پست به‌عنوان کپشن ارسال می‌شود." if draft.get("publish_mode", "post") == "post" else "در حالت استوری، نمایش متن به قابلیت‌های انتشار روبینو در self-bot رانفلر وابسته است؛ متن همچنان در آرشیو GitHub نگه‌داری می‌شود.")
     )
 
 

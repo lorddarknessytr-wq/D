@@ -24,6 +24,7 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 from src.downloader import (
+    _run_ytdlp,
     download_video,
     extract_video_info,
     get_available_quality_sizes,
@@ -449,7 +450,6 @@ def _raw_channel_entries(channel: dict[str, Any]) -> list[dict[str, Any]]:
     playlist (UU + the channel ID suffix) is the canonical fallback. RSS is a
     final lightweight fallback when yt-dlp cannot read that playlist.
     """
-    import yt_dlp
     from src.youtube_channels import (
         _KNOWN_HANDLE_CHANNEL_IDS,
         _channel_id_from_page,
@@ -501,9 +501,10 @@ def _raw_channel_entries(channel: dict[str, Any]) -> list[dict[str, Any]]:
     # with UU. This avoids the brittle /videos tab extractor entirely.
     uploads_playlist_id = "UU" + channel_id[2:]
     playlist_url = f"https://www.youtube.com/playlist?list={uploads_playlist_id}"
+    # Keep channel scans on the same guarded yt-dlp path as individual videos.
+    # This applies the shared request cooldown, cookies, proxy, IPv4 policy,
+    # PO-token provider and network/rate-limit retry behavior consistently.
     options: dict[str, Any] = {
-        "quiet": True,
-        "no_warnings": True,
         "ignoreerrors": True,
         "extract_flat": "in_playlist",
         "skip_download": True,
@@ -513,16 +514,10 @@ def _raw_channel_entries(channel: dict[str, Any]) -> list[dict[str, Any]]:
         "extractor_retries": 3,
         "retries": 3,
     }
-    cookies = (os.getenv("YOUTUBE_COOKIES_FILE") or "").strip()
-    if cookies:
-        if not Path(cookies).is_file():
-            raise RuntimeError("فایل کوکی یوتیوب در مسیر تنظیم‌شده پیدا نشد.")
-        options["cookiefile"] = cookies
 
     errors: list[str] = []
     try:
-        with yt_dlp.YoutubeDL(options) as ydl:
-            result = ydl.extract_info(playlist_url, download=False)
+        result = _run_ytdlp(playlist_url, download=False, extra_options=options)
         if isinstance(result, dict):
             entries = [
                 item for item in (result.get("entries") or [])
@@ -658,6 +653,26 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
     return False
 
 
+def _has_pending_runflare_upload(
+    control: dict[str, Any], remote_state: dict[str, Any]
+) -> bool:
+    """Return True until every prepared upload reaches a terminal Runflare state.
+
+    Missing or temporarily unreadable remote state is deliberately treated as
+    pending; otherwise a network hiccup could cause the GitHub worker to queue
+    several large videos while Runflare is still processing the first one.
+    """
+    remote_jobs = remote_state.get("jobs") if isinstance(remote_state.get("jobs"), dict) else {}
+    for job in control.get("jobs", []):
+        if not isinstance(job, dict) or job.get("status") not in {"ready", "unknown"}:
+            continue
+        state_item = remote_jobs.get(str(job.get("id") or ""))
+        remote_status = state_item.get("status") if isinstance(state_item, dict) else None
+        if remote_status not in {"published", "failed"}:
+            return True
+    return False
+
+
 async def _sync_completed_and_find_work(bot: Any) -> tuple[dict[str, Any], dict[str, Any], dict[str, Any] | None]:
     remote_state = await asyncio.to_thread(_read_runflare_state)
     async with _CONTROL_LOCK:
@@ -667,13 +682,10 @@ async def _sync_completed_and_find_work(bot: Any) -> tuple[dict[str, Any], dict[
     if remote_state.get("paused"):
         return control, remote_state, None
     jobs = [x for x in control.get("jobs", []) if isinstance(x, dict)]
-    # Never prepare a second file while another prepared upload is still in
-    # Runflare's queue. This keeps the 8-upload safety stop meaningful.
-    for job in jobs:
-        if job.get("status") == "ready":
-            state_item = (remote_state.get("jobs") or {}).get(str(job.get("id") or ""), {})
-            if not isinstance(state_item, dict) or state_item.get("status") not in {"published", "failed"}:
-                return control, remote_state, None
+    # Do not prepare or enqueue another video while one prepared upload waits
+    # in Runflare. Unknown remote state is treated as pending for safety.
+    if _has_pending_runflare_upload(control, remote_state):
+        return control, remote_state, None
     now_epoch = int(time.time())
     def retry_is_due(item: dict[str, Any]) -> bool:
         try:
@@ -693,7 +705,7 @@ async def rubino_dispatch_loop(bot: Any) -> None:
     while True:
         try:
             control, remote_state, next_job = await _sync_completed_and_find_work(bot)
-            if remote_state.get("paused"):
+            if remote_state.get("paused") or _has_pending_runflare_upload(control, remote_state):
                 await asyncio.sleep(PIPELINE_POLL_SECONDS)
                 continue
             if next_job is not None:

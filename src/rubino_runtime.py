@@ -385,14 +385,14 @@ def install_runtime_patches() -> None:
     if not replaced:
         raise RuntimeError("Handler دکمهٔ روبینو پیدا نشد؛ نسخهٔ rubino_control.py با این Patch سازگار نیست.")
 
-    _patch_rubino_id_resolver()
-    _patch_maxrubika_poll_loop()
+    # GitHub Actions runs Telegram + preparation only. Final Rubino publication
+    # belongs to the separate Runflare self-bot; do not initialize MAXRubika here.
     _patch_downloader_and_pipeline()
     import src.rubino_pipeline as pipeline
     _install_channel_seed_cursor_fix(pipeline)
     pipeline.rubino_dispatch_loop = _resilient_rubino_dispatch_loop
     _INSTALLED = True
-    LOG.info("Rubino runtime reliability patches installed: new callback bubbles, local status cursor, Git retry, u0 GUID support, MAXRubika polling recovery")
+    LOG.info("Rubino runtime reliability patches installed: new callback bubbles, local status cursor, Git retry, guarded YouTube retries and single-file Runflare dispatch")
 
 
 def activate_pipeline_progress(bot: Any, loop: asyncio.AbstractEventLoop) -> None:
@@ -557,7 +557,7 @@ async def _resilient_rubino_dispatch_loop(bot: Any) -> None:
                 )
                 last_signature = signature
                 last_heartbeat = now_mono
-            if remote_state.get("paused"):
+            if remote_state.get("paused") or pipeline._has_pending_runflare_upload(control, remote_state):
                 await asyncio.sleep(pipeline.PIPELINE_POLL_SECONDS)
                 continue
 
