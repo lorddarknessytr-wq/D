@@ -1,11 +1,24 @@
-TLP Downloader D Rubino reliability patch v1.2.1
+TLP Downloader repository reliability update v1.3.0
 
-Replace:
+This update is based on the complete D-main source tree. It fixes GitHub-side YouTube channel scanning and Rubino queue dispatch, aligns the Actions workflow with the Telegram + GitHub preparation architecture, and archives legacy mutating patch workflows.
+
+Changed runtime/configuration files:
 - src/rubino_pipeline.py
+- src/rubino_runtime.py
+- src/downloader.py
 - src/rubino_control.py
+- src/youtube_channels.py
+- requirements.txt
+- .github/workflows/telegram-bot.yml
 
-Add:
+Changed tests/documentation:
 - tests/test_rubino_reliability.py
-- INSTALL_FA.md
+- tests/test_main_architecture.py
+- README.md
+- library/README.md
+- PATCH_MANIFEST.txt
+- tools/archived_workflows/README.md
 
-Do not replace main.py, the Telegram/downloader modules, workflow files, or any live rubino/*.json state files.
+Legacy one-time Actions workflows were moved intact from .github/workflows/ to tools/archived_workflows/. Their Python patch scripts remain in tools/ for historical reference; they are no longer exposed as manual Actions workflows because older patch scripts can overwrite newer source behavior.
+
+No existing rubino/*.json, state/*.json, data/*.json, user database, credentials, account settings, or queue records are intentionally modified. The Runflare self-bot executable source is maintained separately and is not included in this GitHub repository archive.
