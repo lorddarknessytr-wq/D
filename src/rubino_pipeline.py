@@ -1,0 +1,676 @@
+"""GitHub-side Rubino preparation pipeline.
+
+GitHub Actions is the only component that contacts YouTube, selects quality,
+downloads videos, builds captions, and archives media in rubino/<channel>/.
+Runflare only receives the committed raw GitHub file URL plus publish metadata.
+"""
+from __future__ import annotations
+
+import asyncio
+import hashlib
+import json
+import logging
+import os
+import re
+import shutil
+import subprocess
+import time
+import uuid
+from datetime import datetime, timezone
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from typing import Any
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
+
+from src.downloader import (
+    download_video,
+    extract_video_info,
+    get_available_quality_sizes,
+    normalize_youtube_url,
+)
+from src.owner import get_owner_chat_id
+from src.repository import MAX_GITHUB_FILE_BYTES, ROOT, _STORAGE_LOCK, commit_current_repo
+from src.rubino_control import _CONTROL_LOCK, _format_title, _safe_slug, load_control, save_control
+
+LOG = logging.getLogger("rubino-github-pipeline")
+RUBINO_DIR = ROOT / "rubino"
+DISPATCH_STATE_FILE = RUBINO_DIR / "dispatch_state.json"
+BRANCH = (os.getenv("GITHUB_REF_NAME") or "main").strip()
+REPOSITORY = (os.getenv("GITHUB_REPOSITORY") or "lorddarknessytr-wq/D").strip()
+MAX_GITHUB_VIDEO_BYTES = min(MAX_GITHUB_FILE_BYTES, 95 * 1024 * 1024)
+CHANNEL_SCAN_SECONDS = 120
+PIPELINE_POLL_SECONDS = 20
+
+
+def _now() -> str:
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def _read_json(path: Path, default: dict[str, Any]) -> dict[str, Any]:
+    try:
+        value = json.loads(path.read_text(encoding="utf-8-sig"))
+    except FileNotFoundError:
+        return default.copy()
+    except (OSError, json.JSONDecodeError) as exc:
+        raise RuntimeError(f"فایل {path.name} خراب یا غیرقابل‌خواندن است: {exc}") from exc
+    return value if isinstance(value, dict) else default.copy()
+
+
+def _atomic_json(path: Path, value: dict[str, Any]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    with temporary.open("w", encoding="utf-8") as stream:
+        json.dump(value, stream, ensure_ascii=False, indent=2)
+        stream.write("\n")
+        stream.flush()
+        os.fsync(stream.fileno())
+    os.replace(temporary, path)
+
+
+def _sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as stream:
+        for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def _final_caption(title: str, caption: str) -> str:
+    title_text = _format_title(str(title or "").strip())
+    caption_text = _format_title(str(caption or "").strip())
+    return "\n\n".join(part for part in (title_text, caption_text) if part)
+
+
+def _safe_positive_int(value: Any) -> int:
+    try:
+        return max(0, int(float(value or 0)))
+    except (TypeError, ValueError, OverflowError):
+        return 0
+
+
+def _safe_extension(path: Path) -> str:
+    extension = path.suffix.lower()
+    return extension if re.fullmatch(r"\.[a-z0-9]{1,8}", extension) else ".mkv"
+
+
+def _video_available_sizes(info: dict[str, Any]) -> list[int]:
+    sizes = get_available_quality_sizes(info)
+    values = []
+    for key in sizes:
+        try:
+            value = int(key)
+        except (TypeError, ValueError):
+            continue
+        if 144 <= value <= 4320:
+            values.append(value)
+    return sorted(set(values))
+
+
+def _choose_quality(info: dict[str, Any], requested: int) -> int:
+    available = _video_available_sizes(info)
+    if not available:
+        raise RuntimeError("هیچ کیفیت قابل‌دانلودی برای این ویدیو از یوتیوب دریافت نشد.")
+    if requested in available:
+        return requested
+    lower = [height for height in available if height < requested]
+    if lower:
+        return max(lower)
+    # If YouTube only exposes resolutions above the requested target, select
+    # the smallest available source rather than silently downgrading to audio.
+    return min(available)
+
+
+def _raw_file_url(relative_path: str) -> str:
+    safe_repo = REPOSITORY.strip("/")
+    safe_branch = BRANCH.strip("/")
+    path = "/".join(part for part in relative_path.replace("\\", "/").split("/") if part)
+    return f"https://raw.githubusercontent.com/{safe_repo}/{safe_branch}/{path}"
+
+
+def _blob_file_url(relative_path: str) -> str:
+    safe_repo = REPOSITORY.strip("/")
+    safe_branch = BRANCH.strip("/")
+    path = "/".join(part for part in relative_path.replace("\\", "/").split("/") if part)
+    return f"https://github.com/{safe_repo}/blob/{safe_branch}/{path}"
+
+
+def _ensure_archive_push(branch: str) -> None:
+    """Push only commits still ahead of remote, avoiding blind concurrent pushes."""
+    branch = (branch or "main").strip()
+    for attempt in range(3):
+        fetch = subprocess.run(
+            ["git", "fetch", "origin", branch], cwd=str(ROOT),
+            capture_output=True, text=True, timeout=180,
+        )
+        if fetch.returncode != 0:
+            raise RuntimeError("دریافت آخرین شاخهٔ GitHub ناموفق بود: " + (fetch.stderr or fetch.stdout)[-400:])
+        ahead = subprocess.run(
+            ["git", "rev-list", "--count", f"origin/{branch}..HEAD"], cwd=str(ROOT),
+            capture_output=True, text=True, timeout=60,
+        )
+        if ahead.returncode != 0:
+            raise RuntimeError("بررسی commitهای push نشده ناموفق بود: " + (ahead.stderr or ahead.stdout)[-300:])
+        try:
+            ahead_count = int((ahead.stdout or "0").strip() or "0")
+        except ValueError as exc:
+            raise RuntimeError("خروجی بررسی commitهای Git نامعتبر بود.") from exc
+        if ahead_count <= 0:
+            return
+        rebase = subprocess.run(
+            ["git", "rebase", f"origin/{branch}"], cwd=str(ROOT),
+            capture_output=True, text=True, timeout=180,
+        )
+        if rebase.returncode != 0:
+            subprocess.run(["git", "rebase", "--abort"], cwd=str(ROOT), capture_output=True, text=True, timeout=60)
+            raise RuntimeError("ادغام commitهای هم‌زمان GitHub ناموفق بود: " + (rebase.stderr or rebase.stdout)[-500:])
+        push = subprocess.run(
+            ["git", "push", "origin", f"HEAD:refs/heads/{branch}"], cwd=str(ROOT),
+            capture_output=True, text=True, timeout=180,
+        )
+        if push.returncode == 0:
+            return
+        if attempt == 2:
+            raise RuntimeError("ارسال نهایی آرشیو به GitHub ناموفق بود: " + (push.stderr or push.stdout)[-500:])
+    raise RuntimeError("ارسال commitهای آرشیو به GitHub تأیید نشد.")
+
+
+def _read_dispatch_state() -> dict[str, Any]:
+    state = _read_json(DISPATCH_STATE_FILE, {"version": 1, "channels": {}, "updated_at": None})
+    if not isinstance(state.get("channels"), dict):
+        state["channels"] = {}
+    return state
+
+
+def _save_dispatch_state(state: dict[str, Any]) -> tuple[bool, str]:
+    with _STORAGE_LOCK:
+        state["version"] = 1
+        state["updated_at"] = _now()
+        _atomic_json(DISPATCH_STATE_FILE, state)
+        return commit_current_repo(["rubino/dispatch_state.json"], "ذخیره وضعیت پایش کانال‌های روبینو")
+
+
+def _write_channel_archive(
+    video_path: Path,
+    *,
+    channel_slug: str,
+    info: dict[str, Any],
+    video_id: str,
+    youtube_url: str,
+    title: str,
+    caption: str,
+    final_caption: str,
+    requested_quality: int,
+    actual_quality: int,
+    publish_mode: str,
+    post_format: str,
+    job_id: str,
+) -> dict[str, Any]:
+    if not video_path.is_file() or video_path.stat().st_size <= 0:
+        raise RuntimeError("فایل ویدیوی دانلودشده وجود ندارد یا خالی است.")
+    size = video_path.stat().st_size
+    if size > MAX_GITHUB_VIDEO_BYTES:
+        raise ValueError(
+            f"حجم ویدیو {size / 1024 / 1024:.1f} مگابایت است؛ برای ثبت مستقیم در GitHub باید کمتر از ۹۵ مگابایت باشد."
+        )
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", REPOSITORY):
+        raise ValueError("GITHUB_REPOSITORY نامعتبر است؛ باید به‌شکل owner/repo باشد.")
+
+    channel_slug = _safe_slug(channel_slug, "unknown-channel")
+    video_id = re.sub(r"[^A-Za-z0-9_-]", "", str(video_id))
+    if not video_id:
+        raise ValueError("شناسهٔ ویدیوی یوتیوب معتبر نیست.")
+    extension = _safe_extension(video_path)
+    relative_dir = Path("rubino") / channel_slug
+    relative_file = relative_dir / f"{video_id}{extension}"
+    relative_index = relative_dir / "data.json"
+    absolute_file = ROOT / relative_file
+    absolute_index = ROOT / relative_index
+
+    with _STORAGE_LOCK:
+        absolute_file.parent.mkdir(parents=True, exist_ok=True)
+        index = _read_json(absolute_index, {
+            "version": 1,
+            "youtube_channel": channel_slug,
+            "updated_at": None,
+            "videos": [],
+        })
+        records = index.get("videos") if isinstance(index.get("videos"), list) else []
+        old = next(
+            (record for record in records if isinstance(record, dict) and str(record.get("youtube_id")) == video_id),
+            None,
+        )
+        # Reuse a previously archived, valid file for this YouTube ID. A new
+        # job may target a different Rubino page or publish mode without
+        # storing the same binary twice.
+        if old and absolute_file.is_file() and absolute_file.stat().st_size > 0:
+            existing_sha = str(old.get("sha256") or "")
+            actual_sha = _sha256(absolute_file)
+            if existing_sha and existing_sha != actual_sha:
+                raise RuntimeError("هش فایل آرشیوشده با data.json یکسان نیست؛ برای جلوگیری از ارسال فایل خراب متوقف شد.")
+        else:
+            shutil.copy2(video_path, absolute_file)
+        sha = _sha256(absolute_file)
+        raw_url = _raw_file_url(str(relative_file).replace("\\", "/"))
+        blob_url = _blob_file_url(str(relative_file).replace("\\", "/"))
+        upload_date = str(info.get("upload_date") or "")
+        record = {
+            "youtube_id": video_id,
+            "file": str(relative_file).replace("\\", "/"),
+            "file_url": raw_url,
+            "github_url": blob_url,
+            "title": title,
+            "caption": caption,
+            "final_caption": final_caption,
+            "publish_mode": publish_mode,
+            "post_format": post_format,
+            "date": _now(),
+            "upload_date": upload_date,
+            "youtube_url": youtube_url,
+            "quality": actual_quality,
+            "requested_quality": requested_quality,
+            "video_width": _safe_positive_int(info.get("width")),
+            "video_height": _safe_positive_int(info.get("height") or actual_quality),
+            "video_duration": _safe_positive_int(info.get("duration")),
+            "youtube_channel_title": str(info.get("channel") or info.get("uploader") or channel_slug),
+            "channel_handle": str(info.get("uploader_id") or ""),
+            "size_bytes": absolute_file.stat().st_size,
+            "sha256": sha,
+            "job_id": job_id,
+        }
+        if old:
+            records[records.index(old)] = record
+        else:
+            records.append(record)
+        index.update({
+            "version": 1,
+            "youtube_channel": channel_slug,
+            "updated_at": _now(),
+            "videos": records[-1000:],
+        })
+        _atomic_json(absolute_index, index)
+        ok, detail = commit_current_repo(
+            [str(relative_file).replace("\\", "/"), str(relative_index).replace("\\", "/")],
+            f"ذخیره ویدیوی روبینو {channel_slug}/{video_id}",
+        )
+        if not ok:
+            raise RuntimeError(f"آرشیو در مخزن D ثبت نشد؛ Runflare نباید فایل را مصرف کند. {detail}")
+        # commit_current_repo usually pushes on its own. Only push again if a
+        # previous transient failure left a local commit ahead of origin.
+        _ensure_archive_push(BRANCH)
+        return record
+
+
+def _prepare_job(job: dict[str, Any]) -> dict[str, Any]:
+    youtube_url = normalize_youtube_url(str(job.get("youtube_url") or ""))
+    requested_quality = int(job.get("quality") or 1080)
+    info = extract_video_info(youtube_url)
+    video_id = str(info.get("id") or job.get("youtube_id") or "").strip()
+    if not video_id:
+        raise RuntimeError("شناسهٔ ویدیوی یوتیوب از اطلاعات ویدیو دریافت نشد.")
+    if job.get("youtube_id") and str(job["youtube_id"]) != video_id:
+        raise RuntimeError("شناسهٔ ویدیو با لینک ثبت‌شده یکسان نیست؛ درخواست متوقف شد.")
+
+    selected_quality = _choose_quality(info, requested_quality)
+    title = _format_title(str(job.get("title") or info.get("title") or video_id))
+    caption = str(job.get("caption") or "").strip()
+    final_caption = _final_caption(title, caption)
+    publish_mode = str(job.get("publish_mode") or "post").strip().lower()
+    if publish_mode not in {"post", "story"}:
+        publish_mode = "post"
+    post_format = str(job.get("post_format") or "Reels")
+    if post_format not in {"Reels", "Simple"}:
+        post_format = "Reels"
+
+    with TemporaryDirectory(prefix="tlp-rubino-github-prepare-") as directory:
+        downloaded = download_video(youtube_url, selected_quality, directory, exact_quality=True)
+        downloaded = Path(downloaded)
+        if not downloaded.is_file() or downloaded.stat().st_size < 5000:
+            raise RuntimeError("دانلود ویدیوی یوتیوب کامل نشد یا فایل خروجی معتبر نیست.")
+        actual_quality = selected_quality
+        # The downloader's format planner may resolve a source resolution that
+        # differs from a thumbnail/default format in the metadata response.
+        selected_marker = info.get("_tlp_selected_resolution")
+        if selected_marker:
+            try:
+                actual_quality = int(selected_marker)
+            except (TypeError, ValueError):
+                pass
+        channel_id_hint = str(info.get("channel_id") or job.get("channel_id") or "").strip()
+        safe_fallback = f"channel-{channel_id_hint[-8:].lower()}" if channel_id_hint else f"video-{video_id[:8].lower()}"
+        channel_slug = _safe_slug(
+            str(job.get("channel_slug") or job.get("channel_handle") or info.get("uploader_id") or info.get("channel") or channel_id_hint),
+            safe_fallback,
+        )
+        record = _write_channel_archive(
+            downloaded,
+            channel_slug=channel_slug,
+            info=info,
+            video_id=video_id,
+            youtube_url=youtube_url,
+            title=title,
+            caption=caption,
+            final_caption=final_caption,
+            requested_quality=requested_quality,
+            actual_quality=actual_quality,
+            publish_mode=publish_mode,
+            post_format=post_format,
+            job_id=str(job.get("id") or ""),
+        )
+    return {
+        "status": "ready",
+        "youtube_id": video_id,
+        "title": title,
+        "caption": caption,
+        "final_caption": final_caption,
+        "file_name": Path(record["file"]).name,
+        "file_path": record["file"],
+        "file_url": record["file_url"],
+        "github_url": record["github_url"],
+        "sha256": record["sha256"],
+        "size_bytes": record["size_bytes"],
+        "quality": record["quality"],
+        "requested_quality": requested_quality,
+        "video_width": record.get("video_width") or 0,
+        "video_height": record.get("video_height") or actual_quality,
+        "video_duration": record.get("video_duration") or 0,
+        "publish_mode": publish_mode,
+        "post_format": post_format,
+        "prepared_at": _now(),
+        "youtube_url": youtube_url,
+        "channel_slug": record.get("youtube_channel") or job.get("channel_slug") or "manual",
+    }
+
+
+def _read_runflare_state() -> dict[str, Any]:
+    url = f"https://raw.githubusercontent.com/{REPOSITORY}/{BRANCH}/rubino/state.json?ts={int(time.time())}"
+    request = Request(url, headers={"User-Agent": "TLP-Rubino-GitHub-Pipeline/1.0", "Cache-Control": "no-cache"})
+    try:
+        with urlopen(request, timeout=15) as response:
+            value = json.loads(response.read().decode("utf-8-sig"))
+            return value if isinstance(value, dict) else {}
+    except HTTPError as exc:
+        if exc.code == 404:
+            return {}
+        LOG.warning("خواندن وضعیت Runflare ناموفق بود: HTTP %s", exc.code)
+        return {}
+    except (URLError, TimeoutError, OSError, json.JSONDecodeError):
+        LOG.warning("ارتباط با فایل state.json روبینو برقرار نشد", exc_info=True)
+        return {}
+
+
+def _sync_remote_completions(control: dict[str, Any], remote_state: dict[str, Any]) -> bool:
+    remote_jobs = remote_state.get("jobs") if isinstance(remote_state.get("jobs"), dict) else {}
+    changed = False
+    for job in control.get("jobs", []):
+        if not isinstance(job, dict):
+            continue
+        state_item = remote_jobs.get(str(job.get("id") or ""))
+        if not isinstance(state_item, dict):
+            continue
+        remote_status = str(state_item.get("status") or "")
+        if remote_status == "published" and job.get("status") != "published":
+            job.update({"status": "published", "published_at": state_item.get("updated_at") or _now()})
+            changed = True
+        elif remote_status == "failed" and job.get("status") not in {"failed", "published"}:
+            job.update({"status": "failed", "error": state_item.get("error") or "Runflare upload failed", "failed_at": _now()})
+            changed = True
+        elif remote_status == "unknown" and job.get("status") != "unknown":
+            job.update({"status": "unknown", "error": state_item.get("error") or "وضعیت انتشار نامشخص است."})
+            changed = True
+    return changed
+
+
+def _is_permanently_unavailable(error: BaseException) -> bool:
+    message = str(error or "").casefold().replace("’", "'").replace("‘", "'")
+    markers = (
+        "this content isn't available", "this content is not available", "this video is unavailable",
+        "video unavailable", "this video has been removed", "video has been removed",
+        "the uploader has made this video unavailable", "this is a private video", "private video",
+        "members-only content", "members only content", "not available in your country",
+    )
+    return any(marker in message for marker in markers)
+
+
+async def _notify_owner(bot: Any, message: str) -> None:
+    try:
+        owner_chat_id = await asyncio.to_thread(get_owner_chat_id)
+        if owner_chat_id:
+            await bot.send_message(owner_chat_id, message[:3500])
+    except Exception:
+        LOG.exception("اطلاع‌رسانی نتیجه آماده‌سازی به مالک تلگرام ناموفق بود")
+
+
+def _raw_channel_entries(channel: dict[str, Any]) -> list[dict[str, Any]]:
+    import yt_dlp
+
+    reference = str(channel.get("channel_id") or channel.get("reference") or channel.get("handle") or "").strip()
+    if not reference:
+        raise RuntimeError("شناسهٔ کانال یوتیوب خالی است.")
+    if re.fullmatch(r"UC[A-Za-z0-9_-]{22}", reference):
+        url = f"https://www.youtube.com/channel/{reference}/videos"
+    elif reference.startswith("@"):
+        url = f"https://www.youtube.com/{reference}/videos"
+    elif reference.startswith("http"):
+        url = reference.rstrip("/") + "/videos"
+    else:
+        url = f"https://www.youtube.com/@{reference.lstrip('@')}/videos"
+    options: dict[str, Any] = {
+        "quiet": True,
+        "no_warnings": True,
+        "ignoreerrors": True,
+        "extract_flat": "in_playlist",
+        "skip_download": True,
+        "playlistend": 1000,
+        "noplaylist": False,
+        "socket_timeout": 30,
+        "extractor_retries": 2,
+    }
+    cookies = (os.getenv("YOUTUBE_COOKIES_FILE") or "").strip()
+    if cookies:
+        if not Path(cookies).is_file():
+            raise RuntimeError("فایل کوکی یوتیوب در مسیر تنظیم‌شده پیدا نشد.")
+        options["cookiefile"] = cookies
+    with yt_dlp.YoutubeDL(options) as ydl:
+        result = ydl.extract_info(url, download=False)
+    if not isinstance(result, dict):
+        raise RuntimeError("yt-dlp فهرست کانال را دریافت نکرد.")
+    return [item for item in (result.get("entries") or []) if isinstance(item, dict) and item.get("id")]
+
+
+async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
+    state = await asyncio.to_thread(_read_dispatch_state)
+    accounts = [x for x in control.get("accounts", []) if isinstance(x, dict) and x.get("enabled", True)]
+    for account in accounts:
+        account_settings = account.get("settings") if isinstance(account.get("settings"), dict) else {}
+        for channel in account.get("channels", []):
+            if not isinstance(channel, dict) or not channel.get("enabled", True):
+                continue
+            channel_id = str(channel.get("channel_id") or channel.get("reference") or channel.get("handle") or "")
+            channel_slug = _safe_slug(str(channel.get("slug") or channel.get("handle") or channel_id), "manual")
+            key = f"{account.get('id')}:{channel_id or channel_slug}"
+            cursor = state.setdefault("channels", {}).setdefault(key, {
+                "last_video_id": None,
+                "seed_video_id": str(channel.get("seed_video_id") or ""),
+                "last_scan": 0,
+                "warned_seed_missing": False,
+            })
+            if time.time() - float(cursor.get("last_scan") or 0) < CHANNEL_SCAN_SECONDS:
+                continue
+            cursor["last_scan"] = time.time()
+            # Persist the scan timestamp in the runner workspace immediately.
+            # Do not push it on every empty scan; actual channel cursor changes
+            # are committed below. This prevents a full yt-dlp playlist fetch
+            # every 20-second pipeline tick while avoiding noisy commits.
+            _atomic_json(DISPATCH_STATE_FILE, state)
+            try:
+                entries = await asyncio.to_thread(_raw_channel_entries, channel)
+            except Exception as exc:
+                LOG.warning("بررسی کانال %s ناموفق بود: %s", channel_slug, exc)
+                cursor["last_error"] = f"{type(exc).__name__}: {exc}"[:500]
+                await asyncio.to_thread(_save_dispatch_state, state)
+                continue
+            ids = [str(item.get("id")) for item in entries if item.get("id")]
+            if not ids:
+                continue
+            last_id = str(cursor.get("last_video_id") or "")
+            seed_id = str(cursor.get("seed_video_id") or channel.get("seed_video_id") or "")
+            if last_id:
+                if last_id not in ids:
+                    was_already_blocked = bool(cursor.get("needs_manual_recovery"))
+                    cursor["needs_manual_recovery"] = True
+                    cursor["last_error"] = "آخرین شناسهٔ پردازش‌شده از فهرست اخیر کانال خارج شده است؛ برای جلوگیری از رد شدن ویدیوها، cursor خودکار جابه‌جا نشد."
+                    await asyncio.to_thread(_save_dispatch_state, state)
+                    if not was_already_blocked:
+                        await _notify_owner(bot, f"⚠️ پایش کانال {channel_slug} متوقف شد: شناسهٔ آخرین ویدیو در فهرست اخیر پیدا نشد. برای جلوگیری از رد شدن ویدیوها، کانال را بررسی کن.")
+                    continue
+                fresh = entries[:ids.index(last_id)]
+            else:
+                if not seed_id or seed_id not in ids:
+                    if not cursor.get("warned_seed_missing"):
+                        cursor["warned_seed_missing"] = True
+                        await asyncio.to_thread(_save_dispatch_state, state)
+                        await _notify_owner(bot, f"⚠️ ویدیوی شروع کانال {channel_slug} در ۱۰۰۰ ویدیوی اخیر پیدا نشد؛ هنوز هیچ ویدیویی از این کانال وارد صف نشده است.")
+                    continue
+                fresh = entries[:ids.index(seed_id) + 1]
+            if not fresh:
+                continue
+            # YouTube returns newest-first. The oldest unprocessed video is
+            # queued first so the channel is published in chronological order.
+            candidate = fresh[-1]
+            video_id = str(candidate["id"])
+            job_id = uuid.uuid5(uuid.NAMESPACE_URL, f"tlp-rubino-channel:{key}:{video_id}").hex
+            if any(str(item.get("id")) == job_id for item in control.get("jobs", []) if isinstance(item, dict)):
+                cursor["last_video_id"] = video_id
+                cursor["needs_manual_recovery"] = False
+                await asyncio.to_thread(_save_dispatch_state, state)
+                continue
+            publish_mode = str(account_settings.get("publish_mode") or (control.get("global") or {}).get("publish_mode") or "post")
+            if publish_mode not in {"post", "story"}:
+                publish_mode = "post"
+            job = {
+                "id": job_id,
+                "type": "upload_video",
+                "source": "youtube_channel",
+                "status": "queued",
+                "account_id": str(account.get("id") or ""),
+                "youtube_url": f"https://www.youtube.com/watch?v={video_id}",
+                "youtube_id": video_id,
+                "title": "",
+                "caption": str(channel.get("caption") or ""),
+                "channel_slug": channel_slug,
+                "channel_handle": str(channel.get("handle") or channel_slug),
+                "quality": int(account_settings.get("quality") or (control.get("global") or {}).get("preferred_quality") or 1080),
+                "post_format": str(account_settings.get("format") or (control.get("global") or {}).get("post_format") or "Reels"),
+                "publish_mode": publish_mode,
+                "created_at": _now(),
+            }
+            async with _CONTROL_LOCK:
+                current = load_control()
+                if not any(str(item.get("id")) == job_id for item in current.get("jobs", []) if isinstance(item, dict)):
+                    current.setdefault("jobs", []).append(job)
+                    current["jobs"] = current["jobs"][-500:]
+                    ok, detail = await asyncio.to_thread(save_control, current, f"افزودن ویدیوی جدید کانال {channel_slug} به صف روبینو")
+                    if not ok:
+                        raise RuntimeError(f"ثبت job کانال در GitHub ناموفق بود: {detail}")
+                control.clear()
+                control.update(current)
+            cursor["last_video_id"] = video_id
+            cursor["needs_manual_recovery"] = False
+            cursor["last_error"] = None
+            await asyncio.to_thread(_save_dispatch_state, state)
+            await _notify_owner(bot, f"📥 ویدیوی جدید کانال {channel_slug} شناسایی شد و در مخزن D برای آماده‌سازی قرار گرفت:\nhttps://www.youtube.com/watch?v={video_id}")
+            return True
+    return False
+
+
+async def _sync_completed_and_find_work(bot: Any) -> tuple[dict[str, Any], dict[str, Any], dict[str, Any] | None]:
+    remote_state = await asyncio.to_thread(_read_runflare_state)
+    async with _CONTROL_LOCK:
+        control = load_control()
+        if _sync_remote_completions(control, remote_state):
+            await asyncio.to_thread(save_control, control, "همگام‌سازی وضعیت انتشار روبینو")
+    if remote_state.get("paused"):
+        return control, remote_state, None
+    jobs = [x for x in control.get("jobs", []) if isinstance(x, dict)]
+    # Never prepare a second file while another prepared upload is still in
+    # Runflare's queue. This keeps the 8-upload safety stop meaningful.
+    for job in jobs:
+        if job.get("status") == "ready":
+            state_item = (remote_state.get("jobs") or {}).get(str(job.get("id") or ""), {})
+            if not isinstance(state_item, dict) or state_item.get("status") not in {"published", "failed"}:
+                return control, remote_state, None
+    now_epoch = int(time.time())
+    def retry_is_due(item: dict[str, Any]) -> bool:
+        try:
+            return int(item.get("retry_after") or 0) <= now_epoch
+        except (TypeError, ValueError):
+            return True
+    next_job = next((
+        item for item in jobs
+        if item.get("status") == "queued" and retry_is_due(item)
+    ), None)
+    return control, remote_state, next_job
+
+
+async def rubino_dispatch_loop(bot: Any) -> None:
+    """Prepare one file at a time on GitHub and pass only the committed URL to Runflare."""
+    LOG.info("GitHub-side Rubino preparation pipeline started for %s/%s", REPOSITORY, BRANCH)
+    while True:
+        try:
+            control, remote_state, next_job = await _sync_completed_and_find_work(bot)
+            if remote_state.get("paused"):
+                await asyncio.sleep(PIPELINE_POLL_SECONDS)
+                continue
+            if next_job is not None:
+                job_id = str(next_job.get("id") or "")
+                attempts = int(next_job.get("prepare_attempts") or 0) + 1
+                try:
+                    prepared = await asyncio.to_thread(_prepare_job, dict(next_job))
+                    async with _CONTROL_LOCK:
+                        current = load_control()
+                        stored = next((item for item in current.get("jobs", []) if isinstance(item, dict) and str(item.get("id")) == job_id), None)
+                        if stored is None:
+                            raise RuntimeError("درخواست هنگام آماده‌سازی از control.json حذف شده است؛ فایل آرشیو شد اما برای ارسال صف ثبت نشد.")
+                        stored.update(prepared)
+                        stored["prepare_attempts"] = attempts
+                        ok, detail = await asyncio.to_thread(save_control, current, "آماده‌سازی ویدیوی روبینو در GitHub")
+                        if not ok:
+                            raise RuntimeError(f"لینک ویدیو آماده شد اما ثبت job آماده در control.json ناموفق بود: {detail}")
+                    if int(prepared.get("quality") or 0) != int(prepared.get("requested_quality") or 0):
+                        await _notify_owner(
+                            bot,
+                            f"⚠️ کیفیت درخواستی موجود نبود.\nعنوان: {prepared.get('title')}\nکیفیت درخواستی: {prepared.get('requested_quality')}p\nکیفیت انتخاب‌شده در GitHub: {prepared.get('quality')}p\nویدیو بعد از آرشیو در مخزن D برای Runflare آماده شد.",
+                        )
+                    else:
+                        await _notify_owner(bot, f"✅ ویدیو در GitHub آماده شد و لینک آن برای Runflare ثبت شد.\nعنوان: {prepared.get('title')}\nکیفیت: {prepared.get('quality')}p\nآرشیو: {prepared.get('github_url')}\nشناسه صف: {job_id}")
+                except Exception as exc:
+                    LOG.exception("GitHub-side preparation failed for job %s", job_id)
+                    permanent = _is_permanently_unavailable(exc) or isinstance(exc, (ValueError, FileNotFoundError))
+                    async with _CONTROL_LOCK:
+                        current = load_control()
+                        stored = next((item for item in current.get("jobs", []) if isinstance(item, dict) and str(item.get("id")) == job_id), None)
+                        if stored is not None:
+                            stored["prepare_attempts"] = attempts
+                            if permanent or attempts >= 3:
+                                stored["status"] = "failed"
+                                stored["prepare_error"] = f"{type(exc).__name__}: {exc}"[:1000]
+                            else:
+                                stored["status"] = "queued"
+                                stored["retry_after"] = int(time.time()) + min(300, 30 * attempts)
+                            await asyncio.to_thread(save_control, current, "ثبت نتیجه آماده‌سازی ویدیوی روبینو")
+                    if permanent or attempts >= 3:
+                        await _notify_owner(bot, f"❌ آماده‌سازی ویدیو در مخزن D انجام نشد؛ Runflare چیزی دریافت نکرد.\nشناسه صف: {job_id}\nجزئیات: {type(exc).__name__}: {exc}")
+                    else:
+                        await _notify_owner(bot, f"⚠️ آماده‌سازی ویدیو در GitHub موقتاً ناموفق بود؛ بعداً دوباره تلاش می‌شود.\nشناسه صف: {job_id}\nتلاش: {attempts}/3\nجزئیات: {type(exc).__name__}: {exc}")
+                await asyncio.sleep(PIPELINE_POLL_SECONDS)
+                continue
+
+            # No manual job is pending and no prepared job awaits Runflare.
+            # Poll configured channels, but only while Runflare is not paused.
+            await _prepare_next_channel_job(bot, control)
+        except asyncio.CancelledError:
+            raise
+        except Exception:
+            LOG.exception("GitHub-side Rubino pipeline cycle failed")
+        await asyncio.sleep(PIPELINE_POLL_SECONDS)

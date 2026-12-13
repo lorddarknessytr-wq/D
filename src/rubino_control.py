@@ -61,7 +61,7 @@ def _default_control() -> dict:
     return {
         "version": 1,
         "updated_at": None,
-        "global": {"preferred_quality": 1080, "batch_limit": 8, "post_format": "Reels"},
+        "global": {"preferred_quality": 1080, "batch_limit": 8, "post_format": "Reels", "publish_mode": "post"},
         "accounts": [],
         "jobs": [],
         "resume_token": None,
@@ -183,7 +183,7 @@ def _available_heights(info: dict) -> list[int]:
 
 def _quality_keyboard(key: str, heights: list[int]) -> InlineKeyboardMarkup:
     # 1080p is offered as a preference even when the current metadata exposes
-    # only lower resolutions; the Runflare worker will select the best available.
+    # only lower resolutions; the GitHub-side pipeline selects and downloads the best available.
     choices = [1080]
     choices.extend(x for x in heights if x not in choices and x <= 2160)
     rows, row = [], []
@@ -204,6 +204,7 @@ def _preview_keyboard(key: str) -> InlineKeyboardMarkup:
         [InlineKeyboardButton(text="✅ تأیید و قرار دادن در صف", callback_data=f"rb:confirm:{key}")],
         [InlineKeyboardButton(text="✏️ ویرایش عنوان", callback_data=f"rb:edittitle:{key}"), InlineKeyboardButton(text="✏️ ویرایش کپشن", callback_data=f"rb:editcaption:{key}")],
         [InlineKeyboardButton(text="🎚 تغییر کیفیت", callback_data=f"rb:editquality:{key}")],
+        [InlineKeyboardButton(text="📤 تغییر نوع انتشار", callback_data=f"rb:editmode:{key}")],
         [InlineKeyboardButton(text="❌ لغو", callback_data=f"rb:draftcancel:{key}")],
     ])
 
@@ -220,11 +221,12 @@ def _preview_text(draft: dict) -> str:
         f"<b>عنوان:</b> {html.quote(title)}\n"
         f"<b>کپشن ذخیره‌شده:</b> {html.quote(caption)}\n"
         f"<b>متن نهایی انتشار:</b>\n{html.quote(final_caption)}\n\n"
-        f"<b>کیفیت درخواستی:</b> {int(draft.get('quality') or 1080)}p (در نبود آن، بهترین کیفیت پایین‌تر انتخاب می‌شود)\n"
-        f"<b>قالب انتشار:</b> {html.quote(str(draft.get('post_format') or 'Reels'))}\n"
+        f"<b>کیفیت درخواستی:</b> {int(draft.get('quality') or 1080)}p (دانلود در GitHub؛ در نبود آن بهترین کیفیت پایین‌تر انتخاب می‌شود)\n"
+        f"<b>نوع انتشار:</b> {'استوری' if draft.get('publish_mode') == 'story' else 'پست'}\n"
+        f"<b>قالب پست:</b> {html.quote(str(draft.get('post_format') or 'Reels')) if draft.get('publish_mode', 'post') == 'post' else 'برای استوری کاربرد ندارد'}\n"
         f"<b>کانال:</b> {html.quote(str(draft.get('channel_handle') or '-'))}\n"
         f"<b>لینک یوتیوب:</b> {html.quote(str(draft.get('youtube_url') or '-'))}\n\n"
-        "محتوای کپشن نهایی از عنوان بالا و کپشن ذخیره‌شده ساخته می‌شود."
+        + ("متن نهایی فقط در پست به‌عنوان کپشن ثبت می‌شود." if draft.get("publish_mode", "post") == "post" else "نکته: API فعلی MAXRubika برای استوری فیلد کپشن ندارد؛ متن در آرشیو GitHub ثبت می‌شود اما روی استوری نمایش داده نمی‌شود.")
     )
 
 
@@ -386,20 +388,26 @@ async def rubino_settings_panel(callback: CallbackQuery) -> None:
         await callback.answer("دسترسی غیرمجاز", show_alert=True)
         return
     control = load_control()
-    settings = control.setdefault("global", {"preferred_quality": 1080, "batch_limit": 8, "post_format": "Reels"})
+    settings = control.setdefault("global", {"preferred_quality": 1080, "batch_limit": 8, "post_format": "Reels", "publish_mode": "post"})
+    settings.setdefault("publish_mode", "post")
     quality = int(settings.get("preferred_quality") or 1080)
     post_format = str(settings.get("post_format") or "Reels")
+    publish_mode = str(settings.get("publish_mode") or "post")
+    mode_label = "استوری" if publish_mode == "story" else "پست"
     keyboard = InlineKeyboardMarkup(inline_keyboard=[
+        [InlineKeyboardButton(text=f"نوع انتشار فعلی: {mode_label}", callback_data="rb:settings")],
+        [InlineKeyboardButton(text="📌 پست", callback_data="rb:setmode:post"), InlineKeyboardButton(text="🟣 استوری", callback_data="rb:setmode:story")],
         [InlineKeyboardButton(text=f"کیفیت پیش‌فرض: {quality}p", callback_data="rb:settings")],
         [InlineKeyboardButton(text="1080p", callback_data="rb:setquality:1080"), InlineKeyboardButton(text="720p", callback_data="rb:setquality:720")],
         [InlineKeyboardButton(text="Reels", callback_data="rb:setformat:Reels"), InlineKeyboardButton(text="Simple", callback_data="rb:setformat:Simple")],
-        [InlineKeyboardButton(text=f"قالب فعلی: {post_format}", callback_data="rb:settings")],
+        [InlineKeyboardButton(text=f"قالب پست فعلی: {post_format}", callback_data="rb:settings")],
         [InlineKeyboardButton(text="↩️ بازگشت", callback_data="rb:home")],
     ])
     await callback.message.answer(
         "<b>تنظیمات پیش‌فرض روبینو</b>\n"
         "این تنظیمات برای کانال‌های جدید و پایش خودکار استفاده می‌شود. کیفیت هر ویدیوی دستی را هم جداگانه در زمان ارسال انتخاب می‌کنی.\n"
-        "بعد از نبود کیفیت انتخابی، بهترین کیفیت پایین‌تر انتخاب می‌شود.",
+        "نوع انتشار پیش‌فرض پست است؛ از همین‌جا می‌توانی استوری را انتخاب کنی. قالب Reels یا Simple فقط برای پست کاربرد دارد.\n"
+        "کیفیت ویدیو در GitHub Actions انتخاب و دانلود می‌شود؛ Runflare فقط فایل آماده را منتشر می‌کند.",
         reply_markup=keyboard,
     )
     await callback.answer()
@@ -424,6 +432,28 @@ async def set_global_quality(callback: CallbackQuery) -> None:
     await callback.answer("ذخیره شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
     if callback.message:
         await callback.message.answer(f"کیفیت پیش‌فرض روی {quality}p تنظیم شد.\n{html.quote(detail[:300])}")
+
+
+@router.callback_query(F.data.startswith("rb:setmode:"))
+async def set_global_publish_mode(callback: CallbackQuery) -> None:
+    if not _callback_owner_private(callback):
+        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        return
+    mode = callback.data.rsplit(":", 1)[-1]
+    if mode not in {"post", "story"}:
+        await callback.answer("نوع انتشار نامعتبر است", show_alert=True)
+        return
+    async with _CONTROL_LOCK:
+        control = load_control()
+        settings = control.setdefault("global", {})
+        settings["publish_mode"] = mode
+        for account in control.get("accounts", []):
+            account.setdefault("settings", {})["publish_mode"] = mode
+        ok, detail = await asyncio.to_thread(save_control, control, "تغییر نوع انتشار پیش‌فرض روبینو")
+    await callback.answer("ذخیره شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
+    if callback.message:
+        label = "پست" if mode == "post" else "استوری"
+        await callback.message.answer(f"نوع انتشار پیش‌فرض روی «{label}» تنظیم شد.\nبرای تغییر دوباره، از پنل تنظیمات روبینو استفاده کن.\n{html.quote(detail[:300])}")
 
 
 @router.callback_query(F.data.startswith("rb:setformat:"))
@@ -534,14 +564,19 @@ async def receive_account(message: Message, state: FSMContext) -> None:
             await message.answer("این حساب قبلاً ثبت شده است.")
             await state.clear()
             return
-        global_settings = control.setdefault("global", {"preferred_quality": 1080, "post_format": "Reels", "batch_limit": 8})
+        global_settings = control.setdefault("global", {"preferred_quality": 1080, "post_format": "Reels", "batch_limit": 8, "publish_mode": "post"})
+        global_settings.setdefault("publish_mode", "post")
         account = {
             "id": uuid.uuid4().hex[:10],
             "name": username,
             "username": username,
             "slug": _safe_slug(username),
             "enabled": True,
-            "settings": {"quality": int(global_settings.get("preferred_quality") or 1080), "format": str(global_settings.get("post_format") or "Reels")},
+            "settings": {
+                "quality": int(global_settings.get("preferred_quality") or 1080),
+                "format": str(global_settings.get("post_format") or "Reels"),
+                "publish_mode": str(global_settings.get("publish_mode") or "post"),
+            },
             "channels": [],
             "created_at": _now(),
         }
@@ -646,18 +681,19 @@ async def receive_upload_url(message: Message, state: FSMContext) -> None:
         "youtube_id": str(info.get("id") or ""),
         "title": title,
         "caption": str(saved_channel.get("caption") or "") if saved_channel else "",
-        "channel_slug": str(saved_channel.get("slug") or _safe_slug(channel_handle or channel_id, "manual")) if saved_channel else _safe_slug(channel_handle or channel_id, "manual"),
+        "channel_slug": str(saved_channel.get("slug") or _safe_slug(channel_handle or channel_id, (channel_id[-8:].lower() if channel_id else "manual"))) if saved_channel else _safe_slug(channel_handle or channel_id, (channel_id[-8:].lower() if channel_id else "manual")),
         "channel_handle": str(saved_channel.get("handle") or channel_handle) if saved_channel else channel_handle,
         "saved_channel_id": str(saved_channel.get("id")) if saved_channel else None,
-        "quality": 1080,
-        "post_format": str((account.get("settings") or {}).get("format") or "Reels"),
+        "quality": int((account.get("settings") or {}).get("quality") or (load_control().get("global") or {}).get("preferred_quality") or 1080),
+        "post_format": str((account.get("settings") or {}).get("format") or (load_control().get("global") or {}).get("post_format") or "Reels"),
+        "publish_mode": str((account.get("settings") or {}).get("publish_mode") or (load_control().get("global") or {}).get("publish_mode") or "post"),
         "heights": _available_heights(info),
         "created": time.time(),
     }
     _DRAFTS[draft_key] = draft
     await state.clear()
     await message.answer(
-        f"ویدیو شناسایی شد:\n<b>{html.quote(title)}</b>\n\nکیفیت موردنظر را انتخاب کن. 1080p اولویت است و در صورت نبود، Runflare بهترین کیفیت پایین‌تر را انتخاب می‌کند.",
+        f"ویدیو شناسایی شد:\n<b>{html.quote(title)}</b>\n\nکیفیت موردنظر را انتخاب کن. 1080p اولویت است؛ اگر موجود نبود GitHub Actions بهترین کیفیت پایین‌تر را دانلود می‌کند. Runflare فقط فایل آماده را منتشر می‌کند.",
         reply_markup=_quality_keyboard(draft_key, draft["heights"]),
     )
 
@@ -769,6 +805,21 @@ async def receive_edit_caption(message: Message, state: FSMContext) -> None:
     await state.clear()
 
 
+@router.callback_query(F.data.startswith("rb:editmode:"))
+async def edit_publish_mode(callback: CallbackQuery) -> None:
+    if not _callback_owner_private(callback):
+        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        return
+    key = callback.data.rsplit(":", 1)[-1]
+    draft = _DRAFTS.get(key)
+    if not draft:
+        await callback.answer("پیش‌نمایش منقضی شده", show_alert=True)
+        return
+    draft["publish_mode"] = "story" if draft.get("publish_mode") == "post" else "post"
+    await callback.message.answer(_preview_text(draft), reply_markup=_preview_keyboard(key))
+    await callback.answer("نوع انتشار تغییر کرد")
+
+
 @router.callback_query(F.data.startswith("rb:confirm:"))
 async def confirm_upload(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
@@ -792,6 +843,7 @@ async def confirm_upload(callback: CallbackQuery) -> None:
         "channel_handle": draft["channel_handle"],
         "quality": int(draft.get("quality") or 1080),
         "post_format": str(draft.get("post_format") or "Reels"),
+        "publish_mode": str(draft.get("publish_mode") or "post"),
         "created_at": _now(),
     }
     async with _CONTROL_LOCK:
@@ -809,7 +861,7 @@ async def confirm_upload(callback: CallbackQuery) -> None:
     _DRAFTS.pop(key, None)
     await callback.answer("درخواست ثبت شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
     await callback.message.answer(
-        f"{'✅ درخواست در صف Runflare ثبت شد.' if ok else '⚠️ فایل محلی ذخیره شد اما Push به GitHub ناموفق بود.'}\n"
+        f"{'✅ درخواست برای آماده‌سازی در GitHub Actions ثبت شد.' if ok else '⚠️ فایل محلی ذخیره شد اما Push به GitHub ناموفق بود.'}\n"
         f"عنوان: <b>{html.quote(job['title'])}</b>\nشناسه صف: <code>{job['id']}</code>\n{html.quote(detail[:400])}"
     )
 
