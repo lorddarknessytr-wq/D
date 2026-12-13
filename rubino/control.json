@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "updated_at": null,
+  "global": {
+    "preferred_quality": 1080,
+    "batch_limit": 8,
+    "post_format": "Reels"
+  },
+  "accounts": [],
+  "jobs": [],
+  "resume_token": null
+}

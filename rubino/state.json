@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "updated_at": null,
+  "paused": false,
+  "pause_reason": null,
+  "batch_count": 0,
+  "resume_token": null,
+  "seen_resume_token": null,
+  "jobs": {},
+  "channels": {}
+}
