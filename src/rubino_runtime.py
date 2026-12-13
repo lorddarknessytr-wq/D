@@ -529,13 +529,34 @@ async def _resilient_rubino_dispatch_loop(bot: Any) -> None:
     import src.rubino_pipeline as pipeline
 
     LOG.info(
-        "GitHub-side Rubino preparation pipeline v1.2.2 started for %s/%s",
+        "GitHub-side Rubino preparation pipeline v1.2.3 started for %s/%s (Telegram + Actions only)",
         pipeline.REPOSITORY,
         pipeline.BRANCH,
     )
+    last_heartbeat = 0.0
+    last_signature = None
     while True:
         try:
             control, remote_state, next_job = await pipeline._sync_completed_and_find_work(bot)
+            jobs = [item for item in (control.get("jobs") or []) if isinstance(item, dict)]
+            status_counts = {}
+            for item in jobs:
+                key = str(item.get("status") or "missing")
+                status_counts[key] = status_counts.get(key, 0) + 1
+            enabled_channels = sum(
+                1 for account in (control.get("accounts") or []) if isinstance(account, dict) and account.get("enabled", True)
+                for channel in (account.get("channels") or []) if isinstance(channel, dict) and channel.get("enabled", True)
+            )
+            signature = (tuple(sorted(status_counts.items())), bool(remote_state.get("paused")), enabled_channels, str((next_job or {}).get("id") or ""))
+            now_mono = time.monotonic()
+            if signature != last_signature or now_mono - last_heartbeat >= 90:
+                LOG.info(
+                    "Rubino Actions heartbeat: jobs=%s statuses=%s enabled_channels=%s remote_paused=%s next_job=%s",
+                    len(jobs), status_counts, enabled_channels, bool(remote_state.get("paused")),
+                    (next_job or {}).get("id") if next_job else "none; scanning channel uploads/RSS",
+                )
+                last_signature = signature
+                last_heartbeat = now_mono
             if remote_state.get("paused"):
                 await asyncio.sleep(pipeline.PIPELINE_POLL_SECONDS)
                 continue
