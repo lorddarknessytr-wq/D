@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T13:12:33+00:00",
+  "updated_at": "2026-12-13T13:16:34+00:00",
   "events": [
     {
       "id": "be684f14adf64574a90f27f202ba3a37",
@@ -8,6 +8,14 @@
       "type": "error",
       "message": "❌ پردازش ویدیوی d60a986eb03a4fc3bf49b6f1507941b1 ناموفق بود: DownloadError: ERROR: [youtube] lGx5uf4ga9Y: Unable to download API page: [Errno 104] Connection reset by peer (caused by TransportError('[Errno 104] Connection reset by peer'))",
       "job_id": "d60a986eb03a4fc3bf49b6f1507941b1",
+      "youtube_url": "https://www.youtube.com/watch?v=lGx5uf4ga9Y"
+    },
+    {
+      "id": "128fbade8f7e4caab4d247f00608ba54",
+      "time": "2026-12-13T13:16:34+00:00",
+      "type": "error",
+      "message": "❌ پردازش ویدیوی 3e7ad65beac542e1b629580f13fe0a5d ناموفق بود: DownloadError: ERROR: [youtube] lGx5uf4ga9Y: Unable to download API page: [Errno 104] Connection reset by peer (caused by TransportError('[Errno 104] Connection reset by peer'))",
+      "job_id": "3e7ad65beac542e1b629580f13fe0a5d",
       "youtube_url": "https://www.youtube.com/watch?v=lGx5uf4ga9Y"
     }
   ]
