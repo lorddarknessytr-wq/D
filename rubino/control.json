@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T17:00:49+00:00",
+  "updated_at": "2026-12-13T17:01:23+00:00",
   "global": {
     "preferred_quality": 1080,
     "batch_limit": 8,
@@ -68,5 +68,5 @@
       "error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}"
     }
   ],
-  "resume_token": "16ef23f77be84136b5d127a6cb80f9b4"
+  "resume_token": "e6633d6c0dda448cac853b58921fceb6"
 }
