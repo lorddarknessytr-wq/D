@@ -4,6 +4,7 @@ from __future__ import annotations
 import asyncio
 import json
 import logging
+from html import escape as _html_escape
 import os
 import re
 import time
@@ -34,6 +35,55 @@ import src.keyboards as _keyboards
 
 logger = logging.getLogger(__name__)
 router = Router(name="rubino-control")
+
+
+_OWNER_PANEL_MESSAGE: tuple[int, int] | None = None
+
+
+async def _save_prompt_target(state: FSMContext, message: Message | None) -> None:
+    if message is None:
+        return
+    chat = getattr(message, "chat", None)
+    message_id = getattr(message, "message_id", None)
+    if chat is not None and message_id is not None:
+        await state.update_data(prompt_chat_id=chat.id, prompt_message_id=message_id)
+
+
+async def _update_input_prompt(message: Message, data: dict, text: str, **kwargs):
+    """Update the original instruction bubble after user input; never delete the user's text."""
+    kwargs.setdefault("reply_markup", InlineKeyboardMarkup(inline_keyboard=[]))
+    chat_id = data.get("prompt_chat_id")
+    message_id = data.get("prompt_message_id")
+    if chat_id and message_id:
+        try:
+            return await message.bot.edit_message_text(
+                chat_id=int(chat_id), message_id=int(message_id), text=text, **kwargs
+            )
+        except Exception as exc:
+            if "message is not modified" in str(exc).casefold():
+                return None
+            logger.debug("Could not update input prompt; keeping the user message: %s", exc)
+    return await message.answer(text, **kwargs)
+
+
+async def _edit_callback_message(message: Message | None, text: str, **kwargs):
+    """Update the existing inline-menu bubble instead of creating a new one.
+
+    For text-input steps, the prompt is edited in place and intentionally kept
+    visible. Old buttons are cleared unless the next menu supplies new buttons.
+    If Telegram refuses an edit, send a fallback but never delete a needed prompt.
+    """
+    kwargs.setdefault("reply_markup", InlineKeyboardMarkup(inline_keyboard=[]))
+    if message is None:
+        return None
+    try:
+        return await message.edit_text(text, **kwargs)
+    except Exception as exc:
+        if "message is not modified" in str(exc).casefold():
+            return message
+        logger.debug("Could not edit Rubino inline-menu message; keeping fallback prompt: %s", exc)
+        return await message.answer(text, **kwargs)
+
 ROOT = Path.cwd()
 RUBINO_DIR = ROOT / "rubino"
 CONTROL_FILE = RUBINO_DIR / "control.json"
@@ -251,10 +301,22 @@ async def open_rubino_panel(message: Message, state: FSMContext) -> None:
     await _remember(message)
     control = load_control()
     accounts = control.get("accounts", [])
-    await message.answer(
-        f"<b>مدیریت روبینو</b>\nحساب‌های ثبت‌شده: {len(accounts)}\nویدیوهای در صف: {sum(1 for x in control.get('jobs', []) if x.get('status') == 'queued')}",
-        reply_markup=_panel_keyboard(),
+    global _OWNER_PANEL_MESSAGE
+    panel_text = (
+        f"<b>مدیریت روبینو</b>\nحساب‌های ثبت‌شده: {len(accounts)}\n"
+        f"ویدیوهای در صف: {sum(1 for x in control.get('jobs', []) if x.get('status') == 'queued')}"
     )
+    if _OWNER_PANEL_MESSAGE and _OWNER_PANEL_MESSAGE[0] == message.chat.id:
+        try:
+            await message.bot.edit_message_text(
+                chat_id=_OWNER_PANEL_MESSAGE[0], message_id=_OWNER_PANEL_MESSAGE[1],
+                text=panel_text, reply_markup=_panel_keyboard(),
+            )
+            return
+        except Exception:
+            pass
+    panel_message = await message.answer(panel_text, reply_markup=_panel_keyboard())
+    _OWNER_PANEL_MESSAGE = (message.chat.id, panel_message.message_id)
 
 
 @router.message(F.chat.type == "private", F.text == "/rubino_status", _owner_private)
@@ -277,16 +339,36 @@ async def list_accounts(callback: CallbackQuery) -> None:
     control = load_control()
     accounts = control.get("accounts", [])
     if not accounts:
-        await callback.message.answer("هنوز حسابی اضافه نشده است.", reply_markup=_panel_keyboard())
+        await _edit_callback_message(callback.message, "هنوز حسابی اضافه نشده است.", reply_markup=_panel_keyboard())
     else:
-        for account in accounts:
-            channels = account.get("channels", [])
-            enabled = "فعال" if account.get("enabled", True) else "غیرفعال"
-            await callback.message.answer(
-                f"<b>{html.quote(str(account.get('name') or account.get('username') or account.get('id')))}</b>\n"
-                f"شناسه: <code>{html.quote(str(account.get('id')))}</code>\nوضعیت: {enabled}\nکانال‌های یوتیوب: {len(channels)}",
-                reply_markup=_account_keyboard(account),
-            )
+        rows = []
+        for account in accounts[:50]:
+            name = str(account.get("name") or account.get("username") or account.get("id"))
+            status = "🟢" if account.get("enabled", True) else "⚪"
+            rows.append([InlineKeyboardButton(text=f"{status} {name}"[:60], callback_data=f"rb:account:{account['id']}")])
+        rows.append([InlineKeyboardButton(text="↩️ بازگشت", callback_data="rb:home")])
+        await _edit_callback_message(callback.message, "<b>حساب‌های روبینو</b>\nبرای مدیریت هر صفحه، آن را انتخاب کن:", reply_markup=InlineKeyboardMarkup(inline_keyboard=rows))
+    await callback.answer()
+
+
+@router.callback_query(F.data.startswith("rb:account:"))
+async def show_account(callback: CallbackQuery) -> None:
+    if not _callback_owner_private(callback):
+        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        return
+    account_id = callback.data.split(":", 2)[2]
+    account = _find_account(load_control(), account_id)
+    if not account:
+        await callback.answer("حساب پیدا نشد", show_alert=True)
+        return
+    channels = account.get("channels", [])
+    enabled = "فعال" if account.get("enabled", True) else "غیرفعال"
+    await _edit_callback_message(
+        callback.message,
+        f"<b>{html.quote(str(account.get('name') or account.get('username') or account.get('id')))}</b>\n"
+        f"شناسه: <code>{html.quote(str(account.get('id')))}</code>\nوضعیت: {enabled}\nکانال‌های یوتیوب: {len(channels)}",
+        reply_markup=_account_keyboard(account),
+    )
     await callback.answer()
 
 
@@ -297,7 +379,8 @@ async def add_account_start(callback: CallbackQuery, state: FSMContext) -> None:
         return
     await state.clear()
     await state.set_state(RubinoState.add_account)
-    await callback.message.answer("نام کاربری یا شناسه صفحه روبینو را بفرست؛ مثلاً <code>@my_page</code>.")
+    await _save_prompt_target(state, callback.message)
+    await _edit_callback_message(callback.message, "نام کاربری یا شناسه صفحه روبینو را بفرست؛ مثلاً <code>@my_page</code>.")
     await callback.answer()
 
 
@@ -317,7 +400,11 @@ async def toggle_account(callback: CallbackQuery) -> None:
         ok, detail = await asyncio.to_thread(save_control, control, "تغییر وضعیت حساب روبینو")
     await callback.answer("ذخیره شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
     if callback.message:
-        await callback.message.answer(f"حساب {html.quote(str(account.get('username')))} {'فعال' if account['enabled'] else 'غیرفعال'} شد.\n{html.quote(detail[:300])}")
+        await _edit_callback_message(
+            callback.message,
+            f"حساب {html.quote(str(account.get('username')))} {'فعال' if account['enabled'] else 'غیرفعال'} شد.\n{html.quote(detail[:300])}",
+            reply_markup=_account_keyboard(account),
+        )
 
 
 @router.callback_query(F.data.startswith("rb:upload:"))
@@ -333,7 +420,8 @@ async def start_upload_for_account(callback: CallbackQuery, state: FSMContext) -
     await state.clear()
     await state.update_data(account_id=account_id)
     await state.set_state(RubinoState.upload_url)
-    await callback.message.answer("لینک ویدیوی یوتیوب را بفرست تا عنوان و کیفیت‌های موجود بررسی شود.")
+    await _save_prompt_target(state, callback.message)
+    await _edit_callback_message(callback.message, "لینک ویدیوی یوتیوب را بفرست تا عنوان و کیفیت‌های موجود بررسی شود.")
     await callback.answer()
 
 
@@ -350,7 +438,8 @@ async def add_channel_start(callback: CallbackQuery, state: FSMContext) -> None:
     await state.clear()
     await state.update_data(account_id=account_id)
     await state.set_state(RubinoState.add_channel_seed)
-    await callback.message.answer("لینک یک ویدیوی کانال یوتیوب را بفرست. خود همان ویدیو و ویدیوهای جدیدتر از آن به‌ترتیب وارد صف می‌شوند.")
+    await _save_prompt_target(state, callback.message)
+    await _edit_callback_message(callback.message, "لینک یک ویدیوی کانال یوتیوب را بفرست. خود همان ویدیو و ویدیوهای جدیدتر از آن به‌ترتیب وارد صف می‌شوند.")
     await callback.answer()
 
 
@@ -361,10 +450,11 @@ async def choose_upload_account(callback: CallbackQuery) -> None:
         return
     accounts = [x for x in load_control().get("accounts", []) if x.get("enabled", True)]
     if not accounts:
-        await callback.message.answer("ابتدا یک حساب روبینو اضافه و فعال کن.")
+        await _edit_callback_message(callback.message, "ابتدا یک حساب روبینو اضافه و فعال کن.")
     else:
         rows = [[InlineKeyboardButton(text=str(x.get("name") or x.get("username"))[:60], callback_data=f"rb:upload:{x['id']}")] for x in accounts]
-        await callback.message.answer("ویدیو در کدام صفحه روبینو منتشر شود؟", reply_markup=InlineKeyboardMarkup(inline_keyboard=rows))
+        rows.append([InlineKeyboardButton(text="↩️ بازگشت", callback_data="rb:home")])
+        await _edit_callback_message(callback.message, "ویدیو در کدام صفحه روبینو منتشر شود؟", reply_markup=InlineKeyboardMarkup(inline_keyboard=rows))
     await callback.answer()
 
 
@@ -375,10 +465,11 @@ async def choose_channel_account(callback: CallbackQuery) -> None:
         return
     accounts = [x for x in load_control().get("accounts", []) if x.get("enabled", True)]
     if not accounts:
-        await callback.message.answer("ابتدا یک حساب روبینو اضافه و فعال کن.")
+        await _edit_callback_message(callback.message, "ابتدا یک حساب روبینو اضافه و فعال کن.")
     else:
         rows = [[InlineKeyboardButton(text=str(x.get("name") or x.get("username"))[:60], callback_data=f"rb:channel:{x['id']}")] for x in accounts]
-        await callback.message.answer("کانال یوتیوب به کدام صفحه روبینو متصل شود؟", reply_markup=InlineKeyboardMarkup(inline_keyboard=rows))
+        rows.append([InlineKeyboardButton(text="↩️ بازگشت", callback_data="rb:home")])
+        await _edit_callback_message(callback.message, "کانال یوتیوب به کدام صفحه روبینو متصل شود؟", reply_markup=InlineKeyboardMarkup(inline_keyboard=rows))
     await callback.answer()
 
 
@@ -403,7 +494,7 @@ async def rubino_settings_panel(callback: CallbackQuery) -> None:
         [InlineKeyboardButton(text=f"قالب پست فعلی: {post_format}", callback_data="rb:settings")],
         [InlineKeyboardButton(text="↩️ بازگشت", callback_data="rb:home")],
     ])
-    await callback.message.answer(
+    await _edit_callback_message(callback.message, 
         "<b>تنظیمات پیش‌فرض روبینو</b>\n"
         "این تنظیمات برای کانال‌های جدید و پایش خودکار استفاده می‌شود. کیفیت هر ویدیوی دستی را هم جداگانه در زمان ارسال انتخاب می‌کنی.\n"
         "نوع انتشار پیش‌فرض پست است؛ از همین‌جا می‌توانی استوری را انتخاب کنی. قالب Reels یا Simple فقط برای پست کاربرد دارد.\n"
@@ -431,7 +522,7 @@ async def set_global_quality(callback: CallbackQuery) -> None:
         ok, detail = await asyncio.to_thread(save_control, control, "تغییر کیفیت پیش‌فرض روبینو")
     await callback.answer("ذخیره شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
     if callback.message:
-        await callback.message.answer(f"کیفیت پیش‌فرض روی {quality}p تنظیم شد.\n{html.quote(detail[:300])}")
+        await _edit_callback_message(callback.message, f"کیفیت پیش‌فرض روی {quality}p تنظیم شد.\n{html.quote(detail[:300])}")
 
 
 @router.callback_query(F.data.startswith("rb:setmode:"))
@@ -453,7 +544,7 @@ async def set_global_publish_mode(callback: CallbackQuery) -> None:
     await callback.answer("ذخیره شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
     if callback.message:
         label = "پست" if mode == "post" else "استوری"
-        await callback.message.answer(f"نوع انتشار پیش‌فرض روی «{label}» تنظیم شد.\nبرای تغییر دوباره، از پنل تنظیمات روبینو استفاده کن.\n{html.quote(detail[:300])}")
+        await _edit_callback_message(callback.message, f"نوع انتشار پیش‌فرض روی «{label}» تنظیم شد.\nبرای تغییر دوباره، از پنل تنظیمات روبینو استفاده کن.\n{html.quote(detail[:300])}")
 
 
 @router.callback_query(F.data.startswith("rb:setformat:"))
@@ -473,7 +564,7 @@ async def set_global_format(callback: CallbackQuery) -> None:
         ok, detail = await asyncio.to_thread(save_control, control, "تغییر قالب پیش‌فرض روبینو")
     await callback.answer("ذخیره شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
     if callback.message:
-        await callback.message.answer(f"قالب پیش‌فرض روی {post_format} تنظیم شد.\n{html.quote(detail[:300])}")
+        await _edit_callback_message(callback.message, f"قالب پیش‌فرض روی {post_format} تنظیم شد.\n{html.quote(detail[:300])}")
 
 
 @router.callback_query(F.data == "rb:status")
@@ -491,7 +582,7 @@ async def rubino_status_panel(callback: CallbackQuery) -> None:
         [InlineKeyboardButton(text="🔄 تازه‌سازی", callback_data="rb:status")],
         [InlineKeyboardButton(text="↩️ بازگشت", callback_data="rb:home")],
     ])
-    await callback.message.answer("<b>وضعیت روبینو</b>\n" + html.quote("\n".join(lines)), reply_markup=keyboard)
+    await _edit_callback_message(callback.message, "<b>وضعیت روبینو</b>\n" + html.quote("\n".join(lines)), reply_markup=keyboard)
     await callback.answer()
 
 
@@ -506,13 +597,13 @@ async def resume_queue(callback: CallbackQuery) -> None:
         ok, detail = await asyncio.to_thread(save_control, control, "درخواست ادامه صف روبینو")
     await callback.answer("فرمان ادامه ثبت شد" if ok else "ذخیره محلی انجام شد ولی Push ناموفق بود", show_alert=not ok)
     if callback.message:
-        await callback.message.answer("درخواست ادامه به Runflare فرستاده شد.\n" + html.quote(detail[:350]))
+        await _edit_callback_message(callback.message, "درخواست ادامه به Runflare فرستاده شد.\n" + html.quote(detail[:350]))
 
 
 @router.callback_query(F.data == "rb:home")
 async def rubino_home(callback: CallbackQuery) -> None:
     if _callback_owner_private(callback):
-        await callback.message.answer("مدیریت روبینو", reply_markup=_panel_keyboard())
+        await _edit_callback_message(callback.message, "مدیریت روبینو", reply_markup=_panel_keyboard())
     await callback.answer()
 
 
@@ -528,10 +619,10 @@ async def account_caption_start(callback: CallbackQuery, state: FSMContext) -> N
         return
     channels = account.get("channels", [])
     if not channels:
-        await callback.message.answer("برای این حساب هنوز کانالی ثبت نشده است.")
+        await _edit_callback_message(callback.message, "برای این حساب هنوز کانالی ثبت نشده است.")
     else:
         rows = [[InlineKeyboardButton(text=str(x.get("handle") or x.get("title") or x.get("slug"))[:60], callback_data=f"rb:chcaption:{account_id}:{x['id']}")] for x in channels]
-        await callback.message.answer("کپشن کدام کانال را تغییر بدهم؟", reply_markup=InlineKeyboardMarkup(inline_keyboard=rows))
+        await _edit_callback_message(callback.message, "کپشن کدام کانال را تغییر بدهم؟", reply_markup=InlineKeyboardMarkup(inline_keyboard=rows))
     await callback.answer()
 
 
@@ -544,7 +635,8 @@ async def edit_channel_caption_start(callback: CallbackQuery, state: FSMContext)
     await state.clear()
     await state.update_data(account_id=account_id, channel_id=channel_id)
     await state.set_state(RubinoState.edit_caption)
-    await callback.message.answer("کپشن جدید این کانال را بفرست. این کپشن برای آپلودهای بعدی همین کانال ذخیره می‌شود؛ برای پاک‌کردن، فقط /clear بفرست.")
+    await _save_prompt_target(state, callback.message)
+    await _edit_callback_message(callback.message, "کپشن جدید این کانال را بفرست. این کپشن برای آپلودهای بعدی همین کانال ذخیره می‌شود؛ برای پاک‌کردن، فقط /clear بفرست.")
     await callback.answer()
 
 
@@ -553,16 +645,16 @@ async def receive_account(message: Message, state: FSMContext) -> None:
     if not _owner_private(message):
         await state.clear()
         return
+    data = await state.get_data()
     username = (message.text or "").strip()
     if not re.fullmatch(r"@?[A-Za-z0-9_.-]{2,100}", username) and not re.fullmatch(r"[0-9a-f]{24}", username):
-        await message.answer("شناسه معتبر نیست. نام کاربری با @ یا شناسه ۲۴ کاراکتری روبینو را بفرست.")
+        await _update_input_prompt(message, await state.get_data(), "شناسه معتبر نیست. نام کاربری با @ یا شناسه ۲۴ کاراکتری روبینو را بفرست.")
         return
     username = username if username.startswith("@") or re.fullmatch(r"[0-9a-f]{24}", username) else "@" + username
     async with _CONTROL_LOCK:
         control = load_control()
         if any(str(x.get("username", "")).casefold() == username.casefold() for x in control.get("accounts", [])):
-            await message.answer("این حساب قبلاً ثبت شده است.")
-            await state.clear()
+            await _update_input_prompt(message, data, "این حساب قبلاً ثبت شده است؛ نام کاربری دیگری بفرست.")
             return
         global_settings = control.setdefault("global", {"preferred_quality": 1080, "post_format": "Reels", "batch_limit": 8, "publish_mode": "post"})
         global_settings.setdefault("publish_mode", "post")
@@ -583,7 +675,7 @@ async def receive_account(message: Message, state: FSMContext) -> None:
         control.setdefault("accounts", []).append(account)
         ok, detail = await asyncio.to_thread(save_control, control, "افزودن حساب روبینو")
     await state.clear()
-    await message.answer(f"حساب {html.quote(username)} ثبت شد.\nذخیره در GitHub: {'موفق' if ok else 'ناموفق'}\n{html.quote(detail[:400])}", reply_markup=_panel_keyboard())
+    await _update_input_prompt(message, data, f"حساب {html.quote(username)} ثبت شد.\nذخیره در GitHub: {'موفق' if ok else 'ناموفق'}\n{html.quote(detail[:400])}", reply_markup=_panel_keyboard())
 
 
 @router.message(RubinoState.add_channel_seed, F.text)
@@ -598,7 +690,7 @@ async def receive_channel_seed(message: Message, state: FSMContext) -> None:
         url = normalize_youtube_url(url_text)
         info = await asyncio.to_thread(extract_video_info, url)
     except Exception as exc:
-        await message.answer(f"ویدیوی یوتیوب شناسایی نشد: {html.quote(str(exc)[:600])}\nلینک را دوباره بفرست.")
+        await _update_input_prompt(message, data, f"ویدیوی یوتیوب شناسایی نشد: {html.quote(str(exc)[:600])}\nلینک را دوباره بفرست.")
         return
     channel_id = str(info.get("channel_id") or "").strip()
     channel_url = str(info.get("channel_url") or info.get("uploader_url") or "").strip()
@@ -606,13 +698,13 @@ async def receive_channel_seed(message: Message, state: FSMContext) -> None:
         match = re.search(r"UC[A-Za-z0-9_-]{22}", channel_url)
         channel_id = match.group(0) if match else ""
     if not channel_id:
-        await message.answer("از اطلاعات یوتیوب شناسه پایدار کانال پیدا نشد. یک ویدیوی عمومی دیگر از همان کانال بفرست.")
+        await _update_input_prompt(message, data, "از اطلاعات یوتیوب شناسه پایدار کانال پیدا نشد. یک ویدیوی عمومی دیگر از همان کانال بفرست.")
         return
     handle = str(info.get("uploader_id") or info.get("channel") or "").strip()
     title = str(info.get("channel") or info.get("uploader") or handle or channel_id)
     video_id = str(info.get("id") or "").strip()
     if not video_id:
-        await message.answer("شناسه ویدیوی شروع پیدا نشد؛ لینک را بررسی کن.")
+        await _update_input_prompt(message, data, "شناسه ویدیوی شروع پیدا نشد؛ لینک را بررسی کن و دوباره بفرست.")
         return
     channel = {
         "id": uuid.uuid4().hex[:10],
@@ -630,17 +722,17 @@ async def receive_channel_seed(message: Message, state: FSMContext) -> None:
         control = load_control()
         account = _find_account(control, account_id)
         if not account:
-            await message.answer("حساب روبینو دیگر در تنظیمات وجود ندارد؛ دوباره تلاش کن.")
+            await _update_input_prompt(message, data, "حساب روبینو دیگر در تنظیمات وجود ندارد؛ از پنل دوباره انتخاب کن.")
             await state.clear()
             return
         if any(x.get("channel_id") == channel_id for x in account.get("channels", [])):
-            await message.answer("این کانال قبلاً به همین حساب روبینو اضافه شده است.")
+            await _update_input_prompt(message, data, "این کانال قبلاً به همین حساب روبینو اضافه شده است.")
             await state.clear()
             return
         account.setdefault("channels", []).append(channel)
         ok, detail = await asyncio.to_thread(save_control, control, "افزودن کانال یوتیوب به روبینو")
     await state.clear()
-    await message.answer(
+    await _update_input_prompt(message, data,
         "✅ کانال به حساب روبینو متصل شد.\n"
         f"کانال: <b>{html.quote(title)}</b>\nویدیوی شروع: <code>{html.quote(video_id)}</code>\n"
         "خود ویدیوی شروع و ویدیوهای جدیدتر به‌ترتیب پردازش می‌شوند؛ پس از ۸ انتشار موفق، صف متوقف خواهد شد.\n"
@@ -659,13 +751,13 @@ async def receive_upload_url(message: Message, state: FSMContext) -> None:
     account = _find_account(load_control(), account_id)
     if not account:
         await state.clear()
-        await message.answer("حساب روبینو پیدا نشد؛ دوباره از پنل انتخابش کن.")
+        await _update_input_prompt(message, data, "حساب روبینو پیدا نشد؛ دوباره از پنل انتخابش کن.")
         return
     try:
         url = normalize_youtube_url((message.text or "").strip())
         info = await asyncio.to_thread(extract_video_info, url)
     except Exception as exc:
-        await message.answer(f"بررسی لینک یوتیوب ناموفق بود: {html.quote(str(exc)[:600])}\nلینک را دوباره بفرست.")
+        await _update_input_prompt(message, data, f"بررسی لینک یوتیوب ناموفق بود: {html.quote(str(exc)[:600])}\nلینک را دوباره بفرست.")
         return
     title = _format_title(str(info.get("title") or "ویدیوی یوتیوب"))
     channel_id = str(info.get("channel_id") or "")
@@ -692,7 +784,8 @@ async def receive_upload_url(message: Message, state: FSMContext) -> None:
     }
     _DRAFTS[draft_key] = draft
     await state.clear()
-    await message.answer(
+    await _update_input_prompt(
+        message, data,
         f"ویدیو شناسایی شد:\n<b>{html.quote(title)}</b>\n\nکیفیت موردنظر را انتخاب کن. 1080p اولویت است؛ اگر موجود نبود GitHub Actions بهترین کیفیت پایین‌تر را دانلود می‌کند. Runflare فقط فایل آماده را منتشر می‌کند.",
         reply_markup=_quality_keyboard(draft_key, draft["heights"]),
     )
@@ -709,7 +802,7 @@ async def choose_quality(callback: CallbackQuery) -> None:
         await callback.answer("پیش‌نمایش منقضی شده؛ لینک را دوباره بفرست.", show_alert=True)
         return
     draft["quality"] = int(quality)
-    await callback.message.answer(_preview_text(draft), reply_markup=_preview_keyboard(key))
+    await _edit_callback_message(callback.message, _preview_text(draft), reply_markup=_preview_keyboard(key))
     await callback.answer("پیش‌نمایش آماده شد")
 
 
@@ -723,7 +816,7 @@ async def edit_quality(callback: CallbackQuery) -> None:
     if not draft:
         await callback.answer("پیش‌نمایش منقضی شده", show_alert=True)
         return
-    await callback.message.answer("کیفیت جدید را انتخاب کن:", reply_markup=_quality_keyboard(key, draft.get("heights", [])))
+    await _edit_callback_message(callback.message, "کیفیت جدید را انتخاب کن:", reply_markup=_quality_keyboard(key, draft.get("heights", [])))
     await callback.answer()
 
 
@@ -739,7 +832,8 @@ async def edit_title_start(callback: CallbackQuery, state: FSMContext) -> None:
     await state.clear()
     await state.update_data(draft_key=key)
     await state.set_state(RubinoState.edit_title)
-    await callback.message.answer("عنوان جدید را بفرست.")
+    await _save_prompt_target(state, callback.message)
+    await _edit_callback_message(callback.message, "عنوان جدید را بفرست.")
     await callback.answer()
 
 
@@ -755,7 +849,8 @@ async def edit_caption_start(callback: CallbackQuery, state: FSMContext) -> None
     await state.clear()
     await state.update_data(draft_key=key)
     await state.set_state(RubinoState.edit_caption)
-    await callback.message.answer("کپشن جدید را بفرست؛ برای حذف کپشن /clear را بفرست.")
+    await _save_prompt_target(state, callback.message)
+    await _edit_callback_message(callback.message, "کپشن جدید را بفرست؛ برای حذف کپشن /clear را بفرست.")
     await callback.answer()
 
 
@@ -768,11 +863,11 @@ async def receive_edit_title(message: Message, state: FSMContext) -> None:
     draft = _DRAFTS.get(str(data.get("draft_key")))
     if not draft:
         await state.clear()
-        await message.answer("پیش‌نمایش منقضی شده؛ درخواست را دوباره بساز.")
+        await _update_input_prompt(message, data, "پیش‌نمایش منقضی شده؛ درخواست را دوباره بساز.")
         return
     draft["title"] = _format_title((message.text or "").strip())
     await state.clear()
-    await message.answer(_preview_text(draft), reply_markup=_preview_keyboard(draft["id"]))
+    await _update_input_prompt(message, data, _preview_text(draft), reply_markup=_preview_keyboard(draft["id"]))
 
 
 @router.message(RubinoState.edit_caption, F.text)
@@ -786,7 +881,7 @@ async def receive_edit_caption(message: Message, state: FSMContext) -> None:
     if draft:
         value = (message.text or "").strip()
         draft["caption"] = "" if value.casefold() == "/clear" else value
-        await message.answer(_preview_text(draft), reply_markup=_preview_keyboard(draft_key))
+        await _update_input_prompt(message, data, _preview_text(draft), reply_markup=_preview_keyboard(draft_key))
     elif data.get("account_id") and data.get("channel_id"):
         account_id, channel_id = str(data["account_id"]), str(data["channel_id"])
         async with _CONTROL_LOCK:
@@ -794,14 +889,14 @@ async def receive_edit_caption(message: Message, state: FSMContext) -> None:
             account = _find_account(control, account_id)
             channel = next((x for x in (account or {}).get("channels", []) if str(x.get("id")) == channel_id), None)
             if not channel:
-                await message.answer("کانال دیگر در تنظیمات نیست.")
+                await _update_input_prompt(message, data, "کانال دیگر در تنظیمات نیست.")
             else:
                 raw = (message.text or "").strip()
                 channel["caption"] = "" if raw.casefold() == "/clear" else raw
                 ok, detail = await asyncio.to_thread(save_control, control, "تغییر کپشن پیش‌فرض کانال روبینو")
-                await message.answer(f"کپشن کانال ذخیره شد.\nذخیره GitHub: {'موفق' if ok else 'ناموفق'}\n{html.quote(detail[:350])}")
+                await _update_input_prompt(message, data, f"کپشن کانال ذخیره شد.\nذخیره GitHub: {'موفق' if ok else 'ناموفق'}\n{html.quote(detail[:350])}")
     else:
-        await message.answer("درخواست ویرایش پیدا نشد.")
+        await _update_input_prompt(message, data, "درخواست ویرایش پیدا نشد.")
     await state.clear()
 
 
@@ -816,7 +911,7 @@ async def edit_publish_mode(callback: CallbackQuery) -> None:
         await callback.answer("پیش‌نمایش منقضی شده", show_alert=True)
         return
     draft["publish_mode"] = "story" if draft.get("publish_mode") == "post" else "post"
-    await callback.message.answer(_preview_text(draft), reply_markup=_preview_keyboard(key))
+    await _edit_callback_message(callback.message, _preview_text(draft), reply_markup=_preview_keyboard(key))
     await callback.answer("نوع انتشار تغییر کرد")
 
 
@@ -860,7 +955,7 @@ async def confirm_upload(callback: CallbackQuery) -> None:
         ok, detail = await asyncio.to_thread(save_control, control, "ثبت درخواست آپلود روبینو")
     _DRAFTS.pop(key, None)
     await callback.answer("درخواست ثبت شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
-    await callback.message.answer(
+    await _edit_callback_message(callback.message, 
         f"{'✅ درخواست برای آماده‌سازی در GitHub Actions ثبت شد.' if ok else '⚠️ فایل محلی ذخیره شد اما Push به GitHub ناموفق بود.'}\n"
         f"عنوان: <b>{html.quote(job['title'])}</b>\nشناسه صف: <code>{job['id']}</code>\n{html.quote(detail[:400])}"
     )
@@ -875,7 +970,7 @@ async def cancel_draft(callback: CallbackQuery) -> None:
     _DRAFTS.pop(key, None)
     await callback.answer("پیش‌نمایش لغو شد")
     if callback.message:
-        await callback.message.answer("درخواست لغو شد.")
+        await _edit_callback_message(callback.message, "درخواست لغو شد.")
 
 
 def _read_remote_status() -> dict:
@@ -911,61 +1006,92 @@ def _save_status_cursor(cursor: dict) -> tuple[bool, str]:
     return commit_current_repo(["rubino/telegram_cursor.json"], "ذخیره نقطه اعلان‌های روبینو در تلگرام")
 
 
+def _format_status_event(event: dict) -> str:
+    message = html.quote(str(event.get("message") or "رویداد جدید روبینو")[:170])
+    details = []
+    if event.get("title"):
+        details.append("عنوان: " + html.quote(str(event["title"])[:70]))
+    if event.get("rubino"):
+        details.append("صفحه: " + html.quote(str(event["rubino"])[:40]))
+    if event.get("channel"):
+        details.append("کانال: " + html.quote(str(event["channel"])[:50]))
+    if event.get("quality"):
+        details.append("کیفیت: " + html.quote(str(event["quality"])[:5]) + "p")
+    for field, label in (("github_url", "GitHub"), ("rubino_url", "روبینو"), ("youtube_url", "YouTube")):
+        raw_url = str(event.get(field) or "").strip()
+        # Do not emit a broken/truncated href; omit unusually long URLs from digest messages.
+        if raw_url.startswith("https://") and len(raw_url) <= 180:
+            details.append(f'<a href="{_html_escape(raw_url, quote=True)}">{label}</a>')
+    if event.get("date"):
+        details.append("تاریخ: " + html.quote(str(event["date"])[:32]))
+    return "• " + message + ("\n  " + " | ".join(details) if details else "")
+
+
+def _format_status_batch(events: list[dict], *, max_items: int = 4) -> str:
+    """Render a bounded backlog in one Telegram message, never dozens of bubbles."""
+    counts: dict[str, int] = {}
+    for event in events:
+        kind = str(event.get("type") or "other")
+        counts[kind] = counts.get(kind, 0) + 1
+    labels = {
+        "uploaded": "موفق", "error": "خطا", "warning": "هشدار",
+        "uncertain": "نامشخص", "paused": "توقف", "resumed": "ادامه",
+    }
+    summary = "، ".join(
+        f"{labels.get(kind, kind)}: {count}" for kind, count in sorted(counts.items())
+    )
+    selected = events[-max(1, min(6, int(max_items))):]
+    while True:
+        omitted = max(0, len(events) - len(selected))
+        lines = [f"📬 گزارش روبینو — {len(events)} رویداد جدید", summary]
+        if omitted:
+            lines.append(f"ℹ️ {omitted} رویداد قدیمی‌تر در این خلاصه ادغام شد.")
+        lines.extend(_format_status_event(event) for event in selected)
+        text = "\n\n".join(part for part in lines if part)
+        if len(text) <= 3800 or len(selected) <= 1:
+            return text
+        selected = selected[1:]
+
+
 async def rubino_status_loop(bot) -> None:
-    """Forward Runflare events to the Telegram owner and persist the cursor."""
+    """Forward Runflare events in bounded batches and persist one cursor update."""
     cursor = _load_status_cursor()
     initialized = bool(cursor.get("last_event_id"))
     while True:
         try:
-            pending = []
             status = await asyncio.to_thread(_read_remote_status)
             events = [x for x in status.get("events", []) if isinstance(x, dict) and x.get("id")]
             ids = [str(x.get("id")) for x in events]
             last_id = str(cursor.get("last_event_id") or "")
+            pending: list[dict] = []
             if not initialized:
-                # Do not flood the owner with events that predate installation.
+                # First install: start at the current end, without forwarding history.
                 if ids:
                     cursor["last_event_id"] = ids[-1]
                     await asyncio.to_thread(_save_status_cursor, cursor)
                 initialized = True
             elif last_id in ids:
                 pending = events[ids.index(last_id) + 1:]
-            else:
-                # Cursor fell outside the 100-event window; deliver the retained
-                # events rather than silently dropping a backlog.
-                pending = events
-            owner_chat = get_owner_chat_id()
-            if owner_chat:
-                for event in pending:
-                    message = html.quote(str(event.get("message") or "رویداد جدید روبینو"))
-                    details = []
-                    if event.get("title"):
-                        details.append("عنوان: " + html.quote(str(event["title"])))
-                    if event.get("rubino"):
-                        details.append("صفحه روبینو: " + html.quote(str(event["rubino"])))
-                    if event.get("channel"):
-                        details.append("کانال یوتیوب: " + html.quote(str(event["channel"])))
-                    if event.get("quality"):
-                        details.append("کیفیت: " + html.quote(str(event["quality"])) + "p")
-                    if event.get("github_url"):
-                        details.append('GitHub: <a href="' + html.quote(str(event["github_url"])) + '">مشاهده فایل</a>')
-                    if event.get("rubino_url"):
-                        details.append('روبینو: <a href="' + html.quote(str(event["rubino_url"])) + '">مشاهده پست</a>')
-                    if event.get("date"):
-                        details.append("تاریخ: " + html.quote(str(event["date"])))
-                    if event.get("youtube_url"):
-                        details.append('YouTube: <a href="' + html.quote(str(event["youtube_url"])) + '">مشاهده ویدیو</a>')
-                    await bot.send_message(owner_chat, message + ("\n\n" + "\n".join(details) if details else ""), disable_web_page_preview=True)
-                    cursor["last_event_id"] = str(event["id"])
-                    ok, detail = await asyncio.to_thread(_save_status_cursor, cursor)
-                    if not ok:
-                        logger.warning("Could not persist Rubino Telegram cursor: %s", detail)
-                        # The notification has already been sent. Keeping the
-                        # in-memory cursor prevents duplicates during this run.
             elif events:
+                # The cursor fell outside the bounded 100-event ring. Send one
+                # digest instead of a burst of individual messages.
+                pending = events
+
+            owner_chat = get_owner_chat_id()
+            if owner_chat and pending:
+                digest = _format_status_batch(pending)
+                await bot.send_message(
+                    owner_chat,
+                    digest,
+                    disable_web_page_preview=True,
+                )
+                # Advance only after the single digest has been accepted.
+                cursor["last_event_id"] = str(pending[-1]["id"])
+                ok, detail = await asyncio.to_thread(_save_status_cursor, cursor)
+                if not ok:
+                    logger.warning("Could not persist Rubino Telegram cursor: %s", detail)
+            elif events and not owner_chat:
                 logger.warning("Rubino events pending, but Telegram owner chat is not known yet.")
         except Exception:
             logger.exception("Rubino status polling failed")
-        await asyncio.sleep(15)
-
-
+        await asyncio.sleep(20)

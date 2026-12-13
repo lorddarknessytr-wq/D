@@ -442,42 +442,116 @@ async def _notify_owner(bot: Any, message: str) -> None:
 
 
 def _raw_channel_entries(channel: dict[str, Any]) -> list[dict[str, Any]]:
-    import yt_dlp
+    """Fetch a channel's uploads without relying on its /videos tab.
 
-    reference = str(channel.get("channel_id") or channel.get("reference") or channel.get("handle") or "").strip()
+    YouTube sometimes returns ``This channel does not have a videos tab`` for
+    the channel page, even when the channel has public uploads. The uploads
+    playlist (UU + the channel ID suffix) is the canonical fallback. RSS is a
+    final lightweight fallback when yt-dlp cannot read that playlist.
+    """
+    import yt_dlp
+    from src.youtube_channels import (
+        _KNOWN_HANDLE_CHANNEL_IDS,
+        _channel_id_from_page,
+        _parse_channel_reference,
+        _rss_channel_entries,
+    )
+
+    reference = str(
+        channel.get("channel_id")
+        or channel.get("reference")
+        or channel.get("handle")
+        or ""
+    ).strip()
     if not reference:
         raise RuntimeError("شناسهٔ کانال یوتیوب خالی است.")
+
+    channel_id = ""
+    handle = ""
     if re.fullmatch(r"UC[A-Za-z0-9_-]{22}", reference):
-        url = f"https://www.youtube.com/channel/{reference}/videos"
-    elif reference.startswith("@"):
-        url = f"https://www.youtube.com/{reference}/videos"
-    elif reference.startswith("http"):
-        url = reference.rstrip("/") + "/videos"
+        channel_id = reference
     else:
-        url = f"https://www.youtube.com/@{reference.lstrip('@')}/videos"
+        try:
+            parsed_id, parsed_handle = _parse_channel_reference(reference)
+            channel_id = parsed_id or ""
+            handle = parsed_handle or ""
+        except Exception:
+            # A plain channel handle is also accepted in the stored config.
+            handle = reference.lstrip("@").strip()
+
+    if not handle:
+        stored_handle = str(channel.get("handle") or "").strip()
+        if stored_handle.startswith("@"):
+            handle = stored_handle[1:].casefold()
+
+    if not channel_id and handle:
+        channel_id = _KNOWN_HANDLE_CHANNEL_IDS.get(handle.casefold(), "")
+        if not channel_id:
+            try:
+                channel_id = _channel_id_from_page(handle)
+            except Exception as exc:
+                LOG.debug("Could not resolve YouTube handle %s through page HTML: %s", handle, exc)
+
+    if not re.fullmatch(r"UC[A-Za-z0-9_-]{22}", channel_id):
+        raise RuntimeError(
+            f"شناسهٔ کانال از آدرس {reference!r} قابل استخراج نیست؛ لینک کامل کانال یا شناسه UC را ثبت کن."
+        )
+
+    # A channel's uploads playlist ID is obtained by replacing the UC prefix
+    # with UU. This avoids the brittle /videos tab extractor entirely.
+    uploads_playlist_id = "UU" + channel_id[2:]
+    playlist_url = f"https://www.youtube.com/playlist?list={uploads_playlist_id}"
     options: dict[str, Any] = {
         "quiet": True,
         "no_warnings": True,
         "ignoreerrors": True,
         "extract_flat": "in_playlist",
         "skip_download": True,
-        "playlistend": 1000,
+        "playlistend": 5000,
         "noplaylist": False,
         "socket_timeout": 30,
-        "extractor_retries": 2,
+        "extractor_retries": 3,
+        "retries": 3,
     }
     cookies = (os.getenv("YOUTUBE_COOKIES_FILE") or "").strip()
     if cookies:
         if not Path(cookies).is_file():
             raise RuntimeError("فایل کوکی یوتیوب در مسیر تنظیم‌شده پیدا نشد.")
         options["cookiefile"] = cookies
-    with yt_dlp.YoutubeDL(options) as ydl:
-        result = ydl.extract_info(url, download=False)
-    if not isinstance(result, dict):
-        raise RuntimeError("yt-dlp فهرست کانال را دریافت نکرد.")
-    return [item for item in (result.get("entries") or []) if isinstance(item, dict) and item.get("id")]
 
+    errors: list[str] = []
+    try:
+        with yt_dlp.YoutubeDL(options) as ydl:
+            result = ydl.extract_info(playlist_url, download=False)
+        if isinstance(result, dict):
+            entries = [
+                item for item in (result.get("entries") or [])
+                if isinstance(item, dict) and item.get("id")
+            ]
+            if entries:
+                return entries
+            errors.append("Uploads Playlist returned no entries")
+        else:
+            errors.append("Uploads Playlist returned an invalid response")
+    except Exception as exc:
+        errors.append(f"Uploads Playlist: {type(exc).__name__}: {exc}")
 
+    # The public RSS feed is useful as a fallback (usually the latest uploads).
+    try:
+        rss_entries = _rss_channel_entries(channel_id, limit=50)
+        if rss_entries:
+            return [
+                item for item in rss_entries
+                if isinstance(item, dict) and item.get("id")
+            ]
+        errors.append("YouTube RSS returned no entries")
+    except Exception as exc:
+        errors.append(f"RSS: {type(exc).__name__}: {exc}")
+
+    detail = " | ".join(errors[-3:])[:700]
+    raise RuntimeError(
+        f"فهرست ویدیوهای کانال {channel_id} از Uploads Playlist و RSS دریافت نشد: {detail}"
+    )
 async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
     state = await asyncio.to_thread(_read_dispatch_state)
     accounts = [x for x in control.get("accounts", []) if isinstance(x, dict) and x.get("enabled", True)]
@@ -530,7 +604,7 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                     if not cursor.get("warned_seed_missing"):
                         cursor["warned_seed_missing"] = True
                         await asyncio.to_thread(_save_dispatch_state, state)
-                        await _notify_owner(bot, f"⚠️ ویدیوی شروع کانال {channel_slug} در ۱۰۰۰ ویدیوی اخیر پیدا نشد؛ هنوز هیچ ویدیویی از این کانال وارد صف نشده است.")
+                        await _notify_owner(bot, f"⚠️ ویدیوی شروع کانال {channel_slug} در ۵۰۰۰ ویدیوی اخیر پیدا نشد؛ هنوز هیچ ویدیویی از این کانال وارد صف نشده است.")
                     continue
                 fresh = entries[:ids.index(seed_id) + 1]
             if not fresh:
