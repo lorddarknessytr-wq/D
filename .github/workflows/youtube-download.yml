@@ -1,0 +1,331 @@
+name: YouTube Downloader
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'لینک ویدیوی یوتیوب'
+        required: true
+        type: string
+      quality:
+        description: 'حداکثر کیفیت دانلود'
+        required: true
+        type: choice
+        default: '720'
+        options: ['144', '240', '360', '480', '540', '720', '1080', '1440', '2160', '4320']
+
+permissions:
+  contents: write
+
+jobs:
+  download:
+    name: Download YouTube video
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      PYTHONUNBUFFERED: '1'
+      PIP_CACHE_DIR: ${{ github.workspace }}/library/pip-cache
+      DENO_DIR: ${{ github.workspace }}/library/deno-cache
+      FFMPEG_BINARY: ${{ github.workspace }}/library/bin/ffmpeg
+      FFPROBE_BINARY: ${{ github.workspace }}/library/bin/ffprobe
+      YOUTUBE_PROXY: ${{ secrets.YOUTUBE_PROXY }}
+
+    steps:
+      - name: دریافت سورس پروژه
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: true
+
+      - name: راه‌اندازی Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12.16'
+
+      - name: ایجاد پوشه library
+        run: mkdir -p library/bin library/pip-cache library/deno-cache
+
+      - name: بازیابی محیط دانلودر نصب‌شده از library
+        id: python-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            library/venv-download
+            library/pip-cache
+          key: tlp-v33-python-download-${{ runner.os }}-ubuntu24-py312.16-${{ hashFiles('requirements.txt') }}-${{ github.run_id }}
+          restore-keys: |
+            tlp-v33-python-download-${{ runner.os }}-ubuntu24-py312.16-${{ hashFiles('requirements.txt') }}-
+
+      - name: بررسی نسخه‌ها و نصب فقط در صورت نیاز
+        id: python-install
+        shell: bash
+        run: |
+          set -euo pipefail
+          VENV="$GITHUB_WORKSPACE/library/venv-download"
+          MARKER="$VENV/.tlp-installed"
+          HASH="$(sha256sum requirements.txt | awk '{print $1}')"
+          READY=false
+          if [ -x "$VENV/bin/python" ] && [ -f "$MARKER" ] && [ "$(cat "$MARKER")" = "$HASH" ]; then
+            if "$VENV/bin/python" - <<'PY'
+          import importlib.metadata as m
+          import aiogram, yt_dlp, jdatetime, cryptography, PIL
+          assert m.version('yt-dlp') == '2026.12.06'
+          assert m.version('bgutil-ytdlp-pot-provider') == '2.0.2'
+          PY
+            then READY=true; fi
+          fi
+          if [ "$READY" = true ]; then
+            echo "کتابخانه‌های دانلودر و نسخه‌ها تأیید شدند؛ نصب مجدد رد شد."
+            echo "save_required=false" >> "$GITHUB_OUTPUT"
+          else
+            rm -rf "$VENV"
+            python -m venv "$VENV"
+            "$VENV/bin/python" -m pip install --upgrade pip
+            "$VENV/bin/python" -m pip install -r requirements.txt
+            "$VENV/bin/python" -m pip check
+            "$VENV/bin/python" - <<'PY'
+          import importlib.metadata as m
+          import aiogram, yt_dlp, jdatetime, cryptography, PIL
+          assert m.version('yt-dlp') == '2026.12.06'
+          assert m.version('bgutil-ytdlp-pot-provider') == '2.0.2'
+          PY
+            printf '%s' "$HASH" > "$MARKER"
+            echo "save_required=true" >> "$GITHUB_OUTPUT"
+          fi
+          echo "$VENV/bin" >> "$GITHUB_PATH"
+
+      - name: ذخیره فوری کتابخانه‌های دانلودر در library
+        if: ${{ steps.python-install.outputs.save_required == 'true' }}
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            library/venv-download
+            library/pip-cache
+          key: tlp-v33-python-download-${{ runner.os }}-ubuntu24-py312.16-${{ hashFiles('requirements.txt') }}-${{ github.run_id }}
+
+      - name: بازیابی FFmpeg و FFprobe از library
+        id: ffmpeg-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            library/bin/ffmpeg
+            library/bin/ffprobe
+            library/bin/.ffmpeg-version
+            library/bin/.ffprobe-version
+          key: tlp-v33-ffmpeg-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            tlp-v33-ffmpeg-${{ runner.os }}-
+
+      - name: نصب FFmpeg فقط اگر در library موجود نباشد
+        id: ffmpeg-install
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p library/bin
+          if [ -x library/bin/ffmpeg ] && [ -x library/bin/ffprobe ] \
+             && [ -s library/bin/.ffmpeg-version ] && [ -s library/bin/.ffprobe-version ] \
+             && [ "$(library/bin/ffmpeg -version 2>/dev/null | head -n 1)" = "$(cat library/bin/.ffmpeg-version)" ] \
+             && [ "$(library/bin/ffprobe -version 2>/dev/null | head -n 1)" = "$(cat library/bin/.ffprobe-version)" ]; then
+            echo "نسخه‌های FFmpeg و FFprobe با نشانگر نصب در library تطبیق دارند؛ نصب رد شد."
+            echo "save_required=false" >> "$GITHUB_OUTPUT"
+          else
+            if command -v ffmpeg >/dev/null 2>&1 && command -v ffprobe >/dev/null 2>&1; then
+              echo "FFmpeg روی Runner موجود است؛ نصب سیستمی رد و فقط در library کپی می‌شود."
+            else
+              echo "FFmpeg/FFprobe are missing; preparing Ubuntu-only-safe APT update."
+              # The hosted Ubuntu image may contain a broken Microsoft feed that
+              # returns HTTP 403. TLP does not install anything from that feed.
+              # Disable only source-definition files that actually reference it.
+              while IFS= read -r -d '' source_file; do
+                if sudo grep -qiE 'packages\.microsoft\.com' "$source_file"; then
+                  echo "Temporarily disabling unrelated Microsoft APT source: $source_file"
+                  sudo mv "$source_file" "${source_file}.disabled-tlp"
+                fi
+              done < <(sudo find /etc/apt -maxdepth 3 -type f \
+                \( -name '*.list' -o -name '*.sources' -o -name 'sources.list' \) -print0)
+
+              # Retry Ubuntu repository metadata downloads; Microsoft sources are
+              # now excluded, while the standard Ubuntu repositories stay enabled.
+              sudo apt-get -o Acquire::Retries=3 -o Acquire::https::Timeout=30 update
+              sudo apt-get install -y --no-install-recommends ffmpeg
+            fi
+            install -m 0755 "$(command -v ffmpeg)" library/bin/ffmpeg
+            install -m 0755 "$(command -v ffprobe)" library/bin/ffprobe
+            library/bin/ffmpeg -version | head -n 1 | tee library/bin/.ffmpeg-version
+            library/bin/ffprobe -version | head -n 1 | tee library/bin/.ffprobe-version
+            echo "save_required=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: ذخیره فوری FFmpeg و FFprobe در library
+        if: ${{ steps.ffmpeg-install.outputs.save_required == 'true' }}
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            library/bin/ffmpeg
+            library/bin/ffprobe
+            library/bin/.ffmpeg-version
+            library/bin/.ffprobe-version
+          key: tlp-v33-ffmpeg-${{ runner.os }}-${{ github.run_id }}
+
+      - name: بازیابی Deno از library
+        id: deno-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            library/bin/deno
+            library/bin/.deno-version
+            library/deno-cache
+          key: tlp-v33-deno-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            tlp-v33-deno-${{ runner.os }}-
+
+      - name: بررسی نسخه Deno موجود در library
+        id: deno-check
+        shell: bash
+        run: |
+          mkdir -p library/bin library/deno-cache
+          if [ -x library/bin/deno ] && [ -s library/bin/.deno-version ] \
+             && [ "$(library/bin/deno --version 2>/dev/null | head -n 1)" = "$(cat library/bin/.deno-version)" ] \
+             && library/bin/deno --version 2>/dev/null | head -n 1 | grep -Eq '^deno 2\.'; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: نصب Deno فقط در صورت نیاز
+        if: ${{ steps.deno-check.outputs.ready != 'true' }}
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
+      - name: ذخیره فوری Deno در library
+        id: deno-install
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ "${{ steps.deno-check.outputs.ready }}" = "true" ]; then
+            echo "save_required=false" >> "$GITHUB_OUTPUT"
+          else
+            install -m 0755 "$(command -v deno)" library/bin/deno
+            library/bin/deno --version | head -n 1 | tee library/bin/.deno-version
+            echo "save_required=true" >> "$GITHUB_OUTPUT"
+          fi
+          echo "$GITHUB_WORKSPACE/library/bin" >> "$GITHUB_PATH"
+
+      - name: ذخیره کش Deno بلافاصله پس از نصب
+        if: ${{ steps.deno-install.outputs.save_required == 'true' }}
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            library/bin/deno
+            library/bin/.deno-version
+            library/deno-cache
+          key: tlp-v33-deno-${{ runner.os }}-${{ github.run_id }}
+
+      - name: بازیابی کش PO Token Provider از library
+        id: bgutil-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: library/bgutil-pot-provider
+          key: tlp-bgutil-pot-2.0.2-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            tlp-bgutil-pot-2.0.2-${{ runner.os }}-
+      - name: نصب PO Token Provider فقط در صورت نبود نسخه سالم
+        id: bgutil-install
+        shell: bash
+        run: |
+          set -euo pipefail
+          ROOT="$GITHUB_WORKSPACE/library/bgutil-pot-provider"
+          MARKER="$ROOT/.tlp-ready"
+          if [ -f "$MARKER" ] && [ "$(cat "$MARKER")" = "2.0.2" ] && [ -d "$ROOT/server/node_modules" ]; then
+            echo "save_required=false" >> "$GITHUB_OUTPUT"
+            echo "PO Token Provider 2.0.2 از library بازیابی شد؛ نصب رد شد."
+          else
+            rm -rf "$ROOT"
+            git clone --depth 1 --single-branch --branch 2.0.2 https://github.com/Brainicism/bgutil-ytdlp-pot-provider.git "$ROOT"
+            (cd "$ROOT/server" && "$GITHUB_WORKSPACE/library/bin/deno" install --allow-scripts=npm:canvas --frozen)
+            printf '2.0.2\n' > "$MARKER"
+            echo "save_required=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: ذخیره فوری PO Token Provider و وابستگی‌های Deno
+        if: ${{ steps.bgutil-install.outputs.save_required == 'true' }}
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            library/bgutil-pot-provider
+            library/deno-cache
+          key: tlp-bgutil-pot-2.0.2-${{ runner.os }}-${{ github.run_id }}
+      - name: راه‌اندازی سرویس محلی PO Token
+        shell: bash
+        run: |
+          set -euo pipefail
+          ROOT="$GITHUB_WORKSPACE/library/bgutil-pot-provider"
+          LOG="$RUNNER_TEMP/bgutil-pot-provider.log"
+          if ! python -c 'import socket; s=socket.create_connection(("127.0.0.1",4416),timeout=1); s.close()' 2>/dev/null; then
+            (cd "$ROOT/server/node_modules" && nohup "$GITHUB_WORKSPACE/library/bin/deno" run --allow-env --allow-net --allow-ffi=. --allow-read=. ../src/main.ts > "$LOG" 2>&1 < /dev/null &)
+          fi
+          READY=false
+          for attempt in $(seq 1 30); do
+            if python -c 'import socket; s=socket.create_connection(("127.0.0.1",4416),timeout=1); s.close()' 2>/dev/null; then
+              READY=true
+              break
+            fi
+            sleep 1
+          done
+          if [ "$READY" != true ]; then
+            echo "PO Token local service did not start. Provider log follows:"
+            cat "$LOG" 2>/dev/null || true
+            exit 1
+          fi
+          echo "PO Token local service is ready on 127.0.0.1:4416"
+      - name: بازیابی دیتابیس کاربران تلگرام
+        uses: actions/cache@v6
+        with:
+          path: data/users.db
+          key: telegram-users-${{ github.ref_name }}-${{ github.run_id }}
+          restore-keys: |
+            telegram-users-${{ github.ref_name }}-
+
+      - name: آماده‌سازی امن کوکی یوتیوب (اختیاری)
+        env:
+          YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
+        run: |
+          set -euo pipefail
+          cookie_file="$RUNNER_TEMP/youtube-cookies.txt"
+          if [ -n "${YOUTUBE_COOKIES:-}" ]; then
+            umask 077
+            printf '%s' "$YOUTUBE_COOKIES" > "$cookie_file"
+            python - "$cookie_file" <<'PY'
+          import sys
+          from pathlib import Path
+          path = Path(sys.argv[1])
+          with path.open('r', encoding='utf-8-sig') as stream:
+              header = stream.readline().strip()
+              rest = stream.read()
+          if header not in {'# Netscape HTTP Cookie File', '# HTTP Cookie File'} or not any(line.strip() and not line.lstrip().startswith('#') for line in rest.splitlines()):
+              raise SystemExit('Secret YOUTUBE_COOKIES باید یک فایل Netscape کامل و دارای کوکی واقعی باشد.')
+          PY
+            echo "YOUTUBE_COOKIES_FILE=$cookie_file" >> "$GITHUB_ENV"
+          else
+            echo 'Secret YOUTUBE_COOKIES تنظیم نشده؛ درخواست بدون کوکی انجام می‌شود.'
+          fi
+
+      - name: دانلود، نام‌گذاری و ثبت در downloads/data.json
+        id: download
+        env:
+          YOUTUBE_URL: ${{ inputs.url }}
+          VIDEO_QUALITY: ${{ inputs.quality }}
+        run: '"$GITHUB_WORKSPACE/library/venv-download/bin/python" -m src.cli_download'
+
+      - name: ذخیره ویدیو و data.json به‌صورت Artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: youtube-video-${{ github.run_id }}
+          path: |
+            ${{ steps.download.outputs.file_path }}
+            downloads/data.json
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: حذف فایل موقت کوکی
+        if: always()
+        run: rm -f "$RUNNER_TEMP/youtube-cookies.txt"
