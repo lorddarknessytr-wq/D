@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T12:56:15+00:00",
+  "updated_at": "2026-12-14T12:56:22+00:00",
   "events": [
     {
       "id": "ceb7ba7fcb104cd29767a04493694c5e",
@@ -63,6 +63,37 @@
       "type": "resumed",
       "message": "درخواست f243aa213d3d4affad5ccff0d11765ff با تأیید صریح مالک برای انتشار مجدد به صف برگشت.",
       "job_id": "f243aa213d3d4affad5ccff0d11765ff"
+    },
+    {
+      "id": "progress:f243aa213d3d4affad5ccff0d11765ff:1:runflare_download:0",
+      "time": "2026-12-14T12:56:22+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "f243aa213d3d4affad5ccff0d11765ff",
+      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "rubino_preflight"
     }
-  ]
+  ],
+  "progress": {
+    "f243aa213d3d4affad5ccff0d11765ff": {
+      "job_id": "f243aa213d3d4affad5ccff0d11765ff",
+      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "rubino_preflight",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-14T12:56:22+00:00"
+        }
+      },
+      "updated_at": "2026-12-14T12:56:22+00:00"
+    }
+  }
 }
