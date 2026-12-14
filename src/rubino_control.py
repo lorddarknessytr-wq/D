@@ -1009,6 +1009,20 @@ async def confirm_upload(callback: CallbackQuery) -> None:
     }
     async with _CONTROL_LOCK:
         control = load_control()
+        video_id = str(job.get("youtube_id") or "").strip()
+        duplicate = next((
+            item for item in (control.get("jobs") or [])
+            if isinstance(item, dict)
+            and str(item.get("account_id") or "") == str(job.get("account_id") or "")
+            and video_id
+            and str(item.get("youtube_id") or "") == video_id
+            and str(item.get("status") or "").casefold() in {
+                "queued", "ready", "downloading", "publishing", "unknown", "published"
+            }
+        ), None)
+        if duplicate is not None:
+            await callback.answer("این ویدیو قبلاً برای همین حساب در صف است یا انتشارش ثبت شده است.", show_alert=True)
+            return
         if draft.get("saved_channel_id"):
             account = _find_account(control, str(draft["account_id"]))
             channel = next((x for x in (account or {}).get("channels", []) if str(x.get("id")) == str(draft["saved_channel_id"])), None)

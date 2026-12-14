@@ -529,7 +529,7 @@ async def _resilient_rubino_dispatch_loop(bot: Any) -> None:
     import src.rubino_pipeline as pipeline
 
     LOG.info(
-        "GitHub-side Rubino preparation pipeline v1.3.2 started for %s/%s (Telegram + Actions only)",
+        "GitHub-side Rubino preparation pipeline v1.3.3 started for %s/%s (Telegram + Actions only)",
         pipeline.REPOSITORY,
         pipeline.BRANCH,
     )

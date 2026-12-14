@@ -26,6 +26,7 @@ _STAGE_ORDER = (
     "runflare_download",
     "rubino_preflight",
     "rubino_upload",
+    "rubino_verify",
     "complete",
 )
 _STAGE_LABELS = {
@@ -38,6 +39,7 @@ _STAGE_LABELS = {
     "runflare_download": "دریافت فایل آماده از GitHub در Runflare",
     "rubino_preflight": "بررسی صفحه روبینو قبل از انتشار",
     "rubino_upload": "ارسال ویدیو به روبینو",
+    "rubino_verify": "بررسی نهایی انتشار و جلوگیری از ارسال تکراری",
     "complete": "انتشار و ثبت گزارش نهایی",
     "retry": "تلاش مجدد پس از خطای موقت",
     "failed": "آماده‌سازی یا انتشار ناموفق شد",
@@ -140,6 +142,7 @@ async def update_job_progress(
     force: bool = False,
     stage_history: dict[str, dict[str, Any]] | None = None,
     attempt: int | None = None,
+    retry_from: str | None = None,
 ) -> None:
     """Create the first bubble, then edit only that job's progress bubble."""
     job_id = str(job_id or "").strip()
@@ -163,11 +166,11 @@ async def update_job_progress(
             return
         stages = dict(current.get("stages") or {}) if current else {}
         previous_attempt = int(current.get("attempt") or 0) if current else 0
-        # A retry inside Runflare repeats only the transfer/preflight/publish
-        # stages. Keep GitHub's completed preparation stages, but reset the
-        # Runflare portion so the bubble never shows stale ✅ marks.
+        # A retry only clears the stage that failed and all later stages.
+        # Completed GitHub/Runflare stages before retry_from stay checked.
         if attempt is not None and previous_attempt and int(attempt) > previous_attempt:
-            for retry_stage in ("runflare_download", "rubino_preflight", "rubino_upload", "complete"):
+            retry_index = _STAGE_ORDER.index(retry_from) if retry_from in _STAGE_ORDER else _STAGE_ORDER.index("runflare_download")
+            for retry_stage in _STAGE_ORDER[retry_index:]:
                 stages.pop(retry_stage, None)
         # A new GitHub preparation attempt restarts the full pipeline.
         if stage == "youtube_info" and percent == 0:
@@ -250,10 +253,23 @@ async def rubino_status_loop(bot: Any) -> None:
             ids = [str(x.get("id")) for x in events]
             last_id = str(cursor.get("last_event_id") or "")
             if not initialized:
-                # On first boot, ignore the historical event ring but persist
-                # its tail locally. This prevents replaying dozens of old events
-                # and also prevents them from being replayed on the next poll.
-                pending = []
+                # A fresh Actions runner has no previous Telegram message IDs.
+                # Replay only recent events for jobs that are still active, while
+                # status.progress below restores the latest Runflare checkpoint.
+                try:
+                    local_control = await asyncio.to_thread(control.load_control)
+                    active_ids = {
+                        str(item.get("id")) for item in (local_control.get("jobs") or [])
+                        if isinstance(item, dict) and item.get("id")
+                        and str(item.get("status") or "") in {"ready", "unknown", "published", "failed"}
+                    }
+                except Exception:
+                    active_ids = set()
+                pending = [
+                    event for event in events[-50:]
+                    if str(event.get("job_id") or "") in active_ids
+                    and str(event.get("type") or "") in {"uploaded", "error", "uncertain", "warning"}
+                ]
                 initialized = True
                 if ids:
                     cursor["last_event_id"] = ids[-1]
@@ -262,10 +278,39 @@ async def rubino_status_loop(bot: Any) -> None:
                 pending = events[ids.index(last_id) + 1:]
             elif events:
                 # Cursor fell out of the bounded event ring. Keep only a small
-                # recent tail; progress updates are grouped by job below.
+                # recent tail; the persistent progress snapshots repair any gaps.
                 pending = events[-30:]
             else:
                 pending = []
+
+            # Runflare stores a compact latest checkpoint per job in status.json.
+            # This survives event-ring rollover and lets a restarted GitHub bot
+            # continue displaying the current step instead of losing early events.
+            try:
+                local_control_for_progress = await asyncio.to_thread(control.load_control)
+                active_for_progress = {
+                    str(item.get("id")) for item in (local_control_for_progress.get("jobs") or [])
+                    if isinstance(item, dict) and item.get("id")
+                    and str(item.get("status") or "") in {"ready", "unknown", "published", "failed"}
+                }
+            except Exception:
+                active_for_progress = set()
+            progress_snapshots = status.get("progress") if isinstance(status.get("progress"), dict) else {}
+            for snapshot_job_id, snapshot in list(progress_snapshots.items())[-30:]:
+                if not isinstance(snapshot, dict) or str(snapshot_job_id) not in active_for_progress:
+                    continue
+                stage = str(snapshot.get("stage") or "retry")
+                try:
+                    await update_job_progress(
+                        bot, str(snapshot_job_id), str(snapshot.get("title") or "ویدیوی روبینو"),
+                        stage, int(snapshot.get("percent") or 0),
+                        str(snapshot.get("message") or "وضعیت مرحله از Runflare دریافت شد."),
+                        stage_history=snapshot.get("stages") if isinstance(snapshot.get("stages"), dict) else None,
+                        attempt=int(snapshot.get("attempt") or 0) or None,
+                        retry_from=str(snapshot.get("retry_from") or "") or None,
+                    )
+                except Exception:
+                    LOG.debug("Could not restore Runflare progress snapshot for %s", snapshot_job_id, exc_info=True)
 
             progress_batches: dict[str, list[dict[str, Any]]] = {}
             progress_positions: dict[str, int] = {}
@@ -307,6 +352,7 @@ async def rubino_status_loop(bot: Any) -> None:
                     str(event.get("message") or ""),
                     stage_history=history,
                     attempt=int(event.get("attempt") or 0) or None,
+                    retry_from=str(event.get("retry_from") or "") or None,
                 )
             for job_id, event in final_events.items():
                 # Ignore an older warning/error if a newer progress event for

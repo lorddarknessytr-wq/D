@@ -1,7 +1,7 @@
 """GitHub-side Rubino preparation pipeline.
 
 GitHub Actions is the only component that contacts YouTube, selects quality,
-downloads videos, builds captions, and archives media in rubino/<channel>/.
+downloads videos, builds captions, and stores media under downloads/rubino/<channel>/ with per-channel metadata in rubino/<channel>/data.json.
 Runflare only receives the committed raw GitHub file URL plus publish metadata.
 """
 from __future__ import annotations
@@ -18,7 +18,6 @@ import time
 import uuid
 from datetime import datetime, timezone
 from pathlib import Path
-from tempfile import TemporaryDirectory
 from typing import Any
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
@@ -37,6 +36,8 @@ from src.rubino_control import _CONTROL_LOCK, _format_title, _safe_slug, load_co
 
 LOG = logging.getLogger("rubino-github-pipeline")
 RUBINO_DIR = ROOT / "rubino"
+RUBINO_DOWNLOAD_DIR = ROOT / "downloads" / "rubino"
+RUBINO_WORK_DIR = ROOT / "downloads" / ".rubino-work"
 DISPATCH_STATE_FILE = RUBINO_DIR / "dispatch_state.json"
 BRANCH = (os.getenv("GITHUB_REF_NAME") or "main").strip()
 REPOSITORY = (os.getenv("GITHUB_REPOSITORY") or "lorddarknessytr-wq/D").strip()
@@ -89,6 +90,65 @@ def _safe_positive_int(value: Any) -> int:
         return max(0, int(float(value or 0)))
     except (TypeError, ValueError, OverflowError):
         return 0
+
+
+def _prepare_work_dir(job_id: str) -> Path:
+    """Return a stable, per-job workspace so a failed download can resume."""
+    safe_id = re.sub(r"[^A-Za-z0-9_.-]", "_", str(job_id or "job"))[:100] or "job"
+    return ROOT / "downloads" / ".rubino-work" / safe_id
+
+
+def _read_prepare_checkpoint(job_id: str) -> dict[str, Any]:
+    path = _prepare_work_dir(job_id) / "checkpoint.json"
+    try:
+        value = json.loads(path.read_text(encoding="utf-8-sig"))
+    except (FileNotFoundError, OSError, json.JSONDecodeError):
+        return {}
+    return value if isinstance(value, dict) else {}
+
+
+def _save_prepare_checkpoint(job_id: str, value: dict[str, Any]) -> None:
+    path = _prepare_work_dir(job_id) / "checkpoint.json"
+    _atomic_json(path, value)
+
+
+def _archive_record(channel_slug: str, video_id: str) -> dict[str, Any] | None:
+    """Find a valid archive record and verify its binary before reusing it."""
+    index_path = ROOT / "rubino" / _safe_slug(channel_slug, "unknown-channel") / "data.json"
+    index = _read_json(index_path, {"videos": []})
+    for record in reversed(index.get("videos") or []):
+        if not isinstance(record, dict) or str(record.get("youtube_id") or "") != video_id:
+            continue
+        relative = str(record.get("file") or "").strip()
+        if not relative:
+            continue
+        candidate = (ROOT / relative).resolve()
+        try:
+            candidate.relative_to(ROOT.resolve())
+        except ValueError:
+            continue
+        if not candidate.is_file() or candidate.stat().st_size < 5_000:
+            continue
+        expected_sha = str(record.get("sha256") or "").strip().lower()
+        if expected_sha and _sha256(candidate).lower() != expected_sha:
+            continue
+        return dict(record)
+    return None
+
+
+def _metadata_from_archive_record(record: dict[str, Any], channel_slug: str) -> dict[str, Any]:
+    return {
+        "id": str(record.get("youtube_id") or ""),
+        "title": str(record.get("title") or record.get("youtube_id") or ""),
+        "upload_date": str(record.get("upload_date") or ""),
+        "width": _safe_positive_int(record.get("video_width")),
+        "height": _safe_positive_int(record.get("video_height") or record.get("quality")),
+        "duration": _safe_positive_int(record.get("video_duration")),
+        "channel": str(record.get("youtube_channel_title") or channel_slug),
+        "uploader": str(record.get("youtube_channel_title") or channel_slug),
+        "uploader_id": str(record.get("channel_handle") or channel_slug),
+        "channel_id": "",
+    }
 
 
 def _safe_extension(path: Path) -> str:
@@ -224,13 +284,11 @@ def _write_channel_archive(
         raise ValueError("شناسهٔ ویدیوی یوتیوب معتبر نیست.")
     extension = _safe_extension(video_path)
     relative_dir = Path("rubino") / channel_slug
-    relative_file = relative_dir / f"{video_id}{extension}"
     relative_index = relative_dir / "data.json"
-    absolute_file = ROOT / relative_file
     absolute_index = ROOT / relative_index
 
     with _STORAGE_LOCK:
-        absolute_file.parent.mkdir(parents=True, exist_ok=True)
+        absolute_index.parent.mkdir(parents=True, exist_ok=True)
         index = _read_json(absolute_index, {
             "version": 1,
             "youtube_channel": channel_slug,
@@ -242,23 +300,47 @@ def _write_channel_archive(
             (record for record in records if isinstance(record, dict) and str(record.get("youtube_id")) == video_id),
             None,
         )
-        # Reuse a previously archived, valid file for this YouTube ID. A new
-        # job may target a different Rubino page or publish mode without
-        # storing the same binary twice.
-        if old and absolute_file.is_file() and absolute_file.stat().st_size > 0:
-            existing_sha = str(old.get("sha256") or "")
+
+        # New media always lives below downloads/. If an older archive record
+        # points into rubino/<channel>/, copy it into the canonical downloads
+        # tree and update the index; leave the old file untouched for rollback.
+        relative_file = Path("downloads") / "rubino" / channel_slug / f"{video_id}{extension}"
+        if old and old.get("file"):
+            old_path = str(old.get("file")).replace("\\", "/")
+            if old_path.startswith("downloads/rubino/"):
+                old_absolute = (ROOT / old_path).resolve()
+                try:
+                    old_absolute.relative_to(ROOT.resolve())
+                except ValueError:
+                    old_absolute = None
+                if old_absolute and old_absolute.is_file() and old_absolute.stat().st_size > 0:
+                    relative_file = Path(old_path)
+        absolute_file = ROOT / relative_file
+        absolute_file.parent.mkdir(parents=True, exist_ok=True)
+
+        if absolute_file.is_file() and absolute_file.stat().st_size > 0:
+            existing_sha = str(old.get("sha256") or "") if old and str(old.get("file") or "") == str(relative_file).replace("\\", "/") else ""
             actual_sha = _sha256(absolute_file)
+            # If this is a new path from a previously committed download checkpoint,
+            # only reuse it after hashing it. Otherwise a changed source is copied.
+            source_sha = _sha256(video_path)
             if existing_sha and existing_sha != actual_sha:
                 raise RuntimeError("هش فایل آرشیوشده با data.json یکسان نیست؛ برای جلوگیری از ارسال فایل خراب متوقف شد.")
+            if actual_sha != source_sha:
+                if existing_sha:
+                    raise RuntimeError("فایل آرشیوشده با نسخهٔ دانلودشده یکسان نیست؛ از بازنویسی فایل جلوگیری شد.")
+                shutil.copy2(video_path, absolute_file)
         else:
             shutil.copy2(video_path, absolute_file)
+
         sha = _sha256(absolute_file)
-        raw_url = _raw_file_url(str(relative_file).replace("\\", "/"))
-        blob_url = _blob_file_url(str(relative_file).replace("\\", "/"))
+        relative_text = str(relative_file).replace("\\", "/")
+        raw_url = _raw_file_url(relative_text)
+        blob_url = _blob_file_url(relative_text)
         upload_date = str(info.get("upload_date") or "")
         record = {
             "youtube_id": video_id,
-            "file": str(relative_file).replace("\\", "/"),
+            "file": relative_text,
             "file_url": raw_url,
             "github_url": blob_url,
             "title": title,
@@ -292,73 +374,177 @@ def _write_channel_archive(
         })
         _atomic_json(absolute_index, index)
         ok, detail = commit_current_repo(
-            [str(relative_file).replace("\\", "/"), str(relative_index).replace("\\", "/")],
+            [relative_text, str(relative_index).replace("\\", "/")],
             f"ذخیره ویدیوی روبینو {channel_slug}/{video_id}",
         )
         if not ok:
             raise RuntimeError(f"آرشیو در مخزن D ثبت نشد؛ Runflare نباید فایل را مصرف کند. {detail}")
-        # commit_current_repo usually pushes on its own. Only push again if a
-        # previous transient failure left a local commit ahead of origin.
         _ensure_archive_push(BRANCH)
         return record
 
 
 def _prepare_job(job: dict[str, Any]) -> dict[str, Any]:
+    """Prepare a video using durable checkpoints; retries reuse prior completed stages."""
+    job = dict(job or {})
+    job_id = str(job.get("id") or uuid.uuid4().hex)
     youtube_url = normalize_youtube_url(str(job.get("youtube_url") or ""))
     requested_quality = int(job.get("quality") or 1080)
-    info = extract_video_info(youtube_url)
-    video_id = str(info.get("id") or job.get("youtube_id") or "").strip()
-    if not video_id:
-        raise RuntimeError("شناسهٔ ویدیوی یوتیوب از اطلاعات ویدیو دریافت نشد.")
-    if job.get("youtube_id") and str(job["youtube_id"]) != video_id:
-        raise RuntimeError("شناسهٔ ویدیو با لینک ثبت‌شده یکسان نیست؛ درخواست متوقف شد.")
+    work_dir = _prepare_work_dir(job_id)
+    work_dir.mkdir(parents=True, exist_ok=True)
+    checkpoint = _read_prepare_checkpoint(job_id)
 
-    selected_quality = _choose_quality(info, requested_quality)
-    title = _format_title(str(job.get("title") or info.get("title") or video_id))
-    caption = str(job.get("caption") or "").strip()
-    final_caption = _final_caption(title, caption)
-    publish_mode = str(job.get("publish_mode") or "post").strip().lower()
-    if publish_mode not in {"post", "story"}:
-        publish_mode = "post"
-    post_format = str(job.get("post_format") or "Reels")
-    if post_format not in {"Reels", "Simple"}:
-        post_format = "Reels"
+    # A previously committed binary is the strongest checkpoint. It allows an
+    # archive-index/control.json failure to continue without another YouTube download.
+    hinted_video_id = str(job.get("youtube_id") or checkpoint.get("video_id") or "").strip()
+    hinted_channel = _safe_slug(
+        str(job.get("channel_slug") or job.get("channel_handle") or checkpoint.get("channel_slug") or ""),
+        "manual",
+    )
+    existing_record = _archive_record(hinted_channel, hinted_video_id) if hinted_video_id else None
 
-    with TemporaryDirectory(prefix="tlp-rubino-github-prepare-") as directory:
-        downloaded = download_video(youtube_url, selected_quality, directory, exact_quality=True)
-        downloaded = Path(downloaded)
-        if not downloaded.is_file() or downloaded.stat().st_size < 5000:
-            raise RuntimeError("دانلود ویدیوی یوتیوب کامل نشد یا فایل خروجی معتبر نیست.")
+    if existing_record:
+        info = _metadata_from_archive_record(existing_record, hinted_channel)
+        video_id = hinted_video_id
+        selected_quality = int(existing_record.get("quality") or requested_quality)
         actual_quality = selected_quality
-        # The downloader's format planner may resolve a source resolution that
-        # differs from a thumbnail/default format in the metadata response.
+        title = _format_title(str(job.get("title") or existing_record.get("title") or info.get("title") or video_id))
+        caption = str(job.get("caption") or existing_record.get("caption") or "").strip()
+        final_caption = _final_caption(title, caption)
+        publish_mode = str(job.get("publish_mode") or existing_record.get("publish_mode") or "post").strip().lower()
+        post_format = str(job.get("post_format") or existing_record.get("post_format") or "Reels")
+        record = dict(existing_record)
+        archived_path = str(record.get("file") or "").replace("\\", "/")
+        if archived_path and not archived_path.startswith("downloads/rubino/"):
+            legacy_media = (ROOT / archived_path).resolve()
+            try:
+                legacy_media.relative_to(ROOT.resolve())
+            except ValueError:
+                raise RuntimeError("مسیر آرشیو قدیمی خارج از مخزن است؛ برای امنیت فایل متوقف شد.")
+            if not legacy_media.is_file():
+                raise FileNotFoundError("فایل آرشیو قدیمی وجود ندارد؛ امکان انتقال به downloads فراهم نیست.")
+            record = _write_channel_archive(
+                legacy_media,
+                channel_slug=hinted_channel,
+                info=info,
+                video_id=video_id,
+                youtube_url=str(job.get("youtube_url") or existing_record.get("youtube_url") or f"https://www.youtube.com/watch?v={video_id}"),
+                title=title,
+                caption=caption,
+                final_caption=final_caption,
+                requested_quality=requested_quality,
+                actual_quality=actual_quality,
+                publish_mode=publish_mode,
+                post_format=post_format,
+                job_id=job_id,
+            )
+            LOG.info("Migrated legacy archive into downloads/ for job %s / video %s", job_id, video_id)
+        else:
+            LOG.info("Reusing committed downloads checkpoint for job %s / video %s", job_id, video_id)
+    else:
+        # Metadata/quality checkpoint survives a retry on the same Actions runner.
+        cached_info = checkpoint.get("info") if isinstance(checkpoint.get("info"), dict) else None
+        if cached_info and (not hinted_video_id or str(cached_info.get("id") or "") == hinted_video_id):
+            info = dict(cached_info)
+            video_id = str(info.get("id") or hinted_video_id).strip()
+            selected_quality = int(checkpoint.get("selected_quality") or requested_quality)
+            title = str(checkpoint.get("title") or job.get("title") or info.get("title") or video_id)
+            caption = str(checkpoint.get("caption") or job.get("caption") or "").strip()
+            final_caption = str(checkpoint.get("final_caption") or _final_caption(title, caption))
+            publish_mode = str(checkpoint.get("publish_mode") or job.get("publish_mode") or "post").strip().lower()
+            post_format = str(checkpoint.get("post_format") or job.get("post_format") or "Reels")
+            LOG.info("Resuming job %s from saved YouTube metadata/quality checkpoint", job_id)
+        else:
+            info = extract_video_info(youtube_url)
+            video_id = str(info.get("id") or job.get("youtube_id") or "").strip()
+            if not video_id:
+                raise RuntimeError("شناسهٔ ویدیوی یوتیوب از اطلاعات ویدیو دریافت نشد.")
+            if job.get("youtube_id") and str(job["youtube_id"]) != video_id:
+                raise RuntimeError("شناسهٔ ویدیو با لینک ثبت‌شده یکسان نیست؛ درخواست متوقف شد.")
+            selected_quality = _choose_quality(info, requested_quality)
+            title = _format_title(str(job.get("title") or info.get("title") or video_id))
+            caption = str(job.get("caption") or "").strip()
+            final_caption = _final_caption(title, caption)
+            publish_mode = str(job.get("publish_mode") or "post").strip().lower()
+            post_format = str(job.get("post_format") or "Reels")
+            # Store only stable metadata needed by the archive; yt-dlp will refresh
+            # expiring media URLs when the actual download runs.
+            stable_info = {
+                key: info.get(key) for key in (
+                    "id", "title", "upload_date", "width", "height", "duration",
+                    "channel", "uploader", "uploader_id", "channel_id",
+                )
+            }
+            checkpoint = {
+                "version": 1, "job_id": job_id, "video_id": video_id, "youtube_url": youtube_url,
+                "info": stable_info, "selected_quality": selected_quality, "requested_quality": requested_quality,
+                "title": title, "caption": caption, "final_caption": final_caption,
+                "publish_mode": publish_mode, "post_format": post_format,
+                "channel_slug": _safe_slug(str(job.get("channel_slug") or job.get("channel_handle") or info.get("uploader_id") or info.get("channel") or "manual"), "manual"),
+                "updated_at": _now(),
+            }
+            _save_prepare_checkpoint(job_id, checkpoint)
+
+        if publish_mode not in {"post", "story"}:
+            publish_mode = "post"
+        if post_format not in {"Reels", "Simple"}:
+            post_format = "Reels"
+        selected_quality = max(90, min(4320, int(selected_quality)))
+        actual_quality = selected_quality
+        channel_id_hint = str(info.get("channel_id") or job.get("channel_id") or "").strip()
+        safe_fallback = f"channel-{channel_id_hint[-8:].lower()}" if channel_id_hint else f"video-{video_id[:8].lower()}"
+        channel_slug = _safe_slug(
+            str(job.get("channel_slug") or job.get("channel_handle") or info.get("uploader_id") or info.get("channel") or channel_id_hint or checkpoint.get("channel_slug") or "manual"),
+            safe_fallback,
+        )
+        checkpoint.update({
+            "video_id": video_id, "channel_slug": channel_slug, "selected_quality": selected_quality,
+            "title": title, "caption": caption, "final_caption": final_caption,
+            "publish_mode": publish_mode, "post_format": post_format, "updated_at": _now(),
+        })
+        _save_prepare_checkpoint(job_id, checkpoint)
+
+        # Reuse a committed binary even if its per-channel metadata index was the
+        # stage that failed previously.
+        canonical_dir = ROOT / "downloads" / "rubino" / channel_slug
+        canonical_matches = [p for p in canonical_dir.glob(f"{video_id}.*") if p.is_file() and p.stat().st_size > 5_000]
+        if canonical_matches:
+            downloaded = max(canonical_matches, key=lambda p: p.stat().st_mtime)
+            LOG.info("Reusing durable video file after archive-index retry: %s", downloaded.relative_to(ROOT))
+        else:
+            work_video = checkpoint.get("download_path")
+            downloaded = Path(str(work_video)).resolve() if work_video else Path()
+            if not work_video or not downloaded.is_file() or downloaded.stat().st_size < 5_000:
+                # download_video uses continuedl=True. A retained .part file in
+                # this stable workspace can therefore continue after a transient CDN error.
+                downloaded = download_video(youtube_url, selected_quality, work_dir, exact_quality=True)
+            downloaded = Path(downloaded)
+            if not downloaded.is_file() or downloaded.stat().st_size < 5_000:
+                raise RuntimeError("دانلود ویدیوی یوتیوب کامل نشد یا فایل خروجی معتبر نیست.")
+            checkpoint.update({
+                "download_path": str(downloaded),
+                "download_sha256": _sha256(downloaded),
+                "download_size": downloaded.stat().st_size,
+                "download_completed_at": _now(),
+                "updated_at": _now(),
+            })
+            _save_prepare_checkpoint(job_id, checkpoint)
+
         selected_marker = info.get("_tlp_selected_resolution")
         if selected_marker:
             try:
                 actual_quality = int(selected_marker)
             except (TypeError, ValueError):
                 pass
-        channel_id_hint = str(info.get("channel_id") or job.get("channel_id") or "").strip()
-        safe_fallback = f"channel-{channel_id_hint[-8:].lower()}" if channel_id_hint else f"video-{video_id[:8].lower()}"
-        channel_slug = _safe_slug(
-            str(job.get("channel_slug") or job.get("channel_handle") or info.get("uploader_id") or info.get("channel") or channel_id_hint),
-            safe_fallback,
-        )
         record = _write_channel_archive(
-            downloaded,
-            channel_slug=channel_slug,
-            info=info,
-            video_id=video_id,
-            youtube_url=youtube_url,
-            title=title,
-            caption=caption,
-            final_caption=final_caption,
-            requested_quality=requested_quality,
-            actual_quality=actual_quality,
-            publish_mode=publish_mode,
-            post_format=post_format,
-            job_id=str(job.get("id") or ""),
+            downloaded, channel_slug=channel_slug, info=info, video_id=video_id,
+            youtube_url=youtube_url, title=title, caption=caption, final_caption=final_caption,
+            requested_quality=requested_quality, actual_quality=actual_quality,
+            publish_mode=publish_mode, post_format=post_format, job_id=job_id,
         )
+        # The final file is committed in downloads/rubino. The temporary checkpoint
+        # can now be removed; a retry will find the durable archive record/file.
+        shutil.rmtree(work_dir, ignore_errors=True)
+
     return {
         "status": "ready",
         "youtube_id": video_id,
