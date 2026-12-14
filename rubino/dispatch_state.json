@@ -4,7 +4,7 @@
     "77d50e6c88:UC5Mh7pyEugsGMEXvtz2cMCw": {
       "last_video_id": "a_ubfDu-kEg",
       "seed_video_id": "a_ubfDu-kEg",
-      "last_scan": 1797275599.6132586,
+      "last_scan": 0,
       "warned_seed_missing": false,
       "last_error": null,
       "needs_manual_recovery": false,
@@ -18,9 +18,10 @@
           "job_id": "e9ea7466af34517586f75b6508db7a64"
         }
       ],
-      "last_successful_scan": 1797275613,
-      "monitor_version": 1
+      "last_successful_scan": 1797275920,
+      "monitor_version": 1,
+      "manual_scan_requested_at": 1797275938
     }
   },
-  "updated_at": "2026-12-14T19:13:33+00:00"
+  "updated_at": "2026-12-14T19:18:58+00:00"
 }
