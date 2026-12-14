@@ -794,7 +794,7 @@ def _job_video_id(job: dict[str, Any]) -> str:
 
 
 def _has_active_video_job(jobs: list[dict[str, Any]], account_id: str, video_id: str) -> bool:
-    active_statuses = {"queued", "ready", "unknown", "downloading", "publishing", "published"}
+    active_statuses = {"queued", "preparing", "ready", "unknown", "downloading", "publishing", "published"}
     return any(
         isinstance(item, dict)
         and str(item.get("account_id") or "") == str(account_id)
@@ -841,8 +841,16 @@ def _entry_upload_epoch(entry: dict[str, Any]) -> int | None:
     return None
 
 
-def _channel_entries_order(entries: list[dict[str, Any]]) -> str:
-    """Detect playlist direction from timestamps; YouTube's default is newest-first."""
+def _channel_entries_order(
+    entries: list[dict[str, Any]],
+    rss_entries: list[dict[str, Any]] | None = None,
+) -> str:
+    """Resolve playlist direction from timestamps or the newest-first channel RSS.
+
+    Flat uploads-playlist entries frequently omit timestamps. Never guess their
+    order: the RSS feed is newest-first, so overlapping IDs reveal whether the
+    uploads playlist itself is newest-first or oldest-first.
+    """
     timed = [(index, _entry_upload_epoch(item)) for index, item in enumerate(entries)]
     timed = [(index, epoch) for index, epoch in timed if epoch is not None]
     if len(timed) >= 2:
@@ -852,9 +860,75 @@ def _channel_entries_order(entries: list[dict[str, Any]]) -> str:
             return "newest_first"
         if first_epoch < last_epoch:
             return "oldest_first"
-    # The canonical YouTube uploads playlist is newest-first. If dates are
-    # absent or all uploads share the same date, retain that documented order.
-    return "newest_first"
+
+    if rss_entries:
+        positions = {
+            str(item.get("id") or "").strip(): index
+            for index, item in enumerate(entries)
+            if isinstance(item, dict) and str(item.get("id") or "").strip()
+        }
+        # YouTube Atom RSS is newest-first. In a newest-first playlist, its
+        # overlapping IDs appear at increasing playlist indexes; in an
+        # oldest-first playlist, those indexes decrease.
+        overlap = [
+            positions[str(item.get("id") or "").strip()]
+            for item in rss_entries
+            if isinstance(item, dict)
+            and str(item.get("id") or "").strip() in positions
+        ]
+        if len(overlap) >= 2:
+            increasing = sum(1 for left, right in zip(overlap, overlap[1:]) if left < right)
+            decreasing = sum(1 for left, right in zip(overlap, overlap[1:]) if left > right)
+            # One overlapping pair is enough to establish relative order;
+            # when more videos overlap, use the majority relation and reject ties.
+            if increasing > decreasing:
+                return "newest_first"
+            if decreasing > increasing:
+                return "oldest_first"
+    return "unknown"
+
+
+def _channel_rss_entries(channel: dict[str, Any], limit: int = 50) -> list[dict[str, Any]]:
+    """Read the channel's newest-first RSS feed to establish playlist order."""
+    from src.youtube_channels import (
+        _KNOWN_HANDLE_CHANNEL_IDS,
+        _channel_id_from_page,
+        _parse_channel_reference,
+        _rss_channel_entries,
+    )
+
+    reference = str(
+        channel.get("channel_id") or channel.get("reference") or channel.get("handle") or ""
+    ).strip()
+    channel_id = ""
+    handle = ""
+    if re.fullmatch(r"UC[A-Za-z0-9_-]{22}", reference):
+        channel_id = reference
+    else:
+        try:
+            parsed_id, parsed_handle = _parse_channel_reference(reference)
+            channel_id = parsed_id or ""
+            handle = parsed_handle or ""
+        except Exception:
+            handle = reference.lstrip("@").strip().casefold()
+    if not handle:
+        handle = str(channel.get("handle") or "").strip().lstrip("@").casefold()
+    if not channel_id and handle:
+        channel_id = _KNOWN_HANDLE_CHANNEL_IDS.get(handle, "")
+        if not channel_id:
+            try:
+                channel_id = _channel_id_from_page(handle)
+            except Exception as exc:
+                LOG.warning("Could not resolve channel ID for RSS direction check (%s): %s", handle, exc)
+                return []
+    if not re.fullmatch(r"UC[A-Za-z0-9_-]{22}", channel_id):
+        return []
+    try:
+        values = _rss_channel_entries(channel_id, limit=limit)
+        return [item for item in values if isinstance(item, dict) and item.get("id")]
+    except Exception as exc:
+        LOG.warning("Could not resolve YouTube uploads order from RSS for %s: %s", reference, exc)
+        return []
 
 
 def _newer_entries_oldest_first(
@@ -862,13 +936,13 @@ def _newer_entries_oldest_first(
     last_video_id: str,
     seed_video_id: str,
     fallback_epoch: int | None = None,
+    rss_entries: list[dict[str, Any]] | None = None,
 ) -> tuple[list[dict[str, Any]], str, str, bool]:
     """Find strictly newer uploads and return them oldest-first.
 
-    The supplied seed is a boundary, not a video to publish. Cursor order is
-    detected instead of assuming that every yt-dlp version returns the playlist
-    in the same direction. If both IDs have aged out, a cached seed/cursor time
-    can safely recover newer uploads from the recent feed.
+    The seed is an exclusive boundary. If flat playlist entries have no dates,
+    compare their IDs with YouTube's newest-first RSS feed. If neither source
+    resolves order, fail closed instead of silently reporting zero new videos.
     """
     unique: list[dict[str, Any]] = []
     seen: set[str] = set()
@@ -882,14 +956,14 @@ def _newer_entries_oldest_first(
         unique.append(item)
 
     ids = [str(item.get("id") or "") for item in unique]
-    direction = _channel_entries_order(unique)
+    direction = _channel_entries_order(unique, rss_entries)
     baseline = ""
     if last_video_id and last_video_id in ids:
         baseline = last_video_id
     elif seed_video_id and seed_video_id in ids:
         baseline = seed_video_id
 
-    if baseline:
+    if baseline and direction in {"newest_first", "oldest_first"}:
         index = ids.index(baseline)
         if direction == "newest_first":
             newer = unique[:index]
@@ -897,16 +971,19 @@ def _newer_entries_oldest_first(
         newer = unique[index + 1:]
         return list(newer), baseline, direction, False
 
-    # A long channel can push the original seed out of the extractor's recent
-    # page. Use the saved last-upload time first, then the seed's archived date.
+    # If order is not resolvable, timestamps are a safe fallback only when the
+    # feed actually exposes per-video upload dates/times.
     if fallback_epoch is not None:
-        newer = [item for item in unique
-                 if (_entry_upload_epoch(item) is not None
-                     and int(_entry_upload_epoch(item)) > int(fallback_epoch))]
-        newer.sort(key=lambda item: (_entry_upload_epoch(item) or 0))
-        return newer, "timestamp", direction, True
+        timed_newer = [
+            item for item in unique
+            if (epoch := _entry_upload_epoch(item)) is not None
+            and int(epoch) > int(fallback_epoch)
+        ]
+        if timed_newer:
+            timed_newer.sort(key=lambda item: (_entry_upload_epoch(item) or 0))
+            return timed_newer, baseline or "timestamp", direction, not bool(baseline)
 
-    return [], "", direction, True
+    return [], baseline, direction, True
 
 
 def _seed_upload_epoch(channel_slug: str, seed_video_id: str) -> int | None:
@@ -1051,14 +1128,17 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                     if fallback_epoch is not None:
                         cursor["seed_upload_timestamp"] = fallback_epoch
 
+                rss_entries: list[dict[str, Any]] = []
+                if _channel_entries_order(entries) == "unknown":
+                    rss_entries = await asyncio.to_thread(_channel_rss_entries, channel, 50)
                 fresh, baseline, direction, baseline_missing = _newer_entries_oldest_first(
-                    entries, last_id, seed_id, fallback_epoch,
+                    entries, last_id, seed_id, fallback_epoch, rss_entries=rss_entries,
                 )
                 if baseline_missing and not fresh:
                     cursor["needs_manual_recovery"] = True
                     cursor["last_error"] = (
-                        "شناسهٔ آخرین ویدیو و ویدیوی شروع در فهرست اخیر نیستند و زمان مبنا نیز قابل‌خواندن نیست؛ "
-                        "برای جلوگیری از ورود ویدیوهای قدیمی، cursor خودکار جابه‌جا نشد."
+                        "نقطهٔ شروع/آخرین ویدیو پیدا نشد یا ترتیب Playlist با RSS/زمان ویدیوها قابل‌تشخیص نبود؛ "
+                        "برای جلوگیری از رد شدن ویدیوهای جدید یا ورود ویدیوهای قدیمی، صف و cursor خودکار جابه‌جا نشد."
                     )
                     if not cursor.get("warned_seed_missing"):
                         cursor["warned_seed_missing"] = True
@@ -1066,7 +1146,7 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                         await _notify_owner(
                             bot,
                             f"⚠️ نقطهٔ شروع کانال {channel_slug} در فهرست اخیر یوتیوب پیدا نشد و تاریخ مبنا هم موجود نیست. "
-                            "برای جلوگیری از انتشار ویدیوهای قدیمی، صف خودکار متوقف شد؛ لینک شروع را دوباره بررسی کن.",
+                            "برای جلوگیری از انتشار اشتباه، ترتیب Playlist و نقطهٔ شروع قابل‌تأیید نبود؛ RSS یوتیوب نیز نتوانست جهت را مشخص کند. لینک شروع/کانال را بررسی کن.",
                         )
                     else:
                         await asyncio.to_thread(_save_dispatch_state, state)
@@ -1081,11 +1161,10 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                 fresh = [item for item in fresh
                          if str(item.get("id") or "").strip() and str(item.get("id") or "").strip() != seed_id]
                 remote_state = await asyncio.to_thread(_read_runflare_state)
-                known_job_ids = {
-                    _job_video_id(item)
-                    for item in (control.get("jobs") or [])
+                known_jobs = [
+                    item for item in (control.get("jobs") or [])
                     if isinstance(item, dict) and str(item.get("account_id") or "") == account_id
-                }
+                ]
                 pending_ids = {str(item.get("id") or "") for item in pending}
                 new_backlog: list[dict[str, Any]] = []
                 skipped_jobs = 0
@@ -1094,7 +1173,7 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                     video_id = str(entry.get("id") or "").strip()
                     if not video_id or video_id in pending_ids:
                         continue
-                    if video_id in known_job_ids:
+                    if _has_active_video_job(known_jobs, account_id, video_id):
                         skipped_jobs += 1
                         continue
                     already_known, _reason = _runflare_knows_video(remote_state, account_id, video_id)
@@ -1167,8 +1246,7 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                             resolved_ids.add(video_id)
                         skipped += 1
                         continue
-                    if any(str(job.get("account_id") or "") == account_id
-                           and _job_video_id(job) == video_id for job in current_jobs):
+                    if _has_active_video_job(current_jobs, account_id, video_id):
                         resolved_ids.add(video_id)
                         skipped += 1
                         continue
@@ -1182,10 +1260,25 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                         remaining.append(item)
                         continue
 
-                    job_id = uuid.uuid5(
-                        uuid.NAMESPACE_URL,
-                        f"tlp-rubino-channel:{key}:{video_id}",
-                    ).hex
+                    prior_video_jobs = [
+                        job for job in current_jobs
+                        if str(job.get("account_id") or "") == account_id
+                        and _job_video_id(job) == video_id
+                    ]
+                    explicit_attempts = [
+                        _safe_positive_int(job.get("attempt"))
+                        for job in prior_video_jobs
+                    ]
+                    attempt_number = max(explicit_attempts, default=0)
+                    if attempt_number <= 0:
+                        attempt_number = len(prior_video_jobs)
+                    attempt_number += 1
+                    stable_job_seed = (
+                        f"tlp-rubino-channel:{key}:{video_id}"
+                        if attempt_number == 1
+                        else f"tlp-rubino-channel:{key}:{video_id}:attempt:{attempt_number}"
+                    )
+                    job_id = uuid.uuid5(uuid.NAMESPACE_URL, stable_job_seed).hex
                     publish_mode = str(
                         account_settings.get("publish_mode")
                         or (current.get("global") or {}).get("publish_mode")
@@ -1195,6 +1288,7 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                         publish_mode = "post"
                     job = {
                         "id": job_id,
+                        "attempt": attempt_number,
                         "type": "upload_video",
                         "source": "youtube_channel",
                         "status": "queued",
@@ -1242,15 +1336,14 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
             # Only remove backlog entries after their jobs were committed, or
             # after a duplicate/published check proved that they are unnecessary.
             processed_ids = {str(item.get("id") or "") for item in queued} | resolved_ids
-            current_known_ids = {
-                _job_video_id(item)
-                for item in (control.get("jobs") or [])
+            current_known_jobs = [
+                item for item in (control.get("jobs") or [])
                 if isinstance(item, dict) and str(item.get("account_id") or "") == account_id
-            }
+            ]
             pending_remaining = [
                 item for item in pending
                 if str(item.get("id") or "") not in processed_ids
-                and str(item.get("id") or "") not in current_known_ids
+                and not _has_active_video_job(current_known_jobs, account_id, str(item.get("id") or ""))
             ]
             # A backlog can be larger than one commit batch. Retain every
             # unqueued item durably and continue draining it during the next

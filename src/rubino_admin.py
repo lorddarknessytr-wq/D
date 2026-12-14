@@ -76,6 +76,7 @@ async def rubino_jobs(message: Message) -> None:
         status = html.escape(str(job.get("status") or "نامشخص"))
         lines.append(f"• <code>{html.escape(job_id)}</code> | <b>{status}</b> | {title[:90]}")
     lines.append("\nبرای بازیابی Job نامشخص، ابتدا صفحه روبینو را بررسی کن؛ سپس /rubino_retry را با تأیید دستی بفرست.")
+    lines.append("پاک‌کردن سابقهٔ انتشارهای تأییدشده: <code>/rubino_clear_uploaded CONFIRM</code>")
     await message.answer("\n".join(lines))
 
 
@@ -115,7 +116,7 @@ async def rubino_seed(message: Message) -> None:
     if len(parts) != 3:
         await message.answer(
             "فرمت صحیح:\n<code>/rubino_seed CHANNEL_ID https://www.youtube.com/watch?v=VIDEO_ID</code>\n\n"
-            "شناسه کانال را از /rubino_channels بردار. خود ویدیوی لینک‌شده ابتدا پردازش می‌شود و سپس ویدیوهای جدیدتر."
+            "شناسه کانال را از /rubino_channels بردار. لینک ارسالی فقط مرز شروع است؛ خود آن ویدیو منتشر نمی‌شود و فقط ویدیوهای بعد از آن بررسی و صف‌بندی می‌شوند."
         )
         return
     channel_key, youtube_url = parts[1], parts[2]
@@ -147,7 +148,7 @@ async def rubino_seed(message: Message) -> None:
     await message.answer(
         ("✅" if ok else "⚠️")
         + f" ویدیوی شروع کانال ثبت شد.\nقبلی: <code>{html.escape(previous or '-')}</code>\nجدید: <code>{html.escape(video_id)}</code>\n"
-        + ("GitHub این تنظیم را ذخیره کرد؛ Actions از همین ویدیو و سپس ویدیوهای جدیدتر شروع می‌کند."
+        + ("GitHub این تنظیم را ذخیره کرد؛ Actions فقط ویدیوهای بعد از این مرز را بررسی می‌کند."
            if ok else f"ذخیره GitHub ناموفق بود: {html.escape(str(detail)[:500])}")
     )
 
@@ -212,4 +213,52 @@ async def rubino_retry(message: Message) -> None:
     await message.answer(
         "✅ فرمان بازیابی در GitHub ثبت شد. Runflare وضعیت محلی unknown را فقط برای همین Job پاک می‌کند و فایل آماده را دوباره دریافت می‌کند.\n"
         "شناسه: <code>" + html.escape(job_id) + "</code>"
+    )
+
+@router.message(Command("rubino_clear_uploaded"))
+async def rubino_clear_uploaded(message: Message) -> None:
+    """Clear only confirmed-published history; keep uncertain/active locks."""
+    if not _is_owner_private(message):
+        return
+    parts = (message.text or "").strip().split()
+    if len(parts) != 2 or parts[1] != "CONFIRM":
+        await message.answer(
+            "⚠️ این فرمان فقط سابقهٔ ویدیوهای منتشرشده را پاک می‌کند؛ پست‌های روبینو و فایل‌های آرشیو حذف نمی‌شوند.\n"
+            "رزروهای نامشخص/درحال‌انتشار برای جلوگیری از انتشار تکراری حفظ می‌شوند.\n\n"
+            "برای تأیید بنویس:\n<code>/rubino_clear_uploaded CONFIRM</code>"
+        )
+        return
+
+    action_id = uuid.uuid4().hex
+    async with control._CONTROL_LOCK:
+        saved = control.load_control()
+        jobs = [item for item in (saved.get("jobs") or []) if isinstance(item, dict)]
+        published_jobs = [item for item in jobs if str(item.get("status") or "").casefold() == "published"]
+        saved["jobs"] = [item for item in jobs if str(item.get("status") or "").casefold() != "published"]
+        action = {
+            "id": action_id,
+            "action": "clear_uploaded_history",
+            "confirmation": "owner_confirmed_clear_uploaded_history",
+            "issued_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "requested_by": str(message.from_user.id if message.from_user else "owner"),
+        }
+        actions = [item for item in (saved.get("recovery_actions") or []) if isinstance(item, dict)]
+        actions.append(action)
+        saved["recovery_actions"] = actions[-50:]
+        ok, detail = await asyncio.to_thread(
+            control.save_control,
+            saved,
+            "درخواست پاک‌سازی سابقه ویدیوهای منتشرشده روبینو توسط مالک",
+        )
+
+    if not ok:
+        await message.answer(
+            "❌ درخواست پاک‌سازی در GitHub ذخیره نشد؛ هیچ سابقه‌ای از Runflare پاک نشده است.\n"
+            + html.escape(str(detail)[:600])
+        )
+        return
+    await message.answer(
+        "✅ درخواست پاک‌سازی ثبت شد. Runflare در چرخهٔ بعدی سابقهٔ ویدیوهای تأییدشده را از حافظهٔ پایدار پاک می‌کند.\n"
+        f"تعداد Jobهای published حذف‌شده از control.json: <b>{len(published_jobs)}</b>\n"
+        "Jobهای درحال‌اجرا و وضعیت‌های نامشخص دست‌نخورده می‌مانند. این فرمان پست‌های روبینو یا فایل‌های ویدیویی آرشیو را حذف نمی‌کند."
     )
