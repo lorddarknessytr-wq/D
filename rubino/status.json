@@ -1,14 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:46:07+00:00",
+  "updated_at": "2026-12-14T13:46:14+00:00",
   "events": [
-    {
-      "id": "manual-recovery-7d5f576402564e44a44e644da55ab124",
-      "time": "2026-12-14T12:56:15+00:00",
-      "type": "resumed",
-      "message": "درخواست f243aa213d3d4affad5ccff0d11765ff با تأیید صریح مالک برای انتشار مجدد به صف برگشت.",
-      "job_id": "f243aa213d3d4affad5ccff0d11765ff"
-    },
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:1:runflare_download:0",
       "time": "2026-12-14T12:56:22+00:00",
@@ -1175,6 +1168,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:c48e0d49a5ca415bb915e8ae88b0ebc0:1:rubino_upload:0",
+      "time": "2026-12-14T13:46:14+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "c48e0d49a5ca415bb915e8ae88b0ebc0",
+      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1213,9 +1218,9 @@
     "c48e0d49a5ca415bb915e8ae88b0ebc0": {
       "job_id": "c48e0d49a5ca415bb915e8ae88b0ebc0",
       "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -1228,9 +1233,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-14T13:46:07+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-14T13:46:14+00:00"
         }
       },
-      "updated_at": "2026-12-14T13:46:07+00:00"
+      "updated_at": "2026-12-14T13:46:14+00:00"
     }
   }
 }
