@@ -146,7 +146,14 @@ def test_install_script_is_safe_idempotent_on_minimal_fixture(tmp_path, monkeypa
     (root / "src").mkdir()
     (root / "tools").mkdir()
     (root / ".github" / "workflows").mkdir(parents=True)
-    (root / "src" / "rubino_channel_monitor.py").write_text("# patch module\n", encoding="utf-8")
+    # The installer accepts a minimal but valid monitor module in this isolated fixture.
+    # Real deployments use the full src/rubino_channel_monitor.py implementation.
+    (root / "src" / "rubino_channel_monitor.py").write_text(
+        "# patch module\n"
+        "def install_channel_monitor(pipeline):\n"
+        "    return None\n",
+        encoding="utf-8",
+    )
     (root / "src" / "rubino_runtime.py").write_text(
         "def install_runtime_patches():\n"
         "    _install_channel_seed_cursor_fix(pipeline)\n",
@@ -164,16 +171,27 @@ def test_install_script_is_safe_idempotent_on_minimal_fixture(tmp_path, monkeypa
         "پایش کانال‌ها هر ۱۰ دقیقه انجام می‌شود؛ فقط ویدیوهای جدید\n",
         encoding="utf-8",
     )
-    (root / ".github" / "workflows" / "telegram-bot.yml").write_text(
-        "env:\n  YOUTUBE_CHANNEL_POLL_SECONDS: '600'\n", encoding="utf-8"
-    )
+    workflow = root / ".github" / "workflows" / "telegram-bot.yml"
+    workflow_original = "env:\n  YOUTUBE_CHANNEL_POLL_SECONDS: '600'\n"
+    workflow.write_text(workflow_original, encoding="utf-8")
     monkeypatch.setattr(installer, "ROOT", root)
 
     assert installer.main() == 0
-    assert "install_channel_monitor(pipeline)" in (root / "src" / "rubino_runtime.py").read_text(encoding="utf-8")
+    runtime_after = (root / "src" / "rubino_runtime.py").read_text(encoding="utf-8")
+    assert "install_channel_monitor(pipeline)" in runtime_after
+    assert 'YOUTUBE_CHANNEL_POLL_SECONDS"] = "300"' in runtime_after
     assert "TLP_KEEP_ARCHIVE_BASELINE_V1" in (root / "src" / "youtube_channels.py").read_text(encoding="utf-8")
-    assert "YOUTUBE_CHANNEL_POLL_SECONDS: '300'" in (root / ".github" / "workflows" / "telegram-bot.yml").read_text(encoding="utf-8")
+    # Workflow YAML is deliberately immutable: changing it causes the GitHub App
+    # to reject the commit when it lacks the separate workflows permission.
+    assert workflow.read_text(encoding="utf-8") == workflow_original
     assert "هر ۵ دقیقه" in (root / "src" / "telegram.py").read_text(encoding="utf-8")
+    backup_names = {p.name for p in (root / "src").glob("*.pre_tlp_channel_monitor_v1.3.5.bak")}
+    assert {
+        "rubino_runtime.py.pre_tlp_channel_monitor_v1.3.5.bak",
+        "youtube_channels.py.pre_tlp_channel_monitor_v1.3.5.bak",
+        "telegram.py.pre_tlp_channel_monitor_v1.3.5.bak",
+    }.issubset(backup_names)
+    assert not list((root / ".github" / "workflows").glob("*.bak"))
 
     # Second installation must not create additional backups or rewrite files.
     backups_before = sorted(str(p) for p in root.rglob("*.bak"))
