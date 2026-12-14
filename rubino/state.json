@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T14:46:52+00:00",
+  "updated_at": "2026-12-14T14:47:05+00:00",
   "paused": false,
   "pause_reason": null,
-  "batch_count": 0,
+  "batch_count": 1,
   "resume_token": "34c00eaf27894d968c734a8e52ebbf98",
   "seen_resume_token": "34c00eaf27894d968c734a8e52ebbf98",
   "jobs": {
@@ -78,7 +78,7 @@
       "verified_item_id": "6b20013b94c88eb5bc3e1c84",
       "verification_error": null,
       "completion_event_id": "33bad868c1d7582d88c49bea17e404ae",
-      "completion_notified": false,
+      "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:barbariio_yt"
     },
