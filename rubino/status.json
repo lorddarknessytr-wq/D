@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T10:06:44+00:00",
+  "updated_at": "2026-12-14T10:06:52+00:00",
   "events": [
     {
       "id": "ceb7ba7fcb104cd29767a04493694c5e",
@@ -900,6 +900,18 @@
       "stage": "rubino_upload",
       "percent": 90,
       "attempt": 2
+    },
+    {
+      "id": "163cd001b07844dcb2459dc37a5a9017",
+      "time": "2026-12-14T10:06:52+00:00",
+      "type": "uncertain",
+      "message": "ارسال «ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts» به روبینو پاسخ قطعی نداد؛ صفحه بررسی شد اما نتیجه قابل‌تأیید نیست. برای جلوگیری از انتشار تکراری، صف متوقف شد.",
+      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/rubino/barbariio/a_ubfDu-kEg.mp4",
+      "youtube_url": "https://www.youtube.com/watch?v=a_ubfDu-kEg",
+      "rubino": "@BarBariio_yt",
+      "publish_mode": "post",
+      "job_id": "2d1dfed16fd84528882a0a38aecbd973"
     }
   ]
 }
