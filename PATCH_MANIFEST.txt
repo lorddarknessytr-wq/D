@@ -1,26 +1,23 @@
-TLP Downloader repository reliability update v1.3.1
+TLP Downloader reliability update v1.3.2
 
-This update is based on the complete D-main source tree. It fixes GitHub-side YouTube channel scanning and Rubino queue dispatch, aligns the Actions workflow with the Telegram + GitHub preparation architecture, and archives legacy mutating patch workflows.
+Based on the exact D-main source tree uploaded for review. This update resolves a stuck Rubino queue caused by an explicit INVALID_INPUT response, prevents duplicate channel jobs for the same account/video, and makes explicit owner-confirmed recovery race-safe.
 
-Changed runtime/configuration files:
+Changed GitHub runtime and state files:
 - src/rubino_pipeline.py
-- src/rubino_runtime.py
-- src/downloader.py
 - src/rubino_control.py
-- src/youtube_channels.py
-- requirements.txt (yt-dlp pinned to the exact commit verified in the failed Actions log)
-- .github/workflows/telegram-bot.yml (yt-dlp version check aligned to 2026.12.12)
-- .github/workflows/youtube-download.yml (same dependency/version check fix)
+- src/rubino_runtime.py (diagnostic version label only)
+- rubino/control.json (classify the one explicit INVALID_INPUT job as failed; remove only its empty duplicate channel job)
+- rubino/state.json (classify that same explicit INVALID_INPUT state as failed; no upload retry is triggered)
 
 Changed tests/documentation:
 - tests/test_rubino_reliability.py
-- tests/test_main_architecture.py
-- tests/test_actions_dependency_lock.py
-- README.md
-- library/README.md
 - PATCH_MANIFEST.txt
-- tools/archived_workflows/README.md
 
-Legacy one-time Actions workflows were moved intact from .github/workflows/ to tools/archived_workflows/. Their Python patch scripts remain in tools/ for historical reference; they are no longer exposed as manual Actions workflows because older patch scripts can overwrite newer source behavior.
+Runflare self-bot update v1.2.4 (packaged separately):
+- main.py: broad MessageUpdates listener and redacted event-envelope diagnostics, so the bundled on_new_message decorator cannot silently discard alternate event envelopes.
+- pairing_utils.py: accepts Messenger New/NewMessage variants and native Bot NewMessage variants while strictly rejecting group, edited, own, non-private and sender-mismatch messages.
+- rubino_bridge.py: explicit Rubino InvalidInput responses become failed (not unknown); older persisted InvalidInput/unknown records are migrated; network ambiguity still pauses; recovery accepts only an owner-confirmed retry with a ready file URL and SHA256.
+- test_pairing_utils.py and test_rubino_bridge.py: new regression coverage.
+- README_FA.md: documents listener behavior and safe recovery.
 
-No existing rubino/*.json, state/*.json, data/*.json, user database, credentials, account settings, or queue records are intentionally modified. The Runflare self-bot executable source is maintained separately and is not included in this GitHub repository archive.
+No GitHub workflow dependency versions or secrets were changed in this update. Runflare config/config.json and config/n.json are preserved in the separate private test archive only; never upload them to a public repository.
