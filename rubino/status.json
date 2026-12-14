@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:45:38+00:00",
+  "updated_at": "2026-12-14T13:45:48+00:00",
   "events": [
-    {
-      "id": "7672f61db1e54f14b67575504ba084ae",
-      "time": "2026-12-14T11:55:17+00:00",
-      "type": "resumed",
-      "message": "صف روبینو با فرمان مالک ادامه پیدا کرد."
-    },
     {
       "id": "legacy-unknown-review-2d1dfed16fd84528882a0a38aecbd973",
       "time": "2026-12-14T12:24:32+00:00",
@@ -1159,6 +1153,18 @@
       "percent": 99,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:c48e0d49a5ca415bb915e8ae88b0ebc0:1:rubino_preflight:0",
+      "time": "2026-12-14T13:45:48+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "c48e0d49a5ca415bb915e8ae88b0ebc0",
+      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1197,9 +1203,9 @@
     "c48e0d49a5ca415bb915e8ae88b0ebc0": {
       "job_id": "c48e0d49a5ca415bb915e8ae88b0ebc0",
       "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -1207,9 +1213,14 @@
           "percent": 99,
           "message": "دریافت فایل آماده از GitHub: 99%",
           "updated_at": "2026-12-14T13:45:38+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-14T13:45:48+00:00"
         }
       },
-      "updated_at": "2026-12-14T13:45:38+00:00"
+      "updated_at": "2026-12-14T13:45:48+00:00"
     }
   }
 }
