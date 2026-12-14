@@ -72,3 +72,56 @@ def test_status_batch_is_one_compact_message():
     assert "25 رویداد قدیمی‌تر" in rendered
     assert rendered.count("uploaded") <= 5
     assert len(rendered) < 4000
+
+
+def test_pipeline_deduplicates_channel_video_by_account_and_video_id():
+    job = {
+        "id": "manual-job", "account_id": "account-1", "youtube_id": "a_ubfDu-kEg",
+        "youtube_url": "https://www.youtube.com/watch?v=a_ubfDu-kEg", "status": "unknown",
+    }
+    assert pipeline._has_active_video_job([job], "account-1", "a_ubfDu-kEg")
+    assert not pipeline._has_active_video_job([job], "account-2", "a_ubfDu-kEg")
+    assert not pipeline._has_active_video_job([job], "account-1", "another-video")
+
+
+def test_pipeline_extracts_video_id_from_common_youtube_urls():
+    assert pipeline._job_video_id({"youtube_url": "https://youtu.be/abc123"}) == "abc123"
+    assert pipeline._job_video_id({"youtube_url": "https://www.youtube.com/shorts/abc123"}) == "abc123"
+    assert pipeline._job_video_id({"youtube_url": "https://www.youtube.com/watch?v=abc123"}) == "abc123"
+
+
+def test_pending_manual_recovery_is_not_overwritten_by_old_failed_state():
+    control = {
+        "jobs": [{"id": "job-1", "status": "ready"}],
+        "recovery_actions": [{
+            "id": "action-1", "action": "retry_not_published", "job_id": "job-1",
+            "confirmation": "owner_checked_not_published",
+        }],
+    }
+    remote = {"jobs": {"job-1": {"status": "failed"}}, "applied_recovery_actions": []}
+    assert pipeline._sync_remote_completions(control, remote) is False
+    assert control["jobs"][0]["status"] == "ready"
+    assert pipeline._has_pending_runflare_upload(control, remote) is True
+
+
+def test_applied_manual_recovery_allows_remote_failure_to_sync():
+    control = {
+        "jobs": [{"id": "job-1", "status": "ready"}],
+        "recovery_actions": [{
+            "id": "action-1", "action": "retry_not_published", "job_id": "job-1",
+            "confirmation": "owner_checked_not_published",
+        }],
+    }
+    remote = {"jobs": {"job-1": {"status": "failed"}}, "applied_recovery_actions": ["action-1"]}
+    assert pipeline._sync_remote_completions(control, remote) is True
+    assert control["jobs"][0]["status"] == "failed"
+
+
+def test_explicit_invalid_input_remote_unknown_is_terminal_for_github_queue():
+    control = {"jobs": [{"id": "job-1", "status": "unknown"}]}
+    remote = {"jobs": {"job-1": {
+        "status": "unknown", "error": 'InvalidInput: {"status":"INVALID_INPUT"}',
+    }}}
+    assert pipeline._sync_remote_completions(control, remote) is True
+    assert control["jobs"][0]["status"] == "failed"
+    assert pipeline._has_pending_runflare_upload(control, remote) is False
