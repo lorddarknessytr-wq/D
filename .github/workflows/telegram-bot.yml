@@ -41,6 +41,18 @@ jobs:
           fetch-depth: 0
           persist-credentials: true
 
+      - name: بازیابی فضای ادامهٔ دانلودهای روبینو
+        id: rubino-work-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: downloads/.rubino-work
+          key: tlp-rubino-work-v2-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            tlp-rubino-work-v2-${{ github.ref_name }}-
+
+      - name: آماده‌سازی فضای ادامهٔ دانلودها
+        run: mkdir -p downloads/.rubino-work
+
       - name: راه‌اندازی Python
         uses: actions/setup-python@v7
         with:
@@ -327,6 +339,13 @@ jobs:
 
       - name: اجرای ربات تلگرام و آماده‌سازی ویدیوهای روبینو با Python داخل library
         run: '"$GITHUB_WORKSPACE/library/venv-bot/bin/python" main.py'
+
+      - name: ذخیره checkpoint دانلودهای روبینو برای اجرای بعدی
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: downloads/.rubino-work
+          key: tlp-rubino-work-v2-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: حذف فایل موقت کوکی
         if: always()
