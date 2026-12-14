@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:37:28+00:00",
+  "updated_at": "2026-12-14T13:37:36+00:00",
   "events": [
     {
       "id": "ceb7ba7fcb104cd29767a04493694c5e",
@@ -720,6 +720,18 @@
       "percent": 0,
       "attempt": 2,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:f243aa213d3d4affad5ccff0d11765ff:2:rubino_verify:40",
+      "time": "2026-12-14T13:37:36+00:00",
+      "type": "progress",
+      "message": "بررسی نهایی صفحه روبینو: مرحلهٔ 1/4؛ هنوز در فهرست دیده نمی‌شود.",
+      "job_id": "f243aa213d3d4affad5ccff0d11765ff",
+      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
+      "stage": "rubino_verify",
+      "percent": 40,
+      "attempt": 2,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -727,8 +739,8 @@
       "job_id": "f243aa213d3d4affad5ccff0d11765ff",
       "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
       "stage": "rubino_verify",
-      "percent": 0,
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "percent": 40,
+      "message": "بررسی نهایی صفحه روبینو: مرحلهٔ 1/4؛ هنوز در فهرست دیده نمی‌شود.",
       "attempt": 2,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -748,12 +760,12 @@
           "updated_at": "2026-12-14T13:37:24+00:00"
         },
         "rubino_verify": {
-          "percent": 0,
-          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-          "updated_at": "2026-12-14T13:37:28+00:00"
+          "percent": 40,
+          "message": "بررسی نهایی صفحه روبینو: مرحلهٔ 1/4؛ هنوز در فهرست دیده نمی‌شود.",
+          "updated_at": "2026-12-14T13:37:36+00:00"
         }
       },
-      "updated_at": "2026-12-14T13:37:28+00:00"
+      "updated_at": "2026-12-14T13:37:36+00:00"
     }
   }
 }
