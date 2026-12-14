@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T14:47:01+00:00",
+  "updated_at": "2026-12-14T14:48:41+00:00",
   "events": [
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:1:runflare_download:23",
@@ -1738,6 +1738,12 @@
       "verified_item_id": "6b20013b94c88eb5bc3e1c84",
       "verification_method": "profile_feed",
       "job_id": "f243aa213d3d4affad5ccff0d11765ff"
+    },
+    {
+      "id": "b77e1b9528104547af6264d003ca283c",
+      "time": "2026-12-14T14:48:41+00:00",
+      "type": "resumed",
+      "message": "صف روبینو با فرمان مالک ادامه پیدا کرد؛ محدودیت ۸ انتشار موفق در هر صفحه طی ۶ ساعت همچنان برای همان صفحه اعمال می‌شود."
     }
   ],
   "progress": {
