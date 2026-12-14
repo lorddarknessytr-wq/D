@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:38:11+00:00",
+  "updated_at": "2026-12-14T13:42:03+00:00",
   "events": [
     {
       "id": "ceb7ba7fcb104cd29767a04493694c5e",
@@ -768,6 +768,12 @@
       "percent": 95,
       "attempt": 2,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "e5de3d0972a44d3389ed8129ae5aa0bc",
+      "time": "2026-12-14T13:42:03+00:00",
+      "type": "resumed",
+      "message": "صف روبینو با فرمان مالک ادامه پیدا کرد."
     }
   ],
   "progress": {
