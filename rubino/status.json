@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:47:34+00:00",
+  "updated_at": "2026-12-14T13:48:24+00:00",
   "events": [
-    {
-      "id": "progress:f243aa213d3d4affad5ccff0d11765ff:1:runflare_download:20",
-      "time": "2026-12-14T12:56:52+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 20%",
-      "job_id": "f243aa213d3d4affad5ccff0d11765ff",
-      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "stage": "runflare_download",
-      "percent": 20,
-      "attempt": 1,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:1:runflare_download:23",
       "time": "2026-12-14T12:56:55+00:00",
@@ -1180,6 +1168,14 @@
       "rubino": "@BarBariio_yt",
       "publish_mode": "post",
       "job_id": "c48e0d49a5ca415bb915e8ae88b0ebc0"
+    },
+    {
+      "id": "verification-not-found-c48e0d49a5ca415bb915e8ae88b0ebc0",
+      "time": "2026-12-14T13:48:24+00:00",
+      "type": "error",
+      "message": "پس از ۵ بررسی صفحه روبینو، انتشار «ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts» پیدا نشد. ارسال مجدد خودکار انجام نشد؛ صفحه را بررسی کن و فقط در صورت نبود پست، بازیابی دستی را تأیید کن.",
+      "job_id": "c48e0d49a5ca415bb915e8ae88b0ebc0",
+      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts"
     }
   ],
   "progress": {
