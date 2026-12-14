@@ -1,0 +1,67 @@
+name: Apply Rubino Channel Monitor v1.3.5
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-bot-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  apply-patch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: دریافت سورس پروژه
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: راه‌اندازی Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12.16'
+
+      - name: اجرای تست‌های مستقل پچ
+        run: |
+          python -m pip install --disable-pip-version-check pytest
+          python -m compileall -q src/rubino_channel_monitor.py tools/apply_rubino_channel_monitor_fix.py
+          python -m pytest -q tests/test_rubino_channel_monitor.py
+
+      - name: نصب تغییرات با نسخه پشتیبان
+        run: python tools/apply_rubino_channel_monitor_fix.py
+
+      - name: بررسی Syntax فایل‌های تغییرکرده
+        run: |
+          python -m py_compile \
+            src/rubino_channel_monitor.py \
+            src/rubino_runtime.py \
+            src/youtube_channels.py \
+            src/telegram.py \
+            tools/apply_rubino_channel_monitor_fix.py
+
+      - name: ثبت تغییرات در GitHub بدون Force Push
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- \
+            src/rubino_channel_monitor.py \
+            src/rubino_runtime.py \
+            src/youtube_channels.py \
+            src/telegram.py \
+            tools/apply_rubino_channel_monitor_fix.py \
+            tests/test_rubino_channel_monitor.py \
+            .github/workflows/telegram-bot.yml
+          find src .github/workflows -type f -name '*.pre_tlp_channel_monitor_v1.3.5.bak' -print0 | xargs -0 -r git add --
+          if git diff --cached --quiet; then
+            echo "No source changes to commit; patch is already applied."
+            exit 0
+          fi
+          git commit -m "Install reliable five-minute YouTube channel monitoring"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
