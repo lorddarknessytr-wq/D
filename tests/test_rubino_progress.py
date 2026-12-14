@@ -176,3 +176,48 @@ class MaxRubikaPollingRecoveryTests(unittest.TestCase):
 
         self.assertEqual(calls["get_updates"], 2)
         self.assertEqual(calls["sleep"], [1])
+
+
+def test_final_progress_includes_rubino_verification_stage():
+    rendered = render_progress(
+        title="Verified post",
+        stages={
+            "runflare_download": {"percent": 100},
+            "rubino_preflight": {"percent": 100},
+            "rubino_upload": {"percent": 100},
+            "rubino_verify": {"percent": 100},
+        },
+        current_stage="complete",
+        percent=100,
+    )
+    assert "✅ بررسی نهایی انتشار و جلوگیری از ارسال تکراری" in rendered
+
+
+def test_retry_from_preflight_preserves_runflare_download_checkpoint():
+    import asyncio
+    from unittest.mock import AsyncMock
+    from src import rubino_progress as progress
+
+    class FakeBot:
+        def __init__(self):
+            self.edits = []
+            self.sent = []
+        async def send_message(self, chat_id, text, **kwargs):
+            self.sent.append(text)
+            return type("Sent", (), {"message_id": 10})()
+        async def edit_message_text(self, **kwargs):
+            self.edits.append(kwargs["text"])
+
+    async def run():
+        progress._MESSAGES.clear()
+        progress._owner_id = lambda: 12345
+        bot = FakeBot()
+        await progress.update_job_progress(bot, "retry-job", "Retry", "runflare_download", 100, attempt=1, force=True)
+        await progress.update_job_progress(bot, "retry-job", "Retry", "rubino_preflight", 40, attempt=1, force=True)
+        await progress.update_job_progress(bot, "retry-job", "Retry", "rubino_preflight", 0, attempt=2, retry_from="rubino_preflight", force=True)
+        assert bot.edits
+        text = bot.edits[-1]
+        assert "✅ دریافت فایل آماده از GitHub در Runflare" in text
+        assert "🔄 بررسی صفحه روبینو قبل از انتشار: 0%" in text
+
+    asyncio.run(run())
