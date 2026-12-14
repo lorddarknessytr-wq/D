@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T10:04:20+00:00",
+  "updated_at": "2026-12-14T10:04:24+00:00",
   "events": [
     {
       "id": "ceb7ba7fcb104cd29767a04493694c5e",
@@ -646,6 +646,17 @@
       "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
       "stage": "runflare_download",
       "percent": 44,
+      "attempt": 2
+    },
+    {
+      "id": "progress:2d1dfed16fd84528882a0a38aecbd973:2:runflare_download:46",
+      "time": "2026-12-14T10:04:24+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 46%",
+      "job_id": "2d1dfed16fd84528882a0a38aecbd973",
+      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
+      "stage": "runflare_download",
+      "percent": 46,
       "attempt": 2
     }
   ]
