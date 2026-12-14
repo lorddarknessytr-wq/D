@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T14:46:24+00:00",
+  "updated_at": "2026-12-14T14:46:29+00:00",
   "events": [
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:1:runflare_download:23",
@@ -1663,15 +1663,27 @@
       "percent": 100,
       "attempt": 3,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:f243aa213d3d4affad5ccff0d11765ff:3:rubino_verify:0",
+      "time": "2026-12-14T14:46:28+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "f243aa213d3d4affad5ccff0d11765ff",
+      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "attempt": 3,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
     "f243aa213d3d4affad5ccff0d11765ff": {
       "job_id": "f243aa213d3d4affad5ccff0d11765ff",
       "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 3,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -1689,9 +1701,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-14T14:46:24+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-14T14:46:28+00:00"
         }
       },
-      "updated_at": "2026-12-14T14:46:24+00:00"
+      "updated_at": "2026-12-14T14:46:28+00:00"
     },
     "c48e0d49a5ca415bb915e8ae88b0ebc0": {
       "job_id": "c48e0d49a5ca415bb915e8ae88b0ebc0",
