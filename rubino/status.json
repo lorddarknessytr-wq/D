@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:45:29+00:00",
+  "updated_at": "2026-12-14T13:45:34+00:00",
   "events": [
-    {
-      "id": "e6af2893c4654b74a90976731b07a4dd",
-      "time": "2026-12-13T17:08:13+00:00",
-      "type": "resumed",
-      "message": "صف روبینو با فرمان مالک ادامه پیدا کرد."
-    },
     {
       "id": "d8b24278e7fd40abb4c95181f5a82b59",
       "time": "2026-12-13T18:29:23+00:00",
@@ -1147,6 +1141,18 @@
       "percent": 93,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:c48e0d49a5ca415bb915e8ae88b0ebc0:1:runflare_download:96",
+      "time": "2026-12-14T13:45:34+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 96%",
+      "job_id": "c48e0d49a5ca415bb915e8ae88b0ebc0",
+      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
+      "stage": "runflare_download",
+      "percent": 96,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1186,18 +1192,18 @@
       "job_id": "c48e0d49a5ca415bb915e8ae88b0ebc0",
       "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
       "stage": "runflare_download",
-      "percent": 93,
-      "message": "دریافت فایل آماده از GitHub: 93%",
+      "percent": 96,
+      "message": "دریافت فایل آماده از GitHub: 96%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 93,
-          "message": "دریافت فایل آماده از GitHub: 93%",
-          "updated_at": "2026-12-14T13:45:29+00:00"
+          "percent": 96,
+          "message": "دریافت فایل آماده از GitHub: 96%",
+          "updated_at": "2026-12-14T13:45:34+00:00"
         }
       },
-      "updated_at": "2026-12-14T13:45:29+00:00"
+      "updated_at": "2026-12-14T13:45:34+00:00"
     }
   }
 }
