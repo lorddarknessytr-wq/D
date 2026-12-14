@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T19:21:31+00:00",
+  "updated_at": "2026-12-14T20:29:46+00:00",
   "global": {
     "preferred_quality": 1080,
     "batch_limit": 8,
@@ -102,7 +102,7 @@
       "failed_at": "2026-12-14T13:52:42+00:00"
     }
   ],
-  "resume_token": "ec05943096ab43959a6d01756935d3a8",
+  "resume_token": "fabc8c2141b14d16bb5e20f1a1df0692",
   "recovery_actions": [
     {
       "id": "7d5f576402564e44a44e644da55ab124",
