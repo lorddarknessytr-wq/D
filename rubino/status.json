@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:33:15+00:00",
+  "updated_at": "2026-12-14T13:36:35+00:00",
   "events": [
     {
       "id": "ceb7ba7fcb104cd29767a04493694c5e",
@@ -629,6 +629,13 @@
       "time": "2026-12-14T13:33:15+00:00",
       "type": "resumed",
       "message": "صف روبینو با فرمان مالک ادامه پیدا کرد."
+    },
+    {
+      "id": "manual-recovery-e78558cfeab24017a49a39cb29fc013e",
+      "time": "2026-12-14T13:36:35+00:00",
+      "type": "resumed",
+      "message": "درخواست f243aa213d3d4affad5ccff0d11765ff با تأیید صریح مالک برای انتشار مجدد به صف برگشت.",
+      "job_id": "f243aa213d3d4affad5ccff0d11765ff"
     }
   ],
   "progress": {
