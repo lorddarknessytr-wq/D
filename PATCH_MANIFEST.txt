@@ -1,23 +1,27 @@
-TLP Downloader reliability update v1.3.2
+TLP Downloader + Runflare reliability update — D v1.3.3 / Runflare v1.2.5
 
-Based on the exact D-main source tree uploaded for review. This update resolves a stuck Rubino queue caused by an explicit INVALID_INPUT response, prevents duplicate channel jobs for the same account/video, and makes explicit owner-confirmed recovery race-safe.
+This package is based on the complete uploaded project source and the attached GitHub Actions + Runflare logs.
 
-Changed GitHub runtime and state files:
-- src/rubino_pipeline.py
-- src/rubino_control.py
-- src/rubino_runtime.py (diagnostic version label only)
-- rubino/control.json (classify the one explicit INVALID_INPUT job as failed; remove only its empty duplicate channel job)
-- rubino/state.json (classify that same explicit INVALID_INPUT state as failed; no upload retry is triggered)
+D / GitHub Actions changes:
+- src/rubino_pipeline.py: new video files are committed below downloads/rubino/<channel>/; old indexed files under rubino/<channel>/ are migrated without deleting the originals; metadata index remains rubino/<channel>/data.json.
+- downloads/.rubino-work/<job_id>/ keeps per-job YouTube metadata, selected quality, completed download path and SHA256. The workflow restores/saves this directory through actions/cache so a retry continues from the failed stage instead of repeating metadata extraction or download.
+- src/rubino_control.py: manual confirmation refuses to enqueue a video already queued, prepared, publishing, uncertain or published for the same Rubino account.
+- src/rubino_progress.py + rubino/status.json bridge: Runflare progress snapshots are restored to the owner's Telegram progress message, including the retry stage and completed stages.
+- README.md documents the actual download/archive layout and status flow.
 
-Changed tests/documentation:
-- tests/test_rubino_reliability.py
-- PATCH_MANIFEST.txt
+Runflare changes:
+- rubino_bridge.py: persistent per-job download cache under data/downloads/<job_id>/, resumable Range downloads, SHA256 validation, and durable per-stage status snapshots in rubino/status.json.
+- Retry counters now count Runflare attempts rather than only successfully downloaded files; useful stack traces include the stage, job and attempt.
+- An exception after status=publishing is never changed back to queued. It is persisted as unknown and the cycle stops to prevent a duplicate post.
+- A durable published_videos ledger keyed by Rubino account + YouTube video ID blocks duplicate job IDs, even after old job detail entries age out.
+- Final publication confirmation re-reads the exact profile after add_post/add_story and requires a new item ID or a single new post with the exact caption. Story links are taken from the matching story object. Failed profile reads do not count as evidence that a post is absent.
+- Legacy unknown jobs without a pre-publish snapshot remain manual-review only; the software will not blindly resend them.
+- README_FA.md describes staged reports, retries and verification.
 
-Runflare self-bot update v1.2.4 (packaged separately):
-- main.py: broad MessageUpdates listener and redacted event-envelope diagnostics, so the bundled on_new_message decorator cannot silently discard alternate event envelopes.
-- pairing_utils.py: accepts Messenger New/NewMessage variants and native Bot NewMessage variants while strictly rejecting group, edited, own, non-private and sender-mismatch messages.
-- rubino_bridge.py: explicit Rubino InvalidInput responses become failed (not unknown); older persisted InvalidInput/unknown records are migrated; network ambiguity still pauses; recovery accepts only an owner-confirmed retry with a ready file URL and SHA256.
-- test_pairing_utils.py and test_rubino_bridge.py: new regression coverage.
-- README_FA.md: documents listener behavior and safe recovery.
+Private config/config.json and config/n.json are included only in the private Runflare archive and are byte-for-byte preserved from the previous private package. Never commit them or the private archive to public GitHub.
 
-No GitHub workflow dependency versions or secrets were changed in this update. Runflare config/config.json and config/n.json are preserved in the separate private test archive only; never upload them to a public repository.
+Validation:
+- Runflare pytest suite: 35 passed.
+- D targeted pipeline/progress/reliability/action-dependency tests: 26 passed using import-only stubs for missing yt_dlp/aiogram in this offline container.
+- Python source compilation and workflow YAML/Bash syntax are checked during packaging.
+- No live Rubino publication or production Runflare connection was executed in this environment.
