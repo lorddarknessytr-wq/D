@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T14:46:40+00:00",
+  "updated_at": "2026-12-14T14:46:49+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -25,7 +25,6 @@
       "publish_rejected": true,
       "manual_recovery_at": "2026-12-14T14:42:26+00:00",
       "manual_recovery_confirmation": true,
-      "retry_stage": "rubino_preflight",
       "account_id": "77d50e6c88",
       "youtube_id": "a_ubfDu-kEg",
       "runflare_attempts": 3,
@@ -77,7 +76,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-14T14:46:40+00:00",
       "verified_item_id": "6b20013b94c88eb5bc3e1c84",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "33bad868c1d7582d88c49bea17e404ae",
+      "completion_notified": false
     },
     "2d1dfed16fd84528882a0a38aecbd973": {
       "status": "unknown",
