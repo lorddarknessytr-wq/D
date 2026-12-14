@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T20:57:19+00:00",
+  "updated_at": "2026-12-13T18:29:00+00:00",
   "global": {
     "preferred_quality": 1080,
     "batch_limit": 8,
@@ -40,7 +40,7 @@
     {
       "id": "f243aa213d3d4affad5ccff0d11765ff",
       "type": "upload_video",
-      "status": "unknown",
+      "status": "failed",
       "account_id": "77d50e6c88",
       "youtube_url": "https://www.youtube.com/watch?v=a_ubfDu-kEg",
       "youtube_id": "a_ubfDu-kEg",
@@ -65,43 +65,9 @@
       "video_duration": 84,
       "prepared_at": "2026-12-13T16:11:23+00:00",
       "prepare_attempts": 1,
-      "error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}"
-    },
-    {
-      "id": "e9ea7466af34517586f75b6508db7a64",
-      "type": "upload_video",
-      "source": "youtube_channel",
-      "status": "failed",
-      "account_id": "77d50e6c88",
-      "youtube_url": "https://www.youtube.com/watch?v=a_ubfDu-kEg",
-      "youtube_id": "a_ubfDu-kEg",
-      "title": "",
-      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
-      "channel_slug": "barbariio",
-      "channel_handle": "@Barbariio",
-      "quality": 1080,
-      "post_format": "Reels",
-      "publish_mode": "post",
-      "created_at": "2026-12-13T17:05:53+00:00",
-      "prepare_attempts": 1,
-      "prepare_error": "DownloadError: ERROR: [youtube] a_ubfDu-kEg: Video unavailable. This content isn’t available."
-    },
-    {
-      "id": "18d55251e169478f9391d6dc148a0281",
-      "type": "upload_video",
-      "status": "queued",
-      "account_id": "77d50e6c88",
-      "youtube_url": "https://www.youtube.com/watch?v=a_ubfDu-kEg",
-      "youtube_id": "a_ubfDu-kEg",
-      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
-      "channel_slug": "barbariio",
-      "channel_handle": "@Barbariio",
-      "quality": 1080,
-      "post_format": "Reels",
-      "publish_mode": "post",
-      "created_at": "2026-12-13T20:57:19+00:00"
+      "error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
+      "publish_rejected": true
     }
   ],
-  "resume_token": "38ce143760044b0bbdc354f509b67872"
+  "resume_token": "729387f42b214d04821e19d11dfc4259"
 }
