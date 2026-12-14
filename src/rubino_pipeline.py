@@ -22,6 +22,7 @@ from tempfile import TemporaryDirectory
 from typing import Any
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
+from urllib.parse import parse_qs, urlparse
 
 from src.downloader import (
     _run_ytdlp,
@@ -400,8 +401,25 @@ def _read_runflare_state() -> dict[str, Any]:
         return {}
 
 
+def _pending_owner_recovery_jobs(control: dict[str, Any], remote_state: dict[str, Any]) -> set[str]:
+    """Find jobs whose explicit owner-confirmed retry has not reached Runflare yet."""
+    applied = {str(value) for value in (remote_state.get("applied_recovery_actions") or [])}
+    pending: set[str] = set()
+    for action in control.get("recovery_actions", []) or []:
+        if not isinstance(action, dict):
+            continue
+        action_id = str(action.get("id") or "")
+        job_id = str(action.get("job_id") or "")
+        if (action_id and action_id not in applied and job_id
+                and action.get("action") == "retry_not_published"
+                and action.get("confirmation") == "owner_checked_not_published"):
+            pending.add(job_id)
+    return pending
+
+
 def _sync_remote_completions(control: dict[str, Any], remote_state: dict[str, Any]) -> bool:
     remote_jobs = remote_state.get("jobs") if isinstance(remote_state.get("jobs"), dict) else {}
+    pending_recovery_jobs = _pending_owner_recovery_jobs(control, remote_state)
     changed = False
     for job in control.get("jobs", []):
         if not isinstance(job, dict):
@@ -410,6 +428,24 @@ def _sync_remote_completions(control: dict[str, Any], remote_state: dict[str, An
         if not isinstance(state_item, dict):
             continue
         remote_status = str(state_item.get("status") or "")
+        # A previous failed/unknown state must not overwrite the owner's new
+        # ready state before Runflare consumes the explicit recovery action.
+        if str(job.get("id") or "") in pending_recovery_jobs:
+            continue
+        remote_error = str(state_item.get("error") or "")
+        if remote_status == "unknown" and (
+            "invalidinput" in remote_error.casefold().replace(" ", "")
+            or "invalid_input" in remote_error.casefold()
+        ) and job.get("status") not in {"failed", "published"}:
+            # MAXRubika's InvalidInput is an explicit server-side rejection.
+            # Unlike a timeout, it cannot represent an accepted publish request.
+            job.update({
+                "status": "failed",
+                "error": remote_error[:900] + " | Classified as explicit Rubino INVALID_INPUT rejection",
+                "failed_at": _now(),
+            })
+            changed = True
+            continue
         if remote_status == "published" and job.get("status") != "published":
             job.update({"status": "published", "published_at": state_item.get("updated_at") or _now()})
             changed = True
@@ -547,6 +583,41 @@ def _raw_channel_entries(channel: dict[str, Any]) -> list[dict[str, Any]]:
     raise RuntimeError(
         f"فهرست ویدیوهای کانال {channel_id} از Uploads Playlist و RSS دریافت نشد: {detail}"
     )
+def _job_video_id(job: dict[str, Any]) -> str:
+    """Return a normalized YouTube video ID for queued-job deduplication."""
+    direct = str(job.get("youtube_id") or "").strip()
+    if direct:
+        return direct
+    url = str(job.get("youtube_url") or job.get("url") or "").strip()
+    if not url:
+        return ""
+    try:
+        parsed = urlparse(url)
+        host = (parsed.hostname or "").casefold()
+        if host.endswith("youtu.be"):
+            return parsed.path.strip("/").split("/")[0]
+        query_id = parse_qs(parsed.query).get("v", [""])[0]
+        if query_id:
+            return query_id
+        parts = [part for part in parsed.path.split("/") if part]
+        if len(parts) >= 2 and parts[0].casefold() in {"shorts", "live", "embed", "v"}:
+            return parts[1]
+    except Exception:
+        return ""
+    return ""
+
+
+def _has_active_video_job(jobs: list[dict[str, Any]], account_id: str, video_id: str) -> bool:
+    active_statuses = {"queued", "ready", "unknown", "downloading", "publishing", "published"}
+    return any(
+        isinstance(item, dict)
+        and str(item.get("account_id") or "") == str(account_id)
+        and _job_video_id(item) == str(video_id)
+        and str(item.get("status") or "").casefold() in active_statuses
+        for item in jobs
+    )
+
+
 async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
     state = await asyncio.to_thread(_read_dispatch_state)
     accounts = [x for x in control.get("accounts", []) if isinstance(x, dict) and x.get("enabled", True)]
@@ -636,12 +707,26 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
             }
             async with _CONTROL_LOCK:
                 current = load_control()
-                if not any(str(item.get("id")) == job_id for item in current.get("jobs", []) if isinstance(item, dict)):
+                current_jobs = [item for item in current.get("jobs", []) if isinstance(item, dict)]
+                duplicate_job = next(
+                    (item for item in current_jobs
+                     if str(item.get("id") or "") == job_id),
+                    None,
+                )
+                duplicate_video = _has_active_video_job(
+                    current_jobs, str(account.get("id") or ""), video_id
+                )
+                if duplicate_job is None and not duplicate_video:
                     current.setdefault("jobs", []).append(job)
                     current["jobs"] = current["jobs"][-500:]
                     ok, detail = await asyncio.to_thread(save_control, current, f"افزودن ویدیوی جدید کانال {channel_slug} به صف روبینو")
                     if not ok:
                         raise RuntimeError(f"ثبت job کانال در GitHub ناموفق بود: {detail}")
+                elif duplicate_video and duplicate_job is None:
+                    LOG.info(
+                        "ویدیوی %s برای حساب %s قبلاً در صف/منتشر شده؛ job کانال تکراری ساخته نشد.",
+                        video_id, account.get("id"),
+                    )
                 control.clear()
                 control.update(current)
             cursor["last_video_id"] = video_id
@@ -663,10 +748,14 @@ def _has_pending_runflare_upload(
     several large videos while Runflare is still processing the first one.
     """
     remote_jobs = remote_state.get("jobs") if isinstance(remote_state.get("jobs"), dict) else {}
+    pending_recovery_jobs = _pending_owner_recovery_jobs(control, remote_state)
     for job in control.get("jobs", []):
         if not isinstance(job, dict) or job.get("status") not in {"ready", "unknown"}:
             continue
-        state_item = remote_jobs.get(str(job.get("id") or ""))
+        job_id = str(job.get("id") or "")
+        if job_id in pending_recovery_jobs:
+            return True
+        state_item = remote_jobs.get(job_id)
         remote_status = state_item.get("status") if isinstance(state_item, dict) else None
         if remote_status not in {"published", "failed"}:
             return True

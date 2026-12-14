@@ -574,16 +574,82 @@ async def rubino_status_panel(callback: CallbackQuery) -> None:
         return
     control = load_control()
     status = await asyncio.to_thread(_read_remote_status)
-    state = status.get("events", [])
-    lines = [f"حساب‌ها: {len(control.get('accounts', []))}", f"درخواست‌ها: {len(control.get('jobs', []))}"]
-    lines += [str(x.get("message") or "") for x in state[-5:]]
-    keyboard = InlineKeyboardMarkup(inline_keyboard=[
-        [InlineKeyboardButton(text="▶️ ادامه پس از توقف ۸تایی", callback_data="rb:resume")],
+    events = status.get("events", [])
+    jobs = [item for item in (control.get("jobs") or []) if isinstance(item, dict)]
+    uncertain = [
+        item for item in jobs
+        if str(item.get("status") or "").casefold() in {"unknown", "failed"}
+        and item.get("file_url") and item.get("sha256")
+    ][-5:]
+    counts = {}
+    for item in jobs:
+        key = str(item.get("status") or "نامشخص")
+        counts[key] = counts.get(key, 0) + 1
+    lines = [
+        f"حساب‌ها: {len(control.get('accounts', []))}",
+        f"درخواست‌ها: {len(jobs)}",
+        "وضعیت صف: " + "، ".join(f"{key}: {value}" for key, value in sorted(counts.items())),
+    ]
+    lines += [str(x.get("message") or "") for x in events[-5:] if isinstance(x, dict)]
+    keyboard_rows = []
+    for item in uncertain:
+        title = str(item.get("title") or item.get("youtube_id") or item.get("id") or "ویدیو")[:28]
+        job_id = str(item.get("id") or "")
+        if job_id:
+            keyboard_rows.append([InlineKeyboardButton(
+                text=f"⚠️ بررسی شد؛ تلاش مجدد: {title}"[:60],
+                callback_data=f"rb:recover:{job_id}",
+            )])
+    if uncertain:
+        lines.append("\nبرای هر مورد نامشخص، ابتدا صفحه روبینو را دستی بررسی کن. فقط اگر منتشر نشده بود، دکمه همان مورد را بزن.")
+    keyboard_rows.extend([
+        [InlineKeyboardButton(text="▶️ ادامه صف", callback_data="rb:resume")],
         [InlineKeyboardButton(text="🔄 تازه‌سازی", callback_data="rb:status")],
         [InlineKeyboardButton(text="↩️ بازگشت", callback_data="rb:home")],
     ])
+    keyboard = InlineKeyboardMarkup(inline_keyboard=keyboard_rows)
     await _edit_callback_message(callback.message, "<b>وضعیت روبینو</b>\n" + html.quote("\n".join(lines)), reply_markup=keyboard)
     await callback.answer()
+
+
+@router.callback_query(F.data.startswith("rb:recover:"))
+async def recover_prepared_job(callback: CallbackQuery) -> None:
+    if not _callback_owner_private(callback):
+        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        return
+    job_id = callback.data.rsplit(":", 1)[-1].strip()
+    async with _CONTROL_LOCK:
+        control = load_control()
+        job = next((
+            item for item in (control.get("jobs") or [])
+            if isinstance(item, dict) and str(item.get("id") or "") == job_id
+        ), None)
+        if not isinstance(job, dict) or str(job.get("status") or "").casefold() not in {"unknown", "failed"}:
+            await callback.answer("این درخواست دیگر در وضعیت قابل‌بازیابی نیست.", show_alert=True)
+            return
+        if not job.get("file_url") or not job.get("sha256"):
+            await callback.answer("فایل آماده یا SHA256 موجود نیست؛ این مورد قابل تلاش مجدد نیست.", show_alert=True)
+            return
+        job.update({"status": "ready", "manual_recovery_requested_at": _now()})
+        job.pop("error", None)
+        actions = control.setdefault("recovery_actions", [])
+        action_id = uuid.uuid4().hex
+        actions.append({
+            "id": action_id,
+            "action": "retry_not_published",
+            "job_id": job_id,
+            "confirmation": "owner_checked_not_published",
+            "created_at": _now(),
+        })
+        control["recovery_actions"] = actions[-200:]
+        ok, detail = await asyncio.to_thread(save_control, control, "بازیابی دستی job آماده روبینو با تأیید مالک")
+    await callback.answer("درخواست بازیابی ارسال شد" if ok else "ذخیره محلی؛ Push ناموفق بود", show_alert=not ok)
+    if callback.message:
+        await _edit_callback_message(
+            callback.message,
+            ("✅ درخواست آماده برای تلاش مجدد به Runflare ارسال شد.\n" if ok else "⚠️ درخواست محلی ذخیره شد اما Push ناموفق بود.\n")
+            + "شناسه: " + html.quote(job_id) + "\n" + html.quote(detail[:300]),
+        )
 
 
 @router.callback_query(F.data == "rb:resume")
