@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T14:46:33+00:00",
+  "updated_at": "2026-12-14T14:46:40+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8,11 +8,11 @@
   "seen_resume_token": "34c00eaf27894d968c734a8e52ebbf98",
   "jobs": {
     "f243aa213d3d4affad5ccff0d11765ff": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-13T16:58:26+00:00",
       "event_key": "f243aa213d3d4affad5ccff0d11765ff",
       "download_attempts": 3,
-      "updated_at": "2026-12-14T14:45:58+00:00",
+      "updated_at": "2026-12-14T14:46:40+00:00",
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/rubino/barbariio/a_ubfDu-kEg.mp4",
       "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/rubino/barbariio/a_ubfDu-kEg.mp4",
       "sha256": "e8bdace062b5b73d05fe81f2df1da79ace38ee3d48c2541f03f1338a6e003d2c",
@@ -71,7 +71,13 @@
       "final_caption": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
       "reservation_key": "barbariio_yt:a_ubfDu-kEg",
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b20013b94c88eb5bc3e1c84",
+      "rubino_url": "https://rubika.ir/post/nkzarxwXnZ",
+      "verified_after_response": true,
+      "verified_at": "2026-12-14T14:46:40+00:00",
+      "verified_item_id": "6b20013b94c88eb5bc3e1c84",
+      "verification_error": null
     },
     "2d1dfed16fd84528882a0a38aecbd973": {
       "status": "unknown",
@@ -167,7 +173,23 @@
     "e78558cfeab24017a49a39cb29fc013e",
     "3fad5f09b2064bb1b6d57d84c832f6b6"
   ],
-  "published_videos": {},
+  "published_videos": {
+    "77d50e6c88:a_ubfDu-kEg": {
+      "job_id": "f243aa213d3d4affad5ccff0d11765ff",
+      "verified_item_id": "6b20013b94c88eb5bc3e1c84",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/nkzarxwXnZ",
+      "verified_at": "2026-12-14T14:46:40+00:00"
+    },
+    "barbariio_yt:a_ubfDu-kEg": {
+      "job_id": "f243aa213d3d4affad5ccff0d11765ff",
+      "verified_item_id": "6b20013b94c88eb5bc3e1c84",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/nkzarxwXnZ",
+      "verified_at": "2026-12-14T14:46:40+00:00",
+      "page_key": "page:barbariio_yt"
+    }
+  },
   "video_reservations": {
     "barbariio_yt:a_ubfDu-kEg": {
       "job_id": "f243aa213d3d4affad5ccff0d11765ff",
@@ -177,8 +199,12 @@
       "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
       "caption_hash": "d9709de6c86eb918f54a0a240a6cb66fe31b5fedbf1ca7502b60703866bf10f3",
       "sha256": "e8bdace062b5b73d05fe81f2df1da79ace38ee3d48c2541f03f1338a6e003d2c",
-      "status": "publishing",
-      "updated_at": "2026-12-14T14:45:58+00:00"
+      "status": "published",
+      "updated_at": "2026-12-14T14:46:40+00:00",
+      "verified_item_id": "6b20013b94c88eb5bc3e1c84",
+      "rubino_url": "https://rubika.ir/post/nkzarxwXnZ",
+      "publish_mode": "post",
+      "verified_at": "2026-12-14T14:46:40+00:00"
     }
   },
   "upload_windows": {
