@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T14:46:19+00:00",
+  "updated_at": "2026-12-14T14:46:33+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -61,16 +61,17 @@
       "preflight_story_ids": [],
       "publish_started_at": "2026-12-14T14:45:58+00:00",
       "publish_started_epoch": 1797259558.3614902,
-      "verification_checks": 0,
-      "verification_last_check": null,
+      "verification_checks": 1,
+      "verification_last_check": "2026-12-14T14:46:33+00:00",
       "preflight_completed_at": "2026-12-14T14:45:58+00:00",
       "publish_response_at": "2026-12-14T14:46:19+00:00",
-      "verification_last_check_epoch": 1797255546.3145359,
+      "verification_last_check_epoch": 1797259593.5689843,
       "verification_result": "not_found_after_rechecks",
       "note": "برای جلوگیری از انتشار تکراری، ارسال مجدد خودکار ممنوع ماند؛ مالک می‌تواند پس از بررسی دستی تأیید کند.",
       "final_caption": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
-      "reservation_key": "barbariio_yt:a_ubfDu-kEg"
+      "reservation_key": "barbariio_yt:a_ubfDu-kEg",
+      "verification_found_by": "profile_feed"
     },
     "2d1dfed16fd84528882a0a38aecbd973": {
       "status": "unknown",
