@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T14:45:31+00:00",
+  "updated_at": "2026-12-14T14:45:58+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8,11 +8,11 @@
   "seen_resume_token": "34c00eaf27894d968c734a8e52ebbf98",
   "jobs": {
     "f243aa213d3d4affad5ccff0d11765ff": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-13T16:58:26+00:00",
       "event_key": "f243aa213d3d4affad5ccff0d11765ff",
       "download_attempts": 3,
-      "updated_at": "2026-12-14T14:42:36+00:00",
+      "updated_at": "2026-12-14T14:45:58+00:00",
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/rubino/barbariio/a_ubfDu-kEg.mp4",
       "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/rubino/barbariio/a_ubfDu-kEg.mp4",
       "sha256": "e8bdace062b5b73d05fe81f2df1da79ace38ee3d48c2541f03f1338a6e003d2c",
@@ -33,7 +33,6 @@
       "profile_id": "68374e473b775064471b1d08",
       "preflight_post_ids": [
         "68374e473b775064471b1d08",
-        "6aeddda1d329d13675970341",
         "6aef34febdddb40b61297ff6",
         "6af530e891fe0ab1db36723f",
         "6af88ec0029b8fabca266ca9",
@@ -56,20 +55,22 @@
         "6b1ac0cbd965cb04bf9e0f49",
         "6b1dcf1d02e20af2a9b974a9",
         "6b1dcfe561c99ae2a1c4652d",
-        "6b1dd0020f35f2f97dcab369"
+        "6b1dd0020f35f2f97dcab369",
+        "6b1ff11064ace4117ee30bd7"
       ],
       "preflight_story_ids": [],
-      "publish_started_at": "2026-12-14T13:37:04+00:00",
-      "publish_started_epoch": 1797255424.0367808,
-      "verification_checks": 6,
-      "verification_last_check": "2026-12-14T13:39:07+00:00",
-      "preflight_completed_at": "2026-12-14T13:37:04+00:00",
+      "publish_started_at": "2026-12-14T14:45:58+00:00",
+      "publish_started_epoch": 1797259558.3614902,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-14T14:45:58+00:00",
       "publish_response_at": "2026-12-14T13:37:20+00:00",
       "verification_last_check_epoch": 1797255546.3145359,
       "verification_result": "not_found_after_rechecks",
       "note": "برای جلوگیری از انتشار تکراری، ارسال مجدد خودکار ممنوع ماند؛ مالک می‌تواند پس از بررسی دستی تأیید کند.",
       "final_caption": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
-      "rubino_page_key": "page:barbariio_yt"
+      "rubino_page_key": "page:barbariio_yt",
+      "reservation_key": "barbariio_yt:a_ubfDu-kEg"
     },
     "2d1dfed16fd84528882a0a38aecbd973": {
       "status": "unknown",
@@ -166,7 +167,19 @@
     "3fad5f09b2064bb1b6d57d84c832f6b6"
   ],
   "published_videos": {},
-  "video_reservations": {},
+  "video_reservations": {
+    "barbariio_yt:a_ubfDu-kEg": {
+      "job_id": "f243aa213d3d4affad5ccff0d11765ff",
+      "account_id": "77d50e6c88",
+      "profile_username": "@BarBariio_yt",
+      "youtube_id": "a_ubfDu-kEg",
+      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
+      "caption_hash": "d9709de6c86eb918f54a0a240a6cb66fe31b5fedbf1ca7502b60703866bf10f3",
+      "sha256": "e8bdace062b5b73d05fe81f2df1da79ace38ee3d48c2541f03f1338a6e003d2c",
+      "status": "publishing",
+      "updated_at": "2026-12-14T14:45:58+00:00"
+    }
+  },
   "upload_windows": {
     "page:barbariio_yt": []
   },
