@@ -11,6 +11,15 @@ from src.rubino_runtime import install_runtime_patches
 
 install_runtime_patches()
 
+# Enable the Rubino YouTube channel monitor after the runtime wrappers are in
+# place and before the dispatch-loop entrypoint or Telegram routers are imported.
+# This activates five-minute discovery, full uploads-playlist scanning,
+# queued discovery while a Runflare publication is pending, and owner commands.
+from src.rubino_channel_monitor import install_channel_monitor
+import src.rubino_pipeline as _rubino_pipeline
+
+install_channel_monitor(_rubino_pipeline)
+
 from aiogram import Bot, Dispatcher
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
@@ -51,7 +60,6 @@ async def main() -> None:
         default=DefaultBotProperties(parse_mode=ParseMode.HTML),
     )
     bot.session.middleware(branding_request_middleware)
-
     # All queue, channel, quality, caption and recovery management runs in
     # Telegram + GitHub Actions. Runflare is the only Rubino publishing worker.
     # The old src.rubika module is retained in the repository for compatibility,
@@ -59,7 +67,6 @@ async def main() -> None:
     dispatcher.include_router(rubino_admin_router)
     dispatcher.include_router(rubino_router)
     dispatcher.include_router(telegram_router)
-
     watcher = asyncio.create_task(watcher_loop(bot), name="youtube-channel-watcher")
     state_flusher = asyncio.create_task(_state_flush_loop(), name="platform-state-flusher")
     rubino_status = asyncio.create_task(rubino_status_loop(bot), name="rubino-status-forwarder")
