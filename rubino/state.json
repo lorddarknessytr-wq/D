@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T10:02:00+00:00",
+  "updated_at": "2026-12-14T10:03:14+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -26,11 +26,11 @@
       "publish_rejected": true
     },
     "2d1dfed16fd84528882a0a38aecbd973": {
-      "status": "queued",
+      "status": "downloading",
       "created_at": "2026-12-14T09:59:25+00:00",
       "event_key": "2d1dfed16fd84528882a0a38aecbd973",
-      "download_attempts": 1,
-      "updated_at": "2026-12-14T10:02:00+00:00",
+      "download_attempts": 2,
+      "updated_at": "2026-12-14T10:03:14+00:00",
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/rubino/barbariio/a_ubfDu-kEg.mp4",
       "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/rubino/barbariio/a_ubfDu-kEg.mp4",
       "sha256": "e8bdace062b5b73d05fe81f2df1da79ace38ee3d48c2541f03f1338a6e003d2c",
