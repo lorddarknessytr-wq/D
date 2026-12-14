@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:37:04+00:00",
+  "updated_at": "2026-12-14T13:37:20+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -64,7 +64,7 @@
       "verification_checks": 0,
       "verification_last_check": null,
       "preflight_completed_at": "2026-12-14T13:37:04+00:00",
-      "publish_response_at": "2026-12-14T12:59:28+00:00",
+      "publish_response_at": "2026-12-14T13:37:20+00:00",
       "verification_last_check_epoch": 1797253292.044889,
       "verification_result": "not_found_after_rechecks",
       "note": "برای جلوگیری از انتشار تکراری، ارسال مجدد خودکار ممنوع ماند؛ مالک می‌تواند پس از بررسی دستی تأیید کند."
