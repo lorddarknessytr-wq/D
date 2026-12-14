@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T16:09:34+00:00",
+  "updated_at": "2026-12-14T19:21:45+00:00",
   "events": [
-    {
-      "id": "progress:f243aa213d3d4affad5ccff0d11765ff:2:rubino_verify:40",
-      "time": "2026-12-14T13:37:36+00:00",
-      "type": "progress",
-      "message": "بررسی نهایی صفحه روبینو: مرحلهٔ 1/4؛ هنوز در فهرست دیده نمی‌شود.",
-      "job_id": "f243aa213d3d4affad5ccff0d11765ff",
-      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "stage": "rubino_verify",
-      "percent": 40,
-      "attempt": 2,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:2:rubino_verify:60",
       "time": "2026-12-14T13:37:46+00:00",
@@ -1187,6 +1175,12 @@
     {
       "id": "f045c1bef88b4d2fae5b5891398acd44",
       "time": "2026-12-14T16:09:34+00:00",
+      "type": "resumed",
+      "message": "صف روبینو با فرمان مالک ادامه پیدا کرد."
+    },
+    {
+      "id": "c00d9b1ba725474db321251b89646e1a",
+      "time": "2026-12-14T19:21:45+00:00",
       "type": "resumed",
       "message": "صف روبینو با فرمان مالک ادامه پیدا کرد."
     }
