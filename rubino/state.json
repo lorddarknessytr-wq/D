@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:48:28+00:00",
+  "updated_at": "2026-12-14T14:40:56+00:00",
   "paused": true,
   "pause_reason": "نتیجهٔ انتشار یک ویدیو نامشخص است؛ ابتدا صفحه روبینو را بررسی کن.",
   "batch_count": 0,
@@ -163,5 +163,13 @@
     "7d5f576402564e44a44e644da55ab124",
     "e78558cfeab24017a49a39cb29fc013e"
   ],
-  "published_videos": {}
+  "published_videos": {},
+  "video_reservations": {},
+  "upload_windows": {
+    "page:barbariio_yt": []
+  },
+  "paused_accounts": {},
+  "window_limit": 8,
+  "window_seconds": 21600,
+  "legacy_upload_window_migrated": true
 }
