@@ -31,6 +31,7 @@ from src.downloader import extract_video_info, normalize_youtube_url
 from src.owner import get_owner_chat_id, is_owner_user, remember_owner_chat_id
 from src.repository import commit_current_repo
 from src.registration import register_private_user
+from src.callbacks import answer_callback_once
 import src.keyboards as _keyboards
 
 logger = logging.getLogger(__name__)
@@ -334,7 +335,7 @@ async def rubino_status_command(message: Message) -> None:
 @router.callback_query(F.data == "rb:accounts")
 async def list_accounts(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     control = load_control()
     accounts = control.get("accounts", [])
@@ -348,18 +349,18 @@ async def list_accounts(callback: CallbackQuery) -> None:
             rows.append([InlineKeyboardButton(text=f"{status} {name}"[:60], callback_data=f"rb:account:{account['id']}")])
         rows.append([InlineKeyboardButton(text="↩️ بازگشت", callback_data="rb:home")])
         await _edit_callback_message(callback.message, "<b>حساب‌های روبینو</b>\nبرای مدیریت هر صفحه، آن را انتخاب کن:", reply_markup=InlineKeyboardMarkup(inline_keyboard=rows))
-    await callback.answer()
+    await answer_callback_once(callback, )
 
 
 @router.callback_query(F.data.startswith("rb:account:"))
 async def show_account(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     account_id = callback.data.split(":", 2)[2]
     account = _find_account(load_control(), account_id)
     if not account:
-        await callback.answer("حساب پیدا نشد", show_alert=True)
+        await answer_callback_once(callback, "حساب پیدا نشد", show_alert=True)
         return
     channels = account.get("channels", [])
     enabled = "فعال" if account.get("enabled", True) else "غیرفعال"
@@ -369,36 +370,36 @@ async def show_account(callback: CallbackQuery) -> None:
         f"شناسه: <code>{html.quote(str(account.get('id')))}</code>\nوضعیت: {enabled}\nکانال‌های یوتیوب: {len(channels)}",
         reply_markup=_account_keyboard(account),
     )
-    await callback.answer()
+    await answer_callback_once(callback, )
 
 
 @router.callback_query(F.data == "rb:addaccount")
 async def add_account_start(callback: CallbackQuery, state: FSMContext) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     await state.clear()
     await state.set_state(RubinoState.add_account)
     await _save_prompt_target(state, callback.message)
     await _edit_callback_message(callback.message, "نام کاربری یا شناسه صفحه روبینو را بفرست؛ مثلاً <code>@my_page</code>.")
-    await callback.answer()
+    await answer_callback_once(callback, )
 
 
 @router.callback_query(F.data.startswith("rb:toggle:"))
 async def toggle_account(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     account_id = callback.data.split(":", 2)[2]
     async with _CONTROL_LOCK:
         control = load_control()
         account = _find_account(control, account_id)
         if not account:
-            await callback.answer("حساب پیدا نشد", show_alert=True)
+            await answer_callback_once(callback, "حساب پیدا نشد", show_alert=True)
             return
         account["enabled"] = not bool(account.get("enabled", True))
         ok, detail = await asyncio.to_thread(save_control, control, "تغییر وضعیت حساب روبینو")
-    await callback.answer("ذخیره شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
+    await answer_callback_once(callback, "ذخیره شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
     if callback.message:
         await _edit_callback_message(
             callback.message,
@@ -410,43 +411,43 @@ async def toggle_account(callback: CallbackQuery) -> None:
 @router.callback_query(F.data.startswith("rb:upload:"))
 async def start_upload_for_account(callback: CallbackQuery, state: FSMContext) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     account_id = callback.data.split(":", 2)[2]
     account = _find_account(load_control(), account_id)
     if not account or not account.get("enabled", True):
-        await callback.answer("حساب فعال پیدا نشد", show_alert=True)
+        await answer_callback_once(callback, "حساب فعال پیدا نشد", show_alert=True)
         return
     await state.clear()
     await state.update_data(account_id=account_id)
     await state.set_state(RubinoState.upload_url)
     await _save_prompt_target(state, callback.message)
     await _edit_callback_message(callback.message, "لینک ویدیوی یوتیوب را بفرست تا عنوان و کیفیت‌های موجود بررسی شود.")
-    await callback.answer()
+    await answer_callback_once(callback, )
 
 
 @router.callback_query(F.data.startswith("rb:channel:"))
 async def add_channel_start(callback: CallbackQuery, state: FSMContext) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     account_id = callback.data.split(":", 2)[2]
     account = _find_account(load_control(), account_id)
     if not account or not account.get("enabled", True):
-        await callback.answer("حساب فعال پیدا نشد", show_alert=True)
+        await answer_callback_once(callback, "حساب فعال پیدا نشد", show_alert=True)
         return
     await state.clear()
     await state.update_data(account_id=account_id)
     await state.set_state(RubinoState.add_channel_seed)
     await _save_prompt_target(state, callback.message)
     await _edit_callback_message(callback.message, "لینک یک ویدیوی کانال یوتیوب را بفرست. خود همان ویدیو و ویدیوهای جدیدتر از آن به‌ترتیب وارد صف می‌شوند.")
-    await callback.answer()
+    await answer_callback_once(callback, )
 
 
 @router.callback_query(F.data == "rb:chooseupload")
 async def choose_upload_account(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     accounts = [x for x in load_control().get("accounts", []) if x.get("enabled", True)]
     if not accounts:
@@ -455,13 +456,13 @@ async def choose_upload_account(callback: CallbackQuery) -> None:
         rows = [[InlineKeyboardButton(text=str(x.get("name") or x.get("username"))[:60], callback_data=f"rb:upload:{x['id']}")] for x in accounts]
         rows.append([InlineKeyboardButton(text="↩️ بازگشت", callback_data="rb:home")])
         await _edit_callback_message(callback.message, "ویدیو در کدام صفحه روبینو منتشر شود؟", reply_markup=InlineKeyboardMarkup(inline_keyboard=rows))
-    await callback.answer()
+    await answer_callback_once(callback, )
 
 
 @router.callback_query(F.data == "rb:choosechannel")
 async def choose_channel_account(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     accounts = [x for x in load_control().get("accounts", []) if x.get("enabled", True)]
     if not accounts:
@@ -470,13 +471,13 @@ async def choose_channel_account(callback: CallbackQuery) -> None:
         rows = [[InlineKeyboardButton(text=str(x.get("name") or x.get("username"))[:60], callback_data=f"rb:channel:{x['id']}")] for x in accounts]
         rows.append([InlineKeyboardButton(text="↩️ بازگشت", callback_data="rb:home")])
         await _edit_callback_message(callback.message, "کانال یوتیوب به کدام صفحه روبینو متصل شود؟", reply_markup=InlineKeyboardMarkup(inline_keyboard=rows))
-    await callback.answer()
+    await answer_callback_once(callback, )
 
 
 @router.callback_query(F.data == "rb:settings")
 async def rubino_settings_panel(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     control = load_control()
     settings = control.setdefault("global", {"preferred_quality": 1080, "batch_limit": 8, "post_format": "Reels", "publish_mode": "post"})
@@ -501,17 +502,17 @@ async def rubino_settings_panel(callback: CallbackQuery) -> None:
         "کیفیت ویدیو در GitHub Actions انتخاب و دانلود می‌شود؛ Runflare فقط فایل آماده را منتشر می‌کند.",
         reply_markup=keyboard,
     )
-    await callback.answer()
+    await answer_callback_once(callback, )
 
 
 @router.callback_query(F.data.startswith("rb:setquality:"))
 async def set_global_quality(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     quality = int(callback.data.rsplit(":", 1)[-1])
     if quality not in {720, 1080}:
-        await callback.answer("کیفیت نامعتبر", show_alert=True)
+        await answer_callback_once(callback, "کیفیت نامعتبر", show_alert=True)
         return
     async with _CONTROL_LOCK:
         control = load_control()
@@ -520,7 +521,7 @@ async def set_global_quality(callback: CallbackQuery) -> None:
         for account in control.get("accounts", []):
             account.setdefault("settings", {})["quality"] = quality
         ok, detail = await asyncio.to_thread(save_control, control, "تغییر کیفیت پیش‌فرض روبینو")
-    await callback.answer("ذخیره شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
+    await answer_callback_once(callback, "ذخیره شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
     if callback.message:
         await _edit_callback_message(callback.message, f"کیفیت پیش‌فرض روی {quality}p تنظیم شد.\n{html.quote(detail[:300])}")
 
@@ -528,11 +529,11 @@ async def set_global_quality(callback: CallbackQuery) -> None:
 @router.callback_query(F.data.startswith("rb:setmode:"))
 async def set_global_publish_mode(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     mode = callback.data.rsplit(":", 1)[-1]
     if mode not in {"post", "story"}:
-        await callback.answer("نوع انتشار نامعتبر است", show_alert=True)
+        await answer_callback_once(callback, "نوع انتشار نامعتبر است", show_alert=True)
         return
     async with _CONTROL_LOCK:
         control = load_control()
@@ -541,7 +542,7 @@ async def set_global_publish_mode(callback: CallbackQuery) -> None:
         for account in control.get("accounts", []):
             account.setdefault("settings", {})["publish_mode"] = mode
         ok, detail = await asyncio.to_thread(save_control, control, "تغییر نوع انتشار پیش‌فرض روبینو")
-    await callback.answer("ذخیره شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
+    await answer_callback_once(callback, "ذخیره شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
     if callback.message:
         label = "پست" if mode == "post" else "استوری"
         await _edit_callback_message(callback.message, f"نوع انتشار پیش‌فرض روی «{label}» تنظیم شد.\nبرای تغییر دوباره، از پنل تنظیمات روبینو استفاده کن.\n{html.quote(detail[:300])}")
@@ -550,11 +551,11 @@ async def set_global_publish_mode(callback: CallbackQuery) -> None:
 @router.callback_query(F.data.startswith("rb:setformat:"))
 async def set_global_format(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     post_format = callback.data.rsplit(":", 1)[-1]
     if post_format not in {"Reels", "Simple"}:
-        await callback.answer("قالب نامعتبر", show_alert=True)
+        await answer_callback_once(callback, "قالب نامعتبر", show_alert=True)
         return
     async with _CONTROL_LOCK:
         control = load_control()
@@ -562,7 +563,7 @@ async def set_global_format(callback: CallbackQuery) -> None:
         for account in control.get("accounts", []):
             account.setdefault("settings", {})["format"] = post_format
         ok, detail = await asyncio.to_thread(save_control, control, "تغییر قالب پیش‌فرض روبینو")
-    await callback.answer("ذخیره شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
+    await answer_callback_once(callback, "ذخیره شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
     if callback.message:
         await _edit_callback_message(callback.message, f"قالب پیش‌فرض روی {post_format} تنظیم شد.\n{html.quote(detail[:300])}")
 
@@ -570,7 +571,7 @@ async def set_global_format(callback: CallbackQuery) -> None:
 @router.callback_query(F.data == "rb:status")
 async def rubino_status_panel(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     control = load_control()
     status = await asyncio.to_thread(_read_remote_status)
@@ -609,13 +610,13 @@ async def rubino_status_panel(callback: CallbackQuery) -> None:
     ])
     keyboard = InlineKeyboardMarkup(inline_keyboard=keyboard_rows)
     await _edit_callback_message(callback.message, "<b>وضعیت روبینو</b>\n" + html.quote("\n".join(lines)), reply_markup=keyboard)
-    await callback.answer()
+    await answer_callback_once(callback, )
 
 
 @router.callback_query(F.data.startswith("rb:recover:"))
 async def recover_prepared_job(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     job_id = callback.data.rsplit(":", 1)[-1].strip()
     async with _CONTROL_LOCK:
@@ -625,10 +626,10 @@ async def recover_prepared_job(callback: CallbackQuery) -> None:
             if isinstance(item, dict) and str(item.get("id") or "") == job_id
         ), None)
         if not isinstance(job, dict) or str(job.get("status") or "").casefold() not in {"unknown", "failed"}:
-            await callback.answer("این درخواست دیگر در وضعیت قابل‌بازیابی نیست.", show_alert=True)
+            await answer_callback_once(callback, "این درخواست دیگر در وضعیت قابل‌بازیابی نیست.", show_alert=True)
             return
         if not job.get("file_url") or not job.get("sha256"):
-            await callback.answer("فایل آماده یا SHA256 موجود نیست؛ این مورد قابل تلاش مجدد نیست.", show_alert=True)
+            await answer_callback_once(callback, "فایل آماده یا SHA256 موجود نیست؛ این مورد قابل تلاش مجدد نیست.", show_alert=True)
             return
         job.update({"status": "ready", "manual_recovery_requested_at": _now()})
         job.pop("error", None)
@@ -643,7 +644,7 @@ async def recover_prepared_job(callback: CallbackQuery) -> None:
         })
         control["recovery_actions"] = actions[-200:]
         ok, detail = await asyncio.to_thread(save_control, control, "بازیابی دستی job آماده روبینو با تأیید مالک")
-    await callback.answer("درخواست بازیابی ارسال شد" if ok else "ذخیره محلی؛ Push ناموفق بود", show_alert=not ok)
+    await answer_callback_once(callback, "درخواست بازیابی ارسال شد" if ok else "ذخیره محلی؛ Push ناموفق بود", show_alert=not ok)
     if callback.message:
         await _edit_callback_message(
             callback.message,
@@ -655,13 +656,13 @@ async def recover_prepared_job(callback: CallbackQuery) -> None:
 @router.callback_query(F.data == "rb:resume")
 async def resume_queue(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     async with _CONTROL_LOCK:
         control = load_control()
         control["resume_token"] = uuid.uuid4().hex
         ok, detail = await asyncio.to_thread(save_control, control, "درخواست ادامه صف روبینو")
-    await callback.answer("فرمان ادامه ثبت شد" if ok else "ذخیره محلی انجام شد ولی Push ناموفق بود", show_alert=not ok)
+    await answer_callback_once(callback, "فرمان ادامه ثبت شد" if ok else "ذخیره محلی انجام شد ولی Push ناموفق بود", show_alert=not ok)
     if callback.message:
         await _edit_callback_message(callback.message, "درخواست ادامه به Runflare فرستاده شد.\n" + html.quote(detail[:350]))
 
@@ -670,18 +671,18 @@ async def resume_queue(callback: CallbackQuery) -> None:
 async def rubino_home(callback: CallbackQuery) -> None:
     if _callback_owner_private(callback):
         await _edit_callback_message(callback.message, "مدیریت روبینو", reply_markup=_panel_keyboard())
-    await callback.answer()
+    await answer_callback_once(callback, )
 
 
 @router.callback_query(F.data.startswith("rb:caption:"))
 async def account_caption_start(callback: CallbackQuery, state: FSMContext) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     account_id = callback.data.split(":", 2)[2]
     account = _find_account(load_control(), account_id)
     if not account:
-        await callback.answer("حساب پیدا نشد", show_alert=True)
+        await answer_callback_once(callback, "حساب پیدا نشد", show_alert=True)
         return
     channels = account.get("channels", [])
     if not channels:
@@ -689,13 +690,13 @@ async def account_caption_start(callback: CallbackQuery, state: FSMContext) -> N
     else:
         rows = [[InlineKeyboardButton(text=str(x.get("handle") or x.get("title") or x.get("slug"))[:60], callback_data=f"rb:chcaption:{account_id}:{x['id']}")] for x in channels]
         await _edit_callback_message(callback.message, "کپشن کدام کانال را تغییر بدهم؟", reply_markup=InlineKeyboardMarkup(inline_keyboard=rows))
-    await callback.answer()
+    await answer_callback_once(callback, )
 
 
 @router.callback_query(F.data.startswith("rb:chcaption:"))
 async def edit_channel_caption_start(callback: CallbackQuery, state: FSMContext) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     _, _, account_id, channel_id = callback.data.split(":", 3)
     await state.clear()
@@ -703,7 +704,7 @@ async def edit_channel_caption_start(callback: CallbackQuery, state: FSMContext)
     await state.set_state(RubinoState.edit_caption)
     await _save_prompt_target(state, callback.message)
     await _edit_callback_message(callback.message, "کپشن جدید این کانال را بفرست. این کپشن برای آپلودهای بعدی همین کانال ذخیره می‌شود؛ برای پاک‌کردن، فقط /clear بفرست.")
-    await callback.answer()
+    await answer_callback_once(callback, )
 
 
 @router.message(RubinoState.add_account, F.text)
@@ -860,64 +861,64 @@ async def receive_upload_url(message: Message, state: FSMContext) -> None:
 @router.callback_query(F.data.startswith("rb:q:"))
 async def choose_quality(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     _, _, key, quality = callback.data.split(":", 3)
     draft = _DRAFTS.get(key)
     if not draft:
-        await callback.answer("پیش‌نمایش منقضی شده؛ لینک را دوباره بفرست.", show_alert=True)
+        await answer_callback_once(callback, "پیش‌نمایش منقضی شده؛ لینک را دوباره بفرست.", show_alert=True)
         return
     draft["quality"] = int(quality)
     await _edit_callback_message(callback.message, _preview_text(draft), reply_markup=_preview_keyboard(key))
-    await callback.answer("پیش‌نمایش آماده شد")
+    await answer_callback_once(callback, "پیش‌نمایش آماده شد")
 
 
 @router.callback_query(F.data.startswith("rb:editquality:"))
 async def edit_quality(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     key = callback.data.rsplit(":", 1)[-1]
     draft = _DRAFTS.get(key)
     if not draft:
-        await callback.answer("پیش‌نمایش منقضی شده", show_alert=True)
+        await answer_callback_once(callback, "پیش‌نمایش منقضی شده", show_alert=True)
         return
     await _edit_callback_message(callback.message, "کیفیت جدید را انتخاب کن:", reply_markup=_quality_keyboard(key, draft.get("heights", [])))
-    await callback.answer()
+    await answer_callback_once(callback, )
 
 
 @router.callback_query(F.data.startswith("rb:edittitle:"))
 async def edit_title_start(callback: CallbackQuery, state: FSMContext) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     key = callback.data.rsplit(":", 1)[-1]
     if key not in _DRAFTS:
-        await callback.answer("پیش‌نمایش منقضی شده", show_alert=True)
+        await answer_callback_once(callback, "پیش‌نمایش منقضی شده", show_alert=True)
         return
     await state.clear()
     await state.update_data(draft_key=key)
     await state.set_state(RubinoState.edit_title)
     await _save_prompt_target(state, callback.message)
     await _edit_callback_message(callback.message, "عنوان جدید را بفرست.")
-    await callback.answer()
+    await answer_callback_once(callback, )
 
 
 @router.callback_query(F.data.startswith("rb:editcaption:"))
 async def edit_caption_start(callback: CallbackQuery, state: FSMContext) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     key = callback.data.rsplit(":", 1)[-1]
     if key not in _DRAFTS:
-        await callback.answer("پیش‌نمایش منقضی شده", show_alert=True)
+        await answer_callback_once(callback, "پیش‌نمایش منقضی شده", show_alert=True)
         return
     await state.clear()
     await state.update_data(draft_key=key)
     await state.set_state(RubinoState.edit_caption)
     await _save_prompt_target(state, callback.message)
     await _edit_callback_message(callback.message, "کپشن جدید را بفرست؛ برای حذف کپشن /clear را بفرست.")
-    await callback.answer()
+    await answer_callback_once(callback, )
 
 
 @router.message(RubinoState.edit_title, F.text)
@@ -969,27 +970,27 @@ async def receive_edit_caption(message: Message, state: FSMContext) -> None:
 @router.callback_query(F.data.startswith("rb:editmode:"))
 async def edit_publish_mode(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     key = callback.data.rsplit(":", 1)[-1]
     draft = _DRAFTS.get(key)
     if not draft:
-        await callback.answer("پیش‌نمایش منقضی شده", show_alert=True)
+        await answer_callback_once(callback, "پیش‌نمایش منقضی شده", show_alert=True)
         return
     draft["publish_mode"] = "story" if draft.get("publish_mode") == "post" else "post"
     await _edit_callback_message(callback.message, _preview_text(draft), reply_markup=_preview_keyboard(key))
-    await callback.answer("نوع انتشار تغییر کرد")
+    await answer_callback_once(callback, "نوع انتشار تغییر کرد")
 
 
 @router.callback_query(F.data.startswith("rb:confirm:"))
 async def confirm_upload(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     key = callback.data.rsplit(":", 1)[-1]
     draft = _DRAFTS.get(key)
     if not draft:
-        await callback.answer("پیش‌نمایش منقضی شده؛ لینک را دوباره بفرست.", show_alert=True)
+        await answer_callback_once(callback, "پیش‌نمایش منقضی شده؛ لینک را دوباره بفرست.", show_alert=True)
         return
     job = {
         "id": uuid.uuid4().hex,
@@ -1021,7 +1022,7 @@ async def confirm_upload(callback: CallbackQuery) -> None:
             }
         ), None)
         if duplicate is not None:
-            await callback.answer("این ویدیو قبلاً برای همین حساب در صف است یا انتشارش ثبت شده است.", show_alert=True)
+            await answer_callback_once(callback, "این ویدیو قبلاً برای همین حساب در صف است یا انتشارش ثبت شده است.", show_alert=True)
             return
         if draft.get("saved_channel_id"):
             account = _find_account(control, str(draft["account_id"]))
@@ -1034,7 +1035,7 @@ async def confirm_upload(callback: CallbackQuery) -> None:
         control["jobs"] = control["jobs"][-300:]
         ok, detail = await asyncio.to_thread(save_control, control, "ثبت درخواست آپلود روبینو")
     _DRAFTS.pop(key, None)
-    await callback.answer("درخواست ثبت شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
+    await answer_callback_once(callback, "درخواست ثبت شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
     await _edit_callback_message(callback.message, 
         f"{'✅ درخواست برای آماده‌سازی در GitHub Actions ثبت شد.' if ok else '⚠️ فایل محلی ذخیره شد اما Push به GitHub ناموفق بود.'}\n"
         f"عنوان: <b>{html.quote(job['title'])}</b>\nشناسه صف: <code>{job['id']}</code>\n{html.quote(detail[:400])}"
@@ -1044,11 +1045,11 @@ async def confirm_upload(callback: CallbackQuery) -> None:
 @router.callback_query(F.data.startswith("rb:draftcancel:"))
 async def cancel_draft(callback: CallbackQuery) -> None:
     if not _callback_owner_private(callback):
-        await callback.answer("دسترسی غیرمجاز", show_alert=True)
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     key = callback.data.rsplit(":", 1)[-1]
     _DRAFTS.pop(key, None)
-    await callback.answer("پیش‌نمایش لغو شد")
+    await answer_callback_once(callback, "پیش‌نمایش لغو شد")
     if callback.message:
         await _edit_callback_message(callback.message, "درخواست لغو شد.")
 

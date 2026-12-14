@@ -47,6 +47,7 @@ from src.repository import (
 )
 from src.db import Database
 from src.youtube_channels import poll_channels_once, resolve_channel
+from src.callbacks import answer_callback_once
 
 logger = logging.getLogger(__name__)
 rt = Router()
@@ -320,13 +321,13 @@ async def receive_youtube_link(message: Message) -> None:
 @rt.callback_query(F.data == "join:check")
 async def check_required_join(call: CallbackQuery) -> None:
     if not call.message:
-        await call.answer()
+        await answer_callback_once(call, )
         return
     joined, _channel = await _is_joined(call.bot, call.from_user.id if call.from_user else 0)
     if joined:
-        await call.answer("عضویت تأیید شد ✅ لینک ویدیو را دوباره ارسال کن.", show_alert=True)
+        await answer_callback_once(call, "عضویت تأیید شد ✅ لینک ویدیو را دوباره ارسال کن.", show_alert=True)
     else:
-        await call.answer("هنوز عضویت در کانال تأیید نشده است. اگر عضو شده‌ای، چند لحظه بعد دوباره امتحان کن.", show_alert=True)
+        await answer_callback_once(call, "هنوز عضویت در کانال تأیید نشده است. اگر عضو شده‌ای، چند لحظه بعد دوباره امتحان کن.", show_alert=True)
 
 
 async def _download_and_send(
@@ -338,18 +339,18 @@ async def _download_and_send(
 ) -> None:
     request = _pending.get(key)
     if not request or time.time() - request.get("created", 0) > 3 * 60 * 60:
-        await call.answer("این پیش‌نمایش منقضی شده است؛ لینک را دوباره بفرست.", show_alert=True)
+        await answer_callback_once(call, "این پیش‌نمایش منقضی شده است؛ لینک را دوباره بفرست.", show_alert=True)
         return
     if not call.from_user or call.from_user.id != request.get("user_id"):
-        await call.answer("این دکمه متعلق به درخواست کاربر دیگری است.", show_alert=True)
+        await answer_callback_once(call, "این دکمه متعلق به درخواست کاربر دیگری است.", show_alert=True)
         return
     if not call.message:
-        await call.answer()
+        await answer_callback_once(call, )
         return
 
     joined, channel = await _is_joined(call.bot, call.from_user.id)
     if not joined and channel:
-        await call.answer("ابتدا باید عضو کانال اجباری شوی.", show_alert=True)
+        await answer_callback_once(call, "ابتدا باید عضو کانال اجباری شوی.", show_alert=True)
         await call.message.answer(
             "برای ادامه ابتدا عضو کانال شو و سپس لینک ویدیو را دوباره بفرست.",
             reply_markup=_join_keyboard(channel),
@@ -357,19 +358,19 @@ async def _download_and_send(
         return
 
     if request.get("processing"):
-        await call.answer("دانلود این درخواست قبلاً شروع شده است؛ لطفاً صبر کن.", show_alert=True)
+        await answer_callback_once(call, "دانلود این درخواست قبلاً شروع شده است؛ لطفاً صبر کن.", show_alert=True)
         return
 
     if media_type == "video" and quality not in request.get("sizes", {}):
-        await call.answer("این کیفیت در فهرست کیفیت‌های واقعی ویدیو وجود ندارد. لینک را دوباره بفرست.", show_alert=True)
+        await answer_callback_once(call, "این کیفیت در فهرست کیفیت‌های واقعی ویدیو وجود ندارد. لینک را دوباره بفرست.", show_alert=True)
         return
     if media_type == "audio" and audio_quality not in SUPPORTED_AUDIO_QUALITIES:
-        await call.answer("کیفیت صدا باید 128 یا 320 باشد.", show_alert=True)
+        await answer_callback_once(call, "کیفیت صدا باید 128 یا 320 باشد.", show_alert=True)
         return
 
     request["processing"] = True
     try:
-        await call.answer("درخواست ثبت شد…")
+        await answer_callback_once(call, "درخواست ثبت شد…")
     except Exception:
         request["processing"] = False
         logger.exception("Could not acknowledge Telegram download callback")
@@ -535,7 +536,7 @@ async def download_selected_quality(call: CallbackQuery) -> None:
         if quality < 90 or quality > 4320:
             raise ValueError
     except (ValueError, AttributeError):
-        await call.answer("کیفیت نامعتبر است.", show_alert=True)
+        await answer_callback_once(call, "کیفیت نامعتبر است.", show_alert=True)
         return
     await _download_and_send(call, key, "video", quality=quality)
 
@@ -546,7 +547,7 @@ async def download_audio_only(call: CallbackQuery) -> None:
         _, _, key, bitrate_text = call.data.split(":", 3)
         bitrate = int(bitrate_text)
     except (ValueError, IndexError, AttributeError):
-        await call.answer("درخواست نامعتبر است.", show_alert=True)
+        await answer_callback_once(call, "درخواست نامعتبر است.", show_alert=True)
         return
     await _download_and_send(call, key, "audio", audio_quality=bitrate)
 
@@ -866,17 +867,17 @@ async def receive_support_content(message: Message, state: FSMContext) -> None:
 @rt.callback_query(SupportState.confirmation, F.data == "support:send")
 async def confirm_support_request(callback: CallbackQuery, state: FSMContext) -> None:
     if not callback.from_user or not callback.message:
-        await callback.answer("درخواست معتبر نیست.", show_alert=True)
+        await answer_callback_once(callback, "درخواست معتبر نیست.", show_alert=True)
         return
     async with _SUPPORT_SEND_LOCK:
         data = await state.get_data()
         source_message_id = data.get("support_message_id")
         owner_chat_id = get_owner_chat_id()
         if not owner_chat_id:
-            await callback.answer("ابتدا مالک باید یک‌بار /start را در پیوی ربات بفرستد.", show_alert=True)
+            await answer_callback_once(callback, "ابتدا مالک باید یک‌بار /start را در پیوی ربات بفرستد.", show_alert=True)
             return
         if not source_message_id:
-            await callback.answer("این درخواست قبلاً ارسال یا لغو شده است.", show_alert=True)
+            await answer_callback_once(callback, "این درخواست قبلاً ارسال یا لغو شده است.", show_alert=True)
             await state.clear()
             return
         user = callback.from_user
@@ -896,10 +897,10 @@ async def confirm_support_request(callback: CallbackQuery, state: FSMContext) ->
             await callback.bot.send_message(owner_chat_id, header)
         except Exception:
             logger.exception("Telegram support request forwarding failed")
-            await callback.answer("ارسال انجام نشد؛ لطفاً دوباره تلاش کن.", show_alert=True)
+            await answer_callback_once(callback, "ارسال انجام نشد؛ لطفاً دوباره تلاش کن.", show_alert=True)
             return
         await state.clear()
-        await callback.answer("برای پشتیبانی ارسال شد.")
+        await answer_callback_once(callback, "برای پشتیبانی ارسال شد.")
         try:
             await callback.message.edit_reply_markup(reply_markup=None)
         except Exception:
@@ -911,7 +912,7 @@ async def confirm_support_request(callback: CallbackQuery, state: FSMContext) ->
 async def cancel_support_request(callback: CallbackQuery, state: FSMContext) -> None:
     async with _SUPPORT_SEND_LOCK:
         await state.clear()
-        await callback.answer("درخواست لغو شد.")
+        await answer_callback_once(callback, "درخواست لغو شد.")
         if callback.message:
             try:
                 await callback.message.edit_reply_markup(reply_markup=None)
@@ -996,14 +997,14 @@ async def process_broadcast_link(message: Message, state: FSMContext) -> None:
 @rt.callback_query(BroadcastState.confirmation, F.data == "broadcast:yes")
 async def process_send_broadcast(callback_query: CallbackQuery, state: FSMContext):
     if not callback_query.from_user or not is_owner_user(callback_query.from_user):
-        await callback_query.answer("دسترسی ندارید.", show_alert=True)
+        await answer_callback_once(callback_query, "دسترسی ندارید.", show_alert=True)
         return
     data = await state.get_data()
     text_value = data.get("text", "")
     photo = data.get("photo")
     link = data.get("link")
     markup = InlineKeyboardMarkup(inline_keyboard=[[InlineKeyboardButton(text="باز کردن لینک", url=link)]]) if link else None
-    await callback_query.answer("ارسال همگانی شروع شد.")
+    await answer_callback_once(callback_query, "ارسال همگانی شروع شد.")
     sent = failed = 0
     for user_id in db.get_all_users():
         try:
@@ -1030,9 +1031,9 @@ async def process_send_broadcast(callback_query: CallbackQuery, state: FSMContex
 @rt.callback_query(BroadcastState.confirmation, F.data == "broadcast:no")
 async def process_cancel_broadcast(callback_query: CallbackQuery, state: FSMContext):
     if not callback_query.from_user or not is_owner_user(callback_query.from_user):
-        await callback_query.answer("دسترسی ندارید.", show_alert=True)
+        await answer_callback_once(callback_query, "دسترسی ندارید.", show_alert=True)
         return
-    await callback_query.answer("لغو شد.")
+    await answer_callback_once(callback_query, "لغو شد.")
     if callback_query.message:
         await callback_query.message.answer("ارسال همگانی لغو شد.")
     await state.clear()

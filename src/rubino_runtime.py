@@ -65,6 +65,7 @@ def _resilient_commit_current_repo_locked(paths: list[str], message: str) -> tup
             return False, "نام شاخه GitHub مشخص نشد؛ commit محلی نگه داشته شد."
 
         last_detail = ""
+        autostash_conflict_note = ""
         for attempt in range(1, 9):
             fetch = _git_run(repository, ["fetch", "--no-tags", "origin", branch])
             if fetch.returncode != 0:
@@ -80,25 +81,46 @@ def _resilient_commit_current_repo_locked(paths: list[str], message: str) -> tup
                 behind, ahead = [int(value) for value in counts.stdout.strip().split()[:2]]
             except Exception:
                 behind, ahead = 0, 0
-            if behind and ahead:
-                rebase = _git_run(repository, ["rebase", f"origin/{branch}"])
+            if behind:
+                # Other worker threads may have written tracked JSON/state files
+                # after the selected paths were committed. Plain `git rebase`
+                # refuses to run in that case ("You have unstaged changes"),
+                # which made Telegram control commands fail to reach Runflare.
+                # --autostash preserves those unrelated local edits and restores
+                # them after synchronization; it never discards user data.
+                rebase = _git_run(repository, ["rebase", "--autostash", f"origin/{branch}"])
+                rebase_detail = ((rebase.stderr or "") + "\n" + (rebase.stdout or "")).strip()
+                autostash_conflict = "applying autostash resulted in conflicts" in rebase_detail.casefold()
                 if rebase.returncode != 0:
                     _git_run(repository, ["rebase", "--abort"])
-                    last_detail = (rebase.stderr or rebase.stdout or "rebase با تعارض فایل‌ها متوقف شد")[-900:]
-                    # A different runner may still be pushing; fetch again once
-                    # after a delay before returning the conflict to the caller.
+                    last_detail = (rebase_detail or "rebase با تعارض فایل‌ها متوقف شد")[-900:]
+                    # Retry only transient remote races. A genuine conflict is
+                    # reported with the local state kept intact; no force push.
+                    if any(marker in last_detail.casefold() for marker in (
+                        "conflict", "could not apply", "would be overwritten", "autostash"
+                    )):
+                        return False, f"تغییرات محلی حفظ شدند اما rebase نیاز به بررسی دارد: {last_detail}"
                     time.sleep(min(8, attempt + 1))
                     continue
-            elif behind and not ahead:
-                ff = _git_run(repository, ["merge", "--ff-only", f"origin/{branch}"])
-                if ff.returncode != 0:
-                    last_detail = (ff.stderr or ff.stdout or "fast-forward ناموفق بود")[-700:]
-                    time.sleep(min(6, attempt))
-                    continue
+                if autostash_conflict:
+                    # Git may return success for the rebase even when applying
+                    # its autostash conflicts. Clear only the failed application;
+                    # Git explicitly keeps the original edits in refs/stash.
+                    # This lets the already-committed control command be pushed
+                    # without leaving an unmerged index in the runner workspace.
+                    reset = _git_run(repository, ["reset", "--merge", "HEAD"])
+                    if reset.returncode != 0:
+                        last_detail = (reset.stderr or reset.stdout or "پاک‌سازی وضعیت conflict ناموفق بود")[-900:]
+                        return False, f"Push انجام نشد؛ تغییرات محلی در Git stash حفظ شده‌اند: {last_detail}"
+                    autostash_conflict_note = (
+                        " برخی تغییرات هم‌زمان محلی با نسخهٔ remote تداخل داشتند و امن در Git stash نگه داشته شدند؛ "
+                        "درخواست کنترل اصلی با موفقیت Push شد."
+                    )
+                    LOG.warning("Git autostash conflicted while restoring concurrent edits; stash was retained safely.")
 
             push = _git_run(repository, ["push", "origin", branch])
             if push.returncode == 0:
-                return True, "در مخزن GitHub ثبت و به شاخهٔ اصلی Push شد."
+                return True, "در مخزن GitHub ثبت و به شاخهٔ اصلی Push شد." + autostash_conflict_note
             last_detail = (push.stderr or push.stdout or "git push ناموفق بود")[-900:]
             if not any(marker in last_detail.casefold() for marker in ("rejected", "fetch first", "non-fast-forward", "failed to push", "remote contains work")):
                 return False, last_detail
