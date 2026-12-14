@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T14:42:26+00:00",
+  "updated_at": "2026-12-14T14:42:36+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8,11 +8,11 @@
   "seen_resume_token": "34c00eaf27894d968c734a8e52ebbf98",
   "jobs": {
     "f243aa213d3d4affad5ccff0d11765ff": {
-      "status": "queued",
+      "status": "downloading",
       "created_at": "2026-12-13T16:58:26+00:00",
       "event_key": "f243aa213d3d4affad5ccff0d11765ff",
       "download_attempts": 2,
-      "updated_at": "2026-12-14T14:42:26+00:00",
+      "updated_at": "2026-12-14T14:42:36+00:00",
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/rubino/barbariio/a_ubfDu-kEg.mp4",
       "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/rubino/barbariio/a_ubfDu-kEg.mp4",
       "sha256": "e8bdace062b5b73d05fe81f2df1da79ace38ee3d48c2541f03f1338a6e003d2c",
@@ -28,7 +28,7 @@
       "retry_stage": "rubino_preflight",
       "account_id": "77d50e6c88",
       "youtube_id": "a_ubfDu-kEg",
-      "runflare_attempts": 2,
+      "runflare_attempts": 3,
       "profile_username": "@BarBariio_yt",
       "profile_id": "68374e473b775064471b1d08",
       "preflight_post_ids": [
@@ -67,7 +67,9 @@
       "publish_response_at": "2026-12-14T13:37:20+00:00",
       "verification_last_check_epoch": 1797255546.3145359,
       "verification_result": "not_found_after_rechecks",
-      "note": "برای جلوگیری از انتشار تکراری، ارسال مجدد خودکار ممنوع ماند؛ مالک می‌تواند پس از بررسی دستی تأیید کند."
+      "note": "برای جلوگیری از انتشار تکراری، ارسال مجدد خودکار ممنوع ماند؛ مالک می‌تواند پس از بررسی دستی تأیید کند.",
+      "final_caption": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:barbariio_yt"
     },
     "2d1dfed16fd84528882a0a38aecbd973": {
       "status": "unknown",
