@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T11:55:13+00:00",
+  "updated_at": "2026-12-14T12:24:34+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -45,12 +45,15 @@
       "publish_mode": "post",
       "profile_username": "@BarBariio_yt",
       "profile_id": "68374e473b775064471b1d08",
-      "preflight_completed_at": "2026-12-14T10:06:05+00:00"
+      "preflight_completed_at": "2026-12-14T10:06:05+00:00",
+      "legacy_unknown_notice_sent": true,
+      "note": "این عملیات از نسخهٔ قدیمی است و snapshot قبل از انتشار ندارد؛ تأیید دستی مالک لازم است."
     }
   },
   "channels": {},
   "upload_timestamps": [],
   "pause_reason_code": null,
   "pause_until": null,
-  "applied_recovery_actions": []
+  "applied_recovery_actions": [],
+  "published_videos": {}
 }
