@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "barbariio",
-  "updated_at": "2026-12-13T16:11:17+00:00",
+  "updated_at": "2026-12-14T09:58:07+00:00",
   "videos": [
     {
       "youtube_id": "a_ubfDu-kEg",
@@ -13,11 +13,11 @@
       "final_caption": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "post_format": "Reels",
-      "date": "2026-12-13T16:11:17+00:00",
+      "date": "2026-12-14T09:58:07+00:00",
       "upload_date": "20261213",
       "youtube_url": "https://www.youtube.com/watch?v=a_ubfDu-kEg",
       "quality": 1080,
-      "requested_quality": 1920,
+      "requested_quality": 1080,
       "video_width": 1080,
       "video_height": 1920,
       "video_duration": 84,
@@ -25,7 +25,7 @@
       "channel_handle": "@Barbariio",
       "size_bytes": 35708679,
       "sha256": "e8bdace062b5b73d05fe81f2df1da79ace38ee3d48c2541f03f1338a6e003d2c",
-      "job_id": "f243aa213d3d4affad5ccff0d11765ff"
+      "job_id": "2d1dfed16fd84528882a0a38aecbd973"
     }
   ]
 }
