@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T10:01:57+00:00",
+  "updated_at": "2026-12-14T10:02:04+00:00",
   "events": [
     {
       "id": "ceb7ba7fcb104cd29767a04493694c5e",
@@ -451,6 +451,17 @@
       "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
       "stage": "rubino_preflight",
       "percent": 35,
+      "attempt": 1
+    },
+    {
+      "id": "progress:2d1dfed16fd84528882a0a38aecbd973:1:retry:0",
+      "time": "2026-12-14T10:02:04+00:00",
+      "type": "progress",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 60 ثانیه.",
+      "job_id": "2d1dfed16fd84528882a0a38aecbd973",
+      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
+      "stage": "retry",
+      "percent": 0,
       "attempt": 1
     }
   ]
