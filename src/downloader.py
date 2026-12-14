@@ -363,6 +363,8 @@ def _common_options() -> dict:
         "concurrent_fragment_downloads": 1,
         "extractor_args": {
             "youtube": {
+                # mweb is retained for the project's PO-token-capable YouTube client path.
+                "player_client": ["mweb"],
                 "formats": ["duplicate"],
             }
         },
@@ -721,9 +723,9 @@ def _select_video_format_plan(
 
 
 def get_available_quality_sizes(info: dict) -> dict[int, str]:
-    """Estimate using real source stream sizes instead of a forced MP4 bitrate."""
-    formats = [item for item in (info.get("formats") or []) if isinstance(item, dict)]
+    """Estimate the final H.264/AAC MP4 size, not YouTube's temporary source streams."""
     duration = _safe_number(info.get("duration"))
+    formats = [item for item in (info.get("formats") or []) if isinstance(item, dict)]
     resolutions = {
         _display_resolution(fmt)
         for fmt in formats
@@ -731,36 +733,20 @@ def get_available_quality_sizes(info: dict) -> dict[int, str]:
         and MIN_VIDEO_HEIGHT <= _display_resolution(fmt) <= MAX_VIDEO_HEIGHT
     }
     result: dict[int, str] = {}
+    if duration <= 0:
+        return {resolution: "نامشخص" for resolution in sorted(resolutions, reverse=True)}
     for resolution in sorted(resolutions, reverse=True):
         try:
             plan = _select_video_format_plan(info, resolution, exact_quality=True)
         except (ValueError, TypeError):
             continue
-        video_format = plan["video"]
-        audio_format = plan.get("audio")
-        if _has_audio(video_format):
-            total_bytes = _estimate_bytes(video_format, duration, "tbr")
-            if total_bytes is None:
-                total_bytes = _estimate_bytes(video_format, duration, "vbr")
-        else:
-            video_bytes = _estimate_bytes(video_format, duration, "vbr")
-            audio_bytes = _estimate_bytes(audio_format, duration, "abr")
-            if video_bytes is not None and audio_bytes is not None:
-                total_bytes = video_bytes + audio_bytes
-            else:
-                # Do not present a partial audio-only/video-only estimate as a
-                # total size. Use combined bitrate only when yt-dlp exposes it.
-                combined_bitrate = (
-                    _safe_number(video_format.get("tbr"))
-                    + _safe_number((audio_format or {}).get("tbr"))
-                )
-                total_bytes = (
-                    int(duration * combined_bitrate * 1000 / 8)
-                    if duration > 0 and combined_bitrate > 0 else None
-                )
-        result[resolution] = _human_size(total_bytes)
+        # All delivered videos become H.264/AAC MP4. Estimate the encoded output
+        # using the same per-resolution target bitrate as FFmpeg, plus container overhead.
+        audio_bitrate = 128 if plan.get("audio") or _has_audio(plan.get("video") or {}) else 0
+        total_bitrate = _target_video_bitrate_kbps(resolution) + audio_bitrate
+        estimated_bytes = int(duration * total_bitrate * 1000 / 8 * 1.08)
+        result[resolution] = _human_size(estimated_bytes)
     return result
-
 
 
 def estimate_quality_sizes(info: dict) -> dict[int, str]:
@@ -777,19 +763,42 @@ def estimate_audio_sizes(info: dict) -> dict[int, str]:
 
 
 def _find_output(target_dir: Path, extensions: set[str], video_id: str | None = None) -> Path:
+    """Find the completed yt-dlp output, never a video-only/audio-only fragment."""
+    target_dir = Path(target_dir)
+    allowed = {str(ext).lower() for ext in extensions}
+    candidates = []
     if video_id:
-        candidates = [p for p in target_dir.glob(f"{video_id}.*") if p.is_file() and p.suffix.lower() in extensions]
+        safe_id = str(video_id).strip()
+        if not re.fullmatch(r"[A-Za-z0-9_-]+", safe_id):
+            raise ValueError("شناسه ویدیوی یوتیوب برای یافتن خروجی معتبر نیست.")
+        for path in target_dir.iterdir():
+            if not path.is_file() or path.suffix.lower() not in allowed:
+                continue
+            if path.stem != safe_id:
+                # yt-dlp may leave stream intermediates such as id.f137.mp4.
+                continue
+            candidates.append(path)
     else:
-        candidates = [p for p in target_dir.iterdir() if p.is_file() and p.suffix.lower() in extensions]
+        for path in target_dir.iterdir():
+            if not path.is_file() or path.suffix.lower() not in allowed:
+                continue
+            if path.name.endswith((".part", ".ytdl")) or ".part." in path.name:
+                continue
+            if re.search(r"\.f\d+(?:\.|$)", path.name):
+                continue
+            candidates.append(path)
     if not candidates:
-        raise FileNotFoundError("دانلود تمام شد، اما فایل خروجی پیدا نشد.")
-    output = max(candidates, key=lambda path: (path.stat().st_mtime, path.stat().st_size))
+        raise FileNotFoundError(
+            "دانلود تمام شد، اما فایل نهاییِ ادغام‌شده پیدا نشد؛ فایل‌های موقت ویدیو/صدا به کاربر تحویل داده نمی‌شوند."
+        )
+    output = max(candidates, key=lambda item: (item.stat().st_mtime_ns, item.stat().st_size))
     if output.stat().st_size < 5_000:
         raise RuntimeError("فایل خروجی غیرعادی و بسیار کوچک است؛ دانلود کامل نشده است.")
     return output
 
 
 def _probe_media(path: Path) -> dict:
+    """Read container, codecs, dimensions and duration from the actual media file."""
     ffprobe = _resolve_binary("ffprobe")
     if not ffprobe:
         raise RuntimeError(
@@ -799,13 +808,13 @@ def _probe_media(path: Path) -> dict:
         [
             ffprobe, "-v", "error",
             "-show_entries", "format=format_name,duration,size",
-            "-show_entries", "stream=codec_type,codec_name,pix_fmt,width,height",
+            "-show_entries", "stream=codec_type,codec_name,pix_fmt,width,height,duration",
             "-of", "json", str(path),
         ],
         text=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
-        timeout=45,
+        timeout=60,
     )
     if result.returncode != 0:
         detail = (result.stderr or "").strip().replace("\n", " ")[:350]
@@ -817,10 +826,17 @@ def _probe_media(path: Path) -> dict:
     streams = data.get("streams") or []
     if not streams:
         raise RuntimeError("فایل دریافت‌شده هیچ جریان رسانه‌ای معتبری ندارد.")
-    try:
-        duration = float((data.get("format") or {}).get("duration") or 0)
-    except (TypeError, ValueError):
-        duration = 0
+    format_data = data.setdefault("format", {})
+    duration = _safe_number(format_data.get("duration"))
+    if duration <= 0:
+        stream_durations = [
+            _safe_number(item.get("duration"))
+            for item in streams
+            if _safe_number(item.get("duration")) > 0
+        ]
+        duration = max(stream_durations, default=0.0)
+        if duration > 0:
+            format_data["duration"] = str(duration)
     if duration <= 0:
         raise RuntimeError("مدت فایل دریافت‌شده صفر یا نامعتبر است.")
     return data
@@ -833,29 +849,177 @@ def _validate_media(path: Path, media_type: str) -> None:
         if not any(item.get("codec_type") == "audio" for item in streams):
             raise RuntimeError("فایل صوتی جریان صوتی معتبر ندارد.")
         return
-    if not any(item.get("codec_type") == "video" for item in streams):
+    video = next((item for item in streams if item.get("codec_type") == "video"), None)
+    if not video:
         raise RuntimeError("فایل ویدیویی جریان تصویری معتبر ندارد.")
+    if Path(path).suffix.lower() != ".mp4":
+        raise RuntimeError("خروجی ویدیو MP4 استاندارد نیست؛ برای جلوگیری از ارسال فایل خراب متوقف شد.")
+    format_name = str((data.get("format") or {}).get("format_name") or "").lower()
+    if "mp4" not in format_name and "mov" not in format_name:
+        raise RuntimeError("ظرف فایل MP4 معتبر نیست؛ فایل برای ارسال تأیید نشد.")
+    if str(video.get("codec_name") or "").lower() != "h264":
+        raise RuntimeError("کدک تصویر H.264 نیست؛ فایل برای پخش عمومی تأیید نشد.")
+    if str(video.get("pix_fmt") or "").lower() not in {"yuv420p", "yuvj420p"}:
+        raise RuntimeError("قالب رنگ ویدیو با پخشگرهای موبایل سازگار نیست.")
+    audio = next((item for item in streams if item.get("codec_type") == "audio"), None)
+    if audio and str(audio.get("codec_name") or "").lower() != "aac":
+        raise RuntimeError("کدک صدای خروجی AAC نیست؛ فایل برای ارسال تأیید نشد.")
 
 
 def _normalize_video_for_delivery(source: Path, resolution: int) -> Path:
-    """Preserve the original container and codecs; never transcode downloaded video."""
+    """Create a mobile-compatible MP4 (H.264/AAC, yuv420p, faststart) and verify it."""
     source = Path(source).resolve()
     if not source.is_file() or source.stat().st_size < 5_000:
         raise RuntimeError("فایل موقت یوتیوب ناقص یا بیش از حد کوچک است.")
-    probe = _probe_media(source)
-    streams = probe.get("streams") or []
-    video = next((item for item in streams if item.get("codec_type") == "video"), None)
-    if not video:
-        raise RuntimeError("فایل دانلودشده فاقد جریان ویدیویی معتبر است.")
-    audio = next((item for item in streams if item.get("codec_type") == "audio"), None)
-    format_name = str((probe.get("format") or {}).get("format_name") or "unknown")
-    logger.info(
-        "Native video preserved: resolution=%sp container=%s video_codec=%s audio_codec=%s size=%s",
-        int(resolution), format_name, video.get("codec_name") or "unknown",
-        (audio or {}).get("codec_name") or "none", source.stat().st_size,
-    )
-    return source
 
+    source_probe = _probe_media(source)
+    source_streams = source_probe.get("streams") or []
+    source_video = next((item for item in source_streams if item.get("codec_type") == "video"), None)
+    if not source_video:
+        raise RuntimeError("فایل دانلودشده فاقد جریان ویدیویی معتبر است.")
+    source_audio = next((item for item in source_streams if item.get("codec_type") == "audio"), None)
+    source_format = str((source_probe.get("format") or {}).get("format_name") or "").lower()
+    source_duration = _safe_number((source_probe.get("format") or {}).get("duration"))
+    try:
+        requested_resolution = int(resolution)
+    except (TypeError, ValueError) as exc:
+        raise ValueError("رزولوشن ویدیو برای تبدیل معتبر نیست.") from exc
+
+    width = int(_safe_number(source_video.get("width")))
+    height = int(_safe_number(source_video.get("height")))
+    source_resolution = min(width, height) if width > 0 and height > 0 else 0
+    if source_resolution and source_resolution + 2 < requested_resolution:
+        raise RuntimeError(
+            f"کیفیت فایل دریافت‌شده {source_resolution}p است، اما {requested_resolution}p انتخاب شده بود؛ فایل ناقص/کیفیت اشتباه تحویل داده نمی‌شود."
+        )
+
+    video_bitrate = _target_video_bitrate_kbps(requested_resolution)
+    audio_bitrate = 128
+    estimated_delivery_bytes = int(source_duration * (video_bitrate + audio_bitrate) * 1000 / 8 * 1.08)
+    video_codec = str(source_video.get("codec_name") or "").lower()
+    pixel_format = str(source_video.get("pix_fmt") or "").lower()
+    audio_codec = str((source_audio or {}).get("codec_name") or "").lower()
+    is_mp4_container = "mp4" in source_format or "mov" in source_format
+    copy_compatible = (
+        is_mp4_container
+        and video_codec == "h264"
+        and pixel_format in {"yuv420p", "yuvj420p"}
+        and (source_audio is None or audio_codec == "aac")
+        and source.stat().st_size <= max(5_000, int(estimated_delivery_bytes * 1.25))
+    )
+
+    ffmpeg = _resolve_binary("ffmpeg")
+    if not ffmpeg:
+        raise RuntimeError(
+            "FFmpeg برای ساخت MP4 استاندارد پیدا نشد. Workflow باید library/bin/ffmpeg را نصب و در دسترس قرار دهد."
+        )
+
+    final_path = source.with_name(f"{source.stem}.tlp.mp4")
+    temporary_path = source.with_name(f".{source.stem}.tlp.tmp.mp4")
+    for stale in (temporary_path, final_path):
+        try:
+            stale.unlink(missing_ok=True)
+        except OSError:
+            pass
+
+    timeout_seconds = max(180, min(7200, int(source_duration * 4 + 120)))
+    base_command = [ffmpeg, "-hide_banner", "-loglevel", "error", "-nostdin", "-y", "-xerror"]
+    if copy_compatible:
+        command = base_command + [
+            "-i", str(source),
+            "-map", "0:v:0", "-map", "0:a:0?", "-sn", "-dn",
+            "-c", "copy", "-movflags", "+faststart", "-max_muxing_queue_size", "2048",
+            "-f", "mp4", str(temporary_path),
+        ]
+        mode = "remux"
+    else:
+        maxrate = int(video_bitrate * 1.5)
+        bufsize = int(video_bitrate * 2)
+        command = base_command + [
+            "-err_detect", "explode", "-i", str(source),
+            "-map", "0:v:0", "-map", "0:a:0?", "-sn", "-dn",
+            "-vf", "scale=trunc(iw/2)*2:trunc(ih/2)*2",
+            "-c:v", "libx264", "-preset", "veryfast",
+            "-b:v", f"{video_bitrate}k", "-maxrate", f"{maxrate}k", "-bufsize", f"{bufsize}k",
+            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", f"{audio_bitrate}k", "-ar", "48000",
+            "-map_metadata", "0", "-movflags", "+faststart", "-max_muxing_queue_size", "2048",
+            "-f", "mp4", str(temporary_path),
+        ]
+        mode = "transcode"
+
+    try:
+        result = subprocess.run(
+            command,
+            text=True,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            timeout=timeout_seconds,
+        )
+        if result.returncode != 0:
+            detail = (result.stderr or result.stdout or "خطای نامشخص FFmpeg").strip().replace("\n", " ")[-700:]
+            raise RuntimeError(f"تبدیل ویدیوی یوتیوب به MP4 استاندارد ناموفق بود: {detail}")
+        if not temporary_path.is_file() or temporary_path.stat().st_size < 5_000:
+            raise RuntimeError("FFmpeg فایل MP4 نهایی را تولید نکرد یا خروجی ناقص است.")
+
+        output_probe = _probe_media(temporary_path)
+        output_streams = output_probe.get("streams") or []
+        output_video = next((item for item in output_streams if item.get("codec_type") == "video"), None)
+        output_audio = next((item for item in output_streams if item.get("codec_type") == "audio"), None)
+        output_format = str((output_probe.get("format") or {}).get("format_name") or "").lower()
+        output_duration = _safe_number((output_probe.get("format") or {}).get("duration"))
+        if not output_video:
+            raise RuntimeError("MP4 نهایی فاقد جریان تصویری است.")
+        if "mp4" not in output_format and "mov" not in output_format:
+            raise RuntimeError("FFprobe ظرف خروجی را MP4 تشخیص نداد.")
+        if str(output_video.get("codec_name") or "").lower() != "h264":
+            raise RuntimeError("تبدیل نهایی کدک تصویر H.264 تولید نکرد.")
+        if str(output_video.get("pix_fmt") or "").lower() not in {"yuv420p", "yuvj420p"}:
+            raise RuntimeError("تبدیل نهایی قالب رنگ سازگار با موبایل تولید نکرد.")
+        if source_audio and (not output_audio or str(output_audio.get("codec_name") or "").lower() != "aac"):
+            raise RuntimeError("صدای اصلی در خروجی MP4 به AAC تبدیل نشد؛ خروجی ناقص است.")
+        if output_duration <= 0 or abs(output_duration - source_duration) > max(2.0, source_duration * 0.02):
+            raise RuntimeError("مدت‌زمان MP4 نهایی با ویدیوی اصلی تطابق ندارد؛ فایل ناقص است.")
+        out_width = int(_safe_number(output_video.get("width")))
+        out_height = int(_safe_number(output_video.get("height")))
+        out_resolution = min(out_width, out_height) if out_width > 0 and out_height > 0 else 0
+        if out_resolution and out_resolution + 2 < requested_resolution:
+            raise RuntimeError("رزولوشن MP4 نهایی کمتر از کیفیت انتخاب‌شده است.")
+
+        # A full decode pass catches damaged packets in the remux/copy path too.
+        decode_command = [
+            ffmpeg, "-hide_banner", "-loglevel", "error", "-nostdin", "-xerror",
+            "-i", str(temporary_path), "-map", "0:v:0", "-map", "0:a:0?", "-f", "null", "-",
+        ]
+        decode = subprocess.run(
+            decode_command,
+            text=True,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            timeout=timeout_seconds,
+        )
+        if decode.returncode != 0:
+            detail = (decode.stderr or "").strip().replace("\n", " ")[-500:]
+            raise RuntimeError(f"آزمایش پخش کامل MP4 ناموفق بود؛ فایل خراب تحویل داده نمی‌شود: {detail}")
+
+        os.replace(temporary_path, final_path)
+        # Delete the original only after the normalized MP4 has passed ffprobe and full decode.
+        if source != final_path:
+            source.unlink(missing_ok=True)
+        logger.info(
+            "Validated YouTube delivery MP4: mode=%s source=%s output=%s duration=%.2fs resolution=%sp video=%s audio=%s size=%s",
+            mode, source.name, final_path.name, output_duration, out_resolution or requested_resolution,
+            output_video.get("codec_name") or "unknown",
+            (output_audio or {}).get("codec_name") or "none",
+            final_path.stat().st_size,
+        )
+        return final_path
+    except subprocess.TimeoutExpired as exc:
+        raise RuntimeError("تبدیل/بررسی کامل ویدیو بیش از زمان مجاز طول کشید؛ خروجی ناقص تحویل داده نشد.") from exc
+    finally:
+        try:
+            temporary_path.unlink(missing_ok=True)
+        except OSError:
+            pass
 
 
 def download_video(
