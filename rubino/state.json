@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:00:43+00:00",
+  "updated_at": "2026-12-14T13:01:08+00:00",
   "paused": true,
   "pause_reason": "نتیجهٔ انتشار یک ویدیو نامشخص است؛ ابتدا صفحه روبینو را بررسی کن.",
   "batch_count": 0,
@@ -61,12 +61,12 @@
       "preflight_story_ids": [],
       "publish_started_at": "2026-12-14T12:59:11+00:00",
       "publish_started_epoch": 1797253151.8686726,
-      "verification_checks": 5,
-      "verification_last_check": "2026-12-14T13:00:43+00:00",
+      "verification_checks": 6,
+      "verification_last_check": "2026-12-14T13:01:08+00:00",
       "preflight_completed_at": "2026-12-14T12:59:11+00:00",
       "publish_response_at": "2026-12-14T12:59:28+00:00",
       "error": "TypeError: 'NoneType' object is not subscriptable",
-      "verification_last_check_epoch": 1797253243.0186114
+      "verification_last_check_epoch": 1797253267.4957154
     },
     "2d1dfed16fd84528882a0a38aecbd973": {
       "status": "unknown",
