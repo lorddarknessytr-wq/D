@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T09:58:09+00:00",
+  "updated_at": "2026-12-13T18:29:00+00:00",
   "global": {
     "preferred_quality": 1080,
     "batch_limit": 8,
@@ -67,36 +67,7 @@
       "prepare_attempts": 1,
       "error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
       "publish_rejected": true
-    },
-    {
-      "id": "2d1dfed16fd84528882a0a38aecbd973",
-      "type": "upload_video",
-      "status": "ready",
-      "account_id": "77d50e6c88",
-      "youtube_url": "https://www.youtube.com/watch?v=a_ubfDu-kEg",
-      "youtube_id": "a_ubfDu-kEg",
-      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
-      "channel_slug": "barbariio",
-      "channel_handle": "@Barbariio",
-      "quality": 1080,
-      "post_format": "Reels",
-      "publish_mode": "post",
-      "created_at": "2026-12-14T09:57:41+00:00",
-      "final_caption": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
-      "file_name": "a_ubfDu-kEg.mp4",
-      "file_path": "rubino/barbariio/a_ubfDu-kEg.mp4",
-      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/rubino/barbariio/a_ubfDu-kEg.mp4",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/rubino/barbariio/a_ubfDu-kEg.mp4",
-      "sha256": "e8bdace062b5b73d05fe81f2df1da79ace38ee3d48c2541f03f1338a6e003d2c",
-      "size_bytes": 35708679,
-      "requested_quality": 1080,
-      "video_width": 1080,
-      "video_height": 1920,
-      "video_duration": 84,
-      "prepared_at": "2026-12-14T09:58:09+00:00",
-      "prepare_attempts": 1
     }
   ],
-  "resume_token": "4c009b37714546e28668ecc775d3b59f"
+  "resume_token": "729387f42b214d04821e19d11dfc4259"
 }
