@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:47:26+00:00",
+  "updated_at": "2026-12-14T13:47:34+00:00",
   "events": [
-    {
-      "id": "progress:f243aa213d3d4affad5ccff0d11765ff:1:runflare_download:17",
-      "time": "2026-12-14T12:56:48+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 17%",
-      "job_id": "f243aa213d3d4affad5ccff0d11765ff",
-      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "stage": "runflare_download",
-      "percent": 17,
-      "attempt": 1,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:1:runflare_download:20",
       "time": "2026-12-14T12:56:52+00:00",
@@ -1180,6 +1168,18 @@
       "percent": 95,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "a00553aec73543b2961e0b20c635bb6a",
+      "time": "2026-12-14T13:47:34+00:00",
+      "type": "uncertain",
+      "message": "ارسال «ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts» به روبینو پاسخ قطعی نداد؛ صفحه بررسی شد اما نتیجه قابل‌تأیید نیست. برای جلوگیری از انتشار تکراری، صف متوقف شد.",
+      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/a_ubfDu-kEg.mp4",
+      "youtube_url": "https://www.youtube.com/watch?v=a_ubfDu-kEg",
+      "rubino": "@BarBariio_yt",
+      "publish_mode": "post",
+      "job_id": "c48e0d49a5ca415bb915e8ae88b0ebc0"
     }
   ],
   "progress": {
