@@ -42,7 +42,7 @@ DISPATCH_STATE_FILE = RUBINO_DIR / "dispatch_state.json"
 BRANCH = (os.getenv("GITHUB_REF_NAME") or "main").strip()
 REPOSITORY = (os.getenv("GITHUB_REPOSITORY") or "lorddarknessytr-wq/D").strip()
 MAX_GITHUB_VIDEO_BYTES = min(MAX_GITHUB_FILE_BYTES, 95 * 1024 * 1024)
-CHANNEL_SCAN_SECONDS = 120
+CHANNEL_SCAN_SECONDS = 300
 PIPELINE_POLL_SECONDS = 20
 
 
@@ -804,123 +804,485 @@ def _has_active_video_job(jobs: list[dict[str, Any]], account_id: str, video_id:
     )
 
 
+def _entry_upload_epoch(entry: dict[str, Any]) -> int | None:
+    """Return a best-effort UTC upload time for a flat YouTube playlist entry."""
+    from datetime import date, datetime, timezone
+
+    for field in ("release_timestamp", "timestamp", "upload_timestamp"):
+        value = entry.get(field)
+        if value in (None, ""):
+            continue
+        try:
+            number = float(value)
+            if number > 0:
+                # Some extractors expose milliseconds rather than seconds.
+                if number > 10_000_000_000:
+                    number /= 1000.0
+                return int(number)
+        except (TypeError, ValueError, OverflowError):
+            pass
+        try:
+            parsed = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=timezone.utc)
+            return int(parsed.timestamp())
+        except (TypeError, ValueError, OverflowError):
+            pass
+
+    for field in ("upload_date", "release_date"):
+        value = str(entry.get(field) or "").strip()
+        if not value:
+            continue
+        for fmt in ("%Y%m%d", "%Y-%m-%d"):
+            try:
+                return int(datetime.strptime(value[:10], fmt).replace(tzinfo=timezone.utc).timestamp())
+            except ValueError:
+                continue
+    return None
+
+
+def _channel_entries_order(entries: list[dict[str, Any]]) -> str:
+    """Detect playlist direction from timestamps; YouTube's default is newest-first."""
+    timed = [(index, _entry_upload_epoch(item)) for index, item in enumerate(entries)]
+    timed = [(index, epoch) for index, epoch in timed if epoch is not None]
+    if len(timed) >= 2:
+        first_epoch = timed[0][1]
+        last_epoch = timed[-1][1]
+        if first_epoch > last_epoch:
+            return "newest_first"
+        if first_epoch < last_epoch:
+            return "oldest_first"
+    # The canonical YouTube uploads playlist is newest-first. If dates are
+    # absent or all uploads share the same date, retain that documented order.
+    return "newest_first"
+
+
+def _newer_entries_oldest_first(
+    entries: list[dict[str, Any]],
+    last_video_id: str,
+    seed_video_id: str,
+    fallback_epoch: int | None = None,
+) -> tuple[list[dict[str, Any]], str, str, bool]:
+    """Find strictly newer uploads and return them oldest-first.
+
+    The supplied seed is a boundary, not a video to publish. Cursor order is
+    detected instead of assuming that every yt-dlp version returns the playlist
+    in the same direction. If both IDs have aged out, a cached seed/cursor time
+    can safely recover newer uploads from the recent feed.
+    """
+    unique: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for item in entries:
+        if not isinstance(item, dict):
+            continue
+        video_id = str(item.get("id") or "").strip()
+        if not video_id or video_id in seen:
+            continue
+        seen.add(video_id)
+        unique.append(item)
+
+    ids = [str(item.get("id") or "") for item in unique]
+    direction = _channel_entries_order(unique)
+    baseline = ""
+    if last_video_id and last_video_id in ids:
+        baseline = last_video_id
+    elif seed_video_id and seed_video_id in ids:
+        baseline = seed_video_id
+
+    if baseline:
+        index = ids.index(baseline)
+        if direction == "newest_first":
+            newer = unique[:index]
+            return list(reversed(newer)), baseline, direction, False
+        newer = unique[index + 1:]
+        return list(newer), baseline, direction, False
+
+    # A long channel can push the original seed out of the extractor's recent
+    # page. Use the saved last-upload time first, then the seed's archived date.
+    if fallback_epoch is not None:
+        newer = [item for item in unique
+                 if (_entry_upload_epoch(item) is not None
+                     and int(_entry_upload_epoch(item)) > int(fallback_epoch))]
+        newer.sort(key=lambda item: (_entry_upload_epoch(item) or 0))
+        return newer, "timestamp", direction, True
+
+    return [], "", direction, True
+
+
+def _seed_upload_epoch(channel_slug: str, seed_video_id: str) -> int | None:
+    """Read the seed's original YouTube upload time from its channel archive."""
+    if not seed_video_id:
+        return None
+    index_path = RUBINO_DIR / _safe_slug(channel_slug, "unknown-channel") / "data.json"
+    index = _read_json(index_path, {"videos": []})
+    for record in (index.get("videos") or []):
+        if not isinstance(record, dict) or str(record.get("youtube_id") or "") != seed_video_id:
+            continue
+        for field in ("upload_timestamp", "release_timestamp", "timestamp"):
+            value = record.get(field)
+            try:
+                number = float(value)
+                if number > 0:
+                    if number > 10_000_000_000:
+                        number /= 1000.0
+                    return int(number)
+            except (TypeError, ValueError, OverflowError):
+                continue
+        upload_date = str(record.get("upload_date") or "").strip()
+        if upload_date:
+            from datetime import datetime, timezone
+            for fmt in ("%Y%m%d", "%Y-%m-%d"):
+                try:
+                    # Date-only fallback deliberately uses the end of the day:
+                    # it will not mistake earlier same-day uploads for new ones.
+                    day = datetime.strptime(upload_date[:10], fmt).replace(tzinfo=timezone.utc)
+                    return int(day.timestamp()) + 86399
+                except ValueError:
+                    continue
+    return None
+
+
+def _runflare_knows_video(
+    remote_state: dict[str, Any], account_id: str, video_id: str,
+) -> tuple[bool, str]:
+    """Return whether Runflare already published or reserved this exact video."""
+    ledger = remote_state.get("published_videos")
+    ledger = ledger if isinstance(ledger, dict) else {}
+    ledger_item = ledger.get(f"{account_id}:{video_id}")
+    if isinstance(ledger_item, dict):
+        return True, "published-ledger"
+
+    reservations = remote_state.get("video_reservations")
+    reservations = reservations if isinstance(reservations, dict) else {}
+    locked_statuses = {"publishing", "unknown", "not_confirmed", "published"}
+    for reservation in reservations.values():
+        if not isinstance(reservation, dict):
+            continue
+        if (str(reservation.get("account_id") or "") == account_id
+                and str(reservation.get("youtube_id") or "") == video_id
+                and str(reservation.get("status") or "").casefold() in locked_statuses):
+            return True, "runflare-reservation"
+
+    remote_jobs = remote_state.get("jobs")
+    remote_jobs = remote_jobs if isinstance(remote_jobs, dict) else {}
+    remote_active_statuses = locked_statuses | {"queued", "ready", "downloading"}
+    for item in remote_jobs.values():
+        if not isinstance(item, dict):
+            continue
+        if (str(item.get("account_id") or "") == account_id
+                and str(item.get("youtube_id") or "") == video_id
+                and str(item.get("status") or "").casefold() in remote_active_statuses):
+            return True, "runflare-job"
+    return False, ""
+
+
+def _archive_video_ids(channel_slug: str) -> set[str]:
+    index_path = RUBINO_DIR / _safe_slug(channel_slug, "unknown-channel") / "data.json"
+    index = _read_json(index_path, {"videos": []})
+    return {
+        str(item.get("youtube_id") or "").strip()
+        for item in (index.get("videos") or [])
+        if isinstance(item, dict) and str(item.get("youtube_id") or "").strip()
+    }
+
+
 async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
+    """Discover every upload newer than the configured seed and queue safely.
+
+    Discovery is independent from Runflare's single-file publishing lock. New
+    IDs are saved as a durable backlog in dispatch_state.json, then moved to
+    control.json in small batches. The pipeline still prepares one job at a
+    time and Runflare still publishes serially.
+    """
     state = await asyncio.to_thread(_read_dispatch_state)
-    accounts = [x for x in control.get("accounts", []) if isinstance(x, dict) and x.get("enabled", True)]
+    accounts = [x for x in control.get("accounts", [])
+                if isinstance(x, dict) and x.get("enabled", True)]
     for account in accounts:
+        account_id = str(account.get("id") or "")
+        if not account_id:
+            continue
         account_settings = account.get("settings") if isinstance(account.get("settings"), dict) else {}
         for channel in account.get("channels", []):
             if not isinstance(channel, dict) or not channel.get("enabled", True):
                 continue
             channel_id = str(channel.get("channel_id") or channel.get("reference") or channel.get("handle") or "")
             channel_slug = _safe_slug(str(channel.get("slug") or channel.get("handle") or channel_id), "manual")
-            key = f"{account.get('id')}:{channel_id or channel_slug}"
+            key = f"{account_id}:{channel_id or channel_slug}"
+            seed_id = str(channel.get("seed_video_id") or "").strip()
             cursor = state.setdefault("channels", {}).setdefault(key, {
                 "last_video_id": None,
-                "seed_video_id": str(channel.get("seed_video_id") or ""),
+                "seed_video_id": seed_id,
                 "last_scan": 0,
                 "warned_seed_missing": False,
+                "pending_videos": [],
             })
-            if time.time() - float(cursor.get("last_scan") or 0) < CHANNEL_SCAN_SECONDS:
-                continue
-            cursor["last_scan"] = time.time()
-            # Persist the scan timestamp in the runner workspace immediately.
-            # Do not push it on every empty scan; actual channel cursor changes
-            # are committed below. This prevents a full yt-dlp playlist fetch
-            # every 20-second pipeline tick while avoiding noisy commits.
-            _atomic_json(DISPATCH_STATE_FILE, state)
-            try:
-                entries = await asyncio.to_thread(_raw_channel_entries, channel)
-            except Exception as exc:
-                LOG.warning("بررسی کانال %s ناموفق بود: %s", channel_slug, exc)
-                cursor["last_error"] = f"{type(exc).__name__}: {exc}"[:500]
-                await asyncio.to_thread(_save_dispatch_state, state)
-                continue
-            ids = [str(item.get("id")) for item in entries if item.get("id")]
-            if not ids:
-                continue
-            last_id = str(cursor.get("last_video_id") or "")
-            seed_id = str(cursor.get("seed_video_id") or channel.get("seed_video_id") or "")
-            if last_id:
-                if last_id not in ids:
-                    was_already_blocked = bool(cursor.get("needs_manual_recovery"))
-                    cursor["needs_manual_recovery"] = True
-                    cursor["last_error"] = "آخرین شناسهٔ پردازش‌شده از فهرست اخیر کانال خارج شده است؛ برای جلوگیری از رد شدن ویدیوها، cursor خودکار جابه‌جا نشد."
+            cursor.setdefault("pending_videos", [])
+            if not isinstance(cursor.get("pending_videos"), list):
+                cursor["pending_videos"] = []
+
+            # Fetch fresh uploads only when the five-minute interval elapsed.
+            # An existing backlog is always drained first, even while Runflare is
+            # busy, so dozens of missed uploads cannot be forgotten after a scan.
+            pending = [item for item in cursor.get("pending_videos", [])
+                       if isinstance(item, dict) and str(item.get("id") or "").strip()]
+            now_epoch = int(time.time())
+            last_scan = int(float(cursor.get("last_scan") or 0))
+            should_scan = not pending and (now_epoch - last_scan >= int(CHANNEL_SCAN_SECONDS))
+            if should_scan:
+                cursor["last_scan"] = now_epoch
+                _atomic_json(DISPATCH_STATE_FILE, state)
+                try:
+                    entries = await asyncio.to_thread(_raw_channel_entries, channel)
+                except Exception as exc:
+                    cursor["last_error"] = f"{type(exc).__name__}: {exc}"[:500]
                     await asyncio.to_thread(_save_dispatch_state, state)
-                    if not was_already_blocked:
-                        await _notify_owner(bot, f"⚠️ پایش کانال {channel_slug} متوقف شد: شناسهٔ آخرین ویدیو در فهرست اخیر پیدا نشد. برای جلوگیری از رد شدن ویدیوها، کانال را بررسی کن.")
+                    LOG.warning("بررسی کانال %s ناموفق بود: %s", channel_slug, exc)
                     continue
-                fresh = entries[:ids.index(last_id)]
-            else:
-                if not seed_id or seed_id not in ids:
+
+                last_id = str(cursor.get("last_video_id") or "").strip()
+                seed_id = str(cursor.get("seed_video_id") or seed_id).strip()
+                fallback_epoch = cursor.get("last_video_timestamp")
+                try:
+                    fallback_epoch = int(float(fallback_epoch)) if fallback_epoch else None
+                except (TypeError, ValueError, OverflowError):
+                    fallback_epoch = None
+                if fallback_epoch is None:
+                    fallback_epoch = await asyncio.to_thread(_seed_upload_epoch, channel_slug, seed_id)
+                    if fallback_epoch is not None:
+                        cursor["seed_upload_timestamp"] = fallback_epoch
+
+                fresh, baseline, direction, baseline_missing = _newer_entries_oldest_first(
+                    entries, last_id, seed_id, fallback_epoch,
+                )
+                if baseline_missing and not fresh:
+                    cursor["needs_manual_recovery"] = True
+                    cursor["last_error"] = (
+                        "شناسهٔ آخرین ویدیو و ویدیوی شروع در فهرست اخیر نیستند و زمان مبنا نیز قابل‌خواندن نیست؛ "
+                        "برای جلوگیری از ورود ویدیوهای قدیمی، cursor خودکار جابه‌جا نشد."
+                    )
                     if not cursor.get("warned_seed_missing"):
                         cursor["warned_seed_missing"] = True
                         await asyncio.to_thread(_save_dispatch_state, state)
-                        await _notify_owner(bot, f"⚠️ ویدیوی شروع کانال {channel_slug} در ۵۰۰۰ ویدیوی اخیر پیدا نشد؛ هنوز هیچ ویدیویی از این کانال وارد صف نشده است.")
+                        await _notify_owner(
+                            bot,
+                            f"⚠️ نقطهٔ شروع کانال {channel_slug} در فهرست اخیر یوتیوب پیدا نشد و تاریخ مبنا هم موجود نیست. "
+                            "برای جلوگیری از انتشار ویدیوهای قدیمی، صف خودکار متوقف شد؛ لینک شروع را دوباره بررسی کن.",
+                        )
+                    else:
+                        await asyncio.to_thread(_save_dispatch_state, state)
+                    LOG.warning(
+                        "Channel %s scan blocked: seed/cursor is outside the feed and no upload timestamp is available (entries=%s)",
+                        channel_slug, len(entries),
+                    )
                     continue
-                fresh = entries[:ids.index(seed_id) + 1]
-            if not fresh:
-                continue
-            # YouTube returns newest-first. The oldest unprocessed video is
-            # queued first so the channel is published in chronological order.
-            candidate = fresh[-1]
-            video_id = str(candidate["id"])
-            job_id = uuid.uuid5(uuid.NAMESPACE_URL, f"tlp-rubino-channel:{key}:{video_id}").hex
-            if any(str(item.get("id")) == job_id for item in control.get("jobs", []) if isinstance(item, dict)):
-                cursor["last_video_id"] = video_id
+
+                # Keep the seed as a strict boundary. Only IDs newer than it (or
+                # newer than the latest saved cursor) are considered.
+                fresh = [item for item in fresh
+                         if str(item.get("id") or "").strip() and str(item.get("id") or "").strip() != seed_id]
+                remote_state = await asyncio.to_thread(_read_runflare_state)
+                known_job_ids = {
+                    _job_video_id(item)
+                    for item in (control.get("jobs") or [])
+                    if isinstance(item, dict) and str(item.get("account_id") or "") == account_id
+                }
+                pending_ids = {str(item.get("id") or "") for item in pending}
+                new_backlog: list[dict[str, Any]] = []
+                skipped_jobs = 0
+                skipped_runflare = 0
+                for entry in fresh:
+                    video_id = str(entry.get("id") or "").strip()
+                    if not video_id or video_id in pending_ids:
+                        continue
+                    if video_id in known_job_ids:
+                        skipped_jobs += 1
+                        continue
+                    already_known, _reason = _runflare_knows_video(remote_state, account_id, video_id)
+                    if already_known:
+                        skipped_runflare += 1
+                        continue
+                    new_backlog.append({
+                        "id": video_id,
+                        "title": str(entry.get("title") or video_id)[:300],
+                        "upload_date": str(entry.get("upload_date") or "")[:16],
+                        "timestamp": entry.get("release_timestamp") or entry.get("timestamp"),
+                    })
+
+                # Entries are returned oldest-to-newest here. Keep their order so
+                # Runflare publishes the backlog chronologically.
+                # Advance the discovery cursor to the newest video in the full
+                # fresh set, even when every candidate was already queued or
+                # published. Otherwise the same old range would be scanned forever.
+                if fresh:
+                    newest = fresh[-1]
+                    cursor["last_video_id"] = str(newest.get("id") or "")
+                    newest_epoch = _entry_upload_epoch(newest)
+                    if newest_epoch:
+                        cursor["last_video_timestamp"] = newest_epoch
+                cursor["pending_videos"] = new_backlog
                 cursor["needs_manual_recovery"] = False
-                await asyncio.to_thread(_save_dispatch_state, state)
+                cursor["warned_seed_missing"] = False
+                cursor["last_error"] = None
+                cursor["last_successful_scan"] = now_epoch
+                ok, detail = await asyncio.to_thread(_save_dispatch_state, state)
+                if not ok:
+                    raise RuntimeError(f"ذخیرهٔ فهرست ویدیوهای جدید کانال در GitHub ناموفق بود: {detail}")
+                LOG.info(
+                    "Channel %s discovery: feed=%s baseline=%s order=%s newer=%s queued_backlog=%s skipped_existing_jobs=%s skipped_Runflare=%s",
+                    channel_slug, len(entries), baseline or "timestamp-fallback", direction,
+                    len(fresh), len(new_backlog), skipped_jobs, skipped_runflare,
+                )
+                if new_backlog:
+                    await _notify_owner(
+                        bot,
+                        f"🔎 کانال {channel_slug} بررسی شد: {len(new_backlog)} ویدیوی جدید بعد از لینک شروع پیدا شد. "
+                        "ویدیوها به‌ترتیب قدیمی به جدید وارد صف انتشار می‌شوند؛ ویدیوهای موجود/درحال‌انتشار تکرار نمی‌شوند.",
+                    )
+                pending = list(new_backlog)
+                # Reflect the same cursor in the caller's in-memory state.
+
+            if not pending:
                 continue
-            publish_mode = str(account_settings.get("publish_mode") or (control.get("global") or {}).get("publish_mode") or "post")
-            if publish_mode not in {"post", "story"}:
-                publish_mode = "post"
-            job = {
-                "id": job_id,
-                "type": "upload_video",
-                "source": "youtube_channel",
-                "status": "queued",
-                "account_id": str(account.get("id") or ""),
-                "youtube_url": f"https://www.youtube.com/watch?v={video_id}",
-                "youtube_id": video_id,
-                "title": "",
-                "caption": str(channel.get("caption") or ""),
-                "channel_slug": channel_slug,
-                "channel_handle": str(channel.get("handle") or channel_slug),
-                "quality": int(account_settings.get("quality") or (control.get("global") or {}).get("preferred_quality") or 1080),
-                "post_format": str(account_settings.get("format") or (control.get("global") or {}).get("post_format") or "Reels"),
-                "publish_mode": publish_mode,
-                "created_at": _now(),
-            }
+
+            # Re-read shared state under the control lock immediately before
+            # creating jobs. This catches manual requests and concurrent commits.
+            remote_state = await asyncio.to_thread(_read_runflare_state)
             async with _CONTROL_LOCK:
                 current = load_control()
-                current_jobs = [item for item in current.get("jobs", []) if isinstance(item, dict)]
-                duplicate_job = next(
-                    (item for item in current_jobs
-                     if str(item.get("id") or "") == job_id),
-                    None,
+                current_jobs = [item for item in (current.get("jobs") or []) if isinstance(item, dict)]
+                queued: list[dict[str, Any]] = []
+                remaining: list[dict[str, Any]] = []
+                resolved_ids: set[str] = set()
+                skipped = 0
+                max_batch = 25
+                terminal_statuses = {"published", "failed"}
+                active_job_count = sum(
+                    1 for job in current_jobs
+                    if str(job.get("status") or "").casefold() not in terminal_statuses
                 )
-                duplicate_video = _has_active_video_job(
-                    current_jobs, str(account.get("id") or ""), video_id
-                )
-                if duplicate_job is None and not duplicate_video:
-                    current.setdefault("jobs", []).append(job)
-                    current["jobs"] = current["jobs"][-500:]
-                    ok, detail = await asyncio.to_thread(save_control, current, f"افزودن ویدیوی جدید کانال {channel_slug} به صف روبینو")
-                    if not ok:
-                        raise RuntimeError(f"ثبت job کانال در GitHub ناموفق بود: {detail}")
-                elif duplicate_video and duplicate_job is None:
-                    LOG.info(
-                        "ویدیوی %s برای حساب %s قبلاً در صف/منتشر شده؛ job کانال تکراری ساخته نشد.",
-                        video_id, account.get("id"),
+                for item in pending:
+                    video_id = str(item.get("id") or "").strip()
+                    if not video_id or video_id == seed_id:
+                        if video_id:
+                            resolved_ids.add(video_id)
+                        skipped += 1
+                        continue
+                    if any(str(job.get("account_id") or "") == account_id
+                           and _job_video_id(job) == video_id for job in current_jobs):
+                        resolved_ids.add(video_id)
+                        skipped += 1
+                        continue
+                    already_known, reason = _runflare_knows_video(remote_state, account_id, video_id)
+                    if already_known:
+                        resolved_ids.add(video_id)
+                        skipped += 1
+                        LOG.info("Skipping already published/reserved channel video %s (%s)", video_id, reason)
+                        continue
+                    if len(queued) >= max_batch or active_job_count + len(queued) >= 500:
+                        remaining.append(item)
+                        continue
+
+                    job_id = uuid.uuid5(
+                        uuid.NAMESPACE_URL,
+                        f"tlp-rubino-channel:{key}:{video_id}",
+                    ).hex
+                    publish_mode = str(
+                        account_settings.get("publish_mode")
+                        or (current.get("global") or {}).get("publish_mode")
+                        or "post"
+                    ).strip().lower()
+                    if publish_mode not in {"post", "story"}:
+                        publish_mode = "post"
+                    job = {
+                        "id": job_id,
+                        "type": "upload_video",
+                        "source": "youtube_channel",
+                        "status": "queued",
+                        "account_id": account_id,
+                        "youtube_url": f"https://www.youtube.com/watch?v={video_id}",
+                        "youtube_id": video_id,
+                        "title": str(item.get("title") or video_id)[:300],
+                        "caption": str(channel.get("caption") or ""),
+                        "channel_slug": channel_slug,
+                        "channel_handle": str(channel.get("handle") or channel_slug),
+                        "quality": int(account_settings.get("quality") or (current.get("global") or {}).get("preferred_quality") or 1080),
+                        "post_format": str(account_settings.get("format") or (current.get("global") or {}).get("post_format") or "Reels"),
+                        "publish_mode": publish_mode,
+                        "upload_date": str(item.get("upload_date") or ""),
+                        "created_at": _now(),
+                    }
+                    queued.append(job)
+
+                if queued:
+                    stored_jobs = current.setdefault("jobs", [])
+                    stored_jobs.extend(queued)
+                    # Keep the established 500-record control-file bound without
+                    # blocking new uploads merely because old terminal history grew.
+                    # Runflare retains the durable per-account YouTube-ID ledger.
+                    while len(stored_jobs) > 500:
+                        removable = next(
+                            (index for index, old_job in enumerate(stored_jobs)
+                             if isinstance(old_job, dict)
+                             and str(old_job.get("status") or "").casefold() in terminal_statuses),
+                            None,
+                        )
+                        if removable is None:
+                            break
+                        stored_jobs.pop(removable)
+                    ok, detail = await asyncio.to_thread(
+                        save_control,
+                        current,
+                        f"افزودن {len(queued)} ویدیوی جدید کانال {channel_slug} به صف روبینو",
                     )
-                control.clear()
-                control.update(current)
-            cursor["last_video_id"] = video_id
-            cursor["needs_manual_recovery"] = False
-            cursor["last_error"] = None
-            await asyncio.to_thread(_save_dispatch_state, state)
-            await _notify_owner(bot, f"📥 ویدیوی جدید کانال {channel_slug} شناسایی شد و در مخزن D برای آماده‌سازی قرار گرفت:\nhttps://www.youtube.com/watch?v={video_id}")
-            return True
+                    if not ok:
+                        raise RuntimeError(f"ثبت ویدیوهای جدید کانال در GitHub ناموفق بود: {detail}")
+                    control.clear()
+                    control.update(current)
+
+            # Only remove backlog entries after their jobs were committed, or
+            # after a duplicate/published check proved that they are unnecessary.
+            processed_ids = {str(item.get("id") or "") for item in queued} | resolved_ids
+            current_known_ids = {
+                _job_video_id(item)
+                for item in (control.get("jobs") or [])
+                if isinstance(item, dict) and str(item.get("account_id") or "") == account_id
+            }
+            pending_remaining = [
+                item for item in pending
+                if str(item.get("id") or "") not in processed_ids
+                and str(item.get("id") or "") not in current_known_ids
+            ]
+            # A backlog can be larger than one commit batch. Retain every
+            # unqueued item durably and continue draining it during the next
+            # 20-second dispatcher cycle, even while Runflare is publishing.
+            cursor["pending_videos"] = pending_remaining
+            ok, detail = await asyncio.to_thread(_save_dispatch_state, state)
+            if not ok:
+                raise RuntimeError(f"ثبت ادامهٔ صف ویدیوهای جدید کانال ناموفق بود: {detail}")
+
+            if queued:
+                LOG.info(
+                    "Queued %s new YouTube videos for channel %s; remaining backlog=%s",
+                    len(queued), channel_slug, len(pending_remaining),
+                )
+                links = "\n".join(
+                    f"• {job['title'][:100]} — https://www.youtube.com/watch?v={job['youtube_id']}"
+                    for job in queued[:8]
+                )
+                more = f"\nو {len(queued) - 8} ویدیوی دیگر" if len(queued) > 8 else ""
+                await _notify_owner(
+                    bot,
+                    f"📥 {len(queued)} ویدیوی جدید کانال {channel_slug} به صف آماده‌سازی اضافه شد.\n"
+                    f"باقی‌مانده در صف کشف: {len(pending_remaining)}{more}\n{links}",
+                )
+                return True
+            if pending_remaining:
+                LOG.info(
+                    "Channel %s backlog retained (%s videos); control queue is full or needs a later pass",
+                    channel_slug, len(pending_remaining),
+                )
+                return False
+
     return False
 
 
