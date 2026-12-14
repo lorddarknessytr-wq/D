@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T18:29:19+00:00",
+  "updated_at": "2026-12-14T11:55:13+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -12,7 +12,7 @@
       "created_at": "2026-12-13T16:58:26+00:00",
       "event_key": "f243aa213d3d4affad5ccff0d11765ff",
       "download_attempts": 1,
-      "updated_at": "2026-12-14T00:00:00+00:00",
+      "updated_at": "2026-12-14T07:53:47+00:00",
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/rubino/barbariio/a_ubfDu-kEg.mp4",
       "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/rubino/barbariio/a_ubfDu-kEg.mp4",
       "sha256": "e8bdace062b5b73d05fe81f2df1da79ace38ee3d48c2541f03f1338a6e003d2c",
@@ -22,12 +22,35 @@
       "youtube_url": "https://www.youtube.com/watch?v=a_ubfDu-kEg",
       "caption": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
-      "error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"} | Classified as explicit Rubino INVALID_INPUT rejection; no automatic retry.",
+      "error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"} | Migrated: explicit INVALID_INPUT response; no automatic retry",
       "publish_rejected": true
+    },
+    "2d1dfed16fd84528882a0a38aecbd973": {
+      "status": "unknown",
+      "created_at": "2026-12-14T09:59:25+00:00",
+      "event_key": "2d1dfed16fd84528882a0a38aecbd973",
+      "download_attempts": 2,
+      "updated_at": "2026-12-14T10:06:48+00:00",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/rubino/barbariio/a_ubfDu-kEg.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/rubino/barbariio/a_ubfDu-kEg.mp4",
+      "sha256": "e8bdace062b5b73d05fe81f2df1da79ace38ee3d48c2541f03f1338a6e003d2c",
+      "size_bytes": 35708679,
+      "quality": 1080,
+      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
+      "youtube_url": "https://www.youtube.com/watch?v=a_ubfDu-kEg",
+      "preflight_attempts": 1,
+      "retry_after": 1797242580,
+      "error": "ConnectionError: Failed to connect to upload server.",
+      "caption": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@BarBariio_yt",
+      "profile_id": "68374e473b775064471b1d08",
+      "preflight_completed_at": "2026-12-14T10:06:05+00:00"
     }
   },
   "channels": {},
   "upload_timestamps": [],
   "pause_reason_code": null,
-  "pause_until": null
+  "pause_until": null,
+  "applied_recovery_actions": []
 }
