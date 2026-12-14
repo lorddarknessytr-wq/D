@@ -1,0 +1,28 @@
+راهنمای نصب اصلاح دکمه‌ها و Push گیت‌هاب — D v1.3.4
+
+این بسته فقط پروژه D / ربات تلگرام و GitHub Actions را اصلاح می‌کند. لازم نیست سورس Runflare را تغییر بدهی؛ لاگ Runflare نشان می‌دهد آن سرویس به‌درستی وارد حالت انتظار شده و ready=0 را از GitHub دریافت کرده است.
+
+روش پیشنهادی:
+1) فایل ZIP را استخراج کن.
+2) محتویات پوشه D-main را مستقیماً در ریشه مخزن lorddarknessytr-wq/D روی شاخه main قرار بده.
+3) فایل‌ها را با همان مسیرها جایگزین کن و یک Commit جدید بزن.
+4) GitHub Actions را از شاخه main اجرا کن.
+
+فایل‌های کد تغییرکرده:
+- main.py
+- src/callbacks.py (فایل جدید)
+- src/rubino_control.py
+- src/telegram.py
+- src/rubino_runtime.py
+- tests/test_callback_ack.py (تست جدید)
+- tests/test_runtime_git_sync.py (تست جدید)
+- PATCH_MANIFEST.txt
+
+نکته مهم: فایل‌های runtime و داده‌های فعلی شامل rubino/*.json، state/*.json، data/bot_config.json، data/users.db، downloads/** و GitHub Secrets را با نسخه قدیمی یا نمونه جایگزین نکن. این بستهٔ overlay آن‌ها را عمداً دربرنمی‌گیرد تا صف، تنظیمات و کاربران فعلی حفظ شوند.
+
+چه چیزی اصلاح شده؟
+- همه Inline Callback Queryها در ابتدای دریافت پاسخ می‌گیرند؛ عملیات کند GitHub دیگر باعث query is too old نمی‌شود.
+- callback فقط یک‌بار پاسخ داده می‌شود؛ هشدارهای دیررس به پیام معمولی تبدیل می‌شوند.
+- Git rebase از --autostash استفاده می‌کند تا فایل‌های وضعیت تغییریافته در پس‌زمینه مانع Push فایل کنترل نشوند. در تعارض autostash، تغییرات جانبی در stash نگه داشته می‌شوند و Force Push انجام نمی‌شود.
+
+آزمایش: کامپایل همه فایل‌های Python موفق شد؛ 4 تست callback و 2 تست integration واقعی Git موفق شدند. اجرای کامل تمام تست‌ها در محیط ساخت امکان‌پذیر نبود، چون aiogram و yt_dlp در آن محیط نصب نبودند.

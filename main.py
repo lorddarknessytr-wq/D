@@ -15,6 +15,7 @@ from aiogram import Bot, Dispatcher
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
 from src.branding import branding_request_middleware
+from src.callbacks import callback_ack_middleware
 from src.config import TOKEN, validate_config
 from src.repository import flush_platform_states
 from src.rubino_control import router as rubino_router
@@ -41,6 +42,9 @@ async def _state_flush_loop() -> None:
 async def main() -> None:
     validate_config()
     dispatcher = Dispatcher()
+    # Answer every inline callback immediately; long GitHub operations must never
+    # hold Telegram callback queries open until Telegram expires them.
+    dispatcher.callback_query.outer_middleware(callback_ack_middleware)
     bot = Bot(
         token=TOKEN,
         timeout=180,

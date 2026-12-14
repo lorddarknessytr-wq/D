@@ -25,3 +25,16 @@ Validation:
 - D targeted pipeline/progress/reliability/action-dependency tests: 26 passed using import-only stubs for missing yt_dlp/aiogram in this offline container.
 - Python source compilation and workflow YAML/Bash syntax are checked during packaging.
 - No live Rubino publication or production Runflare connection was executed in this environment.
+
+
+2026-12-14 callback and Git synchronization fix:
+- Added src/callbacks.py and a Dispatcher callback-query middleware to acknowledge inline buttons immediately.
+- Routed all callback answers in the Rubino and Telegram routers through a safe one-answer helper; late validation alerts are shown as chat messages.
+- Changed Git synchronization to use rebase --autostash so unrelated tracked working-tree edits do not block control.json/state.json pushes.
+- Added callback middleware/helper regression tests.
+
+D v1.3.4 — Telegram callback and Git push stability
+- Added an outer Dispatcher callback-query middleware so every inline button is acknowledged before potentially slow handlers start.
+- All Rubino and Telegram callback handlers use a one-answer helper; late alert messages are safely delivered as chat messages instead of attempting to answer expired callback IDs.
+- Git state persistence now rebases with --autostash to tolerate unrelated tracked state-file edits made while a control file is committed. An autostash-restore conflict is retained in Git stash, the index is cleared safely, and no force push is used.
+- Added callback and bare-repository Git integration regression tests.
