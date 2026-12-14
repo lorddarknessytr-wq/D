@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:47:22+00:00",
-  "paused": false,
-  "pause_reason": null,
+  "updated_at": "2026-12-14T13:47:30+00:00",
+  "paused": true,
+  "pause_reason": "نتیجهٔ انتشار یک ویدیو نامشخص است؛ ابتدا صفحه روبینو را بررسی کن.",
   "batch_count": 0,
   "resume_token": "34c00eaf27894d968c734a8e52ebbf98",
   "seen_resume_token": "34c00eaf27894d968c734a8e52ebbf98",
@@ -95,13 +95,13 @@
       "note": "این عملیات از نسخهٔ قدیمی است و snapshot قبل از انتشار ندارد؛ تأیید دستی مالک لازم است."
     },
     "c48e0d49a5ca415bb915e8ae88b0ebc0": {
-      "status": "publishing",
+      "status": "unknown",
       "created_at": "2026-12-14T13:42:48+00:00",
       "event_key": "c48e0d49a5ca415bb915e8ae88b0ebc0",
       "account_id": "77d50e6c88",
       "youtube_id": "a_ubfDu-kEg",
       "youtube_url": "https://www.youtube.com/watch?v=a_ubfDu-kEg",
-      "updated_at": "2026-12-14T13:46:10+00:00",
+      "updated_at": "2026-12-14T13:47:30+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/a_ubfDu-kEg.mp4",
@@ -148,12 +148,13 @@
       "verification_checks": 4,
       "verification_last_check": "2026-12-14T13:47:22+00:00",
       "preflight_completed_at": "2026-12-14T13:46:10+00:00",
-      "publish_response_at": "2026-12-14T13:46:37+00:00"
+      "publish_response_at": "2026-12-14T13:46:37+00:00",
+      "error": "RuntimeError: API پاسخ داده اما شناسه/کپشن جدید در صفحه روبینو تأیید نشد."
     }
   },
   "channels": {},
   "upload_timestamps": [],
-  "pause_reason_code": null,
+  "pause_reason_code": "uncertain_publish",
   "pause_until": null,
   "applied_recovery_actions": [
     "7d5f576402564e44a44e644da55ab124",
