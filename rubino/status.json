@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:45:48+00:00",
+  "updated_at": "2026-12-14T13:46:02+00:00",
   "events": [
-    {
-      "id": "legacy-unknown-review-2d1dfed16fd84528882a0a38aecbd973",
-      "time": "2026-12-14T12:24:32+00:00",
-      "type": "warning",
-      "message": "وضعیت انتشار job 2d1dfed16fd84528882a0a38aecbd973 از نسخهٔ قدیمی قابل تطبیق خودکار نیست؛ قبل از تلاش مجدد صفحه روبینو را دستی بررسی کن.",
-      "job_id": "2d1dfed16fd84528882a0a38aecbd973",
-      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts"
-    },
     {
       "id": "68840c1b7422409ab0edc5e7e57e07aa",
       "time": "2026-12-14T12:53:20+00:00",
@@ -1165,6 +1157,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:c48e0d49a5ca415bb915e8ae88b0ebc0:1:rubino_preflight:40",
+      "time": "2026-12-14T13:46:02+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "c48e0d49a5ca415bb915e8ae88b0ebc0",
+      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
+      "stage": "rubino_preflight",
+      "percent": 40,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1204,8 +1208,8 @@
       "job_id": "c48e0d49a5ca415bb915e8ae88b0ebc0",
       "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -1215,12 +1219,12 @@
           "updated_at": "2026-12-14T13:45:38+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-14T13:45:48+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-14T13:46:02+00:00"
         }
       },
-      "updated_at": "2026-12-14T13:45:48+00:00"
+      "updated_at": "2026-12-14T13:46:02+00:00"
     }
   }
 }
