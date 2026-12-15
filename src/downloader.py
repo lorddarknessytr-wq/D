@@ -30,6 +30,16 @@ _YOUTUBE_OPERATION_LOCK = threading.Lock()
 _YOUTUBE_LAST_OPERATION_AT = 0.0
 _YOUTUBE_COOLDOWN_UNTIL = 0.0
 
+# Fallback YouTube player-client sets, tried in order when the default (mweb)
+# client is answered with 403 / "only images are available". The index that
+# worked last is remembered for the rest of the process.
+_FALLBACK_CLIENT_SETS = (
+    ("tv", "web_safari"),
+    ("android_vr",),
+    ("web_embedded", "mweb"),
+)
+_WORKING_CLIENT_IDX = 0  # 0 = project default client set; 1.. = _FALLBACK_CLIENT_SETS[idx-1]
+
 
 class YouTubeRateLimitError(RuntimeError):
     """Raised when YouTube explicitly rate-limits the GitHub runner."""
@@ -179,6 +189,8 @@ def _run_ytdlp(
     rate_retries_used = 0
     network_retries_used = 0
     sabr_fallback_used = False
+    global _WORKING_CLIENT_IDX
+    client_idx = _WORKING_CLIENT_IDX
 
     while True:
         collector = _YtDlpLogCollector()
@@ -199,6 +211,8 @@ def _run_ytdlp(
         elif not isinstance(current_formats, (list, tuple)):
             current_formats = []
         youtube_args["formats"] = list(dict.fromkeys([*current_formats, "duplicate"]))
+        if client_idx > 0:
+            youtube_args["player_client"] = list(_FALLBACK_CLIENT_SETS[client_idx - 1])
 
         if sabr_fallback_used:
             options["prefer_free_formats"] = False
@@ -278,6 +292,7 @@ def _run_ytdlp(
             result = _run_with_youtube_gate(execute)
             if not isinstance(result, dict):
                 raise RuntimeError("اطلاعات ویدیو از یوتیوب دریافت نشد.")
+            _WORKING_CLIENT_IDX = client_idx
             return result
         except Exception as exc:
             last_error = exc
@@ -289,6 +304,14 @@ def _run_ytdlp(
                 and ("only images are available" in diagnostic_text or "requested format is not available" in diagnostic_text)
                 and any(token in diagnostic_text for token in ("403", "forbidden", "failed to extract any player response"))
             ):
+                if client_idx < len(_FALLBACK_CLIENT_SETS):
+                    client_idx += 1
+                    logger.warning(
+                        "YouTube returned no media streams (403); retrying with fallback player clients %s",
+                        list(_FALLBACK_CLIENT_SETS[client_idx - 1]),
+                    )
+                    continue
+                _WORKING_CLIENT_IDX = 0  # nothing worked: start from the default next time
                 detail = " | ".join(all_warnings[-5:])[:700]
                 raise YouTubeAccessRestrictedError(
                     "YouTube returned thumbnails but no actual media stream (HTTP 403/PO-token/IP restriction). " + detail
