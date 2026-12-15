@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:28:00+00:00",
+  "updated_at": "2026-12-15T21:28:30+00:00",
   "events": [
-    {
-      "id": "clear-uploaded-history-2a76ec85b198493da4734bf9cfadb202",
-      "time": "2026-12-15T11:46:49+00:00",
-      "type": "warning",
-      "message": "🧹 مالک سابقهٔ انتشارهای تأییدشده را پاک کرد؛ قفل‌های انتشار نامشخص/فعال حفظ شدند. ledger=2, reservations=1, jobs=1.",
-      "removed_ledger": 2,
-      "removed_reservations": 1,
-      "removed_jobs": 1
-    },
     {
       "id": "manual-recovery-61770c10401e423aa7986ac2c11ef360",
       "time": "2026-12-15T12:22:34+00:00",
@@ -1821,6 +1812,18 @@
     {
       "id": "34d9ece5fbb241eca887aaba6f1c248d",
       "time": "2026-12-15T21:28:00+00:00",
+      "type": "warning",
+      "message": "ویدیوی «ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts» برای این صفحه قبلاً ارسال شده یا هنوز در حال بررسی است؛ job تکراری بدون ارسال رد شد.",
+      "job_id": "3f59f43dfef14cb7be9d236aab77af28",
+      "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
+      "youtube_id": "FRXMqq8N-m4",
+      "rubino": "@barbariio_yt",
+      "duplicate_of": "08a9536b5e0354ad87058607a1576859",
+      "rubino_url": ""
+    },
+    {
+      "id": "2ab925878dc5410287e8e1ff1bf6310c",
+      "time": "2026-12-15T21:28:30+00:00",
       "type": "warning",
       "message": "ویدیوی «ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts» برای این صفحه قبلاً ارسال شده یا هنوز در حال بررسی است؛ job تکراری بدون ارسال رد شد.",
       "job_id": "3f59f43dfef14cb7be9d236aab77af28",
