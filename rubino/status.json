@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T12:24:38+00:00",
+  "updated_at": "2026-12-15T12:24:58+00:00",
   "events": [
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:2:rubino_verify:60",
@@ -1646,6 +1646,18 @@
       "percent": 58,
       "attempt": 2,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:cf7fe048ec804116830729ab82bde7a1:2:rubino_verify:70",
+      "time": "2026-12-15T12:24:58+00:00",
+      "type": "progress",
+      "message": "تأیید انتشار در روبینو: بررسی 5/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+      "job_id": "cf7fe048ec804116830729ab82bde7a1",
+      "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
+      "stage": "rubino_verify",
+      "percent": 70,
+      "attempt": 2,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -1722,8 +1734,8 @@
       "job_id": "cf7fe048ec804116830729ab82bde7a1",
       "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
       "stage": "rubino_verify",
-      "percent": 58,
-      "message": "تأیید انتشار در روبینو: بررسی 4/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+      "percent": 70,
+      "message": "تأیید انتشار در روبینو: بررسی 5/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
       "attempt": 2,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -1743,12 +1755,12 @@
           "updated_at": "2026-12-15T12:23:43+00:00"
         },
         "rubino_verify": {
-          "percent": 58,
-          "message": "تأیید انتشار در روبینو: بررسی 4/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
-          "updated_at": "2026-12-15T12:24:38+00:00"
+          "percent": 70,
+          "message": "تأیید انتشار در روبینو: بررسی 5/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+          "updated_at": "2026-12-15T12:24:58+00:00"
         }
       },
-      "updated_at": "2026-12-15T12:24:38+00:00"
+      "updated_at": "2026-12-15T12:24:58+00:00"
     }
   }
 }
