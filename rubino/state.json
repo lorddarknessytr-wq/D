@@ -3,7 +3,7 @@
   "updated_at": "2026-12-15T21:57:53+00:00",
   "paused": false,
   "pause_reason": null,
-  "batch_count": 1,
+  "batch_count": 0,
   "upload_timestamps": [
     1797371718.57401
   ],
@@ -12,7 +12,8 @@
   "upload_windows": {
     "page:barbariio_yt": [
       1797371718.57401
-    ]
+    ],
+    "page:topplayer_asli": []
   },
   "paused_accounts": {},
   "pause_until": null,
