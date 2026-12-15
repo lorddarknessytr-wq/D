@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:47:20+00:00",
+  "updated_at": "2026-12-15T22:47:27+00:00",
   "events": [
-    {
-      "id": "progress:e93a2a5d9110597fbd20d373c43c822d:1:rubino_preflight:100",
-      "time": "2026-12-15T22:18:47+00:00",
-      "type": "progress",
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-      "job_id": "e93a2a5d9110597fbd20d373c43c822d",
-      "title": "چه عددی بدست اوردی؟ 😂",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e93a2a5d9110597fbd20d373c43c822d:1:rubino_upload:0",
       "time": "2026-12-15T22:18:55+00:00",
@@ -1837,6 +1825,24 @@
       "percent": 97,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "687f270ed8ad45f0a719fb3c5a545321",
+      "time": "2026-12-15T22:47:27+00:00",
+      "type": "uncertain",
+      "message": "⚠️ نتیجه هنوز تأیید نشده؛ این به معنی اثباتِ منتشرنشدن نیست. YouTube ID el9aVQm1UA8 برای همین صفحه قفل شد؛ ارسال تکراری ممنوع و ویدیوهای دیگر در حال ادامه‌اند.",
+      "title": "نباید اینطوری میشد!",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/el9aVQm1UA8.mp4",
+      "youtube_url": "https://www.youtube.com/watch?v=el9aVQm1UA8",
+      "rubino": "@topplayer_asli",
+      "publish_mode": "post",
+      "job_id": "a4a4fa166523578e953552250765f3ef",
+      "youtube_id": "el9aVQm1UA8",
+      "returned_item_id": null,
+      "returned_id_is_verified": false,
+      "verification_status": "unknown",
+      "verification_checks": 8,
+      "retry_blocked": true
     }
   ],
   "progress": {
