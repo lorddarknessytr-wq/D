@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "channels": {
+    "77d50e6c88:UC5Mh7pyEugsGMEXvtz2cMCw": {
+      "last_video_id": "GX77Pgq3YPI",
+      "seed_video_id": "a_ubfDu-kEg",
+      "last_scan": 1797345164,
+      "warned_seed_missing": false,
+      "last_error": null,
+      "needs_manual_recovery": false,
+      "recent_videos": [
+        {
+          "id": "GX77Pgq3YPI",
+          "title": "درس زندگی ماینکرفت💔#shorts",
+          "upload_date": "",
+          "timestamp": null,
+          "url": "https://www.youtube.com/watch?v=GX77Pgq3YPI",
+          "job_id": "81f02a57636c5a5b896997b52752b59b"
+        },
+        {
+          "id": "FRXMqq8N-m4",
+          "title": "ماینکرفت ولی دنیا حلقه ایه😂💍#shorts",
+          "upload_date": "",
+          "timestamp": null,
+          "url": "https://www.youtube.com/watch?v=FRXMqq8N-m4",
+          "job_id": "08a9536b5e0354ad87058607a1576859"
+        },
+        {
+          "id": "a_ubfDu-kEg",
+          "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨#shorts",
+          "upload_date": "",
+          "timestamp": null,
+          "url": "https://www.youtube.com/watch?v=a_ubfDu-kEg",
+          "job_id": "e9ea7466af34517586f75b6508db7a64"
+        }
+      ],
+      "last_successful_scan": 1797345164,
+      "monitor_version": 1,
+      "pending_videos": [],
+      "seed_upload_timestamp": 1797206399,
+      "seed_upload_timestamp_video_id": "a_ubfDu-kEg",
+      "last_video_timestamp": 1797206399,
+      "startup_scan_boot_id": "b374b54de796467fb51e083c3aae2990",
+      "seed_recovery_version": 3
+    }
+  },
+  "updated_at": "2026-12-15T14:32:48+00:00"
+}
