@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T22:25:15+00:00",
+  "updated_at": "2026-12-15T22:29:04+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 1,
@@ -149,7 +149,14 @@
       "final_caption": "کمیاب ترین دراپ ماینکرفت چیه؟!",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-15T22:25:15+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/Aa2DLrYHJUQ.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Aa2DLrYHJUQ.mp4",
+      "sha256": "5206e8e50983149c1d38e66e1431c90a9391d5f880a34061013641ddab8eef5e",
+      "size_bytes": 40867344,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
