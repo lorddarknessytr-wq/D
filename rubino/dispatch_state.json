@@ -6,80 +6,7 @@
       "seed_video_id": "HI5sw_MYh1o",
       "last_scan": 1797372881,
       "warned_seed_missing": false,
-      "pending_videos": [
-        {
-          "id": "4eXEKB4z_AU",
-          "title": "تبر چوبی vs دارک",
-          "upload_date": "",
-          "timestamp": null
-        },
-        {
-          "id": "cNA-_fj0L0w",
-          "title": "دارک نباید میفهمید سگش چطوری مرده!",
-          "upload_date": "",
-          "timestamp": null
-        },
-        {
-          "id": "eF1r2F26wiU",
-          "title": "مگس باز ایده جدید داد!",
-          "upload_date": "",
-          "timestamp": null
-        },
-        {
-          "id": "o8uiP2t1lmM",
-          "title": "هیچوقت این کارو باهاش نکن 😭🥀",
-          "upload_date": "",
-          "timestamp": null
-        },
-        {
-          "id": "6eUdP1a53lw",
-          "title": "ویلیجر احمق!",
-          "upload_date": "",
-          "timestamp": null
-        },
-        {
-          "id": "UDBO-WoHzoA",
-          "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
-          "upload_date": "",
-          "timestamp": null
-        },
-        {
-          "id": "Lqo8tcgGRDw",
-          "title": "دوست جدید دارک 😔🥀",
-          "upload_date": "",
-          "timestamp": null
-        },
-        {
-          "id": "K_YIllB5_zs",
-          "title": "بهترین ایده تاریخ ماینکرفت توسط مگس!",
-          "upload_date": "",
-          "timestamp": null
-        },
-        {
-          "id": "DJJ1LVAOeXI",
-          "title": "برای این انجامش داد که... برای اینکه.... برای.... نه!...نه صبر کن ببینم...🥀",
-          "upload_date": "",
-          "timestamp": null
-        },
-        {
-          "id": "RCQT9X5yWuc",
-          "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
-          "upload_date": "",
-          "timestamp": null
-        },
-        {
-          "id": "MmSLFWGsk9E",
-          "title": "غیر قانونی ترین کار ماینکرفت!",
-          "upload_date": "",
-          "timestamp": null
-        },
-        {
-          "id": "3JQ1I2VrZ5E",
-          "title": "کار تاپ پلیر تمومه؟!",
-          "upload_date": "",
-          "timestamp": null
-        }
-      ],
+      "pending_videos": [],
       "seed_upload_timestamp": 1779974705,
       "seed_upload_timestamp_video_id": "HI5sw_MYh1o",
       "needs_manual_recovery": false,
@@ -892,5 +819,5 @@
       "monitor_version": 1
     }
   },
-  "updated_at": "2026-12-15T22:18:06+00:00"
+  "updated_at": "2026-12-15T22:18:29+00:00"
 }
