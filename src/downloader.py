@@ -213,6 +213,9 @@ def _run_ytdlp(
         youtube_args["formats"] = list(dict.fromkeys([*current_formats, "duplicate"]))
         if client_idx > 0:
             youtube_args["player_client"] = list(_FALLBACK_CLIENT_SETS[client_idx - 1])
+            # tv / android_vr / embedded clients do not need the watch page: skipping it
+            # saves one request per attempt, which avoids HTTP 429 on shared runner IPs.
+            youtube_args["player_skip"] = ["webpage"]
 
         if sabr_fallback_used:
             options["prefer_free_formats"] = False
@@ -318,13 +321,18 @@ def _run_ytdlp(
                 ) from exc
 
             if (
-                not _is_rate_limit_error(exc, attempt_warnings)
-                and (
-                    "po token" in diagnostic_text
-                    or "potokenerror" in diagnostic_text
-                    or "video unavailable" in diagnostic_text
+                client_idx < len(_FALLBACK_CLIENT_SETS)
+                and any(
+                    token in diagnostic_text
+                    for token in (
+                        "po token",
+                        "potokenerror",
+                        "video unavailable",
+                        "failed to extract any player response",
+                        "http error 403",
+                        "http error 429",
+                    )
                 )
-                and client_idx < len(_FALLBACK_CLIENT_SETS)
             ):
                 client_idx += 1
                 logger.warning(
