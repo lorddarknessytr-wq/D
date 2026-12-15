@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:47:27+00:00",
+  "updated_at": "2026-12-15T23:01:24+00:00",
   "events": [
-    {
-      "id": "progress:e93a2a5d9110597fbd20d373c43c822d:1:rubino_upload:0",
-      "time": "2026-12-15T22:18:55+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "e93a2a5d9110597fbd20d373c43c822d",
-      "title": "چه عددی بدست اوردی؟ 😂",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e93a2a5d9110597fbd20d373c43c822d:1:rubino_upload:100",
       "time": "2026-12-15T22:19:08+00:00",
@@ -1843,6 +1831,13 @@
       "verification_status": "unknown",
       "verification_checks": 8,
       "retry_blocked": true
+    },
+    {
+      "id": "manual-recovery-1450c428ae8f4c49b5e2d99cc0e8ef3b",
+      "time": "2026-12-15T23:01:24+00:00",
+      "type": "resumed",
+      "message": "درخواست a4a4fa166523578e953552250765f3ef پس از بررسی زندهٔ صفحه و تأیید مالک برای یک تلاش مجدد کنترل‌شده آماده شد.",
+      "job_id": "a4a4fa166523578e953552250765f3ef"
     }
   ],
   "progress": {
