@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T22:38:27+00:00",
+  "updated_at": "2026-12-15T22:38:51+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 2,
@@ -190,7 +190,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=sPeZl78eh5c",
       "final_caption": "بهترین اینچنت ماینکرفت!",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-15T22:38:03+00:00",
+      "updated_at": "2026-12-15T22:38:51+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/sPeZl78eh5c.mp4",
