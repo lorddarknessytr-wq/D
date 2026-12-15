@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T22:37:56+00:00",
+  "updated_at": "2026-12-15T22:38:03+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 1,
@@ -179,7 +179,7 @@
       "error": "نتیجه انتشار قطعی نشد؛ به‌عنوان ناموفق ثبت شد."
     },
     "e574ccb6493652c086a3d73e5427eb45": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-15T22:34:54+00:00",
       "event_key": "e574ccb6493652c086a3d73e5427eb45",
       "account_id": "de74cf61db",
@@ -188,7 +188,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=sPeZl78eh5c",
       "final_caption": "بهترین اینچنت ماینکرفت!",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-15T22:37:28+00:00",
+      "updated_at": "2026-12-15T22:38:03+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/sPeZl78eh5c.mp4",
@@ -214,7 +214,13 @@
       "reservation_key": "topplayer_asli:sPeZl78eh5c",
       "publish_response_at": "2026-12-15T22:37:43+00:00",
       "verification_last_check_epoch": 1797374276.0573058,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b21c13766e3cea599a83484",
+      "rubino_url": "https://rubika.ir/post/jHeQxLiQhz",
+      "verified_after_response": true,
+      "verified_at": "2026-12-15T22:38:03+00:00",
+      "verified_item_id": "6b21c13766e3cea599a83484",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -247,6 +253,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/vMcRKXcMSQ",
       "verified_at": "2026-12-15T22:19:24+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:sPeZl78eh5c": {
+      "job_id": "e574ccb6493652c086a3d73e5427eb45",
+      "verified_item_id": "6b21c13766e3cea599a83484",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/jHeQxLiQhz",
+      "verified_at": "2026-12-15T22:38:03+00:00"
+    },
+    "topplayer_asli:sPeZl78eh5c": {
+      "job_id": "e574ccb6493652c086a3d73e5427eb45",
+      "verified_item_id": "6b21c13766e3cea599a83484",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/jHeQxLiQhz",
+      "verified_at": "2026-12-15T22:38:03+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -290,8 +311,12 @@
       "title": "بهترین اینچنت ماینکرفت!",
       "caption_hash": "499e07debcd2f5156eaffabac6b254b0d5ffd8cc39bf8ec196d83b38c947ee2c",
       "sha256": "3dc52f475be912d90182832e55e09241899c9a3e6fc5ffacb0bdefdd57190a18",
-      "status": "publishing",
-      "updated_at": "2026-12-15T22:37:28+00:00"
+      "status": "published",
+      "updated_at": "2026-12-15T22:38:03+00:00",
+      "verified_item_id": "6b21c13766e3cea599a83484",
+      "rubino_url": "https://rubika.ir/post/jHeQxLiQhz",
+      "publish_mode": "post",
+      "verified_at": "2026-12-15T22:38:03+00:00"
     }
   },
   "applied_recovery_actions": [],
