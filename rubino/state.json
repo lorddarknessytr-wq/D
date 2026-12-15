@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:22:42+00:00",
+  "updated_at": "2026-12-15T21:22:50+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -294,7 +294,7 @@
       "note": "شناسهٔ ویدیوی یوتیوب همچنان در دفتر رزرو باقی می‌ماند تا job جدید نتواند همان ویدیو را دوباره ارسال کند."
     },
     "69d5962bf08649c299d7e8640c5f552b": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-15T21:17:01+00:00",
       "event_key": "69d5962bf08649c299d7e8640c5f552b",
       "account_id": "7ccd648194",
@@ -303,7 +303,7 @@
       "youtube_url": "https://youtube.com/shorts/lGx5uf4ga9Y?is=qKA2JIGfo2lzHr1m",
       "final_caption": "میتونم از وسطش رد بشم؟😂🔥 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-15T21:22:10+00:00",
+      "updated_at": "2026-12-15T21:22:50+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/lGx5uf4ga9Y.mp4",
@@ -352,7 +352,13 @@
       "reservation_key": "barbariio_yt:lGx5uf4ga9Y",
       "publish_response_at": "2026-12-15T21:22:25+00:00",
       "verification_last_check_epoch": 1797369762.3910556,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b21af91f912ff0521a1fb46",
+      "rubino_url": "https://rubika.ir/post/CginxMncZB",
+      "verified_after_response": true,
+      "verified_at": "2026-12-15T21:22:50+00:00",
+      "verified_item_id": "6b21af91f912ff0521a1fb46",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -385,6 +391,21 @@
       "rubino_url": "https://rubika.ir/post/ghVqwDejOG",
       "verified_at": "2026-12-15T13:08:02+00:00",
       "page_key": "page:barbariio_yt"
+    },
+    "7ccd648194:lGx5uf4ga9Y": {
+      "job_id": "69d5962bf08649c299d7e8640c5f552b",
+      "verified_item_id": "6b21af91f912ff0521a1fb46",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/CginxMncZB",
+      "verified_at": "2026-12-15T21:22:50+00:00"
+    },
+    "barbariio_yt:lGx5uf4ga9Y": {
+      "job_id": "69d5962bf08649c299d7e8640c5f552b",
+      "verified_item_id": "6b21af91f912ff0521a1fb46",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/CginxMncZB",
+      "verified_at": "2026-12-15T21:22:50+00:00",
+      "page_key": "page:barbariio_yt"
     }
   },
   "video_reservations": {
@@ -396,15 +417,19 @@
       "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
       "caption_hash": "8f6a172fb01c4517394bbebd8004c11c8f6b74e0bb86d7318fa5192d15fba856",
       "sha256": "dc71f2e0691d6b86bd0084fc3aab0ba60ef4d7b8c65c68a9bf1b0c7c65f473cb",
-      "status": "publishing",
-      "updated_at": "2026-12-15T21:22:10+00:00",
+      "status": "published",
+      "updated_at": "2026-12-15T21:22:50+00:00",
       "returned_item_id": null,
       "publish_started_epoch": 1797337407.5451288,
       "verification_checks": 17,
       "verification_result": "not_confirmed_after_12_successful_checks",
       "retry_authorized_at": "2026-12-15T14:18:51+00:00",
       "retry_authorized_by_owner": true,
-      "retry_authorized_action": "1de9941104e4441792c56b73bcc2ba3b"
+      "retry_authorized_action": "1de9941104e4441792c56b73bcc2ba3b",
+      "verified_item_id": "6b21af91f912ff0521a1fb46",
+      "rubino_url": "https://rubika.ir/post/CginxMncZB",
+      "publish_mode": "post",
+      "verified_at": "2026-12-15T21:22:50+00:00"
     },
     "barbariio_yt:GX77Pgq3YPI": {
       "job_id": "81f02a57636c5a5b896997b52752b59b",
