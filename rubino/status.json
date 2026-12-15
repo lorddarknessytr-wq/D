@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:29:29+00:00",
+  "updated_at": "2026-12-15T21:37:05+00:00",
   "events": [
-    {
-      "id": "progress:cf7fe048ec804116830729ab82bde7a1:2:runflare_download:36",
-      "time": "2026-12-15T12:22:49+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 36%",
-      "job_id": "cf7fe048ec804116830729ab82bde7a1",
-      "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
-      "stage": "runflare_download",
-      "percent": 36,
-      "attempt": 2,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:cf7fe048ec804116830729ab82bde7a1:2:runflare_download:72",
       "time": "2026-12-15T12:22:54+00:00",
@@ -1837,6 +1825,14 @@
       "rubino": "@barbariio_yt",
       "duplicate_of": "08a9536b5e0354ad87058607a1576859",
       "rubino_url": ""
+    },
+    {
+      "id": "recovery-wait-snapshot-1cfd0253d50142ff84a78fa53c32bddb",
+      "time": "2026-12-15T21:37:05+00:00",
+      "type": "warning",
+      "message": "بازیابی «3f59f43dfef14cb7be9d236aab77af28» امن نیست؛ snapshot قبل از ارسال وجود ندارد. ابتدا صفحه روبینو را دستی بررسی کن.",
+      "job_id": "3f59f43dfef14cb7be9d236aab77af28",
+      "title": "3f59f43dfef14cb7be9d236aab77af28"
     }
   ],
   "progress": {
