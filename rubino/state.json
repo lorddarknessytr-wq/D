@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T23:39:48+00:00",
+  "updated_at": "2026-12-15T23:40:08+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 3,
@@ -180,7 +180,7 @@
       "reservation_key": "topplayer_asli:Aa2DLrYHJUQ",
       "publish_error": "UploadFailed: Rubino upload part 1/1 failed (Picture); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}",
       "publish_traceback": "Traceback (most recent call last):\n  File \"/app/rubino_bridge.py\", line 1226, in _publish\n    result = self.rubino.add_post(\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 212, in wrapper\n    return _run_sync(coro)\n           ^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 150, in _run_sync\n    return _sync_loop.run(coro)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 67, in run\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 456, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/app/maxrubika/rubino/add_post.py\", line 171, in add_post\n    thumb_cover_upload = await self.upload_file(thumbnail_file, 'Picture', my_profile=my_profile)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/rubino/upload_file.py\", line 125, in upload_file\n    raise UploadFailed(\nmaxrubika.rubino.upload_file.UploadFailed: Rubino upload part 1/1 failed (Picture); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}\n",
-      "publish_response_at": "2026-12-15T23:10:54+00:00",
+      "publish_response_at": "2026-12-15T23:40:08+00:00",
       "verification_last_check_epoch": 1797376415.0465796,
       "manual_recovery_at": "2026-12-15T23:30:09+00:00",
       "manual_recovery_confirmation": true,
