@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:27:38+00:00",
+  "updated_at": "2026-12-15T21:27:53+00:00",
   "global": {
     "preferred_quality": 1080,
     "batch_limit": 8,
@@ -58,7 +58,7 @@
     {
       "id": "3f59f43dfef14cb7be9d236aab77af28",
       "type": "upload_video",
-      "status": "queued",
+      "status": "ready",
       "account_id": "7ccd648194",
       "youtube_url": "https://youtube.com/shorts/FRXMqq8N-m4?is=LvNlziMImETZ0k6X",
       "youtube_id": "FRXMqq8N-m4",
@@ -69,7 +69,21 @@
       "quality": 1920,
       "post_format": "Reels",
       "publish_mode": "post",
-      "created_at": "2026-12-15T21:27:38+00:00"
+      "created_at": "2026-12-15T21:27:38+00:00",
+      "description": "",
+      "final_caption": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "file_name": "FRXMqq8N-m4.mp4",
+      "file_path": "downloads/rubino/barbariio/FRXMqq8N-m4.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/FRXMqq8N-m4.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/FRXMqq8N-m4.mp4",
+      "sha256": "dcad75abe39fc8cf1dcae154e2875569d47c34f74a2d18255ba8c76fa5946b4e",
+      "size_bytes": 49522567,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 73,
+      "prepared_at": "2026-12-15T21:27:53+00:00",
+      "prepare_attempts": 1
     }
   ],
   "resume_token": null
