@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:23:22+00:00",
+  "updated_at": "2026-12-15T22:24:50+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -121,7 +121,7 @@
       "attempt": 1,
       "type": "upload_video",
       "source": "youtube_channel",
-      "status": "queued",
+      "status": "ready",
       "account_id": "de74cf61db",
       "youtube_url": "https://www.youtube.com/watch?v=Aa2DLrYHJUQ",
       "youtube_id": "Aa2DLrYHJUQ",
@@ -133,7 +133,21 @@
       "post_format": "Reels",
       "publish_mode": "post",
       "upload_date": "",
-      "created_at": "2026-12-15T22:15:12+00:00"
+      "created_at": "2026-12-15T22:15:12+00:00",
+      "description": "",
+      "final_caption": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "file_name": "Aa2DLrYHJUQ.mp4",
+      "file_path": "downloads/rubino/toplayer/Aa2DLrYHJUQ.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/Aa2DLrYHJUQ.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Aa2DLrYHJUQ.mp4",
+      "sha256": "5206e8e50983149c1d38e66e1431c90a9391d5f880a34061013641ddab8eef5e",
+      "size_bytes": 40867344,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 64,
+      "prepared_at": "2026-12-15T22:24:50+00:00",
+      "prepare_attempts": 1
     },
     {
       "id": "e574ccb6493652c086a3d73e5427eb45",
