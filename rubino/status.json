@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:19:43+00:00",
+  "updated_at": "2026-12-15T22:25:20+00:00",
   "events": [
     {
       "id": "progress:a860d28614564728a5bb727a4df848b4:1:runflare_download:0",
@@ -1027,6 +1027,18 @@
       "verified_item_id": "6b21bcd894382cf967a767de",
       "verification_method": "profile_feed",
       "job_id": "e93a2a5d9110597fbd20d373c43c822d"
+    },
+    {
+      "id": "progress:cd910a1b44335806b8dd31ed9029152d:1:runflare_download:0",
+      "time": "2026-12-15T22:25:20+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "cd910a1b44335806b8dd31ed9029152d",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1103,6 +1115,23 @@
         }
       },
       "updated_at": "2026-12-15T22:19:38+00:00"
+    },
+    "cd910a1b44335806b8dd31ed9029152d": {
+      "job_id": "cd910a1b44335806b8dd31ed9029152d",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-15T22:25:20+00:00"
+        }
+      },
+      "updated_at": "2026-12-15T22:25:20+00:00"
     }
   }
 }
