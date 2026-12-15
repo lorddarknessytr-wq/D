@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:04:31+00:00",
+  "updated_at": "2026-12-15T23:04:41+00:00",
   "events": [
-    {
-      "id": "progress:cd910a1b44335806b8dd31ed9029152d:1:runflare_download:79",
-      "time": "2026-12-15T22:28:19+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 79%",
-      "job_id": "cd910a1b44335806b8dd31ed9029152d",
-      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
-      "stage": "runflare_download",
-      "percent": 79,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:cd910a1b44335806b8dd31ed9029152d:1:runflare_download:82",
       "time": "2026-12-15T22:28:24+00:00",
@@ -1823,6 +1811,18 @@
       "percent": 99,
       "attempt": 2,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:a4a4fa166523578e953552250765f3ef:2:rubino_preflight:0",
+      "time": "2026-12-15T23:04:40+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "a4a4fa166523578e953552250765f3ef",
+      "title": "نباید اینطوری میشد!",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "attempt": 2,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -1972,9 +1972,9 @@
     "a4a4fa166523578e953552250765f3ef": {
       "job_id": "a4a4fa166523578e953552250765f3ef",
       "title": "نباید اینطوری میشد!",
-      "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 2,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -1982,9 +1982,14 @@
           "percent": 99,
           "message": "دریافت فایل آماده از GitHub: 99%",
           "updated_at": "2026-12-15T23:04:31+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-15T23:04:40+00:00"
         }
       },
-      "updated_at": "2026-12-15T23:04:31+00:00"
+      "updated_at": "2026-12-15T23:04:40+00:00"
     }
   }
 }
