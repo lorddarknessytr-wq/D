@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:17:38+00:00",
+  "updated_at": "2026-12-15T22:17:54+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -42,7 +42,7 @@
           "title": "Toplayer",
           "slug": "toplayer",
           "seed_video_id": "HI5sw_MYh1o",
-          "caption": "",
+          "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
           "enabled": true,
           "added_at": "2026-12-15T22:14:35+00:00"
         }
