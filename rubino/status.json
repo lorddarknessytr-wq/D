@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:10:14+00:00",
+  "updated_at": "2026-12-15T23:10:27+00:00",
   "events": [
-    {
-      "id": "progress:e574ccb6493652c086a3d73e5427eb45:1:rubino_upload:0",
-      "time": "2026-12-15T22:37:32+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "e574ccb6493652c086a3d73e5427eb45",
-      "title": "بهترین اینچنت ماینکرفت!",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e574ccb6493652c086a3d73e5427eb45:1:rubino_upload:100",
       "time": "2026-12-15T22:37:47+00:00",
@@ -1827,6 +1815,18 @@
       "percent": 0,
       "attempt": 2,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:cd910a1b44335806b8dd31ed9029152d:2:rubino_preflight:40",
+      "time": "2026-12-15T23:10:27+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "cd910a1b44335806b8dd31ed9029152d",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "stage": "rubino_preflight",
+      "percent": 40,
+      "attempt": 2,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -1908,8 +1908,8 @@
       "job_id": "cd910a1b44335806b8dd31ed9029152d",
       "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 2,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -1919,12 +1919,12 @@
           "updated_at": "2026-12-15T23:10:06+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-15T23:10:14+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-15T23:10:27+00:00"
         }
       },
-      "updated_at": "2026-12-15T23:10:14+00:00"
+      "updated_at": "2026-12-15T23:10:27+00:00"
     },
     "e574ccb6493652c086a3d73e5427eb45": {
       "job_id": "e574ccb6493652c086a3d73e5427eb45",
