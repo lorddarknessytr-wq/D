@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:35:10+00:00",
+  "updated_at": "2026-12-15T22:35:15+00:00",
   "events": [
     {
       "id": "progress:a860d28614564728a5bb727a4df848b4:1:runflare_download:0",
@@ -1741,6 +1741,18 @@
       "percent": 8,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e574ccb6493652c086a3d73e5427eb45:1:runflare_download:13",
+      "time": "2026-12-15T22:35:15+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 13%",
+      "job_id": "e574ccb6493652c086a3d73e5427eb45",
+      "title": "بهترین اینچنت ماینکرفت!",
+      "stage": "runflare_download",
+      "percent": 13,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1854,18 +1866,18 @@
       "job_id": "e574ccb6493652c086a3d73e5427eb45",
       "title": "بهترین اینچنت ماینکرفت!",
       "stage": "runflare_download",
-      "percent": 8,
-      "message": "دریافت فایل آماده از GitHub: 8%",
+      "percent": 13,
+      "message": "دریافت فایل آماده از GitHub: 13%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 8,
-          "message": "دریافت فایل آماده از GitHub: 8%",
-          "updated_at": "2026-12-15T22:35:10+00:00"
+          "percent": 13,
+          "message": "دریافت فایل آماده از GitHub: 13%",
+          "updated_at": "2026-12-15T22:35:15+00:00"
         }
       },
-      "updated_at": "2026-12-15T22:35:10+00:00"
+      "updated_at": "2026-12-15T22:35:15+00:00"
     }
   }
 }
