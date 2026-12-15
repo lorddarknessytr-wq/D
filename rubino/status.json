@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:18:16+00:00",
+  "updated_at": "2026-12-15T13:18:28+00:00",
   "events": [
-    {
-      "id": "progress:f243aa213d3d4affad5ccff0d11765ff:3:runflare_download:67",
-      "time": "2026-12-14T14:44:34+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 67%",
-      "job_id": "f243aa213d3d4affad5ccff0d11765ff",
-      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "stage": "runflare_download",
-      "percent": 67,
-      "attempt": 3,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:3:runflare_download:70",
       "time": "2026-12-14T14:44:38+00:00",
@@ -1814,6 +1802,18 @@
       "percent": 34,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:08a9536b5e0354ad87058607a1576859:1:rubino_verify:46",
+      "time": "2026-12-15T13:18:28+00:00",
+      "type": "progress",
+      "message": "تأیید انتشار در روبینو: بررسی 3/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+      "job_id": "08a9536b5e0354ad87058607a1576859",
+      "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
+      "stage": "rubino_verify",
+      "percent": 46,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1959,8 +1959,8 @@
       "job_id": "08a9536b5e0354ad87058607a1576859",
       "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
       "stage": "rubino_verify",
-      "percent": 34,
-      "message": "تأیید انتشار در روبینو: بررسی 2/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+      "percent": 46,
+      "message": "تأیید انتشار در روبینو: بررسی 3/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -1980,12 +1980,12 @@
           "updated_at": "2026-12-15T13:17:53+00:00"
         },
         "rubino_verify": {
-          "percent": 34,
-          "message": "تأیید انتشار در روبینو: بررسی 2/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
-          "updated_at": "2026-12-15T13:18:16+00:00"
+          "percent": 46,
+          "message": "تأیید انتشار در روبینو: بررسی 3/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+          "updated_at": "2026-12-15T13:18:28+00:00"
         }
       },
-      "updated_at": "2026-12-15T13:18:16+00:00"
+      "updated_at": "2026-12-15T13:18:28+00:00"
     }
   }
 }
