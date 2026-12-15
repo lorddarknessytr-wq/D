@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T22:16:38+00:00",
+  "updated_at": "2026-12-15T22:18:24+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -102,7 +102,14 @@
       "final_caption": "چه عددی بدست اوردی؟ 😂",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-15T22:16:38+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/pqVE2bp6wkI.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/pqVE2bp6wkI.mp4",
+      "sha256": "d87df7c8f6713e0feeb0a0e5ffbb632b69e1b95198d352a0a675babeed96c83c",
+      "size_bytes": 19310158,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
