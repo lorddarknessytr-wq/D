@@ -84,6 +84,27 @@ def _sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
+def _refresh_job_caption(job: dict[str, Any]) -> None:
+    """Queued jobs keep a caption snapshot from creation time. Before preparing a job,
+    use the channel's CURRENT caption (edited via the bot) so captions never go out stale/empty."""
+    try:
+        if job.get("caption_locked"):
+            return
+        control = json.loads((RUBINO_DIR / "control.json").read_text(encoding="utf-8"))
+        account = next((a for a in control.get("accounts", []) if isinstance(a, dict)
+                        and str(a.get("id")) == str(job.get("account_id"))), None)
+        if not account:
+            return
+        slug = str(job.get("channel_slug") or "")
+        channel = next((c for c in account.get("channels", []) if isinstance(c, dict)
+                        and (str(c.get("slug") or "") == slug or str(c.get("id") or "") == str(job.get("channel_id") or "#"))), None)
+        fresh = str((channel or {}).get("caption") or account.get("caption") or "").strip()
+        if fresh:
+            job["caption"] = fresh
+    except Exception:
+        pass
+
+
 def _final_caption(title: str, caption: str) -> str:
     title_text = _format_title(str(title or "").strip())
     caption_text = _format_title(str(caption or "").strip())
@@ -415,6 +436,7 @@ def _prepare_job(job: dict[str, Any]) -> dict[str, Any]:
     job = dict(job or {})
     job_id = str(job.get("id") or uuid.uuid4().hex)
     youtube_url = normalize_youtube_url(str(job.get("youtube_url") or ""))
+    _refresh_job_caption(job)
     requested_quality = int(job.get("quality") or 1080)
     work_dir = _prepare_work_dir(job_id)
     work_dir.mkdir(parents=True, exist_ok=True)
