@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:12:59+00:00",
+  "updated_at": "2026-12-15T13:25:17+00:00",
   "global": {
     "preferred_quality": 1080,
     "batch_limit": 8,
@@ -105,7 +105,7 @@
       "attempt": 1,
       "type": "upload_video",
       "source": "youtube_channel",
-      "status": "ready",
+      "status": "unknown",
       "account_id": "77d50e6c88",
       "youtube_url": "https://www.youtube.com/watch?v=FRXMqq8N-m4",
       "youtube_id": "FRXMqq8N-m4",
@@ -131,7 +131,8 @@
       "video_width": 1080,
       "video_height": 1920,
       "video_duration": 73,
-      "prepared_at": "2026-12-15T13:12:58+00:00"
+      "prepared_at": "2026-12-15T13:12:58+00:00",
+      "error": "TypeError: 'NoneType' object is not subscriptable"
     },
     {
       "id": "81f02a57636c5a5b896997b52752b59b",
