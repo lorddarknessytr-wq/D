@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:54:57+00:00",
+  "updated_at": "2026-12-15T21:55:05+00:00",
   "events": [
     {
       "id": "progress:a860d28614564728a5bb727a4df848b4:1:runflare_download:0",
@@ -577,6 +577,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a860d28614564728a5bb727a4df848b4:1:rubino_verify:22",
+      "time": "2026-12-15T21:55:05+00:00",
+      "type": "progress",
+      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+      "job_id": "a860d28614564728a5bb727a4df848b4",
+      "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
+      "stage": "rubino_verify",
+      "percent": 22,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -584,8 +596,8 @@
       "job_id": "a860d28614564728a5bb727a4df848b4",
       "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
       "stage": "rubino_verify",
-      "percent": 0,
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "percent": 22,
+      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -605,12 +617,12 @@
           "updated_at": "2026-12-15T21:54:53+00:00"
         },
         "rubino_verify": {
-          "percent": 0,
-          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-          "updated_at": "2026-12-15T21:54:57+00:00"
+          "percent": 22,
+          "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+          "updated_at": "2026-12-15T21:55:05+00:00"
         }
       },
-      "updated_at": "2026-12-15T21:54:57+00:00"
+      "updated_at": "2026-12-15T21:55:05+00:00"
     }
   }
 }
