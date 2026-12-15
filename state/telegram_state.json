@@ -1,21 +1,21 @@
 {
   "version": 1,
   "platform": "telegram",
-  "updated_at": "2026-12-14T17:01:50+03:30",
+  "updated_at": "2026-12-15T12:32:37+03:30",
   "owner_username": "TheLord_Darkness",
   "stats": {
     "users": 2,
-    "messages": 37,
-    "downloads": 12,
-    "video_downloads": 11,
+    "messages": 38,
+    "downloads": 13,
+    "video_downloads": 12,
     "audio_downloads": 1,
-    "membership_checks": 18
+    "membership_checks": 20
   },
   "users": {
     "391290e460ab8634800e8d9db83fe357": {
       "first_seen": "2026-12-09T22:43:15+03:30",
-      "messages": 34,
-      "last_seen": "2026-12-14T17:01:50+03:30"
+      "messages": 35,
+      "last_seen": "2026-12-15T12:31:10+03:30"
     },
     "1cc532d4cfa37f38dcb58030e6767d5f": {
       "first_seen": "2026-12-12T13:17:12+03:30",
@@ -32,7 +32,7 @@
     "391290e460ab8634800e8d9db83fe357": {
       "joined": true,
       "channel": "@TLP_Apps",
-      "checked_at": "2026-12-14T16:36:54+03:30"
+      "checked_at": "2026-12-15T12:32:25+03:30"
     }
   },
   "settings": {
@@ -179,6 +179,15 @@
           "144": "2 MB"
         },
         "cached_at": "2026-12-14T16:36:48+03:30"
+      },
+      "cb50f90d7291b9b22f1afa39c7b198d1": {
+        "video_id": "lGx5uf4ga9Y",
+        "title": "میتونم از وسطش رد بشم؟😂🔥#shorts",
+        "thumbnail": "https://i.ytimg.com/vi/lGx5uf4ga9Y/hq720_2.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAAlAADIQj0AgKJD8AEB-AG2CIACgA-KAgwIABABGFwgZSgwMA8=&rs=AOn4CLCt_E5UgWabvFPQWMJSqQi6WelgYg",
+        "qualities": {
+          "360": "3 MB"
+        },
+        "cached_at": "2026-12-15T12:31:20+03:30"
       }
     }
   },
@@ -266,6 +275,13 @@
       "quality": "1080p",
       "type": "video",
       "date": "2026-12-14T16:37:07+03:30"
+    },
+    {
+      "file": "@TLP_DownloaderBot-22.mp4",
+      "title": "میتونم از وسطش رد بشم؟😂🔥#shorts",
+      "quality": "360p",
+      "type": "video",
+      "date": "2026-12-15T12:32:37+03:30"
     }
   ]
 }
