@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:06:48+00:00",
+  "updated_at": "2026-12-15T13:06:52+00:00",
   "events": [
-    {
-      "id": "progress:c48e0d49a5ca415bb915e8ae88b0ebc0:1:runflare_download:2",
-      "time": "2026-12-14T13:43:00+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 2%",
-      "job_id": "c48e0d49a5ca415bb915e8ae88b0ebc0",
-      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "stage": "runflare_download",
-      "percent": 2,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:c48e0d49a5ca415bb915e8ae88b0ebc0:1:runflare_download:5",
       "time": "2026-12-14T13:43:06+00:00",
@@ -1790,6 +1778,18 @@
       "percent": 82,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:81f02a57636c5a5b896997b52752b59b:1:runflare_download:90",
+      "time": "2026-12-15T13:06:52+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 90%",
+      "job_id": "81f02a57636c5a5b896997b52752b59b",
+      "title": "درس زندگی ماینکرفت💔 #shorts",
+      "stage": "runflare_download",
+      "percent": 90,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1898,18 +1898,18 @@
       "job_id": "81f02a57636c5a5b896997b52752b59b",
       "title": "درس زندگی ماینکرفت💔 #shorts",
       "stage": "runflare_download",
-      "percent": 82,
-      "message": "دریافت فایل آماده از GitHub: 82%",
+      "percent": 90,
+      "message": "دریافت فایل آماده از GitHub: 90%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 82,
-          "message": "دریافت فایل آماده از GitHub: 82%",
-          "updated_at": "2026-12-15T13:06:48+00:00"
+          "percent": 90,
+          "message": "دریافت فایل آماده از GitHub: 90%",
+          "updated_at": "2026-12-15T13:06:52+00:00"
         }
       },
-      "updated_at": "2026-12-15T13:06:48+00:00"
+      "updated_at": "2026-12-15T13:06:52+00:00"
     }
   }
 }
