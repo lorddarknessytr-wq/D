@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T11:46:45+00:00",
+  "updated_at": "2026-12-15T12:22:30+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -92,7 +92,7 @@
       "note": "برای جلوگیری از انتشار تکراری، ارسال مجدد خودکار ممنوع ماند؛ مالک می‌تواند پس از بررسی دستی تأیید کند."
     },
     "cf7fe048ec804116830729ab82bde7a1": {
-      "status": "not_confirmed",
+      "status": "queued",
       "created_at": "2026-12-15T09:03:41+00:00",
       "event_key": "cf7fe048ec804116830729ab82bde7a1",
       "account_id": "77d50e6c88",
@@ -101,7 +101,7 @@
       "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
       "final_caption": "میتونم از وسطش رد بشم؟😂🔥 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-15T09:14:38+00:00",
+      "updated_at": "2026-12-15T12:22:30+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/lGx5uf4ga9Y.mp4",
@@ -150,9 +150,10 @@
       "reservation_key": "barbariio_yt:lGx5uf4ga9Y",
       "publish_response_at": "2026-12-15T09:04:36+00:00",
       "verification_last_check_epoch": 1797326077.2104387,
-      "error": "پس از ۱۲ بررسی موفق طی حداقل ۱۰ دقیقه، پست/استوری متناظر پیدا نشد؛ انتشار تأیید نشده است و ارسال مجدد خودکار انجام نمی‌شود.",
       "verification_result": "not_confirmed_after_12_successful_checks",
-      "note": "شناسهٔ ویدیوی یوتیوب همچنان در دفتر رزرو باقی می‌ماند تا job جدید نتواند همان ویدیو را دوباره ارسال کند."
+      "note": "شناسهٔ ویدیوی یوتیوب همچنان در دفتر رزرو باقی می‌ماند تا job جدید نتواند همان ویدیو را دوباره ارسال کند.",
+      "manual_recovery_at": "2026-12-15T12:22:30+00:00",
+      "manual_recovery_confirmation": true
     }
   },
   "channels": {},
@@ -165,7 +166,8 @@
     "7d5f576402564e44a44e644da55ab124",
     "e78558cfeab24017a49a39cb29fc013e",
     "3fad5f09b2064bb1b6d57d84c832f6b6",
-    "2a76ec85b198493da4734bf9cfadb202"
+    "2a76ec85b198493da4734bf9cfadb202",
+    "61770c10401e423aa7986ac2c11ef360"
   ],
   "published_videos": {},
   "video_reservations": {
@@ -177,12 +179,15 @@
       "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
       "caption_hash": "8f6a172fb01c4517394bbebd8004c11c8f6b74e0bb86d7318fa5192d15fba856",
       "sha256": "b8cbdcb293bf45e22ac50a42b299e8fd943cb997e08254afbe36545584d0abb5",
-      "status": "not_confirmed",
-      "updated_at": "2026-12-15T09:14:38+00:00",
+      "status": "retry_authorized",
+      "updated_at": "2026-12-15T12:22:30+00:00",
       "returned_item_id": null,
       "publish_started_epoch": 1797325466.142439,
       "verification_checks": 17,
-      "verification_result": "not_confirmed_after_12_successful_checks"
+      "verification_result": "not_confirmed_after_12_successful_checks",
+      "retry_authorized_at": "2026-12-15T12:22:30+00:00",
+      "retry_authorized_by_owner": true,
+      "retry_authorized_action": "61770c10401e423aa7986ac2c11ef360"
     }
   },
   "upload_windows": {
