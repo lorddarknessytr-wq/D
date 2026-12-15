@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T22:33:05+00:00",
+  "updated_at": "2026-12-15T22:34:54+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 1,
@@ -177,6 +177,19 @@
       "publish_response_at": "2026-12-15T22:29:48+00:00",
       "verification_last_check_epoch": 1797373948.9022431,
       "error": "نتیجه انتشار قطعی نشد؛ به‌عنوان ناموفق ثبت شد."
+    },
+    "e574ccb6493652c086a3d73e5427eb45": {
+      "status": "downloading",
+      "created_at": "2026-12-15T22:34:54+00:00",
+      "event_key": "e574ccb6493652c086a3d73e5427eb45",
+      "account_id": "de74cf61db",
+      "youtube_id": "sPeZl78eh5c",
+      "title": "بهترین اینچنت ماینکرفت!",
+      "youtube_url": "https://www.youtube.com/watch?v=sPeZl78eh5c",
+      "final_caption": "بهترین اینچنت ماینکرفت!",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-15T22:34:54+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
