@@ -2,9 +2,9 @@
   "version": 1,
   "channels": {
     "77d50e6c88:UC5Mh7pyEugsGMEXvtz2cMCw": {
-      "last_video_id": "a_ubfDu-kEg",
+      "last_video_id": "FRXMqq8N-m4",
       "seed_video_id": "a_ubfDu-kEg",
-      "last_scan": 1797333792,
+      "last_scan": 1797334098,
       "warned_seed_missing": false,
       "last_error": null,
       "needs_manual_recovery": false,
@@ -18,9 +18,16 @@
           "job_id": "e9ea7466af34517586f75b6508db7a64"
         }
       ],
-      "last_successful_scan": 1797333792,
+      "last_successful_scan": 1797334098,
       "monitor_version": 1,
-      "pending_videos": [],
+      "pending_videos": [
+        {
+          "id": "FRXMqq8N-m4",
+          "title": "ماینکرفت ولی دنیا حلقه ایه😂💍#shorts",
+          "upload_date": "",
+          "timestamp": null
+        }
+      ],
       "seed_upload_timestamp": 1797206399,
       "seed_upload_timestamp_video_id": "a_ubfDu-kEg",
       "last_video_timestamp": 1797206399,
@@ -28,5 +35,5 @@
       "seed_recovery_version": 3
     }
   },
-  "updated_at": "2026-12-15T11:23:16+00:00"
+  "updated_at": "2026-12-15T11:28:22+00:00"
 }
