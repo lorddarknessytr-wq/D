@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:20:35+00:00",
+  "updated_at": "2026-12-15T13:20:44+00:00",
   "events": [
-    {
-      "id": "progress:f243aa213d3d4affad5ccff0d11765ff:3:runflare_download:85",
-      "time": "2026-12-14T14:45:03+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 85%",
-      "job_id": "f243aa213d3d4affad5ccff0d11765ff",
-      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "stage": "runflare_download",
-      "percent": 85,
-      "attempt": 3,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:3:runflare_download:88",
       "time": "2026-12-14T14:45:07+00:00",
@@ -1814,6 +1802,24 @@
       "percent": 97,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "b23e0564f8854ef7a9d98be877c6d093",
+      "time": "2026-12-15T13:20:44+00:00",
+      "type": "uncertain",
+      "message": "⚠️ نتیجه هنوز تأیید نشده؛ این به معنی اثباتِ منتشرنشدن نیست. YouTube ID FRXMqq8N-m4 برای همین صفحه قفل شد؛ ارسال تکراری ممنوع و ویدیوهای دیگر در حال ادامه‌اند.",
+      "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/FRXMqq8N-m4.mp4",
+      "youtube_url": "https://www.youtube.com/watch?v=FRXMqq8N-m4",
+      "rubino": "@BarBariio_yt",
+      "publish_mode": "post",
+      "job_id": "08a9536b5e0354ad87058607a1576859",
+      "youtube_id": "FRXMqq8N-m4",
+      "returned_item_id": null,
+      "returned_id_is_verified": false,
+      "verification_status": "unknown",
+      "verification_checks": 8,
+      "retry_blocked": true
     }
   ],
   "progress": {
