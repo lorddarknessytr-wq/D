@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:54:05+00:00",
+  "updated_at": "2026-12-15T21:54:17+00:00",
   "events": [
     {
       "id": "progress:a860d28614564728a5bb727a4df848b4:1:runflare_download:0",
@@ -517,6 +517,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a860d28614564728a5bb727a4df848b4:1:rubino_preflight:40",
+      "time": "2026-12-15T21:54:17+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "a860d28614564728a5bb727a4df848b4",
+      "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
+      "stage": "rubino_preflight",
+      "percent": 40,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -524,8 +536,8 @@
       "job_id": "a860d28614564728a5bb727a4df848b4",
       "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -535,12 +547,12 @@
           "updated_at": "2026-12-15T21:53:56+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-15T21:54:05+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-15T21:54:17+00:00"
         }
       },
-      "updated_at": "2026-12-15T21:54:05+00:00"
+      "updated_at": "2026-12-15T21:54:17+00:00"
     }
   }
 }
