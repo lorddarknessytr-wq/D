@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T09:07:29+00:00",
+  "updated_at": "2026-12-15T09:07:37+00:00",
   "events": [
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:2:rubino_verify:60",
@@ -1417,6 +1417,24 @@
       "percent": 97,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "dd71066ea2244275b864775ba514cd14",
+      "time": "2026-12-15T09:07:37+00:00",
+      "type": "uncertain",
+      "message": "⚠️ نتیجه هنوز تأیید نشده؛ این به معنی اثباتِ منتشرنشدن نیست. YouTube ID lGx5uf4ga9Y برای همین صفحه قفل شد؛ ارسال تکراری ممنوع و ویدیوهای دیگر در حال ادامه‌اند.",
+      "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/lGx5uf4ga9Y.mp4",
+      "youtube_url": "https://youtube.com/shorts/lGx5uf4ga9Y?is=qKA2JIGfo2lzHr1m",
+      "rubino": "@BarBariio_yt",
+      "publish_mode": "post",
+      "job_id": "cf7fe048ec804116830729ab82bde7a1",
+      "youtube_id": "lGx5uf4ga9Y",
+      "returned_item_id": null,
+      "returned_id_is_verified": false,
+      "verification_status": "unknown",
+      "verification_checks": 8,
+      "retry_blocked": true
     }
   ],
   "progress": {
