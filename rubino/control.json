@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:09:49+00:00",
+  "updated_at": "2026-12-15T13:10:30+00:00",
   "global": {
     "preferred_quality": 1080,
     "batch_limit": 8,
@@ -117,7 +117,10 @@
       "post_format": "Reels",
       "publish_mode": "post",
       "upload_date": "",
-      "created_at": "2026-12-15T11:28:23+00:00"
+      "created_at": "2026-12-15T11:28:23+00:00",
+      "prepare_attempts": 1,
+      "retry_after": 1797340275,
+      "prepare_error": "DownloadError: This stream requires a GVS PO Token to continue and the one provided is invalid"
     },
     {
       "id": "81f02a57636c5a5b896997b52752b59b",
