@@ -2,9 +2,9 @@
   "version": 1,
   "channels": {
     "77d50e6c88:UC5Mh7pyEugsGMEXvtz2cMCw": {
-      "last_video_id": "FRXMqq8N-m4",
+      "last_video_id": "GX77Pgq3YPI",
       "seed_video_id": "a_ubfDu-kEg",
-      "last_scan": 1797334799,
+      "last_scan": 1797335106,
       "warned_seed_missing": false,
       "last_error": null,
       "needs_manual_recovery": false,
@@ -26,9 +26,16 @@
           "job_id": "e9ea7466af34517586f75b6508db7a64"
         }
       ],
-      "last_successful_scan": 1797334799,
+      "last_successful_scan": 1797335106,
       "monitor_version": 1,
-      "pending_videos": [],
+      "pending_videos": [
+        {
+          "id": "GX77Pgq3YPI",
+          "title": "درس زندگی ماینکرفت💔#shorts",
+          "upload_date": "",
+          "timestamp": null
+        }
+      ],
       "seed_upload_timestamp": 1797206399,
       "seed_upload_timestamp_video_id": "a_ubfDu-kEg",
       "last_video_timestamp": 1797206399,
@@ -36,5 +43,5 @@
       "seed_recovery_version": 3
     }
   },
-  "updated_at": "2026-12-15T11:40:04+00:00"
+  "updated_at": "2026-12-15T11:45:11+00:00"
 }
