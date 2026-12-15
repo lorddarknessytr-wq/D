@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:06:25+00:00",
+  "updated_at": "2026-12-15T13:06:29+00:00",
   "events": [
-    {
-      "id": "progress:f243aa213d3d4affad5ccff0d11765ff:2:rubino_verify:60",
-      "time": "2026-12-14T13:37:46+00:00",
-      "type": "progress",
-      "message": "بررسی نهایی صفحه روبینو: مرحلهٔ 2/4؛ هنوز در فهرست دیده نمی‌شود.",
-      "job_id": "f243aa213d3d4affad5ccff0d11765ff",
-      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "stage": "rubino_verify",
-      "percent": 60,
-      "attempt": 2,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:2:rubino_verify:80",
       "time": "2026-12-14T13:37:57+00:00",
@@ -1784,6 +1772,18 @@
       "percent": 41,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:81f02a57636c5a5b896997b52752b59b:1:runflare_download:49",
+      "time": "2026-12-15T13:06:29+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 49%",
+      "job_id": "81f02a57636c5a5b896997b52752b59b",
+      "title": "درس زندگی ماینکرفت💔 #shorts",
+      "stage": "runflare_download",
+      "percent": 49,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1892,18 +1892,18 @@
       "job_id": "81f02a57636c5a5b896997b52752b59b",
       "title": "درس زندگی ماینکرفت💔 #shorts",
       "stage": "runflare_download",
-      "percent": 41,
-      "message": "دریافت فایل آماده از GitHub: 41%",
+      "percent": 49,
+      "message": "دریافت فایل آماده از GitHub: 49%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 41,
-          "message": "دریافت فایل آماده از GitHub: 41%",
-          "updated_at": "2026-12-15T13:06:25+00:00"
+          "percent": 49,
+          "message": "دریافت فایل آماده از GitHub: 49%",
+          "updated_at": "2026-12-15T13:06:29+00:00"
         }
       },
-      "updated_at": "2026-12-15T13:06:25+00:00"
+      "updated_at": "2026-12-15T13:06:29+00:00"
     }
   }
 }
