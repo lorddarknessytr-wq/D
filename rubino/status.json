@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T12:22:54+00:00",
+  "updated_at": "2026-12-15T12:22:59+00:00",
   "events": [
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:2:rubino_verify:60",
@@ -1502,6 +1502,18 @@
       "percent": 72,
       "attempt": 2,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:cf7fe048ec804116830729ab82bde7a1:2:runflare_download:99",
+      "time": "2026-12-15T12:22:59+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 99%",
+      "job_id": "cf7fe048ec804116830729ab82bde7a1",
+      "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
+      "stage": "runflare_download",
+      "percent": 99,
+      "attempt": 2,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -1578,18 +1590,18 @@
       "job_id": "cf7fe048ec804116830729ab82bde7a1",
       "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
       "stage": "runflare_download",
-      "percent": 72,
-      "message": "دریافت فایل آماده از GitHub: 72%",
+      "percent": 99,
+      "message": "دریافت فایل آماده از GitHub: 99%",
       "attempt": 2,
       "retry_from": "rubino_preflight",
       "stages": {
         "runflare_download": {
-          "percent": 72,
-          "message": "دریافت فایل آماده از GitHub: 72%",
-          "updated_at": "2026-12-15T12:22:54+00:00"
+          "percent": 99,
+          "message": "دریافت فایل آماده از GitHub: 99%",
+          "updated_at": "2026-12-15T12:22:59+00:00"
         }
       },
-      "updated_at": "2026-12-15T12:22:54+00:00"
+      "updated_at": "2026-12-15T12:22:59+00:00"
     }
   }
 }
