@@ -23,7 +23,7 @@ from zoneinfo import ZoneInfo
 
 LOG = logging.getLogger("rubino-channel-monitor")
 SCAN_SECONDS = 300
-MAX_HISTORY = 100
+MAX_HISTORY = 300
 _REPORT_LIMIT = 12
 _INSTALLED = False
 _CAPTURE_LOCK = threading.RLock()
