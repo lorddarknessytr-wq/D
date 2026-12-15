@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:20:31+00:00",
+  "updated_at": "2026-12-15T13:20:39+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 1,
@@ -229,7 +229,7 @@
       "counted_upload_page_key": "page:barbariio_yt"
     },
     "08a9536b5e0354ad87058607a1576859": {
-      "status": "publishing",
+      "status": "unknown",
       "created_at": "2026-12-15T13:13:09+00:00",
       "event_key": "08a9536b5e0354ad87058607a1576859",
       "account_id": "77d50e6c88",
@@ -238,7 +238,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=FRXMqq8N-m4",
       "final_caption": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-15T13:17:26+00:00",
+      "updated_at": "2026-12-15T13:20:39+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/FRXMqq8N-m4.mp4",
@@ -288,7 +288,8 @@
       "publish_error": "TypeError: 'NoneType' object is not subscriptable",
       "publish_traceback": "Traceback (most recent call last):\n  File \"/app/rubino_bridge.py\", line 1214, in _publish\n    result = self.rubino.add_post(\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 212, in wrapper\n    return _run_sync(coro)\n           ^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 150, in _run_sync\n    return _sync_loop.run(coro)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 67, in run\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 456, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/app/maxrubika/rubino/add_post.py\", line 169, in add_post\n    cover_upload = await self.upload_file(thumbnail_file, 'Picture', my_profile=my_profile)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/rubino/upload_file.py\", line 110, in upload_file\n    'hash_file_receive': final_packet[\"data\"][\"hash_file_receive\"]\n                         ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\nTypeError: 'NoneType' object is not subscriptable\n",
       "publish_response_at": "2026-12-15T13:17:49+00:00",
-      "verification_last_check_epoch": 1797340831.8362236
+      "verification_last_check_epoch": 1797340831.8362236,
+      "error": "TypeError: 'NoneType' object is not subscriptable"
     }
   },
   "channels": {},
@@ -364,8 +365,11 @@
       "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
       "caption_hash": "3fcf9a1bbebc57332d85f62661cb8a7983298963cfc2cd48b66a5c75d12b2074",
       "sha256": "dcad75abe39fc8cf1dcae154e2875569d47c34f74a2d18255ba8c76fa5946b4e",
-      "status": "publishing",
-      "updated_at": "2026-12-15T13:17:26+00:00"
+      "status": "unknown",
+      "updated_at": "2026-12-15T13:20:39+00:00",
+      "returned_item_id": null,
+      "publish_started_epoch": 1797340646.3070982,
+      "verification_checks": 8
     }
   },
   "upload_windows": {
