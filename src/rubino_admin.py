@@ -529,3 +529,39 @@ async def rubino_reset(message: Message) -> None:
         ("✅ " if ok else "❌ ") + f"Jobهای حذف‌شده: <b>{len(removed_ids)}</b> | پوشه‌های کش حذف‌شده: <b>{removed_files}</b>\n"
         + html.escape(str(detail)[:300])
     )
+
+
+@router.message(Command("rubino_window"))
+async def rubino_window(message: Message) -> None:
+    """Set the upload quota of one Rubino page: /rubino_window @username <max videos> <hours>."""
+    if not _is_owner_private(message):
+        return
+    parts = (message.text or "").strip().split()
+    saved_preview = control.load_control()
+    lines = []
+    for a in saved_preview.get("accounts", []):
+        if isinstance(a, dict):
+            st = a.get("settings") or {}
+            lines.append(f"{a.get('username') or a.get('slug')}: {st.get('window_limit') or 12} ویدیو / {st.get('window_hours') or 12} ساعت")
+    if len(parts) != 4 or not parts[2].isdigit() or not parts[3].isdigit():
+        await message.answer(
+            "تنظیم سقف انتشار هر صفحه:\n<code>/rubino_window @username 12 12</code>\n"
+            "(حداکثر ویدیو ۱ تا ۵۰، بازه ۱ تا ۲۴ ساعت)\n\nوضعیت فعلی:\n" + html.escape("\n".join(lines) or "-")
+        )
+        return
+    limit, hours = max(1, min(50, int(parts[2]))), max(1, min(24, int(parts[3])))
+    target = parts[1].strip().lstrip("@").casefold()
+    async with control._CONTROL_LOCK:
+        saved = control.load_control()
+        account = next((a for a in saved.get("accounts", []) if isinstance(a, dict)
+                        and target in {str(a.get("username") or "").lstrip("@").casefold(),
+                                       str(a.get("slug") or "").casefold(), str(a.get("id") or "").casefold()}), None)
+        if not account:
+            await message.answer("❌ صفحه روبینو پیدا نشد.")
+            return
+        account.setdefault("settings", {}).update({"window_limit": limit, "window_hours": hours})
+        ok, detail = await asyncio.to_thread(control.save_control, saved, "تغییر سقف انتشار صفحه روبینو")
+    await message.answer(
+        ("✅ " if ok else "❌ ") + f"سقف {html.escape(str(account.get('username') or target))}: <b>{limit}</b> ویدیو در هر <b>{hours}</b> ساعت\n"
+        + html.escape(str(detail)[:300])
+    )
