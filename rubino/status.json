@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:38:19+00:00",
+  "updated_at": "2026-12-15T22:38:24+00:00",
   "events": [
-    {
-      "id": "progress:a860d28614564728a5bb727a4df848b4:1:runflare_download:59",
-      "time": "2026-12-15T21:52:38+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 59%",
-      "job_id": "a860d28614564728a5bb727a4df848b4",
-      "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
-      "stage": "runflare_download",
-      "percent": 59,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a860d28614564728a5bb727a4df848b4:1:runflare_download:61",
       "time": "2026-12-15T21:52:42+00:00",
@@ -1837,6 +1825,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "76323ba926065ddfa20e096a092e427c",
+      "time": "2026-12-15T22:38:24+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b21c13766e3cea599a83484 قطعی شد. سهم این صفحه: 2/۸ در ۶ ساعت؛ باقی‌مانده: 6/۸.",
+      "title": "بهترین اینچنت ماینکرفت!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/sPeZl78eh5c.mp4",
+      "rubino_url": "https://rubika.ir/post/jHeQxLiQhz",
+      "date": "2026-12-15T22:38:11+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=sPeZl78eh5c",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b21c13766e3cea599a83484",
+      "youtube_id": "sPeZl78eh5c",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 2,
+      "remaining_uploads_6h": 6,
+      "next_upload_slot_at": null,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b21c13766e3cea599a83484",
+      "verification_method": "profile_feed",
+      "job_id": "e574ccb6493652c086a3d73e5427eb45"
     }
   ],
   "progress": {
