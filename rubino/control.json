@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T14:26:34+00:00",
+  "updated_at": "2026-12-15T20:44:38+00:00",
   "global": {
     "preferred_quality": 1080,
     "batch_limit": 8,
@@ -172,7 +172,7 @@
     {
       "id": "6c070cc601ba4a55b7fea4475b8538bb",
       "type": "upload_video",
-      "status": "queued",
+      "status": "failed",
       "account_id": "77d50e6c88",
       "youtube_url": "https://youtube.com/shorts/lGx5uf4ga9Y?is=qKA2JIGfo2lzHr1m",
       "youtube_id": "lGx5uf4ga9Y",
@@ -183,7 +183,9 @@
       "quality": 1920,
       "post_format": "Reels",
       "publish_mode": "post",
-      "created_at": "2026-12-15T14:26:34+00:00"
+      "created_at": "2026-12-15T14:26:34+00:00",
+      "prepare_attempts": 1,
+      "prepare_error": "DownloadError: ERROR: [youtube] lGx5uf4ga9Y: Video unavailable. This content isn’t available."
     }
   ],
   "resume_token": "fabc8c2141b14d16bb5e20f1a1df0692",
