@@ -1,25 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:07:44+00:00",
+  "updated_at": "2026-12-15T23:07:49+00:00",
   "events": [
-    {
-      "id": "1c92039915b54400ae055ce18b22213a",
-      "time": "2026-12-15T22:32:40+00:00",
-      "type": "uncertain",
-      "message": "⚠️ نتیجه هنوز تأیید نشده؛ این به معنی اثباتِ منتشرنشدن نیست. YouTube ID Aa2DLrYHJUQ برای همین صفحه قفل شد؛ ارسال تکراری ممنوع و ویدیوهای دیگر در حال ادامه‌اند.",
-      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Aa2DLrYHJUQ.mp4",
-      "youtube_url": "https://www.youtube.com/watch?v=Aa2DLrYHJUQ",
-      "rubino": "@topplayer_asli",
-      "publish_mode": "post",
-      "job_id": "cd910a1b44335806b8dd31ed9029152d",
-      "youtube_id": "Aa2DLrYHJUQ",
-      "returned_item_id": null,
-      "returned_id_is_verified": false,
-      "verification_status": "unknown",
-      "verification_checks": 8,
-      "retry_blocked": true
-    },
     {
       "id": "progress:e574ccb6493652c086a3d73e5427eb45:1:runflare_download:0",
       "time": "2026-12-15T22:34:58+00:00",
@@ -1833,6 +1815,18 @@
       "percent": 30,
       "attempt": 2,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:cd910a1b44335806b8dd31ed9029152d:2:runflare_download:33",
+      "time": "2026-12-15T23:07:49+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 33%",
+      "job_id": "cd910a1b44335806b8dd31ed9029152d",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "stage": "runflare_download",
+      "percent": 33,
+      "attempt": 2,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -1914,18 +1908,18 @@
       "job_id": "cd910a1b44335806b8dd31ed9029152d",
       "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
       "stage": "runflare_download",
-      "percent": 30,
-      "message": "دریافت فایل آماده از GitHub: 30%",
+      "percent": 33,
+      "message": "دریافت فایل آماده از GitHub: 33%",
       "attempt": 2,
       "retry_from": "rubino_preflight",
       "stages": {
         "runflare_download": {
-          "percent": 30,
-          "message": "دریافت فایل آماده از GitHub: 30%",
-          "updated_at": "2026-12-15T23:07:44+00:00"
+          "percent": 33,
+          "message": "دریافت فایل آماده از GitHub: 33%",
+          "updated_at": "2026-12-15T23:07:49+00:00"
         }
       },
-      "updated_at": "2026-12-15T23:07:44+00:00"
+      "updated_at": "2026-12-15T23:07:49+00:00"
     },
     "e574ccb6493652c086a3d73e5427eb45": {
       "job_id": "e574ccb6493652c086a3d73e5427eb45",
