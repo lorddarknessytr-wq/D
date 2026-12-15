@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T11:45:12+00:00",
+  "updated_at": "2026-12-15T11:46:30+00:00",
   "global": {
     "preferred_quality": 1080,
     "batch_limit": 8,
@@ -37,39 +37,6 @@
     }
   ],
   "jobs": [
-    {
-      "id": "f243aa213d3d4affad5ccff0d11765ff",
-      "type": "upload_video",
-      "status": "published",
-      "account_id": "77d50e6c88",
-      "youtube_url": "https://www.youtube.com/watch?v=a_ubfDu-kEg",
-      "youtube_id": "a_ubfDu-kEg",
-      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
-      "channel_slug": "barbariio",
-      "channel_handle": "@Barbariio",
-      "quality": 1080,
-      "post_format": "Reels",
-      "publish_mode": "post",
-      "created_at": "2026-12-13T16:10:43+00:00",
-      "final_caption": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
-      "file_name": "a_ubfDu-kEg.mp4",
-      "file_path": "rubino/barbariio/a_ubfDu-kEg.mp4",
-      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/rubino/barbariio/a_ubfDu-kEg.mp4",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/rubino/barbariio/a_ubfDu-kEg.mp4",
-      "sha256": "e8bdace062b5b73d05fe81f2df1da79ace38ee3d48c2541f03f1338a6e003d2c",
-      "size_bytes": 35708679,
-      "requested_quality": 1920,
-      "video_width": 1080,
-      "video_height": 1920,
-      "video_duration": 84,
-      "prepared_at": "2026-12-13T16:11:23+00:00",
-      "prepare_attempts": 1,
-      "publish_rejected": true,
-      "manual_recovery_requested_at": "2026-12-14T14:42:12+00:00",
-      "failed_at": "2026-12-14T13:42:32+00:00",
-      "published_at": "2026-12-14T14:47:53+00:00"
-    },
     {
       "id": "c48e0d49a5ca415bb915e8ae88b0ebc0",
       "type": "upload_video",
@@ -193,6 +160,13 @@
       "job_id": "f243aa213d3d4affad5ccff0d11765ff",
       "confirmation": "owner_checked_not_published",
       "created_at": "2026-12-14T14:42:12+00:00"
+    },
+    {
+      "id": "2a76ec85b198493da4734bf9cfadb202",
+      "action": "clear_uploaded_history",
+      "confirmation": "owner_confirmed_clear_uploaded_history",
+      "issued_at": "2026-12-15T11:46:30+00:00",
+      "requested_by": "7379949679"
     }
   ]
 }
