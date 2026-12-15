@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T12:23:19+00:00",
+  "updated_at": "2026-12-15T12:23:24+00:00",
   "events": [
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:2:rubino_verify:60",
@@ -1550,6 +1550,18 @@
       "percent": 40,
       "attempt": 2,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:cf7fe048ec804116830729ab82bde7a1:2:rubino_preflight:100",
+      "time": "2026-12-15T12:23:24+00:00",
+      "type": "progress",
+      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "job_id": "cf7fe048ec804116830729ab82bde7a1",
+      "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
+      "stage": "rubino_preflight",
+      "percent": 100,
+      "attempt": 2,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -1626,8 +1638,8 @@
       "job_id": "cf7fe048ec804116830729ab82bde7a1",
       "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
       "stage": "rubino_preflight",
-      "percent": 40,
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "percent": 100,
+      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
       "attempt": 2,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -1637,12 +1649,12 @@
           "updated_at": "2026-12-15T12:23:04+00:00"
         },
         "rubino_preflight": {
-          "percent": 40,
-          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-          "updated_at": "2026-12-15T12:23:19+00:00"
+          "percent": 100,
+          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+          "updated_at": "2026-12-15T12:23:24+00:00"
         }
       },
-      "updated_at": "2026-12-15T12:23:19+00:00"
+      "updated_at": "2026-12-15T12:23:24+00:00"
     }
   }
 }
