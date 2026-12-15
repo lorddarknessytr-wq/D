@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:18:42+00:00",
+  "updated_at": "2026-12-15T21:18:54+00:00",
   "events": [
-    {
-      "id": "33bad868c1d7582d88c49bea17e404ae",
-      "time": "2026-12-14T14:47:01+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b20013b94c88eb5bc3e1c84 قطعی شد. سهم این صفحه: 1/۸ در ۶ ساعت؛ باقی‌مانده: 7/۸.",
-      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "rubino": "@BarBariio_yt",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/rubino/barbariio/a_ubfDu-kEg.mp4",
-      "rubino_url": "https://rubika.ir/post/nkzarxwXnZ",
-      "date": "2026-12-14T14:46:49+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=a_ubfDu-kEg",
-      "quality": 1080,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b20013b94c88eb5bc3e1c84",
-      "youtube_id": "a_ubfDu-kEg",
-      "account_id": "77d50e6c88",
-      "page_key": "page:barbariio_yt",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 7,
-      "next_upload_slot_at": null,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b20013b94c88eb5bc3e1c84",
-      "verification_method": "profile_feed",
-      "job_id": "f243aa213d3d4affad5ccff0d11765ff"
-    },
     {
       "id": "b77e1b9528104547af6264d003ca283c",
       "time": "2026-12-14T14:48:41+00:00",
@@ -1814,6 +1787,18 @@
       "percent": 37,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:69d5962bf08649c299d7e8640c5f552b:1:runflare_download:41",
+      "time": "2026-12-15T21:18:54+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 41%",
+      "job_id": "69d5962bf08649c299d7e8640c5f552b",
+      "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
+      "stage": "runflare_download",
+      "percent": 41,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1976,18 +1961,18 @@
       "job_id": "69d5962bf08649c299d7e8640c5f552b",
       "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
       "stage": "runflare_download",
-      "percent": 37,
-      "message": "دریافت فایل آماده از GitHub: 37%",
+      "percent": 41,
+      "message": "دریافت فایل آماده از GitHub: 41%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 37,
-          "message": "دریافت فایل آماده از GitHub: 37%",
-          "updated_at": "2026-12-15T21:18:42+00:00"
+          "percent": 41,
+          "message": "دریافت فایل آماده از GitHub: 41%",
+          "updated_at": "2026-12-15T21:18:54+00:00"
         }
       },
-      "updated_at": "2026-12-15T21:18:42+00:00"
+      "updated_at": "2026-12-15T21:18:54+00:00"
     }
   }
 }
