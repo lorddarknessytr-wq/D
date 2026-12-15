@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "barbariio",
-  "updated_at": "2026-12-15T13:12:50+00:00",
+  "updated_at": "2026-12-15T21:16:40+00:00",
   "videos": [
     {
       "youtube_id": "a_ubfDu-kEg",
@@ -37,21 +37,21 @@
       "final_caption": "میتونم از وسطش رد بشم؟😂🔥 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "post_format": "Reels",
-      "date": "2026-12-15T09:03:34+00:00",
+      "date": "2026-12-15T21:16:40+00:00",
       "upload_date": "20261213",
       "upload_timestamp": 1797157833,
       "description": "",
       "youtube_url": "https://youtube.com/shorts/lGx5uf4ga9Y?is=qKA2JIGfo2lzHr1m",
-      "quality": 360,
-      "requested_quality": 1080,
+      "quality": 1920,
+      "requested_quality": 1920,
       "video_width": 1080,
       "video_height": 1920,
       "video_duration": 38,
       "youtube_channel_title": "Barbari",
       "channel_handle": "@Barbariio",
-      "size_bytes": 2903563,
-      "sha256": "b8cbdcb293bf45e22ac50a42b299e8fd943cb997e08254afbe36545584d0abb5",
-      "job_id": "cf7fe048ec804116830729ab82bde7a1"
+      "size_bytes": 22611132,
+      "sha256": "dc71f2e0691d6b86bd0084fc3aab0ba60ef4d7b8c65c68a9bf1b0c7c65f473cb",
+      "job_id": "69d5962bf08649c299d7e8640c5f552b"
     },
     {
       "youtube_id": "GX77Pgq3YPI",
