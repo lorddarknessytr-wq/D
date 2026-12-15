@@ -340,6 +340,14 @@ def _run_ytdlp(
                     list(_FALLBACK_CLIENT_SETS[client_idx - 1]),
                 )
                 continue
+            if (
+                client_idx >= len(_FALLBACK_CLIENT_SETS)
+                and ("http error 403" in diagnostic_text or "failed to extract any player response" in diagnostic_text)
+            ):
+                # Every client was refused: the runner IP is being blocked. Pause briefly
+                # instead of hammering YouTube (which prolongs the block).
+                _WORKING_CLIENT_IDX = 0
+                _extend_youtube_cooldown(180, "all YouTube player clients returned 403")
 
             if _is_rate_limit_error(exc, attempt_warnings):
                 if rate_retries_used >= rate_retry_count:
