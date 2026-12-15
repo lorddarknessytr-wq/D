@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:22:50+00:00",
+  "updated_at": "2026-12-15T21:22:57+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -311,7 +311,6 @@
       "sha256": "dc71f2e0691d6b86bd0084fc3aab0ba60ef4d7b8c65c68a9bf1b0c7c65f473cb",
       "size_bytes": 22611132,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "میتونم از وسطش رد بشم؟😂🔥 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@barbariio_yt",
@@ -358,7 +357,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-15T21:22:50+00:00",
       "verified_item_id": "6b21af91f912ff0521a1fb46",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "523caccbb7db591fa0cf9d689359b545",
+      "completion_notified": false
     }
   },
   "channels": {},
