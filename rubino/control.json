@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:15:33+00:00",
+  "updated_at": "2026-12-15T21:16:46+00:00",
   "global": {
     "preferred_quality": 1080,
     "batch_limit": 8,
@@ -27,7 +27,7 @@
     {
       "id": "69d5962bf08649c299d7e8640c5f552b",
       "type": "upload_video",
-      "status": "queued",
+      "status": "ready",
       "account_id": "7ccd648194",
       "youtube_url": "https://youtube.com/shorts/lGx5uf4ga9Y?is=qKA2JIGfo2lzHr1m",
       "youtube_id": "lGx5uf4ga9Y",
@@ -38,7 +38,21 @@
       "quality": 1920,
       "post_format": "Reels",
       "publish_mode": "post",
-      "created_at": "2026-12-15T21:15:33+00:00"
+      "created_at": "2026-12-15T21:15:33+00:00",
+      "description": "",
+      "final_caption": "میتونم از وسطش رد بشم؟😂🔥 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "file_name": "lGx5uf4ga9Y.mp4",
+      "file_path": "downloads/rubino/barbariio/lGx5uf4ga9Y.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/lGx5uf4ga9Y.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/lGx5uf4ga9Y.mp4",
+      "sha256": "dc71f2e0691d6b86bd0084fc3aab0ba60ef4d7b8c65c68a9bf1b0c7c65f473cb",
+      "size_bytes": 22611132,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 38,
+      "prepared_at": "2026-12-15T21:16:46+00:00",
+      "prepare_attempts": 1
     }
   ],
   "resume_token": null
