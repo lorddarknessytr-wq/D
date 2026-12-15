@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:18:21+00:00",
+  "updated_at": "2026-12-15T22:18:28+00:00",
   "events": [
     {
       "id": "progress:a860d28614564728a5bb727a4df848b4:1:runflare_download:0",
@@ -892,6 +892,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e93a2a5d9110597fbd20d373c43c822d:1:rubino_preflight:0",
+      "time": "2026-12-15T22:18:28+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "e93a2a5d9110597fbd20d373c43c822d",
+      "title": "چه عددی بدست اوردی؟ 😂",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -935,9 +947,9 @@
     "e93a2a5d9110597fbd20d373c43c822d": {
       "job_id": "e93a2a5d9110597fbd20d373c43c822d",
       "title": "چه عددی بدست اوردی؟ 😂",
-      "stage": "runflare_download",
-      "percent": 100,
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -945,9 +957,14 @@
           "percent": 100,
           "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
           "updated_at": "2026-12-15T22:18:21+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-15T22:18:28+00:00"
         }
       },
-      "updated_at": "2026-12-15T22:18:21+00:00"
+      "updated_at": "2026-12-15T22:18:28+00:00"
     }
   }
 }
