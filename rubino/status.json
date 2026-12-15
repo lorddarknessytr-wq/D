@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:17:30+00:00",
+  "updated_at": "2026-12-15T13:17:53+00:00",
   "events": [
-    {
-      "id": "progress:f243aa213d3d4affad5ccff0d11765ff:3:runflare_download:55",
-      "time": "2026-12-14T14:44:15+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 55%",
-      "job_id": "f243aa213d3d4affad5ccff0d11765ff",
-      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "stage": "runflare_download",
-      "percent": 55,
-      "attempt": 3,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:3:runflare_download:58",
       "time": "2026-12-14T14:44:19+00:00",
@@ -1814,6 +1802,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:08a9536b5e0354ad87058607a1576859:1:rubino_upload:90",
+      "time": "2026-12-15T13:17:53+00:00",
+      "type": "progress",
+      "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: TypeError: 'NoneType' object is not subscriptable",
+      "job_id": "08a9536b5e0354ad87058607a1576859",
+      "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
+      "stage": "rubino_upload",
+      "percent": 90,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1959,8 +1959,8 @@
       "job_id": "08a9536b5e0354ad87058607a1576859",
       "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
       "stage": "rubino_upload",
-      "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "percent": 90,
+      "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: TypeError: 'NoneType' object is not subscriptable",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -1975,12 +1975,12 @@
           "updated_at": "2026-12-15T13:17:23+00:00"
         },
         "rubino_upload": {
-          "percent": 0,
-          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-          "updated_at": "2026-12-15T13:17:30+00:00"
+          "percent": 90,
+          "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: TypeError: 'NoneType' object is not subscriptable",
+          "updated_at": "2026-12-15T13:17:53+00:00"
         }
       },
-      "updated_at": "2026-12-15T13:17:30+00:00"
+      "updated_at": "2026-12-15T13:17:53+00:00"
     }
   }
 }
