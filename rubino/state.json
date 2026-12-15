@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T23:10:09+00:00",
+  "updated_at": "2026-12-15T23:10:35+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 3,
@@ -143,7 +143,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "cd910a1b44335806b8dd31ed9029152d": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-15T22:25:12+00:00",
       "event_key": "cd910a1b44335806b8dd31ed9029152d",
       "account_id": "de74cf61db",
@@ -152,7 +152,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=Aa2DLrYHJUQ",
       "final_caption": "کمیاب ترین دراپ ماینکرفت چیه؟!",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-15T23:06:39+00:00",
+      "updated_at": "2026-12-15T23:10:35+00:00",
       "runflare_attempts": 2,
       "download_attempts": 2,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/Aa2DLrYHJUQ.mp4",
@@ -167,14 +167,16 @@
       "profile_id": "6b0c514ec13563c308fed074",
       "preflight_post_ids": [
         "6b0c514ec13563c308fed074",
-        "6b21bcd894382cf967a767de"
+        "6b21bcd894382cf967a767de",
+        "6b21c13766e3cea599a83484",
+        "6b21c7b2c4bd8cd37ef7ea2f"
       ],
       "preflight_story_ids": [],
-      "publish_started_at": "2026-12-15T22:29:28+00:00",
-      "publish_started_epoch": 1797373768.7192686,
-      "verification_checks": 8,
-      "verification_last_check": "2026-12-15T22:32:28+00:00",
-      "preflight_completed_at": "2026-12-15T22:29:28+00:00",
+      "publish_started_at": "2026-12-15T23:10:35+00:00",
+      "publish_started_epoch": 1797376235.5505927,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-15T23:10:35+00:00",
       "reservation_key": "topplayer_asli:Aa2DLrYHJUQ",
       "publish_error": "TypeError: 'NoneType' object is not subscriptable",
       "publish_traceback": "Traceback (most recent call last):\n  File \"/app/rubino_bridge.py\", line 1214, in _publish\n    result = self.rubino.add_post(\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 212, in wrapper\n    return _run_sync(coro)\n           ^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 150, in _run_sync\n    return _sync_loop.run(coro)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 67, in run\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 456, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/app/maxrubika/rubino/add_post.py\", line 143, in add_post\n    main_upload = await self.upload_file(file, file_type, my_profile=my_profile)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/rubino/upload_file.py\", line 110, in upload_file\n    'hash_file_receive': final_packet[\"data\"][\"hash_file_receive\"]\n                         ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\nTypeError: 'NoneType' object is not subscriptable\n",
@@ -407,6 +409,17 @@
       "rubino_url": "https://rubika.ir/post/MronraTJMJ",
       "publish_mode": "post",
       "verified_at": "2026-12-15T23:05:43+00:00"
+    },
+    "topplayer_asli:Aa2DLrYHJUQ": {
+      "job_id": "cd910a1b44335806b8dd31ed9029152d",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "Aa2DLrYHJUQ",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "caption_hash": "fd6093266e17b8ba631d33dca5662c9ea1417aaaf12cff03a5cef367f68d5a3c",
+      "sha256": "5206e8e50983149c1d38e66e1431c90a9391d5f880a34061013641ddab8eef5e",
+      "status": "publishing",
+      "updated_at": "2026-12-15T23:10:35+00:00"
     }
   },
   "applied_recovery_actions": [
