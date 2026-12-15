@@ -1,25 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:34:02+00:00",
+  "updated_at": "2026-12-15T23:34:07+00:00",
   "events": [
-    {
-      "id": "687f270ed8ad45f0a719fb3c5a545321",
-      "time": "2026-12-15T22:47:27+00:00",
-      "type": "uncertain",
-      "message": "⚠️ نتیجه هنوز تأیید نشده؛ این به معنی اثباتِ منتشرنشدن نیست. YouTube ID el9aVQm1UA8 برای همین صفحه قفل شد؛ ارسال تکراری ممنوع و ویدیوهای دیگر در حال ادامه‌اند.",
-      "title": "نباید اینطوری میشد!",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/el9aVQm1UA8.mp4",
-      "youtube_url": "https://www.youtube.com/watch?v=el9aVQm1UA8",
-      "rubino": "@topplayer_asli",
-      "publish_mode": "post",
-      "job_id": "a4a4fa166523578e953552250765f3ef",
-      "youtube_id": "el9aVQm1UA8",
-      "returned_item_id": null,
-      "returned_id_is_verified": false,
-      "verification_status": "unknown",
-      "verification_checks": 8,
-      "retry_blocked": true
-    },
     {
       "id": "manual-recovery-1450c428ae8f4c49b5e2d99cc0e8ef3b",
       "time": "2026-12-15T23:01:24+00:00",
@@ -1813,6 +1795,18 @@
       "percent": 40,
       "attempt": 3,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:cd910a1b44335806b8dd31ed9029152d:3:rubino_preflight:100",
+      "time": "2026-12-15T23:34:07+00:00",
+      "type": "progress",
+      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "job_id": "cd910a1b44335806b8dd31ed9029152d",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "stage": "rubino_preflight",
+      "percent": 100,
+      "attempt": 3,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -1894,8 +1888,8 @@
       "job_id": "cd910a1b44335806b8dd31ed9029152d",
       "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
       "stage": "rubino_preflight",
-      "percent": 40,
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "percent": 100,
+      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
       "attempt": 3,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -1905,12 +1899,12 @@
           "updated_at": "2026-12-15T23:33:41+00:00"
         },
         "rubino_preflight": {
-          "percent": 40,
-          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-          "updated_at": "2026-12-15T23:34:02+00:00"
+          "percent": 100,
+          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+          "updated_at": "2026-12-15T23:34:07+00:00"
         }
       },
-      "updated_at": "2026-12-15T23:34:02+00:00"
+      "updated_at": "2026-12-15T23:34:07+00:00"
     },
     "e574ccb6493652c086a3d73e5427eb45": {
       "job_id": "e574ccb6493652c086a3d73e5427eb45",
