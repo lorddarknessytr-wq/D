@@ -4,7 +4,7 @@
     "77d50e6c88:UC5Mh7pyEugsGMEXvtz2cMCw": {
       "last_video_id": "GX77Pgq3YPI",
       "seed_video_id": "a_ubfDu-kEg",
-      "last_scan": 1797336336,
+      "last_scan": 1797337115,
       "warned_seed_missing": false,
       "last_error": null,
       "needs_manual_recovery": false,
@@ -34,15 +34,15 @@
           "job_id": "e9ea7466af34517586f75b6508db7a64"
         }
       ],
-      "last_successful_scan": 1797336336,
+      "last_successful_scan": 1797337115,
       "monitor_version": 1,
       "pending_videos": [],
       "seed_upload_timestamp": 1797206399,
       "seed_upload_timestamp_video_id": "a_ubfDu-kEg",
       "last_video_timestamp": 1797206399,
-      "startup_scan_boot_id": "0cd05eb4ed9e4a89a2d94195ba1928e6",
+      "startup_scan_boot_id": "00dc055e5ebc4aa49f254606ad8a221d",
       "seed_recovery_version": 3
     }
   },
-  "updated_at": "2026-12-15T12:05:40+00:00"
+  "updated_at": "2026-12-15T12:18:40+00:00"
 }
