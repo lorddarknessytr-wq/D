@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T09:04:30+00:00",
+  "updated_at": "2026-12-15T09:04:41+00:00",
   "events": [
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:2:rubino_verify:60",
@@ -1297,6 +1297,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cf7fe048ec804116830729ab82bde7a1:1:rubino_upload:90",
+      "time": "2026-12-15T09:04:41+00:00",
+      "type": "progress",
+      "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: TypeError",
+      "job_id": "cf7fe048ec804116830729ab82bde7a1",
+      "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
+      "stage": "rubino_upload",
+      "percent": 90,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1373,8 +1385,8 @@
       "job_id": "cf7fe048ec804116830729ab82bde7a1",
       "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
       "stage": "rubino_upload",
-      "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "percent": 90,
+      "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: TypeError",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -1389,12 +1401,12 @@
           "updated_at": "2026-12-15T09:04:22+00:00"
         },
         "rubino_upload": {
-          "percent": 0,
-          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-          "updated_at": "2026-12-15T09:04:30+00:00"
+          "percent": 90,
+          "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: TypeError",
+          "updated_at": "2026-12-15T09:04:41+00:00"
         }
       },
-      "updated_at": "2026-12-15T09:04:30+00:00"
+      "updated_at": "2026-12-15T09:04:41+00:00"
     }
   }
 }
