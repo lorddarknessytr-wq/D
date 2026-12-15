@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:13:39+00:00",
+  "updated_at": "2026-12-15T23:13:47+00:00",
   "events": [
-    {
-      "id": "progress:a4a4fa166523578e953552250765f3ef:1:runflare_download:16",
-      "time": "2026-12-15T22:41:16+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 16%",
-      "job_id": "a4a4fa166523578e953552250765f3ef",
-      "title": "نباید اینطوری میشد!",
-      "stage": "runflare_download",
-      "percent": 16,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a4a4fa166523578e953552250765f3ef:1:runflare_download:19",
       "time": "2026-12-15T22:41:21+00:00",
@@ -1812,6 +1800,24 @@
       "percent": 97,
       "attempt": 2,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "ecdb5eb2d15b465cbf268ee9819c3295",
+      "time": "2026-12-15T23:13:47+00:00",
+      "type": "uncertain",
+      "message": "⚠️ نتیجه هنوز تأیید نشده؛ این به معنی اثباتِ منتشرنشدن نیست. YouTube ID Aa2DLrYHJUQ برای همین صفحه قفل شد؛ ارسال تکراری ممنوع و ویدیوهای دیگر در حال ادامه‌اند.",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Aa2DLrYHJUQ.mp4",
+      "youtube_url": "https://www.youtube.com/watch?v=Aa2DLrYHJUQ",
+      "rubino": "@topplayer_asli",
+      "publish_mode": "post",
+      "job_id": "cd910a1b44335806b8dd31ed9029152d",
+      "youtube_id": "Aa2DLrYHJUQ",
+      "returned_item_id": null,
+      "returned_id_is_verified": false,
+      "verification_status": "unknown",
+      "verification_checks": 8,
+      "retry_blocked": true
     }
   ],
   "progress": {
