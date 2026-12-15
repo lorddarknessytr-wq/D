@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:44:15+00:00",
+  "updated_at": "2026-12-15T22:44:36+00:00",
   "events": [
-    {
-      "id": "progress:e93a2a5d9110597fbd20d373c43c822d:1:runflare_download:70",
-      "time": "2026-12-15T22:17:42+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 70%",
-      "job_id": "e93a2a5d9110597fbd20d373c43c822d",
-      "title": "چه عددی بدست اوردی؟ 😂",
-      "stage": "runflare_download",
-      "percent": 70,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e93a2a5d9110597fbd20d373c43c822d:1:runflare_download:76",
       "time": "2026-12-15T22:17:47+00:00",
@@ -1837,6 +1825,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a4a4fa166523578e953552250765f3ef:1:rubino_upload:90",
+      "time": "2026-12-15T22:44:36+00:00",
+      "type": "progress",
+      "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: TypeError: 'NoneType' object is not subscriptable",
+      "job_id": "a4a4fa166523578e953552250765f3ef",
+      "title": "نباید اینطوری میشد!",
+      "stage": "rubino_upload",
+      "percent": 90,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1987,8 +1987,8 @@
       "job_id": "a4a4fa166523578e953552250765f3ef",
       "title": "نباید اینطوری میشد!",
       "stage": "rubino_upload",
-      "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "percent": 90,
+      "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: TypeError: 'NoneType' object is not subscriptable",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -2003,12 +2003,12 @@
           "updated_at": "2026-12-15T22:44:07+00:00"
         },
         "rubino_upload": {
-          "percent": 0,
-          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-          "updated_at": "2026-12-15T22:44:15+00:00"
+          "percent": 90,
+          "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: TypeError: 'NoneType' object is not subscriptable",
+          "updated_at": "2026-12-15T22:44:36+00:00"
         }
       },
-      "updated_at": "2026-12-15T22:44:15+00:00"
+      "updated_at": "2026-12-15T22:44:36+00:00"
     }
   }
 }
