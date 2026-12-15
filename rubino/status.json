@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T09:14:39+00:00",
+  "updated_at": "2026-12-15T11:46:49+00:00",
   "events": [
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:2:rubino_verify:60",
@@ -1450,6 +1450,15 @@
       "returned_item_id": null,
       "returned_id_is_verified": false,
       "retry_blocked": true
+    },
+    {
+      "id": "clear-uploaded-history-2a76ec85b198493da4734bf9cfadb202",
+      "time": "2026-12-15T11:46:49+00:00",
+      "type": "warning",
+      "message": "🧹 مالک سابقهٔ انتشارهای تأییدشده را پاک کرد؛ قفل‌های انتشار نامشخص/فعال حفظ شدند. ledger=2, reservations=1, jobs=1.",
+      "removed_ledger": 2,
+      "removed_reservations": 1,
+      "removed_jobs": 1
     }
   ],
   "progress": {
