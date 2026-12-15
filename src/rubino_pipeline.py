@@ -1736,8 +1736,8 @@ async def _sync_completed_and_find_work(bot: Any) -> tuple[dict[str, Any], dict[
         item for item in jobs
         if item.get("status") == "queued" and retry_is_due(item)
     ]
-    if (os.getenv("RUBINO_QUEUE_ORDER", "newest") or "newest").strip().lower() == "newest":
-        # Newest queued video first (ISO timestamps sort chronologically).
+    if (os.getenv("RUBINO_QUEUE_ORDER", "oldest") or "oldest").strip().lower() == "newest":
+        # Opt-in only: newest queued video first. Default keeps the queue oldest -> newest.
         due_jobs.sort(key=lambda item: str(item.get("created_at") or ""), reverse=True)
     next_job = due_jobs[0] if due_jobs else None
     return control, remote_state, next_job

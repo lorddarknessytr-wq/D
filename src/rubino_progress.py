@@ -119,7 +119,12 @@ def render_progress(
         if detail:
             lines.append(escape(str(detail)[:350]))
     else:
-        lines = ["🔄 <b>در حال انجام</b>", f"ویدیو: {safe_title}"]
+        if current_stage == "queued":
+            lines = ["⏳ <b>در صف انتظار</b>", f"ویدیو: {safe_title}"]
+        elif current_stage == "unknown":
+            lines = ["⚠️ <b>نتیجه انتشار هنوز تأیید نشده</b>", f"ویدیو: {safe_title}"]
+        else:
+            lines = ["🔄 <b>در حال انجام</b>", f"ویدیو: {safe_title}"]
         display_stage = "rubino_verify" if current_stage == "unknown" else current_stage
         label = _STAGE_LABELS.get(display_stage, "در حال پردازش")
         safe_percent = max(0, min(100, int(percent)))

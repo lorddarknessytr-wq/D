@@ -317,6 +317,18 @@ def _run_ytdlp(
                     "YouTube returned thumbnails but no actual media stream (HTTP 403/PO-token/IP restriction). " + detail
                 ) from exc
 
+            if (
+                not _is_rate_limit_error(exc, attempt_warnings)
+                and ("po token" in diagnostic_text or "potokenerror" in diagnostic_text)
+                and client_idx < len(_FALLBACK_CLIENT_SETS)
+            ):
+                client_idx += 1
+                logger.warning(
+                    "YouTube rejected the PO token for the selected stream; retrying with fallback player clients %s",
+                    list(_FALLBACK_CLIENT_SETS[client_idx - 1]),
+                )
+                continue
+
             if _is_rate_limit_error(exc, attempt_warnings):
                 if rate_retries_used >= rate_retry_count:
                     warning_text = " | ".join(all_warnings[-5:])
