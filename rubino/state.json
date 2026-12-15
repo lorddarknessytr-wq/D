@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T21:49:50+00:00",
+  "updated_at": "2026-12-15T21:50:57+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -15,7 +15,21 @@
   "pause_reason_code": null,
   "resume_token": null,
   "seen_resume_token": null,
-  "jobs": {},
+  "jobs": {
+    "a860d28614564728a5bb727a4df848b4": {
+      "status": "downloading",
+      "created_at": "2026-12-15T21:50:56+00:00",
+      "event_key": "a860d28614564728a5bb727a4df848b4",
+      "account_id": "cc200492f7",
+      "youtube_id": "FRXMqq8N-m4",
+      "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
+      "youtube_url": "https://youtube.com/shorts/FRXMqq8N-m4?is=LvNlziMImETZ0k6X",
+      "final_caption": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:barbariio_yt",
+      "updated_at": "2026-12-15T21:50:57+00:00",
+      "runflare_attempts": 1
+    }
+  },
   "channels": {},
   "published_videos": {},
   "caption_duplicates": {},
