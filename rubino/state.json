@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T20:30:00+00:00",
+  "updated_at": "2026-12-15T09:03:41+00:00",
   "paused": false,
   "pause_reason": null,
-  "batch_count": 1,
+  "batch_count": 0,
   "resume_token": "fabc8c2141b14d16bb5e20f1a1df0692",
   "seen_resume_token": "fabc8c2141b14d16bb5e20f1a1df0692",
   "jobs": {
@@ -165,6 +165,19 @@
       "verification_last_check_epoch": 1797256103.1613173,
       "verification_result": "not_found_after_rechecks",
       "note": "برای جلوگیری از انتشار تکراری، ارسال مجدد خودکار ممنوع ماند؛ مالک می‌تواند پس از بررسی دستی تأیید کند."
+    },
+    "cf7fe048ec804116830729ab82bde7a1": {
+      "status": "downloading",
+      "created_at": "2026-12-15T09:03:41+00:00",
+      "event_key": "cf7fe048ec804116830729ab82bde7a1",
+      "account_id": "77d50e6c88",
+      "youtube_id": "lGx5uf4ga9Y",
+      "youtube_url": "https://youtube.com/shorts/lGx5uf4ga9Y?is=qKA2JIGfo2lzHr1m",
+      "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
+      "final_caption": "میتونم از وسطش رد بشم؟😂🔥 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:barbariio_yt",
+      "updated_at": "2026-12-15T09:03:41+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
@@ -213,9 +226,7 @@
     }
   },
   "upload_windows": {
-    "page:barbariio_yt": [
-      1797259612.7473028
-    ]
+    "page:barbariio_yt": []
   },
   "paused_accounts": {},
   "window_limit": 8,
