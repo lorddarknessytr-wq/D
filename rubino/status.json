@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:06:20+00:00",
+  "updated_at": "2026-12-15T13:06:25+00:00",
   "events": [
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:2:rubino_verify:60",
@@ -1772,6 +1772,18 @@
       "percent": 32,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:81f02a57636c5a5b896997b52752b59b:1:runflare_download:41",
+      "time": "2026-12-15T13:06:25+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 41%",
+      "job_id": "81f02a57636c5a5b896997b52752b59b",
+      "title": "درس زندگی ماینکرفت💔 #shorts",
+      "stage": "runflare_download",
+      "percent": 41,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1880,18 +1892,18 @@
       "job_id": "81f02a57636c5a5b896997b52752b59b",
       "title": "درس زندگی ماینکرفت💔 #shorts",
       "stage": "runflare_download",
-      "percent": 32,
-      "message": "دریافت فایل آماده از GitHub: 32%",
+      "percent": 41,
+      "message": "دریافت فایل آماده از GitHub: 41%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 32,
-          "message": "دریافت فایل آماده از GitHub: 32%",
-          "updated_at": "2026-12-15T13:06:20+00:00"
+          "percent": 41,
+          "message": "دریافت فایل آماده از GitHub: 41%",
+          "updated_at": "2026-12-15T13:06:25+00:00"
         }
       },
-      "updated_at": "2026-12-15T13:06:20+00:00"
+      "updated_at": "2026-12-15T13:06:25+00:00"
     }
   }
 }
