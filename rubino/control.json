@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:16:56+00:00",
+  "updated_at": "2026-12-15T23:18:02+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -283,7 +283,10 @@
       "post_format": "Reels",
       "publish_mode": "post",
       "upload_date": "",
-      "created_at": "2026-12-15T22:15:12+00:00"
+      "created_at": "2026-12-15T22:15:12+00:00",
+      "prepare_attempts": 1,
+      "retry_after": 1797376862,
+      "prepare_error": "DownloadError: ERROR: [youtube] LBE9mwxFI1M: Video unavailable. This content isn’t available."
     },
     {
       "id": "2e6cd9193c5d5216b0c35cff75b557b0",
