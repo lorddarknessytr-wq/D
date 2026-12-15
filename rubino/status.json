@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:34:50+00:00",
+  "updated_at": "2026-12-15T23:36:03+00:00",
   "events": [
-    {
-      "id": "progress:a4a4fa166523578e953552250765f3ef:2:runflare_download:5",
-      "time": "2026-12-15T23:01:43+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 5%",
-      "job_id": "a4a4fa166523578e953552250765f3ef",
-      "title": "نباید اینطوری میشد!",
-      "stage": "runflare_download",
-      "percent": 5,
-      "attempt": 2,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:a4a4fa166523578e953552250765f3ef:2:runflare_download:8",
       "time": "2026-12-15T23:01:48+00:00",
@@ -1808,6 +1796,18 @@
       "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 60 ثانیه دیگر انجام می‌شود.",
       "job_id": "cd910a1b44335806b8dd31ed9029152d",
       "title": "کمیاب ترین دراپ ماینکرفت چیه؟!"
+    },
+    {
+      "id": "progress:cd910a1b44335806b8dd31ed9029152d:4:runflare_download:100",
+      "time": "2026-12-15T23:36:03+00:00",
+      "type": "progress",
+      "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
+      "job_id": "cd910a1b44335806b8dd31ed9029152d",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "stage": "runflare_download",
+      "percent": 100,
+      "attempt": 4,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -1888,29 +1888,19 @@
     "cd910a1b44335806b8dd31ed9029152d": {
       "job_id": "cd910a1b44335806b8dd31ed9029152d",
       "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
-      "stage": "retry",
-      "percent": 0,
-      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 60 ثانیه.",
-      "attempt": 3,
+      "stage": "runflare_download",
+      "percent": 100,
+      "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
+      "attempt": 4,
       "retry_from": "rubino_preflight",
       "stages": {
         "runflare_download": {
           "percent": 100,
-          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-          "updated_at": "2026-12-15T23:33:41+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-15T23:34:07+00:00"
-        },
-        "rubino_upload": {
-          "percent": 0,
-          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-          "updated_at": "2026-12-15T23:34:15+00:00"
+          "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
+          "updated_at": "2026-12-15T23:36:03+00:00"
         }
       },
-      "updated_at": "2026-12-15T23:34:45+00:00"
+      "updated_at": "2026-12-15T23:36:03+00:00"
     },
     "e574ccb6493652c086a3d73e5427eb45": {
       "job_id": "e574ccb6493652c086a3d73e5427eb45",
