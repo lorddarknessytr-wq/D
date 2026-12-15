@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T22:38:51+00:00",
+  "updated_at": "2026-12-15T22:40:40+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 2,
@@ -226,6 +226,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "a4a4fa166523578e953552250765f3ef": {
+      "status": "downloading",
+      "created_at": "2026-12-15T22:40:40+00:00",
+      "event_key": "a4a4fa166523578e953552250765f3ef",
+      "account_id": "de74cf61db",
+      "youtube_id": "el9aVQm1UA8",
+      "title": "نباید اینطوری میشد!",
+      "youtube_url": "https://www.youtube.com/watch?v=el9aVQm1UA8",
+      "final_caption": "نباید اینطوری میشد!",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-15T22:40:40+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
