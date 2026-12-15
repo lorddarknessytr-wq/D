@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:39:45+00:00",
+  "updated_at": "2026-12-15T23:39:55+00:00",
   "events": [
-    {
-      "id": "progress:a4a4fa166523578e953552250765f3ef:2:runflare_download:35",
-      "time": "2026-12-15T23:02:38+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 35%",
-      "job_id": "a4a4fa166523578e953552250765f3ef",
-      "title": "نباید اینطوری میشد!",
-      "stage": "runflare_download",
-      "percent": 35,
-      "attempt": 2,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:a4a4fa166523578e953552250765f3ef:2:runflare_download:38",
       "time": "2026-12-15T23:02:43+00:00",
@@ -1804,6 +1792,18 @@
       "percent": 100,
       "attempt": 5,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:cd910a1b44335806b8dd31ed9029152d:5:rubino_upload:0",
+      "time": "2026-12-15T23:39:55+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "cd910a1b44335806b8dd31ed9029152d",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "attempt": 5,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -1884,9 +1884,9 @@
     "cd910a1b44335806b8dd31ed9029152d": {
       "job_id": "cd910a1b44335806b8dd31ed9029152d",
       "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 5,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -1899,9 +1899,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-15T23:39:45+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-15T23:39:55+00:00"
         }
       },
-      "updated_at": "2026-12-15T23:39:45+00:00"
+      "updated_at": "2026-12-15T23:39:55+00:00"
     },
     "e574ccb6493652c086a3d73e5427eb45": {
       "job_id": "e574ccb6493652c086a3d73e5427eb45",
