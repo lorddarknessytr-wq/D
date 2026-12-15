@@ -27,6 +27,7 @@ from src.branding import branding_request_middleware
 from src.callbacks import callback_ack_middleware
 from src.config import TOKEN, validate_config
 from src.repository import flush_platform_states
+from src.rubino_control import load_control as load_rubino_control
 from src.rubino_control import router as rubino_router
 from src.rubino_admin import router as rubino_admin_router
 from src.rubino_progress import rubino_status_loop, run_pipeline_with_progress
@@ -67,6 +68,29 @@ async def main() -> None:
     dispatcher.include_router(rubino_admin_router)
     dispatcher.include_router(rubino_router)
     dispatcher.include_router(telegram_router)
+
+    # The runtime module replaces the ordinary pipeline loop with its own
+    # resilient dispatcher. Run the first YouTube discovery explicitly here,
+    # before starting that worker, so startup scanning cannot be skipped by
+    # a paused Runflare state or by the runtime loop's pending-upload gate.
+    try:
+        startup_control = await asyncio.to_thread(load_rubino_control)
+        logger.info("Starting immediate YouTube channel discovery before background workers")
+        await _rubino_pipeline._prepare_next_channel_job(bot, startup_control)
+        logger.info("Immediate YouTube channel discovery pass completed")
+    except asyncio.CancelledError:
+        raise
+    except Exception as exc:
+        logger.exception("Immediate YouTube channel discovery failed during startup")
+        try:
+            await _rubino_pipeline._notify_owner(
+                bot,
+                "❌ بررسی اولیه کانال یوتیوب هنگام روشن‌شدن ربات ناموفق بود.\n"
+                f"جزئیات: {type(exc).__name__}: {exc}"[:900],
+            )
+        except Exception:
+            logger.exception("Could not report startup scan failure to owner")
+
     watcher = asyncio.create_task(watcher_loop(bot), name="youtube-channel-watcher")
     state_flusher = asyncio.create_task(_state_flush_loop(), name="platform-state-flusher")
     rubino_status = asyncio.create_task(rubino_status_loop(bot), name="rubino-status-forwarder")
