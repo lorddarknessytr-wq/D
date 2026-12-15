@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T12:33:32+00:00",
+  "updated_at": "2026-12-15T13:05:55+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -157,6 +157,19 @@
       "publish_error": "TypeError: 'NoneType' object is not subscriptable",
       "publish_traceback": "Traceback (most recent call last):\n  File \"/app/rubino_bridge.py\", line 1209, in _publish\n    result = self.rubino.add_post(\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 212, in wrapper\n    return _run_sync(coro)\n           ^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 150, in _run_sync\n    return _sync_loop.run(coro)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 67, in run\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 456, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/app/maxrubika/rubino/add_post.py\", line 169, in add_post\n    cover_upload = await self.upload_file(thumbnail_file, 'Picture', my_profile=my_profile)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/rubino/upload_file.py\", line 110, in upload_file\n    'hash_file_receive': final_packet[\"data\"][\"hash_file_receive\"]\n                         ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\nTypeError: 'NoneType' object is not subscriptable\n",
       "error": "پس از ۱۲ بررسی موفق طی حداقل ۱۰ دقیقه، پست/استوری متناظر پیدا نشد؛ انتشار تأیید نشده است و ارسال مجدد خودکار انجام نمی‌شود."
+    },
+    "81f02a57636c5a5b896997b52752b59b": {
+      "status": "downloading",
+      "created_at": "2026-12-15T13:05:55+00:00",
+      "event_key": "81f02a57636c5a5b896997b52752b59b",
+      "account_id": "77d50e6c88",
+      "youtube_id": "GX77Pgq3YPI",
+      "title": "درس زندگی ماینکرفت💔 #shorts",
+      "youtube_url": "https://www.youtube.com/watch?v=GX77Pgq3YPI",
+      "final_caption": "درس زندگی ماینکرفت💔 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:barbariio_yt",
+      "updated_at": "2026-12-15T13:05:55+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
