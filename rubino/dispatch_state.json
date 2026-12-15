@@ -4,7 +4,7 @@
     "77d50e6c88:UC5Mh7pyEugsGMEXvtz2cMCw": {
       "last_video_id": "a_ubfDu-kEg",
       "seed_video_id": "a_ubfDu-kEg",
-      "last_scan": 1797300972,
+      "last_scan": 1797325163,
       "warned_seed_missing": false,
       "last_error": null,
       "needs_manual_recovery": false,
@@ -18,12 +18,15 @@
           "job_id": "e9ea7466af34517586f75b6508db7a64"
         }
       ],
-      "last_successful_scan": 1797300972,
+      "last_successful_scan": 1797325163,
       "monitor_version": 1,
-      "manual_scan_requested_at": 1797280144,
       "pending_videos": [],
-      "seed_upload_timestamp": 1797206399
+      "seed_upload_timestamp": 1797206399,
+      "seed_upload_timestamp_video_id": "a_ubfDu-kEg",
+      "last_video_timestamp": 1797206399,
+      "startup_scan_boot_id": "0499597b5d904d019335bab59c8165c5",
+      "seed_recovery_version": 3
     }
   },
-  "updated_at": "2026-12-15T02:16:16+00:00"
+  "updated_at": "2026-12-15T08:59:27+00:00"
 }
