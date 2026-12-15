@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T09:09:52+00:00",
+  "updated_at": "2026-12-15T11:28:23+00:00",
   "global": {
     "preferred_quality": 1080,
     "batch_limit": 8,
@@ -131,6 +131,25 @@
       "prepared_at": "2026-12-15T09:03:36+00:00",
       "prepare_attempts": 1,
       "error": "TypeError: 'NoneType' object is not subscriptable"
+    },
+    {
+      "id": "08a9536b5e0354ad87058607a1576859",
+      "attempt": 1,
+      "type": "upload_video",
+      "source": "youtube_channel",
+      "status": "queued",
+      "account_id": "77d50e6c88",
+      "youtube_url": "https://www.youtube.com/watch?v=FRXMqq8N-m4",
+      "youtube_id": "FRXMqq8N-m4",
+      "title": "ماینکرفت ولی دنیا حلقه ایه😂💍#shorts",
+      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "channel_slug": "barbariio",
+      "channel_handle": "@Barbariio",
+      "quality": 1920,
+      "post_format": "Reels",
+      "publish_mode": "post",
+      "upload_date": "",
+      "created_at": "2026-12-15T11:28:23+00:00"
     }
   ],
   "resume_token": "fabc8c2141b14d16bb5e20f1a1df0692",
