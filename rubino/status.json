@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T14:19:10+00:00",
+  "updated_at": "2026-12-15T14:19:18+00:00",
   "events": [
-    {
-      "id": "progress:f243aa213d3d4affad5ccff0d11765ff:3:runflare_download:99",
-      "time": "2026-12-14T14:45:26+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 99%",
-      "job_id": "f243aa213d3d4affad5ccff0d11765ff",
-      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "stage": "runflare_download",
-      "percent": 99,
-      "attempt": 3,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:3:rubino_preflight:0",
       "time": "2026-12-14T14:45:35+00:00",
@@ -1818,6 +1806,14 @@
       "percent": 100,
       "attempt": 3,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "f4e8e9335f944c9c80a9c5397ce2dbae",
+      "time": "2026-12-15T14:19:18+00:00",
+      "type": "error",
+      "message": "❌ دریافت فایل آماده یا انتشار ویدیوی cf7fe048ec804116830729ab82bde7a1 ناموفق بود: HTTPError: HTTP Error 404: Not Found",
+      "job_id": "cf7fe048ec804116830729ab82bde7a1",
+      "youtube_url": "https://youtube.com/shorts/lGx5uf4ga9Y?is=qKA2JIGfo2lzHr1m"
     }
   ],
   "progress": {
