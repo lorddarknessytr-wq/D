@@ -6,6 +6,7 @@ from unittest.mock import patch
 import src.downloader as downloader
 from src.downloader import (
     _common_options,
+    _display_resolution,
     _is_transient_network_error,
     _run_ytdlp,
     _select_video_format_plan,
@@ -56,20 +57,27 @@ class FormatSelectionTests(unittest.TestCase):
 
     def test_sizes_include_only_selectable_resolutions(self):
         sizes = get_available_quality_sizes(self.info)
-        self.assertEqual(set(sizes), {1080, 720, 360})
+        self.assertEqual(set(sizes), {1920, 1280, 640})
 
     def test_portrait_quality_uses_format_ids(self):
-        plan = _select_video_format_plan(self.info, 1080)
-        self.assertEqual(plan["resolution"], 1080)
+        plan = _select_video_format_plan(self.info, 1920)
+        self.assertEqual(plan["resolution"], 1920)
         self.assertEqual(plan["selector"], "401+140")
 
     def test_split_stream_quality_uses_video_plus_audio_ids(self):
-        plan = _select_video_format_plan(self.info, 720)
+        plan = _select_video_format_plan(self.info, 1280)
         self.assertEqual(plan["selector"], "247+140")
 
     def test_progressive_quality_uses_single_format_id(self):
-        plan = _select_video_format_plan(self.info, 360)
+        plan = _select_video_format_plan(self.info, 640)
         self.assertEqual(plan["selector"], "18")
+
+
+    def test_quality_label_uses_longest_edge_for_landscape_and_portrait(self):
+        self.assertEqual(_display_resolution({"width": 1920, "height": 1080}), 1920)
+        self.assertEqual(_display_resolution({"width": 1080, "height": 1920}), 1920)
+        self.assertEqual(_display_resolution({"width": 640, "height": 360}), 640)
+        self.assertEqual(_display_resolution({"width": 360, "height": 640}), 640)
 
     def test_missing_exact_quality_is_rejected(self):
         with self.assertRaises(ValueError):
@@ -77,8 +85,8 @@ class FormatSelectionTests(unittest.TestCase):
 
     def test_channel_ceiling_chooses_best_lower_resolution(self):
         plan = _select_video_format_plan(self.info, 900, exact_quality=False)
-        self.assertEqual(plan["resolution"], 720)
-        self.assertEqual(plan["selector"], "247+140")
+        self.assertEqual(plan["resolution"], 640)
+        self.assertEqual(plan["selector"], "18")
 
 
 class DynamicDownloadSelectorTests(unittest.TestCase):
@@ -126,7 +134,7 @@ class DynamicDownloadSelectorTests(unittest.TestCase):
                  patch.object(downloader, "_normalize_video_for_delivery", side_effect=lambda path, quality: path), \
                  patch.object(downloader, "_validate_media", return_value=None):
                 output = downloader.download_video(
-                    "https://www.youtube.com/watch?v=short123", 1080, temp_dir
+                    "https://www.youtube.com/watch?v=short123", 1920, temp_dir
                 )
                 self.assertTrue(output.is_file())
 
@@ -196,7 +204,7 @@ class YouTubeNetworkFallbackTests(unittest.TestCase):
                 "https://www.youtube.com/watch?v=sabr123",
                 download=True,
                 extra_options={"format": "bestvideo*"},
-                video_quality=720,
+                video_quality=1280,
             )
 
         self.assertEqual(len(selectors), 2)
