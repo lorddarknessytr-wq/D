@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "barbariio",
-  "updated_at": "2026-12-15T09:03:34+00:00",
+  "updated_at": "2026-12-15T13:05:43+00:00",
   "videos": [
     {
       "youtube_id": "a_ubfDu-kEg",
@@ -52,6 +52,32 @@
       "size_bytes": 2903563,
       "sha256": "b8cbdcb293bf45e22ac50a42b299e8fd943cb997e08254afbe36545584d0abb5",
       "job_id": "cf7fe048ec804116830729ab82bde7a1"
+    },
+    {
+      "youtube_id": "GX77Pgq3YPI",
+      "file": "downloads/rubino/barbariio/GX77Pgq3YPI.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/GX77Pgq3YPI.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/GX77Pgq3YPI.mp4",
+      "title": "درس زندگی ماینکرفت💔 #shorts",
+      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "درس زندگی ماینکرفت💔 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-15T13:05:43+00:00",
+      "upload_date": "20261215",
+      "upload_timestamp": 1797335101,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=GX77Pgq3YPI",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 27,
+      "youtube_channel_title": "Barbari",
+      "channel_handle": "@Barbariio",
+      "size_bytes": 12745603,
+      "sha256": "dbcaa81304b42d3d161d13c0d4a1a0229a3286be1694679fdd49c7873927f67b",
+      "job_id": "81f02a57636c5a5b896997b52752b59b"
     }
   ]
 }
