@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T09:04:46+00:00",
+  "updated_at": "2026-12-15T09:04:55+00:00",
   "events": [
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:2:rubino_verify:60",
@@ -1321,6 +1321,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cf7fe048ec804116830729ab82bde7a1:1:rubino_verify:22",
+      "time": "2026-12-15T09:04:55+00:00",
+      "type": "progress",
+      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+      "job_id": "cf7fe048ec804116830729ab82bde7a1",
+      "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
+      "stage": "rubino_verify",
+      "percent": 22,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1397,8 +1409,8 @@
       "job_id": "cf7fe048ec804116830729ab82bde7a1",
       "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
       "stage": "rubino_verify",
-      "percent": 0,
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "percent": 22,
+      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -1418,12 +1430,12 @@
           "updated_at": "2026-12-15T09:04:41+00:00"
         },
         "rubino_verify": {
-          "percent": 0,
-          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-          "updated_at": "2026-12-15T09:04:46+00:00"
+          "percent": 22,
+          "message": "تأیید انتشار در روبینو: بررسی 1/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+          "updated_at": "2026-12-15T09:04:55+00:00"
         }
       },
-      "updated_at": "2026-12-15T09:04:46+00:00"
+      "updated_at": "2026-12-15T09:04:55+00:00"
     }
   }
 }
