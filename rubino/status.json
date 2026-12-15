@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T12:22:34+00:00",
+  "updated_at": "2026-12-15T12:22:43+00:00",
   "events": [
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:2:rubino_verify:60",
@@ -1466,6 +1466,18 @@
       "type": "resumed",
       "message": "درخواست cf7fe048ec804116830729ab82bde7a1 پس از بررسی زندهٔ صفحه و تأیید مالک برای یک تلاش مجدد کنترل‌شده آماده شد.",
       "job_id": "cf7fe048ec804116830729ab82bde7a1"
+    },
+    {
+      "id": "progress:cf7fe048ec804116830729ab82bde7a1:2:runflare_download:0",
+      "time": "2026-12-15T12:22:43+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "cf7fe048ec804116830729ab82bde7a1",
+      "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 2,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -1541,34 +1553,19 @@
     "cf7fe048ec804116830729ab82bde7a1": {
       "job_id": "cf7fe048ec804116830729ab82bde7a1",
       "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
-      "stage": "rubino_verify",
-      "percent": 97,
-      "message": "تأیید انتشار در روبینو: بررسی 8/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 2,
+      "retry_from": "rubino_preflight",
       "stages": {
         "runflare_download": {
-          "percent": 100,
-          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-          "updated_at": "2026-12-15T09:04:04+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-15T09:04:22+00:00"
-        },
-        "rubino_upload": {
-          "percent": 90,
-          "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: TypeError",
-          "updated_at": "2026-12-15T09:04:41+00:00"
-        },
-        "rubino_verify": {
-          "percent": 97,
-          "message": "تأیید انتشار در روبینو: بررسی 8/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
-          "updated_at": "2026-12-15T09:07:29+00:00"
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-15T12:22:43+00:00"
         }
       },
-      "updated_at": "2026-12-15T09:07:29+00:00"
+      "updated_at": "2026-12-15T12:22:43+00:00"
     }
   }
 }
