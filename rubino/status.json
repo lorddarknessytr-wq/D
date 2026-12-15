@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:07:01+00:00",
+  "updated_at": "2026-12-15T13:07:05+00:00",
   "events": [
-    {
-      "id": "progress:c48e0d49a5ca415bb915e8ae88b0ebc0:1:runflare_download:11",
-      "time": "2026-12-14T13:43:17+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 11%",
-      "job_id": "c48e0d49a5ca415bb915e8ae88b0ebc0",
-      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "stage": "runflare_download",
-      "percent": 11,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:c48e0d49a5ca415bb915e8ae88b0ebc0:1:runflare_download:14",
       "time": "2026-12-14T13:43:22+00:00",
@@ -1790,6 +1778,18 @@
       "percent": 99,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:81f02a57636c5a5b896997b52752b59b:1:runflare_download:100",
+      "time": "2026-12-15T13:07:05+00:00",
+      "type": "progress",
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "job_id": "81f02a57636c5a5b896997b52752b59b",
+      "title": "درس زندگی ماینکرفت💔 #shorts",
+      "stage": "runflare_download",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1898,18 +1898,18 @@
       "job_id": "81f02a57636c5a5b896997b52752b59b",
       "title": "درس زندگی ماینکرفت💔 #shorts",
       "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "percent": 100,
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-15T13:07:01+00:00"
+          "percent": 100,
+          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+          "updated_at": "2026-12-15T13:07:05+00:00"
         }
       },
-      "updated_at": "2026-12-15T13:07:01+00:00"
+      "updated_at": "2026-12-15T13:07:05+00:00"
     }
   }
 }
