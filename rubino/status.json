@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:01:48+00:00",
+  "updated_at": "2026-12-15T23:01:53+00:00",
   "events": [
-    {
-      "id": "progress:e93a2a5d9110597fbd20d373c43c822d:1:complete:100",
-      "time": "2026-12-15T22:19:38+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "e93a2a5d9110597fbd20d373c43c822d",
-      "title": "چه عددی بدست اوردی؟ 😂",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "a19f45150e055dbba6f05c7196cd98bb",
       "time": "2026-12-15T22:19:43+00:00",
@@ -1838,6 +1826,18 @@
       "percent": 8,
       "attempt": 2,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:a4a4fa166523578e953552250765f3ef:2:runflare_download:11",
+      "time": "2026-12-15T23:01:53+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 11%",
+      "job_id": "a4a4fa166523578e953552250765f3ef",
+      "title": "نباید اینطوری میشد!",
+      "stage": "runflare_download",
+      "percent": 11,
+      "attempt": 2,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -1988,18 +1988,18 @@
       "job_id": "a4a4fa166523578e953552250765f3ef",
       "title": "نباید اینطوری میشد!",
       "stage": "runflare_download",
-      "percent": 8,
-      "message": "دریافت فایل آماده از GitHub: 8%",
+      "percent": 11,
+      "message": "دریافت فایل آماده از GitHub: 11%",
       "attempt": 2,
       "retry_from": "rubino_preflight",
       "stages": {
         "runflare_download": {
-          "percent": 8,
-          "message": "دریافت فایل آماده از GitHub: 8%",
-          "updated_at": "2026-12-15T23:01:48+00:00"
+          "percent": 11,
+          "message": "دریافت فایل آماده از GitHub: 11%",
+          "updated_at": "2026-12-15T23:01:53+00:00"
         }
       },
-      "updated_at": "2026-12-15T23:01:48+00:00"
+      "updated_at": "2026-12-15T23:01:53+00:00"
     }
   }
 }
