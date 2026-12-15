@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:13:01+00:00",
+  "updated_at": "2026-12-15T23:13:39+00:00",
   "events": [
-    {
-      "id": "progress:a4a4fa166523578e953552250765f3ef:1:runflare_download:13",
-      "time": "2026-12-15T22:41:11+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 13%",
-      "job_id": "a4a4fa166523578e953552250765f3ef",
-      "title": "نباید اینطوری میشد!",
-      "stage": "runflare_download",
-      "percent": 13,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a4a4fa166523578e953552250765f3ef:1:runflare_download:16",
       "time": "2026-12-15T22:41:16+00:00",
@@ -1812,6 +1800,18 @@
       "percent": 94,
       "attempt": 2,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:cd910a1b44335806b8dd31ed9029152d:2:rubino_verify:97",
+      "time": "2026-12-15T23:13:39+00:00",
+      "type": "progress",
+      "message": "تأیید انتشار در روبینو: بررسی 8/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+      "job_id": "cd910a1b44335806b8dd31ed9029152d",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "stage": "rubino_verify",
+      "percent": 97,
+      "attempt": 2,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -1893,8 +1893,8 @@
       "job_id": "cd910a1b44335806b8dd31ed9029152d",
       "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
       "stage": "rubino_verify",
-      "percent": 94,
-      "message": "تأیید انتشار در روبینو: بررسی 7/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+      "percent": 97,
+      "message": "تأیید انتشار در روبینو: بررسی 8/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
       "attempt": 2,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -1914,12 +1914,12 @@
           "updated_at": "2026-12-15T23:10:58+00:00"
         },
         "rubino_verify": {
-          "percent": 94,
-          "message": "تأیید انتشار در روبینو: بررسی 7/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
-          "updated_at": "2026-12-15T23:13:01+00:00"
+          "percent": 97,
+          "message": "تأیید انتشار در روبینو: بررسی 8/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+          "updated_at": "2026-12-15T23:13:39+00:00"
         }
       },
-      "updated_at": "2026-12-15T23:13:01+00:00"
+      "updated_at": "2026-12-15T23:13:39+00:00"
     },
     "e574ccb6493652c086a3d73e5427eb45": {
       "job_id": "e574ccb6493652c086a3d73e5427eb45",
