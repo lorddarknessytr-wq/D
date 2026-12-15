@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:05:58+00:00",
+  "updated_at": "2026-12-15T23:06:03+00:00",
   "events": [
-    {
-      "id": "progress:cd910a1b44335806b8dd31ed9029152d:1:runflare_download:100",
-      "time": "2026-12-15T22:29:01+00:00",
-      "type": "progress",
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-      "job_id": "cd910a1b44335806b8dd31ed9029152d",
-      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:cd910a1b44335806b8dd31ed9029152d:1:rubino_preflight:0",
       "time": "2026-12-15T22:29:08+00:00",
@@ -1823,6 +1811,33 @@
       "percent": 100,
       "attempt": 2,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "f59056064f5a58deb0739ee595d7c355",
+      "time": "2026-12-15T23:06:03+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b21c7b2c4bd8cd37ef7ea2f قطعی شد. سهم این صفحه: 3/۸ در ۶ ساعت؛ باقی‌مانده: 9/۸.",
+      "title": "نباید اینطوری میشد!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/el9aVQm1UA8.mp4",
+      "rubino_url": "https://rubika.ir/post/MronraTJMJ",
+      "date": "2026-12-15T23:05:50+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=el9aVQm1UA8",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b21c7b2c4bd8cd37ef7ea2f",
+      "youtube_id": "el9aVQm1UA8",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 3,
+      "remaining_uploads_6h": 9,
+      "next_upload_slot_at": null,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b21c7b2c4bd8cd37ef7ea2f",
+      "verification_method": "profile_feed",
+      "job_id": "a4a4fa166523578e953552250765f3ef"
     }
   ],
   "progress": {
