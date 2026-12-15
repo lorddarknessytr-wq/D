@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:27:55+00:00",
+  "updated_at": "2026-12-15T22:27:59+00:00",
   "events": [
     {
       "id": "progress:a860d28614564728a5bb727a4df848b4:1:runflare_download:0",
@@ -1351,6 +1351,18 @@
       "percent": 66,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cd910a1b44335806b8dd31ed9029152d:1:runflare_download:69",
+      "time": "2026-12-15T22:27:59+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 69%",
+      "job_id": "cd910a1b44335806b8dd31ed9029152d",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "stage": "runflare_download",
+      "percent": 69,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1432,18 +1444,18 @@
       "job_id": "cd910a1b44335806b8dd31ed9029152d",
       "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
       "stage": "runflare_download",
-      "percent": 66,
-      "message": "دریافت فایل آماده از GitHub: 66%",
+      "percent": 69,
+      "message": "دریافت فایل آماده از GitHub: 69%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 66,
-          "message": "دریافت فایل آماده از GitHub: 66%",
-          "updated_at": "2026-12-15T22:27:55+00:00"
+          "percent": 69,
+          "message": "دریافت فایل آماده از GitHub: 69%",
+          "updated_at": "2026-12-15T22:27:59+00:00"
         }
       },
-      "updated_at": "2026-12-15T22:27:55+00:00"
+      "updated_at": "2026-12-15T22:27:59+00:00"
     }
   }
 }
