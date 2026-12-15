@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T23:40:31+00:00",
+  "updated_at": "2026-12-15T23:40:39+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 3,
@@ -160,7 +160,6 @@
       "sha256": "5206e8e50983149c1d38e66e1431c90a9391d5f880a34061013641ddab8eef5e",
       "size_bytes": 40867344,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "کمیاب ترین دراپ ماینکرفت چیه؟!",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -193,7 +192,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-15T23:40:31+00:00",
       "verified_item_id": "6b21cfd812795893d75a6afb",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "df9c2f0e8e695feeb48bd47516223df4",
+      "completion_notified": false
     },
     "e574ccb6493652c086a3d73e5427eb45": {
       "status": "published",
