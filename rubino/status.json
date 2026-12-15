@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:31:59+00:00",
+  "updated_at": "2026-12-15T23:32:04+00:00",
   "events": [
-    {
-      "id": "progress:a4a4fa166523578e953552250765f3ef:1:runflare_download:77",
-      "time": "2026-12-15T22:43:02+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 77%",
-      "job_id": "a4a4fa166523578e953552250765f3ef",
-      "title": "نباید اینطوری میشد!",
-      "stage": "runflare_download",
-      "percent": 77,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a4a4fa166523578e953552250765f3ef:1:runflare_download:80",
       "time": "2026-12-15T22:43:06+00:00",
@@ -1813,6 +1801,18 @@
       "percent": 48,
       "attempt": 3,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:cd910a1b44335806b8dd31ed9029152d:3:runflare_download:51",
+      "time": "2026-12-15T23:32:04+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 51%",
+      "job_id": "cd910a1b44335806b8dd31ed9029152d",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "stage": "runflare_download",
+      "percent": 51,
+      "attempt": 3,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -1894,18 +1894,18 @@
       "job_id": "cd910a1b44335806b8dd31ed9029152d",
       "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
       "stage": "runflare_download",
-      "percent": 48,
-      "message": "دریافت فایل آماده از GitHub: 48%",
+      "percent": 51,
+      "message": "دریافت فایل آماده از GitHub: 51%",
       "attempt": 3,
       "retry_from": "rubino_preflight",
       "stages": {
         "runflare_download": {
-          "percent": 48,
-          "message": "دریافت فایل آماده از GitHub: 48%",
-          "updated_at": "2026-12-15T23:31:59+00:00"
+          "percent": 51,
+          "message": "دریافت فایل آماده از GitHub: 51%",
+          "updated_at": "2026-12-15T23:32:04+00:00"
         }
       },
-      "updated_at": "2026-12-15T23:31:59+00:00"
+      "updated_at": "2026-12-15T23:32:04+00:00"
     },
     "e574ccb6493652c086a3d73e5427eb45": {
       "job_id": "e574ccb6493652c086a3d73e5427eb45",
