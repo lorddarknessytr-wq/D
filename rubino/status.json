@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T14:19:04+00:00",
+  "updated_at": "2026-12-15T14:19:10+00:00",
   "events": [
-    {
-      "id": "progress:f243aa213d3d4affad5ccff0d11765ff:3:runflare_download:96",
-      "time": "2026-12-14T14:45:21+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 96%",
-      "job_id": "f243aa213d3d4affad5ccff0d11765ff",
-      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "stage": "runflare_download",
-      "percent": 96,
-      "attempt": 3,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:3:runflare_download:99",
       "time": "2026-12-14T14:45:26+00:00",
@@ -1818,6 +1806,18 @@
       "percent": 0,
       "attempt": 3,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:cf7fe048ec804116830729ab82bde7a1:3:failed:100",
+      "time": "2026-12-15T14:19:10+00:00",
+      "type": "progress",
+      "message": "عملیات روبینو ناموفق شد: HTTPError: HTTP Error 404: Not Found",
+      "job_id": "cf7fe048ec804116830729ab82bde7a1",
+      "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
+      "stage": "failed",
+      "percent": 100,
+      "attempt": 3,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -1893,9 +1893,9 @@
     "cf7fe048ec804116830729ab82bde7a1": {
       "job_id": "cf7fe048ec804116830729ab82bde7a1",
       "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
-      "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "stage": "failed",
+      "percent": 100,
+      "message": "عملیات روبینو ناموفق شد: HTTPError: HTTP Error 404: Not Found",
       "attempt": 3,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -1905,7 +1905,7 @@
           "updated_at": "2026-12-15T14:19:03+00:00"
         }
       },
-      "updated_at": "2026-12-15T14:19:03+00:00"
+      "updated_at": "2026-12-15T14:19:10+00:00"
     },
     "81f02a57636c5a5b896997b52752b59b": {
       "job_id": "81f02a57636c5a5b896997b52752b59b",
