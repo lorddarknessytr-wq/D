@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:38:12+00:00",
+  "updated_at": "2026-12-15T21:38:43+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 1,
@@ -366,7 +366,7 @@
     "3f59f43dfef14cb7be9d236aab77af28": {
       "event_key": "3f59f43dfef14cb7be9d236aab77af28",
       "status": "failed",
-      "updated_at": "2026-12-15T21:38:12+00:00",
+      "updated_at": "2026-12-15T21:38:43+00:00",
       "duplicate_of": "08a9536b5e0354ad87058607a1576859",
       "account_id": "7ccd648194",
       "youtube_id": "FRXMqq8N-m4",
