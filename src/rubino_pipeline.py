@@ -44,6 +44,10 @@ REPOSITORY = (os.getenv("GITHUB_REPOSITORY") or "lorddarknessytr-wq/D").strip()
 MAX_GITHUB_VIDEO_BYTES = min(MAX_GITHUB_FILE_BYTES, 95 * 1024 * 1024)
 CHANNEL_SCAN_SECONDS = 300
 PIPELINE_POLL_SECONDS = 20
+# A fresh ID is generated for every Actions process. Each configured channel
+# therefore receives one immediate scan after startup, even when the persisted
+# five-minute scan timestamp is recent.
+_PROCESS_BOOT_ID = uuid.uuid4().hex
 
 
 def _now() -> str:
@@ -141,6 +145,7 @@ def _metadata_from_archive_record(record: dict[str, Any], channel_slug: str) -> 
         "id": str(record.get("youtube_id") or ""),
         "title": str(record.get("title") or record.get("youtube_id") or ""),
         "upload_date": str(record.get("upload_date") or ""),
+        "description": str(record.get("description") or ""),
         "width": _safe_positive_int(record.get("video_width")),
         "height": _safe_positive_int(record.get("video_height") or record.get("quality")),
         "duration": _safe_positive_int(record.get("video_duration")),
@@ -350,6 +355,8 @@ def _write_channel_archive(
             "post_format": post_format,
             "date": _now(),
             "upload_date": upload_date,
+            "upload_timestamp": _entry_precise_upload_epoch(info),
+            "description": str(info.get("description") or "")[:5000],
             "youtube_url": youtube_url,
             "quality": actual_quality,
             "requested_quality": requested_quality,
@@ -470,7 +477,8 @@ def _prepare_job(job: dict[str, Any]) -> dict[str, Any]:
             # expiring media URLs when the actual download runs.
             stable_info = {
                 key: info.get(key) for key in (
-                    "id", "title", "upload_date", "width", "height", "duration",
+                    "id", "title", "description", "upload_date", "release_timestamp",
+                    "timestamp", "upload_timestamp", "width", "height", "duration",
                     "channel", "uploader", "uploader_id", "channel_id",
                 )
             }
@@ -549,6 +557,7 @@ def _prepare_job(job: dict[str, Any]) -> dict[str, Any]:
         "status": "ready",
         "youtube_id": video_id,
         "title": title,
+        "description": str(record.get("description") or info.get("description") or "")[:5000],
         "caption": caption,
         "final_caption": final_caption,
         "file_name": Path(record["file"]).name,
@@ -576,15 +585,20 @@ def _read_runflare_state() -> dict[str, Any]:
     try:
         with urlopen(request, timeout=15) as response:
             value = json.loads(response.read().decode("utf-8-sig"))
-            return value if isinstance(value, dict) else {}
+            if not isinstance(value, dict):
+                return {"_unavailable": True, "_error": "state.json root is not an object"}
+            return value
     except HTTPError as exc:
         if exc.code == 404:
+            # A genuinely absent state file is equivalent to an empty ledger.
             return {}
-        LOG.warning("خواندن وضعیت Runflare ناموفق بود: HTTP %s", exc.code)
-        return {}
-    except (URLError, TimeoutError, OSError, json.JSONDecodeError):
-        LOG.warning("ارتباط با فایل state.json روبینو برقرار نشد", exc_info=True)
-        return {}
+        detail = f"HTTP {exc.code}"
+        LOG.warning("خواندن وضعیت Runflare ناموفق بود: %s", detail)
+        return {"_unavailable": True, "_error": detail}
+    except (URLError, TimeoutError, OSError, json.JSONDecodeError) as exc:
+        detail = f"{type(exc).__name__}: {exc}"[:400]
+        LOG.warning("ارتباط با فایل state.json روبینو برقرار نشد: %s", detail)
+        return {"_unavailable": True, "_error": detail}
 
 
 def _pending_owner_recovery_jobs(control: dict[str, Any], remote_state: dict[str, Any]) -> set[str]:
@@ -804,15 +818,21 @@ def _has_active_video_job(jobs: list[dict[str, Any]], account_id: str, video_id:
     )
 
 
-def _entry_upload_epoch(entry: dict[str, Any]) -> int | None:
-    """Return a best-effort UTC upload time for a flat YouTube playlist entry."""
-    from datetime import date, datetime, timezone
+def _entry_precise_upload_epoch(entry: dict[str, Any]) -> int | None:
+    """Return only a precise timestamp; date-only metadata is intentionally excluded."""
+    from datetime import datetime, timezone
 
-    for field in ("release_timestamp", "timestamp", "upload_timestamp"):
+    if not isinstance(entry, dict):
+        return None
+    for field in ("release_timestamp", "timestamp", "upload_timestamp", "published_at"):
         value = entry.get(field)
         if value in (None, ""):
             continue
         try:
+            text_value = str(value).strip()
+            # YYYYMMDD is a calendar date, not a Unix epoch.
+            if re.fullmatch(r"\d{8}", text_value) and 1900 <= int(text_value[:4]) <= 2200:
+                continue
             number = float(value)
             if number > 0:
                 # Some extractors expose milliseconds rather than seconds.
@@ -828,7 +848,33 @@ def _entry_upload_epoch(entry: dict[str, Any]) -> int | None:
             return int(parsed.timestamp())
         except (TypeError, ValueError, OverflowError):
             pass
+    return None
 
+
+def _entry_day_epoch(entry: dict[str, Any]) -> int | None:
+    """Return UTC midnight for date-only YouTube metadata, if available."""
+    from datetime import datetime, timezone
+    if not isinstance(entry, dict):
+        return None
+    for field in ("upload_date", "release_date"):
+        value = str(entry.get(field) or "").strip()
+        if not value:
+            continue
+        for fmt in ("%Y%m%d", "%Y-%m-%d"):
+            try:
+                return int(datetime.strptime(value[:10], fmt).replace(tzinfo=timezone.utc).timestamp())
+            except ValueError:
+                continue
+    return None
+
+
+def _entry_upload_epoch(entry: dict[str, Any]) -> int | None:
+    """Return a best-effort UTC upload time, including date-only fallback."""
+    from datetime import datetime, timezone
+
+    precise = _entry_precise_upload_epoch(entry)
+    if precise is not None:
+        return precise
     for field in ("upload_date", "release_date"):
         value = str(entry.get(field) or "").strip()
         if not value:
@@ -845,31 +891,17 @@ def _channel_entries_order(
     entries: list[dict[str, Any]],
     rss_entries: list[dict[str, Any]] | None = None,
 ) -> str:
-    """Resolve playlist direction from timestamps or the newest-first channel RSS.
+    """Resolve upload order, preferring YouTube's newest-first RSS sequence.
 
-    Flat uploads-playlist entries frequently omit timestamps. Never guess their
-    order: the RSS feed is newest-first, so overlapping IDs reveal whether the
-    uploads playlist itself is newest-first or oldest-first.
+    Flat playlist entries often contain only date-level metadata. RSS ordering
+    is more useful in that case and must take precedence over coarse dates.
     """
-    timed = [(index, _entry_upload_epoch(item)) for index, item in enumerate(entries)]
-    timed = [(index, epoch) for index, epoch in timed if epoch is not None]
-    if len(timed) >= 2:
-        first_epoch = timed[0][1]
-        last_epoch = timed[-1][1]
-        if first_epoch > last_epoch:
-            return "newest_first"
-        if first_epoch < last_epoch:
-            return "oldest_first"
-
     if rss_entries:
         positions = {
             str(item.get("id") or "").strip(): index
             for index, item in enumerate(entries)
             if isinstance(item, dict) and str(item.get("id") or "").strip()
         }
-        # YouTube Atom RSS is newest-first. In a newest-first playlist, its
-        # overlapping IDs appear at increasing playlist indexes; in an
-        # oldest-first playlist, those indexes decrease.
         overlap = [
             positions[str(item.get("id") or "").strip()]
             for item in rss_entries
@@ -877,14 +909,34 @@ def _channel_entries_order(
             and str(item.get("id") or "").strip() in positions
         ]
         if len(overlap) >= 2:
-            increasing = sum(1 for left, right in zip(overlap, overlap[1:]) if left < right)
-            decreasing = sum(1 for left, right in zip(overlap, overlap[1:]) if left > right)
-            # One overlapping pair is enough to establish relative order;
-            # when more videos overlap, use the majority relation and reject ties.
+            increasing = sum(left < right for left, right in zip(overlap, overlap[1:]))
+            decreasing = sum(left > right for left, right in zip(overlap, overlap[1:]))
             if increasing > decreasing:
                 return "newest_first"
             if decreasing > increasing:
                 return "oldest_first"
+
+    precise = [
+        (index, _entry_precise_upload_epoch(item))
+        for index, item in enumerate(entries) if isinstance(item, dict)
+    ]
+    precise = [(index, epoch) for index, epoch in precise if epoch is not None]
+    if len(precise) >= 2:
+        first_epoch, last_epoch = precise[0][1], precise[-1][1]
+        if first_epoch > last_epoch:
+            return "newest_first"
+        if first_epoch < last_epoch:
+            return "oldest_first"
+
+    # Date-only order is accepted only when the first and last dates differ.
+    dated = [(index, _entry_upload_epoch(item)) for index, item in enumerate(entries)]
+    dated = [(index, epoch) for index, epoch in dated if epoch is not None]
+    if len(dated) >= 2:
+        first_epoch, last_epoch = dated[0][1], dated[-1][1]
+        if first_epoch > last_epoch:
+            return "newest_first"
+        if first_epoch < last_epoch:
+            return "oldest_first"
     return "unknown"
 
 
@@ -937,12 +989,18 @@ def _newer_entries_oldest_first(
     seed_video_id: str,
     fallback_epoch: int | None = None,
     rss_entries: list[dict[str, Any]] | None = None,
+    *,
+    prefer_seed: bool = False,
 ) -> tuple[list[dict[str, Any]], str, str, bool]:
-    """Find strictly newer uploads and return them oldest-first.
+    """Return every provably newer upload, oldest first.
 
-    The seed is an exclusive boundary. If flat playlist entries have no dates,
-    compare their IDs with YouTube's newest-first RSS feed. If neither source
-    resolves order, fail closed instead of silently reporting zero new videos.
+    The YouTube channel Atom feed is authoritative newest-first evidence. If the
+    configured boundary appears there, videos before it are newer even when the
+    uploads-playlist order is ambiguous or the boundary is outside the playlist
+    window. The full uploads playlist is used to extend that range beyond RSS.
+    If neither source nor precise timestamps can establish the boundary, fail
+    closed and retain the cursor instead of silently claiming there are no new
+    videos.
     """
     unique: list[dict[str, Any]] = []
     seen: set[str] = set()
@@ -950,41 +1008,136 @@ def _newer_entries_oldest_first(
         if not isinstance(item, dict):
             continue
         video_id = str(item.get("id") or "").strip()
-        if not video_id or video_id in seen:
+        if video_id and video_id not in seen:
+            seen.add(video_id)
+            unique.append(item)
+
+    by_id = {str(item.get("id") or "").strip(): item for item in unique}
+    ids = [str(item.get("id") or "").strip() for item in unique]
+    rss_unique: list[dict[str, Any]] = []
+    rss_seen: set[str] = set()
+    for item in (rss_entries or []):
+        if not isinstance(item, dict):
             continue
-        seen.add(video_id)
-        unique.append(item)
+        video_id = str(item.get("id") or "").strip()
+        if video_id and video_id not in rss_seen:
+            rss_seen.add(video_id)
+            rss_unique.append(item)
 
-    ids = [str(item.get("id") or "") for item in unique]
-    direction = _channel_entries_order(unique, rss_entries)
-    baseline = ""
-    if last_video_id and last_video_id in ids:
-        baseline = last_video_id
-    elif seed_video_id and seed_video_id in ids:
-        baseline = seed_video_id
+    candidates = [seed_video_id, last_video_id] if prefer_seed else [last_video_id, seed_video_id]
+    baseline = next((str(value).strip() for value in candidates
+                     if str(value or "").strip() and str(value).strip() in by_id), "")
+    if not baseline:
+        baseline = next((str(value).strip() for value in candidates
+                         if str(value or "").strip() and str(value).strip() in rss_seen), "")
+    if not baseline:
+        baseline = next((str(value).strip() for value in candidates if str(value or "").strip()), "")
 
-    if baseline and direction in {"newest_first", "oldest_first"}:
-        index = ids.index(baseline)
-        if direction == "newest_first":
-            newer = unique[:index]
-            return list(reversed(newer)), baseline, direction, False
-        newer = unique[index + 1:]
-        return list(newer), baseline, direction, False
+    direction = _channel_entries_order(unique, rss_unique)
+    baseline_in_playlist = bool(baseline and baseline in by_id)
+    baseline_in_rss = bool(baseline and baseline in rss_seen)
+    baseline_entry = by_id.get(baseline) or next(
+        (item for item in rss_unique if str(item.get("id") or "") == baseline), {}
+    )
+    threshold = _entry_precise_upload_epoch(baseline_entry)
+    if threshold is None and fallback_epoch is not None:
+        try:
+            threshold = int(float(fallback_epoch))
+        except (TypeError, ValueError, OverflowError):
+            threshold = None
 
-    # If order is not resolvable, timestamps are a safe fallback only when the
-    # feed actually exposes per-video upload dates/times.
-    if fallback_epoch is not None:
-        timed_newer = [
+    # Playlist-derived newer side, only when its direction is independently
+    # established by RSS overlap or precise timestamps.
+    playlist_side: list[dict[str, Any]] = []
+    if baseline_in_playlist and direction == "newest_first":
+        playlist_side = list(reversed(unique[:ids.index(baseline)]))
+    elif baseline_in_playlist and direction == "oldest_first":
+        playlist_side = list(unique[ids.index(baseline) + 1:])
+
+    # RSS is defined newest-first: every item before the boundary is newer.
+    # Reverse that segment to preserve chronological upload order for publishing.
+    rss_side: list[dict[str, Any]] = []
+    if baseline_in_rss:
+        rss_ids = [str(item.get("id") or "").strip() for item in rss_unique]
+        rss_side = list(reversed(rss_unique[:rss_ids.index(baseline)]))
+
+    # If the boundary has rolled out of both feeds, recover only from exact
+    # per-video timestamps. Date-only values are deliberately not used here.
+    timed_side: list[dict[str, Any]] = []
+    if threshold is not None:
+        timed_side = [
             item for item in unique
-            if (epoch := _entry_upload_epoch(item)) is not None
-            and int(epoch) > int(fallback_epoch)
+            if (epoch := _entry_precise_upload_epoch(item)) is not None and epoch > threshold
         ]
-        if timed_newer:
-            timed_newer.sort(key=lambda item: (_entry_upload_epoch(item) or 0))
-            return timed_newer, baseline or "timestamp", direction, not bool(baseline)
+        timed_side.sort(key=lambda item: _entry_precise_upload_epoch(item) or 0)
 
-    return [], baseline, direction, True
+    # When the seed has an exact timestamp but flat playlist entries expose only
+    # upload_date, later calendar days are still provably newer. Same-day entries
+    # are not inferred from date-only data because their order cannot be proven.
+    date_side: list[dict[str, Any]] = []
+    if threshold is not None:
+        date_side = [
+            item for item in unique
+            if _entry_precise_upload_epoch(item) is None
+            and (day_epoch := _entry_day_epoch(item)) is not None
+            and day_epoch > threshold
+        ]
+        if direction == "newest_first":
+            date_side.reverse()
+        elif direction == "unknown":
+            # Every item is provably after the exact seed date, even though
+            # their internal order is not. Sort by calendar day and retain
+            # stable source order for entries posted on the same day.
+            date_side.sort(key=lambda item: _entry_day_epoch(item) or 0)
 
+    # Filter any playlist candidates contradicted by an exact timestamp, then
+    # merge sources in oldest-to-newest order without duplicate video IDs.
+    if threshold is not None:
+        playlist_side = [
+            item for item in playlist_side
+            if (epoch := _entry_precise_upload_epoch(item)) is None or epoch > threshold
+        ]
+        rss_side = [
+            item for item in rss_side
+            if (epoch := _entry_precise_upload_epoch(item)) is None or epoch > threshold
+        ]
+
+    ordered: list[dict[str, Any]] = []
+    ordered_ids: set[str] = set()
+    for source in (playlist_side, date_side, rss_side, timed_side):
+        for item in source:
+            video_id = str(item.get("id") or "").strip()
+            if video_id and video_id not in ordered_ids:
+                ordered_ids.add(video_id)
+                # Prefer the richer playlist record when both sources know it.
+                ordered.append(by_id.get(video_id, item))
+
+    # When all candidates have exact timestamps, use them for a final stable
+    # chronological sort. Otherwise preserve the independently verified source
+    # order: playlist range first, then its newest RSS-only tail.
+    if ordered and all(_entry_precise_upload_epoch(item) is not None for item in ordered):
+        ordered.sort(key=lambda item: _entry_precise_upload_epoch(item) or 0)
+
+    if ordered:
+        return ordered, baseline or "timestamp", direction, False
+
+    # A confirmed boundary at the newest edge means there truly are no newer
+    # public uploads in the observed window. Otherwise an unresolved boundary is
+    # a recovery condition, not a zero-new result.
+    confirmed_at_newest_edge = (
+        (baseline_in_playlist and direction == "newest_first" and ids.index(baseline) == 0)
+        or (baseline_in_rss and rss_unique and str(rss_unique[0].get("id") or "") == baseline)
+    )
+    # An old timestamp alone does not prove that a date-only feed contains no
+    # later uploads. If the boundary is absent from both feeds and neither exact
+    # nor strictly-later-day entries were found, require recovery instead of
+    # silently advancing the cursor.
+    baseline_missing = (
+        (not baseline_in_playlist and not baseline_in_rss and not timed_side and not date_side)
+        or (direction == "unknown" and not confirmed_at_newest_edge
+            and not baseline_in_rss and not timed_side and not date_side)
+    )
+    return [], baseline, direction, baseline_missing
 
 def _seed_upload_epoch(channel_slug: str, seed_video_id: str) -> int | None:
     """Read the seed's original YouTube upload time from its channel archive."""
@@ -1010,12 +1163,23 @@ def _seed_upload_epoch(channel_slug: str, seed_video_id: str) -> int | None:
             from datetime import datetime, timezone
             for fmt in ("%Y%m%d", "%Y-%m-%d"):
                 try:
-                    # Date-only fallback deliberately uses the end of the day:
-                    # it will not mistake earlier same-day uploads for new ones.
+                    # A date-only fallback uses the end of the day so older
+                    # same-day uploads are never accidentally treated as new.
                     day = datetime.strptime(upload_date[:10], fmt).replace(tzinfo=timezone.utc)
                     return int(day.timestamp()) + 86399
                 except ValueError:
                     continue
+    # New channels may not have an archive record for their seed yet. Resolve
+    # its metadata once through the existing yt-dlp path (no YouTube API key),
+    # then persist the exact timestamp in dispatch_state for later restarts.
+    try:
+        info = extract_video_info(f"https://www.youtube.com/watch?v={seed_video_id}")
+        epoch = _entry_precise_upload_epoch(info if isinstance(info, dict) else {})
+        if epoch is not None:
+            return epoch
+        return _entry_upload_epoch(info if isinstance(info, dict) else {})
+    except Exception as exc:
+        LOG.warning("Could not resolve exact timestamp for seed %s: %s", seed_video_id, exc)
     return None
 
 
@@ -1097,14 +1261,23 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
             if not isinstance(cursor.get("pending_videos"), list):
                 cursor["pending_videos"] = []
 
-            # Fetch fresh uploads only when the five-minute interval elapsed.
-            # An existing backlog is always drained first, even while Runflare is
-            # busy, so dozens of missed uploads cannot be forgotten after a scan.
+            # Keep the discovery backlog durable, but never let its presence
+            # suppress a fresh channel check. Every Actions process scans once
+            # on startup, manual requests and queue-resume tokens force a scan,
+            # and normal monitoring repeats every five minutes.
             pending = [item for item in cursor.get("pending_videos", [])
                        if isinstance(item, dict) and str(item.get("id") or "").strip()]
             now_epoch = int(time.time())
             last_scan = int(float(cursor.get("last_scan") or 0))
-            should_scan = not pending and (now_epoch - last_scan >= int(CHANNEL_SCAN_SECONDS))
+            rescan_token = str(control.get("channel_rescan_token") or "")
+            force_startup_scan = cursor.get("startup_scan_boot_id") != _PROCESS_BOOT_ID
+            force_manual_scan = bool(cursor.get("manual_scan_requested_at"))
+            force_rescan = bool(rescan_token and rescan_token != str(cursor.get("last_channel_rescan_token") or ""))
+            force_seed_recovery = _safe_positive_int(cursor.get("seed_recovery_version")) < 3
+            should_scan = (
+                force_startup_scan or force_manual_scan or force_rescan
+                or force_seed_recovery or (now_epoch - last_scan >= int(CHANNEL_SCAN_SECONDS))
+            )
             if should_scan:
                 cursor["last_scan"] = now_epoch
                 _atomic_json(DISPATCH_STATE_FILE, state)
@@ -1114,11 +1287,24 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                     cursor["last_error"] = f"{type(exc).__name__}: {exc}"[:500]
                     await asyncio.to_thread(_save_dispatch_state, state)
                     LOG.warning("بررسی کانال %s ناموفق بود: %s", channel_slug, exc)
+                    await _notify_owner(
+                        bot,
+                        f"❌ اسکن کانال یوتیوب {channel_slug} ناموفق بود.\n"
+                        f"جزئیات: {type(exc).__name__}: {exc}"[:900],
+                    )
                     continue
 
                 last_id = str(cursor.get("last_video_id") or "").strip()
                 seed_id = str(cursor.get("seed_video_id") or seed_id).strip()
-                fallback_epoch = cursor.get("last_video_timestamp")
+                force_seed_scan = force_seed_recovery or force_rescan
+                if force_seed_scan:
+                    fallback_epoch = None
+                    if str(channel.get("seed_upload_timestamp_video_id") or "") == seed_id:
+                        fallback_epoch = channel.get("seed_upload_timestamp")
+                    elif str(cursor.get("seed_upload_timestamp_video_id") or "") == seed_id:
+                        fallback_epoch = cursor.get("seed_upload_timestamp")
+                else:
+                    fallback_epoch = cursor.get("last_video_timestamp")
                 try:
                     fallback_epoch = int(float(fallback_epoch)) if fallback_epoch else None
                 except (TypeError, ValueError, OverflowError):
@@ -1127,26 +1313,35 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                     fallback_epoch = await asyncio.to_thread(_seed_upload_epoch, channel_slug, seed_id)
                     if fallback_epoch is not None:
                         cursor["seed_upload_timestamp"] = fallback_epoch
+                        cursor["seed_upload_timestamp_video_id"] = seed_id
 
-                rss_entries: list[dict[str, Any]] = []
-                if _channel_entries_order(entries) == "unknown":
-                    rss_entries = await asyncio.to_thread(_channel_rss_entries, channel, 50)
+                # Always ask RSS to confirm direction. yt-dlp's flat entries
+                # can contain date-only timestamps, which are not precise enough
+                # to establish order when multiple uploads share a calendar day.
+                rss_entries: list[dict[str, Any]] = await asyncio.to_thread(
+                    _channel_rss_entries, channel, 50
+                )
                 fresh, baseline, direction, baseline_missing = _newer_entries_oldest_first(
-                    entries, last_id, seed_id, fallback_epoch, rss_entries=rss_entries,
+                    entries,
+                    last_id,
+                    seed_id,
+                    fallback_epoch,
+                    rss_entries=rss_entries,
+                    prefer_seed=force_seed_scan,
                 )
                 if baseline_missing and not fresh:
                     cursor["needs_manual_recovery"] = True
                     cursor["last_error"] = (
-                        "نقطهٔ شروع/آخرین ویدیو پیدا نشد یا ترتیب Playlist با RSS/زمان ویدیوها قابل‌تشخیص نبود؛ "
-                        "برای جلوگیری از رد شدن ویدیوهای جدید یا ورود ویدیوهای قدیمی، صف و cursor خودکار جابه‌جا نشد."
+                        "نقطهٔ شروع در فهرست پیدا نشد، یا ترتیب فهرست با RSS/زمان دقیق قابل‌تأیید نبود؛ "
+                        "برای جلوگیری از جاافتادن ویدیو یا انتشار ویدیوی قدیمی، صف و cursor تغییر داده نشد."
                     )
                     if not cursor.get("warned_seed_missing"):
                         cursor["warned_seed_missing"] = True
                         await asyncio.to_thread(_save_dispatch_state, state)
                         await _notify_owner(
                             bot,
-                            f"⚠️ نقطهٔ شروع کانال {channel_slug} در فهرست اخیر یوتیوب پیدا نشد و تاریخ مبنا هم موجود نیست. "
-                            "برای جلوگیری از انتشار اشتباه، ترتیب Playlist و نقطهٔ شروع قابل‌تأیید نبود؛ RSS یوتیوب نیز نتوانست جهت را مشخص کند. لینک شروع/کانال را بررسی کن.",
+                            f"⚠️ اسکن کانال {channel_slug} متوقف شد؛ جایگاه لینک شروع یا ترتیب فهرست از روی RSS/زمان قابل‌تأیید نبود. "
+                            "برای جلوگیری از ردکردن یا انتشار ویدیوی اشتباه، صف و نقطهٔ ذخیره‌شده را تغییر ندادم."
                         )
                     else:
                         await asyncio.to_thread(_save_dispatch_state, state)
@@ -1161,6 +1356,7 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                 fresh = [item for item in fresh
                          if str(item.get("id") or "").strip() and str(item.get("id") or "").strip() != seed_id]
                 remote_state = await asyncio.to_thread(_read_runflare_state)
+                remote_state_unavailable = bool(remote_state.get("_unavailable"))
                 known_jobs = [
                     item for item in (control.get("jobs") or [])
                     if isinstance(item, dict) and str(item.get("account_id") or "") == account_id
@@ -1176,10 +1372,11 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                     if _has_active_video_job(known_jobs, account_id, video_id):
                         skipped_jobs += 1
                         continue
-                    already_known, _reason = _runflare_knows_video(remote_state, account_id, video_id)
-                    if already_known:
-                        skipped_runflare += 1
-                        continue
+                    if not remote_state_unavailable:
+                        already_known, _reason = _runflare_knows_video(remote_state, account_id, video_id)
+                        if already_known:
+                            skipped_runflare += 1
+                            continue
                     new_backlog.append({
                         "id": video_id,
                         "title": str(entry.get("title") or video_id)[:300],
@@ -1198,27 +1395,68 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                     newest_epoch = _entry_upload_epoch(newest)
                     if newest_epoch:
                         cursor["last_video_timestamp"] = newest_epoch
-                cursor["pending_videos"] = new_backlog
+                # Merge newly discovered uploads with the already durable
+                # backlog; rescans must never overwrite entries waiting to drain.
+                merged_backlog: list[dict[str, Any]] = []
+                merged_ids: set[str] = set()
+                for backlog_item in [*pending, *new_backlog]:
+                    backlog_id = str(backlog_item.get("id") or "").strip()
+                    if backlog_id and backlog_id not in merged_ids and backlog_id != seed_id:
+                        merged_ids.add(backlog_id)
+                        merged_backlog.append(backlog_item)
+                cursor["pending_videos"] = merged_backlog
+                if force_seed_scan and seed_id:
+                    cursor["seed_video_id"] = seed_id
+                    # A full seed-based rescan deliberately replaces the latest
+                    # cursor only with a proven newest item below (if any).
+                    if not fresh:
+                        cursor["last_video_id"] = seed_id
+                        if fallback_epoch is not None:
+                            cursor["last_video_timestamp"] = int(fallback_epoch)
                 cursor["needs_manual_recovery"] = False
                 cursor["warned_seed_missing"] = False
                 cursor["last_error"] = None
                 cursor["last_successful_scan"] = now_epoch
+                cursor["startup_scan_boot_id"] = _PROCESS_BOOT_ID
+                cursor["seed_recovery_version"] = 3
+                if force_rescan and rescan_token:
+                    cursor["last_channel_rescan_token"] = rescan_token
+                cursor.pop("manual_scan_requested_at", None)
                 ok, detail = await asyncio.to_thread(_save_dispatch_state, state)
                 if not ok:
                     raise RuntimeError(f"ذخیرهٔ فهرست ویدیوهای جدید کانال در GitHub ناموفق بود: {detail}")
+                baseline_index = next((i for i, item in enumerate(entries)
+                                       if isinstance(item, dict) and str(item.get("id") or "") == baseline), None)
                 LOG.info(
-                    "Channel %s discovery: feed=%s baseline=%s order=%s newer=%s queued_backlog=%s skipped_existing_jobs=%s skipped_Runflare=%s",
-                    channel_slug, len(entries), baseline or "timestamp-fallback", direction,
-                    len(fresh), len(new_backlog), skipped_jobs, skipped_runflare,
+                    "Channel %s discovery: feed=%s baseline=%s baseline_index=%s playlist_order=%s rss_count=%s newer=%s queued=%s pending=%s skipped_existing_jobs=%s skipped_Runflare=%s seed_recovery=%s startup=%s rescan=%s remote_state_unavailable=%s",
+                    channel_slug, len(entries), baseline or "timestamp-fallback", baseline_index,
+                    direction, len(rss_entries), len(fresh), len(new_backlog), len(merged_backlog),
+                    skipped_jobs, skipped_runflare, force_seed_scan, force_startup_scan,
+                    force_rescan, remote_state_unavailable,
                 )
-                if new_backlog:
-                    await _notify_owner(
-                        bot,
-                        f"🔎 کانال {channel_slug} بررسی شد: {len(new_backlog)} ویدیوی جدید بعد از لینک شروع پیدا شد. "
-                        "ویدیوها به‌ترتیب قدیمی به جدید وارد صف انتشار می‌شوند؛ ویدیوهای موجود/درحال‌انتشار تکرار نمی‌شوند.",
+                sample = ""
+                if fresh:
+                    sample = "\n".join(
+                        f"• {str(item.get('title') or item.get('id') or '')[:90]} — https://www.youtube.com/watch?v={item.get('id')}"
+                        for item in fresh[-5:]
                     )
-                pending = list(new_backlog)
-                # Reflect the same cursor in the caller's in-memory state.
+                report = (
+                    f"🔎 گزارش بررسی کانال {channel_slug}\n"
+                    f"تعداد ویدیوهای خوانده‌شده: {len(entries)}\n"
+                    f"نقطه شروع/آخرین مرز: {baseline or 'زمان ذخیره‌شده'}\n"
+                    f"ترتیب فهرست: {direction}\n"
+                    f"ویدیوهای جدیدتر از مرز: {len(fresh)}\n"
+                    f"Jobهای تازه قابل ثبت: {len(new_backlog)}\n"
+                    f"باقی‌مانده در صف کشف: {len(merged_backlog)}\n"
+                    f"موارد قبلی در GitHub: {skipped_jobs} | موارد شناخته‌شده در Runflare: {skipped_runflare}"
+                )
+                if remote_state_unavailable:
+                    report += "\n⚠️ وضعیت Runflare فعلاً در دسترس نیست؛ ویدیوها در صف پایدار نگه داشته شدند و تا بررسی سابقه ارسال نمی‌شوند."
+                if sample:
+                    report += "\n\nنمونه ویدیوهای جدید:\n" + sample
+                await _notify_owner(bot, report)
+                pending = list(merged_backlog)
+                # Reflect the same durable queue in the caller's in-memory state.
 
             if not pending:
                 continue
@@ -1226,6 +1464,13 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
             # Re-read shared state under the control lock immediately before
             # creating jobs. This catches manual requests and concurrent commits.
             remote_state = await asyncio.to_thread(_read_runflare_state)
+            if remote_state.get("_unavailable"):
+                cursor["pending_videos"] = pending
+                cursor["last_error"] = "وضعیت Runflare برای کنترل انتشار تکراری در دسترس نیست؛ صف تا بررسی بعدی حفظ شد."
+                await asyncio.to_thread(_save_dispatch_state, state)
+                LOG.warning("Deferring channel queue transfer for %s: Runflare state unavailable", channel_slug)
+                await asyncio.sleep(PIPELINE_POLL_SECONDS)
+                continue
             async with _CONTROL_LOCK:
                 current = load_control()
                 current_jobs = [item for item in (current.get("jobs") or []) if isinstance(item, dict)]
@@ -1409,7 +1654,7 @@ async def _sync_completed_and_find_work(bot: Any) -> tuple[dict[str, Any], dict[
         control = load_control()
         if _sync_remote_completions(control, remote_state):
             await asyncio.to_thread(save_control, control, "همگام‌سازی وضعیت انتشار روبینو")
-    if remote_state.get("paused"):
+    if remote_state.get("paused") or remote_state.get("_unavailable"):
         return control, remote_state, None
     jobs = [x for x in control.get("jobs", []) if isinstance(x, dict)]
     # Do not prepare or enqueue another video while one prepared upload waits
@@ -1432,10 +1677,21 @@ async def _sync_completed_and_find_work(bot: Any) -> tuple[dict[str, Any], dict[
 async def rubino_dispatch_loop(bot: Any) -> None:
     """Prepare one file at a time on GitHub and pass only the committed URL to Runflare."""
     LOG.info("GitHub-side Rubino preparation pipeline started for %s/%s", REPOSITORY, BRANCH)
+    startup_scan_done = False
     while True:
         try:
             control, remote_state, next_job = await _sync_completed_and_find_work(bot)
-            if remote_state.get("paused") or _has_pending_runflare_upload(control, remote_state):
+            if not startup_scan_done:
+                startup_scan_done = True
+                try:
+                    # Do not wait for the normal queue to become idle before
+                    # checking the configured YouTube channels after startup.
+                    await _prepare_next_channel_job(bot, control)
+                except Exception:
+                    LOG.exception("Immediate startup YouTube channel scan failed")
+                await asyncio.sleep(1)
+                continue
+            if remote_state.get("paused") or remote_state.get("_unavailable") or _has_pending_runflare_upload(control, remote_state):
                 await asyncio.sleep(PIPELINE_POLL_SECONDS)
                 continue
             if next_job is not None:

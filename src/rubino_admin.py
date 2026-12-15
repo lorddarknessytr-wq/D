@@ -10,13 +10,14 @@ import html
 import uuid
 from datetime import datetime, timezone
 
-from aiogram import Router
+from aiogram import F, Router
 from aiogram.filters import Command
-from aiogram.types import Message
+from aiogram.types import CallbackQuery, Message
 
 from src.owner import is_owner_user
 import src.rubino_control as control
 from src.rubino_admin_utils import channel_identifiers, youtube_video_id
+from src.callbacks import answer_callback_once
 
 router = Router(name="rubino-admin-recovery")
 
@@ -40,6 +41,181 @@ def _channel_rows(saved: dict) -> list[tuple[dict, dict]]:
                 rows.append((account, channel))
     return rows
 
+
+
+@router.message(Command("check"))
+async def check_youtube_channel(message: Message) -> None:
+    """Return the N newest public videos for a YouTube channel handle/URL."""
+    if not _is_owner_private(message):
+        return
+    parts = (message.text or "").strip().split()
+    if len(parts) != 3:
+        await message.answer(
+            "فرمت صحیح:\n<code>/check @barbariio 10</code>\n"
+            "عدد بین ۱ تا ۵۰ باشد. این دستور فقط عنوان و لینک ویدیوهای جدید کانال را گزارش می‌کند."
+        )
+        return
+    reference = parts[1].strip()
+    try:
+        count = int(parts[2])
+    except (TypeError, ValueError):
+        count = 0
+    if not 1 <= count <= 50:
+        await message.answer("تعداد باید عددی بین ۱ تا ۵۰ باشد.")
+        return
+
+    await message.answer(f"🔎 در حال دریافت {count} ویدیوی جدید کانال {html.escape(reference)} از یوتیوب…")
+
+    def fetch_latest() -> list[dict]:
+        from src.rubino_pipeline import (
+            _channel_entries_order,
+            _channel_rss_entries,
+            _entry_precise_upload_epoch,
+            _raw_channel_entries,
+        )
+
+        channel = {"reference": reference, "handle": reference}
+        try:
+            rss_items = _channel_rss_entries(channel, 50)
+        except Exception:
+            rss_items = []
+        if len(rss_items) >= count:
+            return rss_items[:count]
+
+        playlist_items = _raw_channel_entries(channel)
+        direction = _channel_entries_order(playlist_items, rss_items)
+        if direction == "newest_first":
+            playlist_newest = list(playlist_items)
+        elif direction == "oldest_first":
+            playlist_newest = list(reversed(playlist_items))
+        else:
+            timed = [
+                (item, _entry_precise_upload_epoch(item))
+                for item in playlist_items if isinstance(item, dict)
+            ]
+            timed = [(item, epoch) for item, epoch in timed if epoch is not None]
+            if not timed:
+                # RSS is the only source with a documented newest-first order.
+                return rss_items[:count]
+            timed.sort(key=lambda pair: pair[1], reverse=True)
+            playlist_newest = [item for item, _epoch in timed]
+
+        # RSS can contain uploads newer than the playlist snapshot. Merge it
+        # first, then fill from the proven newest-first uploads playlist.
+        result: list[dict] = []
+        seen: set[str] = set()
+        for item in [*rss_items, *playlist_newest]:
+            video_id = str(item.get("id") or "").strip()
+            if not video_id or video_id in seen:
+                continue
+            seen.add(video_id)
+            result.append(item)
+            if len(result) >= count:
+                break
+        return result
+
+    try:
+        entries = await asyncio.to_thread(fetch_latest)
+    except Exception as exc:
+        await message.answer(
+            "❌ دریافت فهرست کانال از یوتیوب ناموفق بود.\n"
+            + html.escape(f"{type(exc).__name__}: {exc}"[:900])
+        )
+        return
+    if not entries:
+        await message.answer("برای این کانال ویدیوی عمومی قابل‌دسترسی پیدا نشد.")
+        return
+
+    lines = [f"<b>آخرین {len(entries)} ویدیوی {html.escape(reference)}</b>"]
+    for index, item in enumerate(entries, 1):
+        video_id = str(item.get("id") or "").strip()
+        title = html.escape(str(item.get("title") or video_id or "بدون عنوان"))
+        url = f"https://www.youtube.com/watch?v={video_id}"
+        lines.append(f"{index}. <a href=\"{url}\">{title}</a>")
+    text = "\n".join(lines)
+    # Keep within Telegram's message limit without dropping a title/link pair.
+    chunks: list[str] = []
+    current = lines[0]
+    for line in lines[1:]:
+        if len(current) + len(line) + 1 > 3800:
+            chunks.append(current)
+            current = line
+        else:
+            current += "\n" + line
+    if current:
+        chunks.append(current)
+    for chunk in chunks:
+        await message.answer(chunk, disable_web_page_preview=True)
+
+
+@router.message(Command("TLPhelp"))
+@router.message(Command("tlphelp"))
+async def tlp_help_owner(message: Message) -> None:
+    """Owner help for the YouTube-to-Runflare queue and existing bot controls."""
+    if not _is_owner_private(message):
+        return
+    text = (
+        "<b>راهنمای مالک TLP Downloader</b>\n\n"
+        "<b>پایش یوتیوب و روبینو</b>\n"
+        "/check @Handle 10 — نمایش ۱۰ ویدیوی جدیدتر کانال همراه عنوان و لینک\n"
+        "/rubino_check — درخواست اسکن فوری همه کانال‌های متصل\n"
+        "/rubino_watch — گزارش پایش، آخرین اسکن، صف و وضعیت انتشار\n"
+        "/rubino_channels — نمایش حساب‌های روبینو، کانال‌ها و لینک شروع\n"
+        "/rubino_seed CHANNEL_ID YOUTUBE_URL — تعیین لینک مرز؛ خود آن ویدیو منتشر نمی‌شود\n"
+        "پایش خودکار هنگام روشن‌شدن انجام می‌شود و سپس هر ۵ دقیقه تکرار می‌شود.\n"
+        "تمام ویدیوهای بعد از لینک شروع به‌ترتیب قدیمی به جدید بررسی و صف‌بندی می‌شوند.\n\n"
+        "<b>صف و انتشار</b>\n"
+        "/rubino_queue — شمارش وضعیت‌های صف\n"
+        "/rubino_jobs — جزئیات Jobها و خطاها\n"
+        "/rubino_retry JOB_ID CONFIRM_NOT_PUBLISHED — تلاش مجدد فقط پس از اطمینان دستی از منتشرنشدن\n"
+        "/rubino_clear_uploaded CONFIRM — پاک‌کردن سابقهٔ انتشار تأییدشده؛ بدون حذف پست یا فایل آرشیو\n"
+        "دکمهٔ «ادامه صف» هم Runflare را ادامه می‌دهد و هم اسکن دوباره از لینک شروع را درخواست می‌کند.\n\n"
+        "<b>ربات تلگرام</b>\n"
+        "/start — شروع ربات\n"
+        "ارسال لینک یوتیوب — نمایش مشخصات و انتخاب کیفیت دانلود\n"
+        "/status — آمار کلی ربات\n"
+        "/sender — پیام همگانی\n"
+        "/setjoin @Channel — فعال‌کردن عضویت اجباری\n"
+        "/unsetjoin — غیرفعال‌کردن عضویت اجباری\n"
+        "/joinstatus — وضعیت عضویت اجباری\n"
+        "/TLPhelp — نمایش همین راهنما"
+    )
+    await message.answer(text, disable_web_page_preview=True)
+
+
+@router.callback_query(F.data == "rb:resume")
+async def resume_queue_and_rescan(callback: CallbackQuery) -> None:
+    """Resume Runflare and force a fresh seed-based YouTube scan."""
+    if not control._callback_owner_private(callback):
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
+        return
+    token = uuid.uuid4().hex
+    async with control._CONTROL_LOCK:
+        saved = control.load_control()
+        saved["resume_token"] = token
+        saved["channel_rescan_token"] = token
+        ok, detail = await asyncio.to_thread(
+            control.save_control,
+            saved,
+            "ادامه صف روبینو و درخواست اسکن مجدد کانال‌های یوتیوب",
+        )
+    await answer_callback_once(
+        callback,
+        "ادامه صف و اسکن مجدد ثبت شد" if ok else "ذخیره فرمان ناموفق بود",
+        show_alert=not ok,
+    )
+    if callback.message:
+        try:
+            await callback.message.edit_text(
+                ("✅ Runflare برای ادامه صف علامت‌گذاری شد و GitHub اسکن دوباره را از لینک شروع انجام می‌دهد.\n"
+                 if ok else "❌ ثبت فرمان ادامه و اسکن مجدد ناموفق بود.\n")
+                + html.escape(str(detail)[:500])
+            )
+        except Exception:
+            await callback.message.answer(
+                ("✅ ادامه صف و اسکن مجدد درخواست شد.\n" if ok else "❌ درخواست ذخیره نشد.\n")
+                + html.escape(str(detail)[:500])
+            )
 
 @router.message(Command("rubino_queue"))
 async def rubino_queue(message: Message) -> None:
@@ -116,7 +292,7 @@ async def rubino_seed(message: Message) -> None:
     if len(parts) != 3:
         await message.answer(
             "فرمت صحیح:\n<code>/rubino_seed CHANNEL_ID https://www.youtube.com/watch?v=VIDEO_ID</code>\n\n"
-            "شناسه کانال را از /rubino_channels بردار. لینک ارسالی فقط مرز شروع است؛ خود آن ویدیو منتشر نمی‌شود و فقط ویدیوهای بعد از آن بررسی و صف‌بندی می‌شوند."
+            "شناسه کانال را از /rubino_channels بردار. این لینک فقط مرز شروع است؛ خود ویدیو وارد صف نمی‌شود."
         )
         return
     channel_key, youtube_url = parts[1], parts[2]
@@ -124,6 +300,23 @@ async def rubino_seed(message: Message) -> None:
     if not video_id:
         await message.answer("لینک یوتیوب معتبر نیست؛ لینک watch، youtu.be، shorts یا live بفرست.")
         return
+
+    # Resolve the exact publication timestamp once when the owner changes the
+    # seed. No YouTube Data API key is used; this is the existing yt-dlp path.
+    seed_epoch = None
+    metadata_warning = ""
+    try:
+        from src.downloader import extract_video_info
+        from src.rubino_pipeline import _entry_precise_upload_epoch
+        info = await asyncio.to_thread(extract_video_info, youtube_url)
+        resolved_id = str((info or {}).get("id") or "").strip()
+        if resolved_id and resolved_id != video_id:
+            raise RuntimeError("شناسه ویدیوی برگشتی با لینک ارسالی یکسان نیست.")
+        seed_epoch = _entry_precise_upload_epoch(info if isinstance(info, dict) else {})
+        if seed_epoch is None:
+            metadata_warning = "\nزمان دقیق ویدیو از یوتیوب دریافت نشد؛ GitHub در اولین اسکن دوباره تلاش می‌کند."
+    except Exception as exc:
+        metadata_warning = f"\nدریافت زمان دقیق فعلاً ناموفق بود؛ GitHub هنگام اسکن دوباره تلاش می‌کند: {type(exc).__name__}: {exc}"[:500]
 
     async with control._CONTROL_LOCK:
         saved = control.load_control()
@@ -139,17 +332,31 @@ async def rubino_seed(message: Message) -> None:
         _account, channel = matches[0]
         previous = str(channel.get("seed_video_id") or "")
         channel["seed_video_id"] = video_id
+        if seed_epoch is not None:
+            channel["seed_upload_timestamp"] = int(seed_epoch)
+            channel["seed_upload_timestamp_video_id"] = video_id
+        else:
+            channel.pop("seed_upload_timestamp", None)
+            channel.pop("seed_upload_timestamp_video_id", None)
+        channel["seed_changed_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         channel.pop("warned_seed_missing", None)
+        # This token asks GitHub to re-check everything after the newly selected
+        # seed, while Runflare receives the resume command in the same commit.
+        token = uuid.uuid4().hex
+        saved["channel_rescan_token"] = token
+        saved["resume_token"] = token
         ok, detail = await asyncio.to_thread(
             control.save_control,
             saved,
-            "تغییر ویدیوی شروع پایش کانال روبینو از پنل مالک",
+            "تغییر لینک مرز شروع و درخواست اسکن مجدد کانال روبینو",
         )
     await message.answer(
         ("✅" if ok else "⚠️")
-        + f" ویدیوی شروع کانال ثبت شد.\nقبلی: <code>{html.escape(previous or '-')}</code>\nجدید: <code>{html.escape(video_id)}</code>\n"
-        + ("GitHub این تنظیم را ذخیره کرد؛ Actions فقط ویدیوهای بعد از این مرز را بررسی می‌کند."
-           if ok else f"ذخیره GitHub ناموفق بود: {html.escape(str(detail)[:500])}")
+        + f" نقطه شروع کانال ثبت شد.\nقبلی: <code>{html.escape(previous or '-')}</code>\n"
+        + f"جدید: <code>{html.escape(video_id)}</code>\n"
+        + ("زمان دقیق ویدیو نیز ذخیره شد.\n" if seed_epoch is not None else "")
+        + ("درخواست اسکن کامل از این مرز و ادامه صف ثبت شد." if ok else f"ذخیره GitHub ناموفق بود: {html.escape(str(detail)[:500])}")
+        + html.escape(metadata_warning)
     )
 
 
