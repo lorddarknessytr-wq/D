@@ -1,13 +1,14 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T23:05:50+00:00",
+  "updated_at": "2026-12-15T23:05:53+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 2,
   "upload_timestamps": [
     1797371718.57401,
     1797373174.732645,
-    1797374294.6160932
+    1797374294.6160932,
+    1797375953.9953132
   ],
   "window_limit": 12,
   "window_seconds": 43200,
@@ -17,7 +18,8 @@
     ],
     "page:topplayer_asli": [
       1797373174.732645,
-      1797374294.6160932
+      1797374294.6160932,
+      1797375953.9953132
     ]
   },
   "paused_accounts": {},
@@ -275,7 +277,9 @@
       "verified_item_id": "6b21c7b2c4bd8cd37ef7ea2f",
       "verification_error": null,
       "completion_event_id": "f59056064f5a58deb0739ee595d7c355",
-      "completion_notified": false
+      "completion_notified": false,
+      "counted_in_upload_window": true,
+      "counted_upload_page_key": "page:topplayer_asli"
     }
   },
   "channels": {},
