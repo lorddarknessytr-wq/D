@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:31:24+00:00",
+  "updated_at": "2026-12-15T22:31:54+00:00",
   "events": [
     {
       "id": "progress:a860d28614564728a5bb727a4df848b4:1:runflare_download:0",
@@ -1663,6 +1663,18 @@
       "percent": 82,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cd910a1b44335806b8dd31ed9029152d:1:rubino_verify:94",
+      "time": "2026-12-15T22:31:54+00:00",
+      "type": "progress",
+      "message": "تأیید انتشار در روبینو: بررسی 7/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+      "job_id": "cd910a1b44335806b8dd31ed9029152d",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "stage": "rubino_verify",
+      "percent": 94,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1744,8 +1756,8 @@
       "job_id": "cd910a1b44335806b8dd31ed9029152d",
       "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
       "stage": "rubino_verify",
-      "percent": 82,
-      "message": "تأیید انتشار در روبینو: بررسی 6/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+      "percent": 94,
+      "message": "تأیید انتشار در روبینو: بررسی 7/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -1765,12 +1777,12 @@
           "updated_at": "2026-12-15T22:29:52+00:00"
         },
         "rubino_verify": {
-          "percent": 82,
-          "message": "تأیید انتشار در روبینو: بررسی 6/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
-          "updated_at": "2026-12-15T22:31:24+00:00"
+          "percent": 94,
+          "message": "تأیید انتشار در روبینو: بررسی 7/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+          "updated_at": "2026-12-15T22:31:54+00:00"
         }
       },
-      "updated_at": "2026-12-15T22:31:24+00:00"
+      "updated_at": "2026-12-15T22:31:54+00:00"
     }
   }
 }
