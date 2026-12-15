@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T09:04:07+00:00",
+  "updated_at": "2026-12-15T09:04:26+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -167,7 +167,7 @@
       "note": "برای جلوگیری از انتشار تکراری، ارسال مجدد خودکار ممنوع ماند؛ مالک می‌تواند پس از بررسی دستی تأیید کند."
     },
     "cf7fe048ec804116830729ab82bde7a1": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-15T09:03:41+00:00",
       "event_key": "cf7fe048ec804116830729ab82bde7a1",
       "account_id": "77d50e6c88",
@@ -176,7 +176,7 @@
       "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
       "final_caption": "میتونم از وسطش رد بشم؟😂🔥 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-15T09:03:41+00:00",
+      "updated_at": "2026-12-15T09:04:26+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/lGx5uf4ga9Y.mp4",
@@ -184,7 +184,45 @@
       "sha256": "b8cbdcb293bf45e22ac50a42b299e8fd943cb997e08254afbe36545584d0abb5",
       "size_bytes": 2903563,
       "quality": 360,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "میتونم از وسطش رد بشم؟😂🔥 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@BarBariio_yt",
+      "profile_id": "68374e473b775064471b1d08",
+      "preflight_post_ids": [
+        "68374e473b775064471b1d08",
+        "6aef34febdddb40b61297ff6",
+        "6af530e891fe0ab1db36723f",
+        "6af88ec0029b8fabca266ca9",
+        "6afc5efeb60087a3430078aa",
+        "6afd80708fb556f8e43d2a7e",
+        "6b01aec0a67aa5e74fa7d94e",
+        "6b073218f3ed001bb09f5eec",
+        "6b0891bcbea20c7353dfbd0e",
+        "6b09623a0e34d5d00f8c825f",
+        "6b0fc192dc766cb64b70080e",
+        "6b0fc2e320a815ac7fb618ab",
+        "6b0fc3bb70a5f7a08372076e",
+        "6b105151de21bae3f05741d9",
+        "6b11da5ca67b389083d18afa",
+        "6b1329e4ec07fa6ec395d677",
+        "6b15658cddee4ae26943c607",
+        "6b15bca2f176cdfbb293ae4d",
+        "6b17a2400bb5a2614305ad42",
+        "6b18f751ee9aef09194740f7",
+        "6b1ac0cbd965cb04bf9e0f49",
+        "6b1dcf1d02e20af2a9b974a9",
+        "6b1dcfe561c99ae2a1c4652d",
+        "6b1dd0020f35f2f97dcab369",
+        "6b1ff11064ace4117ee30bd7"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-15T09:04:26+00:00",
+      "publish_started_epoch": 1797325466.142439,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-15T09:04:26+00:00",
+      "reservation_key": "barbariio_yt:lGx5uf4ga9Y"
     }
   },
   "channels": {},
@@ -230,6 +268,17 @@
       "rubino_url": "https://rubika.ir/post/nkzarxwXnZ",
       "publish_mode": "post",
       "verified_at": "2026-12-14T14:46:40+00:00"
+    },
+    "barbariio_yt:lGx5uf4ga9Y": {
+      "job_id": "cf7fe048ec804116830729ab82bde7a1",
+      "account_id": "77d50e6c88",
+      "profile_username": "@BarBariio_yt",
+      "youtube_id": "lGx5uf4ga9Y",
+      "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
+      "caption_hash": "8f6a172fb01c4517394bbebd8004c11c8f6b74e0bb86d7318fa5192d15fba856",
+      "sha256": "b8cbdcb293bf45e22ac50a42b299e8fd943cb997e08254afbe36545584d0abb5",
+      "status": "publishing",
+      "updated_at": "2026-12-15T09:04:26+00:00"
     }
   },
   "upload_windows": {
