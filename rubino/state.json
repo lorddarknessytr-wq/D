@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:24:02+00:00",
+  "updated_at": "2026-12-15T21:27:55+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 1,
@@ -362,6 +362,17 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:barbariio_yt"
+    },
+    "3f59f43dfef14cb7be9d236aab77af28": {
+      "event_key": "3f59f43dfef14cb7be9d236aab77af28",
+      "status": "failed",
+      "updated_at": "2026-12-15T21:27:55+00:00",
+      "duplicate_of": "08a9536b5e0354ad87058607a1576859",
+      "account_id": "7ccd648194",
+      "youtube_id": "FRXMqq8N-m4",
+      "reservation_key": "barbariio_yt:FRXMqq8N-m4",
+      "error": "این شناسهٔ ویدیوی یوتیوب قبلاً برای این صفحه ارسال شده یا نتیجهٔ انتشار آن هنوز قطعی نیست؛ ارسال دوباره مسدود شد.",
+      "rubino_url": ""
     }
   },
   "channels": {},
