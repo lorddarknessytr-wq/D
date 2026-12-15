@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T22:37:03+00:00",
+  "updated_at": "2026-12-15T22:37:28+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 1,
@@ -179,7 +179,7 @@
       "error": "نتیجه انتشار قطعی نشد؛ به‌عنوان ناموفق ثبت شد."
     },
     "e574ccb6493652c086a3d73e5427eb45": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-15T22:34:54+00:00",
       "event_key": "e574ccb6493652c086a3d73e5427eb45",
       "account_id": "de74cf61db",
@@ -188,7 +188,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=sPeZl78eh5c",
       "final_caption": "بهترین اینچنت ماینکرفت!",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-15T22:34:54+00:00",
+      "updated_at": "2026-12-15T22:37:28+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/sPeZl78eh5c.mp4",
@@ -196,7 +196,22 @@
       "sha256": "3dc52f475be912d90182832e55e09241899c9a3e6fc5ffacb0bdefdd57190a18",
       "size_bytes": 23837471,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "بهترین اینچنت ماینکرفت!",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b21bcd894382cf967a767de"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-15T22:37:28+00:00",
+      "publish_started_epoch": 1797374248.3922765,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-15T22:37:28+00:00",
+      "reservation_key": "topplayer_asli:sPeZl78eh5c"
     }
   },
   "channels": {},
@@ -263,6 +278,17 @@
       "rubino_url": "https://rubika.ir/post/vMcRKXcMSQ",
       "publish_mode": "post",
       "verified_at": "2026-12-15T22:19:24+00:00"
+    },
+    "topplayer_asli:sPeZl78eh5c": {
+      "job_id": "e574ccb6493652c086a3d73e5427eb45",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "sPeZl78eh5c",
+      "title": "بهترین اینچنت ماینکرفت!",
+      "caption_hash": "499e07debcd2f5156eaffabac6b254b0d5ffd8cc39bf8ec196d83b38c947ee2c",
+      "sha256": "3dc52f475be912d90182832e55e09241899c9a3e6fc5ffacb0bdefdd57190a18",
+      "status": "publishing",
+      "updated_at": "2026-12-15T22:37:28+00:00"
     }
   },
   "applied_recovery_actions": [],
