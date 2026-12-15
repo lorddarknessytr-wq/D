@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:10:06+00:00",
+  "updated_at": "2026-12-15T23:10:14+00:00",
   "events": [
-    {
-      "id": "progress:e574ccb6493652c086a3d73e5427eb45:1:rubino_preflight:100",
-      "time": "2026-12-15T22:37:25+00:00",
-      "type": "progress",
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-      "job_id": "e574ccb6493652c086a3d73e5427eb45",
-      "title": "بهترین اینچنت ماینکرفت!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e574ccb6493652c086a3d73e5427eb45:1:rubino_upload:0",
       "time": "2026-12-15T22:37:32+00:00",
@@ -1827,6 +1815,18 @@
       "percent": 100,
       "attempt": 2,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:cd910a1b44335806b8dd31ed9029152d:2:rubino_preflight:0",
+      "time": "2026-12-15T23:10:14+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "cd910a1b44335806b8dd31ed9029152d",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "attempt": 2,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -1907,9 +1907,9 @@
     "cd910a1b44335806b8dd31ed9029152d": {
       "job_id": "cd910a1b44335806b8dd31ed9029152d",
       "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 2,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -1917,9 +1917,14 @@
           "percent": 100,
           "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
           "updated_at": "2026-12-15T23:10:06+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-15T23:10:14+00:00"
         }
       },
-      "updated_at": "2026-12-15T23:10:06+00:00"
+      "updated_at": "2026-12-15T23:10:14+00:00"
     },
     "e574ccb6493652c086a3d73e5427eb45": {
       "job_id": "e574ccb6493652c086a3d73e5427eb45",
