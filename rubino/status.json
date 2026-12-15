@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:10:58+00:00",
+  "updated_at": "2026-12-15T23:11:02+00:00",
   "events": [
-    {
-      "id": "progress:e574ccb6493652c086a3d73e5427eb45:1:rubino_verify:100",
-      "time": "2026-12-15T22:38:07+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "e574ccb6493652c086a3d73e5427eb45",
-      "title": "بهترین اینچنت ماینکرفت!",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e574ccb6493652c086a3d73e5427eb45:1:complete:100",
       "time": "2026-12-15T22:38:19+00:00",
@@ -1827,6 +1815,18 @@
       "percent": 90,
       "attempt": 2,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:cd910a1b44335806b8dd31ed9029152d:2:rubino_verify:0",
+      "time": "2026-12-15T23:11:02+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "cd910a1b44335806b8dd31ed9029152d",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "attempt": 2,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -1907,9 +1907,9 @@
     "cd910a1b44335806b8dd31ed9029152d": {
       "job_id": "cd910a1b44335806b8dd31ed9029152d",
       "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
-      "stage": "rubino_upload",
-      "percent": 90,
-      "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: TypeError: 'NoneType' object is not subscriptable",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 2,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -1927,9 +1927,14 @@
           "percent": 90,
           "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: TypeError: 'NoneType' object is not subscriptable",
           "updated_at": "2026-12-15T23:10:58+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-15T23:11:02+00:00"
         }
       },
-      "updated_at": "2026-12-15T23:10:58+00:00"
+      "updated_at": "2026-12-15T23:11:02+00:00"
     },
     "e574ccb6493652c086a3d73e5427eb45": {
       "job_id": "e574ccb6493652c086a3d73e5427eb45",
