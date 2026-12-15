@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:25:17+00:00",
+  "updated_at": "2026-12-15T14:18:28+00:00",
   "global": {
     "preferred_quality": 1080,
     "batch_limit": 8,
@@ -71,7 +71,7 @@
     {
       "id": "cf7fe048ec804116830729ab82bde7a1",
       "type": "upload_video",
-      "status": "unknown",
+      "status": "ready",
       "account_id": "77d50e6c88",
       "youtube_url": "https://youtube.com/shorts/lGx5uf4ga9Y?is=qKA2JIGfo2lzHr1m",
       "youtube_id": "lGx5uf4ga9Y",
@@ -97,8 +97,7 @@
       "video_duration": 38,
       "prepared_at": "2026-12-15T09:03:36+00:00",
       "prepare_attempts": 1,
-      "manual_recovery_requested_at": "2026-12-15T12:22:20+00:00",
-      "error": "TypeError: 'NoneType' object is not subscriptable"
+      "manual_recovery_requested_at": "2026-12-15T14:18:28+00:00"
     },
     {
       "id": "08a9536b5e0354ad87058607a1576859",
@@ -205,6 +204,13 @@
       "job_id": "cf7fe048ec804116830729ab82bde7a1",
       "confirmation": "owner_checked_not_published",
       "created_at": "2026-12-15T12:22:20+00:00"
+    },
+    {
+      "id": "1de9941104e4441792c56b73bcc2ba3b",
+      "action": "retry_not_published",
+      "job_id": "cf7fe048ec804116830729ab82bde7a1",
+      "confirmation": "owner_checked_not_published",
+      "created_at": "2026-12-15T14:18:28+00:00"
     }
   ]
 }
