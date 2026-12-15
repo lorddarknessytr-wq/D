@@ -469,3 +469,63 @@ async def rubino_clear_uploaded(message: Message) -> None:
         f"تعداد Jobهای published حذف‌شده از control.json: <b>{len(published_jobs)}</b>\n"
         "Jobهای درحال‌اجرا و وضعیت‌های نامشخص دست‌نخورده می‌مانند. این فرمان پست‌های روبینو یا فایل‌های ویدیویی آرشیو را حذف نمی‌کند."
     )
+
+
+@router.message(Command("rubino_reset"))
+async def rubino_reset(message: Message) -> None:
+    """Delete ALL jobs and cached data of one Rubino page (account). Channels/settings stay."""
+    if not _is_owner_private(message):
+        return
+    import re as _re
+    import shutil as _shutil
+    parts = (message.text or "").strip().split()
+    saved_preview = control.load_control()
+    names = ", ".join(str(a.get("username") or a.get("slug")) for a in saved_preview.get("accounts", []) if isinstance(a, dict))
+    if len(parts) != 3 or parts[2] != "CONFIRM":
+        await message.answer(
+            "⚠️ این فرمان همه Jobها و کش اطلاعاتی یک صفحه روبینو را حذف می‌کند (تنظیمات و کانال‌ها می‌مانند؛ پست‌های روبینو حذف نمی‌شوند).\n\n"
+            "<code>/rubino_reset @username CONFIRM</code>\n"
+            f"صفحه‌ها: {html.escape(names or '-')}"
+        )
+        return
+    target = parts[1].strip().lstrip("@").casefold()
+    removed_files = 0
+    async with control._CONTROL_LOCK:
+        saved = control.load_control()
+        account = next((a for a in saved.get("accounts", []) if isinstance(a, dict)
+                        and target in {str(a.get("username") or "").lstrip("@").casefold(),
+                                       str(a.get("slug") or "").casefold(), str(a.get("id") or "").casefold()}), None)
+        if not account:
+            await message.answer("❌ صفحه روبینو پیدا نشد.\nصفحه‌ها: " + html.escape(names or "-"))
+            return
+        account_id = str(account.get("id") or "")
+        jobs = [j for j in (saved.get("jobs") or []) if isinstance(j, dict)]
+        removed_ids = {str(j.get("id")) for j in jobs if str(j.get("account_id") or "") == account_id}
+        saved["jobs"] = [j for j in jobs if str(j.get("id")) not in removed_ids]
+        actions = [x for x in (saved.get("recovery_actions") or []) if isinstance(x, dict) and str(x.get("job_id") or "") not in removed_ids]
+        actions.append({
+            "id": uuid.uuid4().hex,
+            "action": "clear_uploaded_history",
+            "confirmation": "owner_confirmed_clear_uploaded_history",
+            "issued_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "requested_by": str(message.from_user.id if message.from_user else "owner"),
+        })
+        saved["recovery_actions"] = actions[-50:]
+        paths = ["rubino/control.json"]
+        root = control.RUBINO_DIR.parent
+        for channel in account.get("channels") or []:
+            slug = str((channel or {}).get("slug") or "")
+            if not _re.fullmatch(r"[A-Za-z0-9_.-]+", slug):
+                continue
+            for target_path in (root / "rubino" / slug, root / "downloads" / "rubino" / slug):
+                if target_path.exists():
+                    _shutil.rmtree(target_path, ignore_errors=True)
+                    removed_files += 1
+                    paths.append(str(target_path.relative_to(root)))
+        ok, detail = await asyncio.to_thread(control.save_control, saved, "پاک‌سازی کامل Jobها و کش یک صفحه روبینو توسط مالک")
+        if ok and len(paths) > 1:
+            await asyncio.to_thread(control.commit_current_repo, paths[1:], "حذف کش و آرشیو کانال‌های یک صفحه روبینو")
+    await message.answer(
+        ("✅ " if ok else "❌ ") + f"Jobهای حذف‌شده: <b>{len(removed_ids)}</b> | پوشه‌های کش حذف‌شده: <b>{removed_files}</b>\n"
+        + html.escape(str(detail)[:300])
+    )

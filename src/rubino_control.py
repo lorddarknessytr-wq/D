@@ -207,7 +207,17 @@ def _account_keyboard(account: dict) -> InlineKeyboardMarkup:
     aid = str(account.get("id") or "")
     enabled = bool(account.get("enabled", True))
     label = "غیرفعال‌کردن حساب" if enabled else "فعال‌کردن حساب"
+    channel_rows = []
+    for _ch in (account.get("channels") or []):
+        if isinstance(_ch, dict) and _ch.get("id"):
+            _on = bool(_ch.get("enabled", True))
+            _name = str(_ch.get("handle") or _ch.get("title") or _ch.get("slug") or _ch.get("id"))[:28]
+            channel_rows.append([InlineKeyboardButton(
+                text=f"{'🟢' if _on else '⚪'} {_name} ({'فعال' if _on else 'غیرفعال'})",
+                callback_data=f"rb:chtoggle:{aid}:{_ch.get('id')}",
+            )])
     return InlineKeyboardMarkup(inline_keyboard=[
+        *channel_rows,
         [InlineKeyboardButton(text="🎬 ارسال ویدیو برای این حساب", callback_data=f"rb:upload:{aid}")],
         [InlineKeyboardButton(text="➕ افزودن کانال یوتیوب به این حساب", callback_data=f"rb:channel:{aid}")],
         [InlineKeyboardButton(text="✏️ تغییر کپشن پیش‌فرض کانال", callback_data=f"rb:caption:{aid}")],
@@ -235,11 +245,11 @@ def _available_heights(info: dict) -> list[int]:
 def _quality_keyboard(key: str, heights: list[int]) -> InlineKeyboardMarkup:
     # 1080p is offered as a preference even when the current metadata exposes
     # only lower resolutions; the GitHub-side pipeline selects and downloads the best available.
-    choices = [1080]
+    choices = [1080, 1920]
     choices.extend(x for x in heights if x not in choices and x <= 2160)
     rows, row = [], []
     for quality in choices[:8]:
-        label = "1080p (ترجیحی؛ جایگزین خودکار)" if quality == 1080 else f"{quality}p"
+        label = "1080p (ترجیحی؛ جایگزین خودکار)" if quality == 1080 else ("1920p (حداکثر کیفیت)" if quality == 1920 else f"{quality}p")
         row.append(InlineKeyboardButton(text=label[:60], callback_data=f"rb:q:{key}:{quality}"))
         if len(row) == 2:
             rows.append(row)
@@ -408,6 +418,34 @@ async def toggle_account(callback: CallbackQuery) -> None:
         )
 
 
+@router.callback_query(F.data.startswith("rb:chtoggle:"))
+async def toggle_channel(callback: CallbackQuery) -> None:
+    if not _callback_owner_private(callback):
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
+        return
+    parts = callback.data.split(":")
+    if len(parts) != 4:
+        await answer_callback_once(callback, "درخواست نامعتبر", show_alert=True)
+        return
+    account_id, channel_id = parts[2], parts[3]
+    async with _CONTROL_LOCK:
+        control = load_control()
+        account = _find_account(control, account_id)
+        channel = next((c for c in (account or {}).get("channels", []) if isinstance(c, dict) and str(c.get("id")) == channel_id), None)
+        if not account or not channel:
+            await answer_callback_once(callback, "کانال پیدا نشد", show_alert=True)
+            return
+        channel["enabled"] = not bool(channel.get("enabled", True))
+        ok, detail = await asyncio.to_thread(save_control, control, "تغییر وضعیت کانال یوتیوب روبینو")
+    await answer_callback_once(callback, "ذخیره شد" if ok else "ذخیره محلی؛ Push ناموفق", show_alert=not ok)
+    if callback.message:
+        await _edit_callback_message(
+            callback.message,
+            f"کانال {html.quote(str(channel.get('handle') or channel.get('title') or channel_id))} {'فعال' if channel['enabled'] else 'غیرفعال'} شد.\n{html.quote(detail[:300])}",
+            reply_markup=_account_keyboard(account),
+        )
+
+
 @router.callback_query(F.data.startswith("rb:upload:"))
 async def start_upload_for_account(callback: CallbackQuery, state: FSMContext) -> None:
     if not _callback_owner_private(callback):
@@ -490,7 +528,7 @@ async def rubino_settings_panel(callback: CallbackQuery) -> None:
         [InlineKeyboardButton(text=f"نوع انتشار فعلی: {mode_label}", callback_data="rb:settings")],
         [InlineKeyboardButton(text="📌 پست", callback_data="rb:setmode:post"), InlineKeyboardButton(text="🟣 استوری", callback_data="rb:setmode:story")],
         [InlineKeyboardButton(text=f"کیفیت پیش‌فرض: {quality}p", callback_data="rb:settings")],
-        [InlineKeyboardButton(text="1080p", callback_data="rb:setquality:1080"), InlineKeyboardButton(text="720p", callback_data="rb:setquality:720")],
+        [InlineKeyboardButton(text="1080p", callback_data="rb:setquality:1080"), InlineKeyboardButton(text="720p", callback_data="rb:setquality:720"), InlineKeyboardButton(text="1920p", callback_data="rb:setquality:1920")],
         [InlineKeyboardButton(text="Reels", callback_data="rb:setformat:Reels"), InlineKeyboardButton(text="Simple", callback_data="rb:setformat:Simple")],
         [InlineKeyboardButton(text=f"قالب پست فعلی: {post_format}", callback_data="rb:settings")],
         [InlineKeyboardButton(text="↩️ بازگشت", callback_data="rb:home")],
@@ -511,7 +549,7 @@ async def set_global_quality(callback: CallbackQuery) -> None:
         await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
         return
     quality = int(callback.data.rsplit(":", 1)[-1])
-    if quality not in {720, 1080}:
+    if quality not in {720, 1080, 1920}:
         await answer_callback_once(callback, "کیفیت نامعتبر", show_alert=True)
         return
     async with _CONTROL_LOCK:

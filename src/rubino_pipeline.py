@@ -672,8 +672,14 @@ def _sync_remote_completions(control: dict[str, Any], remote_state: dict[str, An
         elif remote_status == "failed" and job.get("status") not in {"failed", "published"}:
             job.update({"status": "failed", "error": state_item.get("error") or "Runflare upload failed", "failed_at": _now()})
             changed = True
-        elif remote_status == "unknown" and job.get("status") != "unknown":
-            job.update({"status": "unknown", "error": state_item.get("error") or "وضعیت انتشار نامشخص است."})
+        elif ((remote_status in {"unknown", "not_confirmed"} or job.get("status") == "unknown")
+              and job.get("status") not in {"failed", "published"}):
+            # No job may stay "unknown": uncertain results become failed so the queue never stalls.
+            job.update({
+                "status": "failed",
+                "error": "نتیجه انتشار قطعی نشد؛ به‌عنوان ناموفق ثبت شد. در صورت درخواست دوباره، از نو بررسی می‌شود.",
+                "failed_at": _now(),
+            })
             changed = True
     return changed
 
@@ -1231,7 +1237,7 @@ def _runflare_knows_video(
 
     reservations = remote_state.get("video_reservations")
     reservations = reservations if isinstance(reservations, dict) else {}
-    locked_statuses = {"publishing", "unknown", "not_confirmed", "published", "duplicate"}
+    locked_statuses = {"publishing", "published", "duplicate"}
     for reservation in reservations.values():
         if not isinstance(reservation, dict):
             continue
