@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:18:54+00:00",
+  "updated_at": "2026-12-15T21:19:05+00:00",
   "events": [
-    {
-      "id": "b77e1b9528104547af6264d003ca283c",
-      "time": "2026-12-14T14:48:41+00:00",
-      "type": "resumed",
-      "message": "صف روبینو با فرمان مالک ادامه پیدا کرد؛ محدودیت ۸ انتشار موفق در هر صفحه طی ۶ ساعت همچنان برای همان صفحه اعمال می‌شود."
-    },
     {
       "id": "f045c1bef88b4d2fae5b5891398acd44",
       "time": "2026-12-14T16:09:34+00:00",
@@ -1799,6 +1793,18 @@
       "percent": 41,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:69d5962bf08649c299d7e8640c5f552b:1:runflare_download:46",
+      "time": "2026-12-15T21:19:05+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 46%",
+      "job_id": "69d5962bf08649c299d7e8640c5f552b",
+      "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
+      "stage": "runflare_download",
+      "percent": 46,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -1961,18 +1967,18 @@
       "job_id": "69d5962bf08649c299d7e8640c5f552b",
       "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
       "stage": "runflare_download",
-      "percent": 41,
-      "message": "دریافت فایل آماده از GitHub: 41%",
+      "percent": 46,
+      "message": "دریافت فایل آماده از GitHub: 46%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 41,
-          "message": "دریافت فایل آماده از GitHub: 41%",
-          "updated_at": "2026-12-15T21:18:54+00:00"
+          "percent": 46,
+          "message": "دریافت فایل آماده از GitHub: 46%",
+          "updated_at": "2026-12-15T21:19:05+00:00"
         }
       },
-      "updated_at": "2026-12-15T21:18:54+00:00"
+      "updated_at": "2026-12-15T21:19:05+00:00"
     }
   }
 }
