@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T23:01:27+00:00",
+  "updated_at": "2026-12-15T23:04:36+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 2,
@@ -239,7 +239,7 @@
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-15T23:01:27+00:00",
       "runflare_attempts": 2,
-      "download_attempts": 1,
+      "download_attempts": 2,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/el9aVQm1UA8.mp4",
       "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/el9aVQm1UA8.mp4",
       "sha256": "a1fcff6eca0f5a1c9697e82b563d241b4a5c8699c2a0d04f9a291aebbb8e72f3",
