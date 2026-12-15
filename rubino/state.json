@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T22:45:42+00:00",
+  "updated_at": "2026-12-15T22:46:06+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 2,
@@ -258,14 +258,14 @@
       "preflight_story_ids": [],
       "publish_started_at": "2026-12-15T22:44:10+00:00",
       "publish_started_epoch": 1797374650.6394992,
-      "verification_checks": 5,
-      "verification_last_check": "2026-12-15T22:45:42+00:00",
+      "verification_checks": 6,
+      "verification_last_check": "2026-12-15T22:46:06+00:00",
       "preflight_completed_at": "2026-12-15T22:44:10+00:00",
       "reservation_key": "topplayer_asli:el9aVQm1UA8",
       "publish_error": "TypeError: 'NoneType' object is not subscriptable",
       "publish_traceback": "Traceback (most recent call last):\n  File \"/app/rubino_bridge.py\", line 1214, in _publish\n    result = self.rubino.add_post(\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 212, in wrapper\n    return _run_sync(coro)\n           ^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 150, in _run_sync\n    return _sync_loop.run(coro)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 67, in run\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 456, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/app/maxrubika/rubino/add_post.py\", line 169, in add_post\n    cover_upload = await self.upload_file(thumbnail_file, 'Picture', my_profile=my_profile)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/rubino/upload_file.py\", line 110, in upload_file\n    'hash_file_receive': final_packet[\"data\"][\"hash_file_receive\"]\n                         ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\nTypeError: 'NoneType' object is not subscriptable\n",
       "publish_response_at": "2026-12-15T22:44:32+00:00",
-      "verification_last_check_epoch": 1797374742.799977
+      "verification_last_check_epoch": 1797374766.8651257
     }
   },
   "channels": {},
