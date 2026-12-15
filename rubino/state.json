@@ -296,5 +296,6 @@
   "paused_accounts": {},
   "window_limit": 8,
   "window_seconds": 21600,
-  "legacy_upload_window_migrated": true
+  "legacy_upload_window_migrated": true,
+  "caption_duplicates": {}
 }
