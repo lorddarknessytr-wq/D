@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:52:47+00:00",
+  "updated_at": "2026-12-15T21:52:51+00:00",
   "events": [
     {
       "id": "progress:a860d28614564728a5bb727a4df848b4:1:runflare_download:0",
@@ -313,6 +313,18 @@
       "percent": 63,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a860d28614564728a5bb727a4df848b4:1:runflare_download:65",
+      "time": "2026-12-15T21:52:51+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 65%",
+      "job_id": "a860d28614564728a5bb727a4df848b4",
+      "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
+      "stage": "runflare_download",
+      "percent": 65,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -320,18 +332,18 @@
       "job_id": "a860d28614564728a5bb727a4df848b4",
       "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
       "stage": "runflare_download",
-      "percent": 63,
-      "message": "دریافت فایل آماده از GitHub: 63%",
+      "percent": 65,
+      "message": "دریافت فایل آماده از GitHub: 65%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 63,
-          "message": "دریافت فایل آماده از GitHub: 63%",
-          "updated_at": "2026-12-15T21:52:47+00:00"
+          "percent": 65,
+          "message": "دریافت فایل آماده از GitHub: 65%",
+          "updated_at": "2026-12-15T21:52:51+00:00"
         }
       },
-      "updated_at": "2026-12-15T21:52:47+00:00"
+      "updated_at": "2026-12-15T21:52:51+00:00"
     }
   }
 }
