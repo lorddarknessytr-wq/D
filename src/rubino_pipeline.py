@@ -1660,6 +1660,33 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
     return False
 
 
+def _parse_iso_epoch(value: Any) -> float | None:
+    try:
+        text = str(value or "").strip()
+        if not text:
+            return None
+        return datetime.fromisoformat(text.replace("Z", "+00:00")).timestamp()
+    except (TypeError, ValueError):
+        return None
+
+
+def _is_stale_unknown(job: dict[str, Any], state_item: Any) -> bool:
+    """An 'unknown' job older than RUBINO_UNKNOWN_BLOCK_MINUTES (default 20) must not
+    block the rest of the queue forever. It stays 'unknown' for the owner to review
+    (no automatic re-publish, so no duplicates), but newer videos may proceed."""
+    try:
+        minutes = float(os.getenv("RUBINO_UNKNOWN_BLOCK_MINUTES", "20"))
+    except (TypeError, ValueError):
+        minutes = 20.0
+    stamps = [_parse_iso_epoch(job.get("updated_at"))]
+    if isinstance(state_item, dict):
+        stamps.append(_parse_iso_epoch(state_item.get("updated_at")))
+    stamps = [x for x in stamps if x]
+    if not stamps:
+        return True
+    return (time.time() - max(stamps)) > max(1.0, minutes) * 60.0
+
+
 def _has_pending_runflare_upload(
     control: dict[str, Any], remote_state: dict[str, Any]
 ) -> bool:
@@ -1680,6 +1707,8 @@ def _has_pending_runflare_upload(
         state_item = remote_jobs.get(job_id)
         remote_status = state_item.get("status") if isinstance(state_item, dict) else None
         if remote_status not in {"published", "failed"}:
+            if job.get("status") == "unknown" and _is_stale_unknown(job, state_item):
+                continue  # do not let one unresolved job freeze the whole queue
             return True
     return False
 
@@ -1703,10 +1732,14 @@ async def _sync_completed_and_find_work(bot: Any) -> tuple[dict[str, Any], dict[
             return int(item.get("retry_after") or 0) <= now_epoch
         except (TypeError, ValueError):
             return True
-    next_job = next((
+    due_jobs = [
         item for item in jobs
         if item.get("status") == "queued" and retry_is_due(item)
-    ), None)
+    ]
+    if (os.getenv("RUBINO_QUEUE_ORDER", "newest") or "newest").strip().lower() == "newest":
+        # Newest queued video first (ISO timestamps sort chronologically).
+        due_jobs.sort(key=lambda item: str(item.get("created_at") or ""), reverse=True)
+    next_job = due_jobs[0] if due_jobs else None
     return control, remote_state, next_job
 
 
