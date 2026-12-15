@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:11:10+00:00",
+  "updated_at": "2026-12-15T23:11:21+00:00",
   "events": [
-    {
-      "id": "76323ba926065ddfa20e096a092e427c",
-      "time": "2026-12-15T22:38:24+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b21c13766e3cea599a83484 قطعی شد. سهم این صفحه: 2/۸ در ۶ ساعت؛ باقی‌مانده: 6/۸.",
-      "title": "بهترین اینچنت ماینکرفت!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/sPeZl78eh5c.mp4",
-      "rubino_url": "https://rubika.ir/post/jHeQxLiQhz",
-      "date": "2026-12-15T22:38:11+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=sPeZl78eh5c",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b21c13766e3cea599a83484",
-      "youtube_id": "sPeZl78eh5c",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 2,
-      "remaining_uploads_6h": 6,
-      "next_upload_slot_at": null,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b21c13766e3cea599a83484",
-      "verification_method": "profile_feed",
-      "job_id": "e574ccb6493652c086a3d73e5427eb45"
-    },
     {
       "id": "progress:a4a4fa166523578e953552250765f3ef:1:runflare_download:0",
       "time": "2026-12-15T22:40:45+00:00",
@@ -1827,6 +1800,18 @@
       "percent": 22,
       "attempt": 2,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:cd910a1b44335806b8dd31ed9029152d:2:rubino_verify:34",
+      "time": "2026-12-15T23:11:21+00:00",
+      "type": "progress",
+      "message": "تأیید انتشار در روبینو: بررسی 2/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+      "job_id": "cd910a1b44335806b8dd31ed9029152d",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "stage": "rubino_verify",
+      "percent": 34,
+      "attempt": 2,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -1908,8 +1893,8 @@
       "job_id": "cd910a1b44335806b8dd31ed9029152d",
       "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
       "stage": "rubino_verify",
-      "percent": 22,
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+      "percent": 34,
+      "message": "تأیید انتشار در روبینو: بررسی 2/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
       "attempt": 2,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -1929,12 +1914,12 @@
           "updated_at": "2026-12-15T23:10:58+00:00"
         },
         "rubino_verify": {
-          "percent": 22,
-          "message": "تأیید انتشار در روبینو: بررسی 1/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
-          "updated_at": "2026-12-15T23:11:10+00:00"
+          "percent": 34,
+          "message": "تأیید انتشار در روبینو: بررسی 2/8؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+          "updated_at": "2026-12-15T23:11:21+00:00"
         }
       },
-      "updated_at": "2026-12-15T23:11:10+00:00"
+      "updated_at": "2026-12-15T23:11:21+00:00"
     },
     "e574ccb6493652c086a3d73e5427eb45": {
       "job_id": "e574ccb6493652c086a3d73e5427eb45",
