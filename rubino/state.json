@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T23:04:36+00:00",
+  "updated_at": "2026-12-15T23:05:03+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 2,
@@ -228,7 +228,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "a4a4fa166523578e953552250765f3ef": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-15T22:40:40+00:00",
       "event_key": "a4a4fa166523578e953552250765f3ef",
       "account_id": "de74cf61db",
@@ -237,7 +237,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=el9aVQm1UA8",
       "final_caption": "نباید اینطوری میشد!",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-15T23:01:27+00:00",
+      "updated_at": "2026-12-15T23:05:03+00:00",
       "runflare_attempts": 2,
       "download_attempts": 2,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/el9aVQm1UA8.mp4",
@@ -256,11 +256,11 @@
         "6b21c13766e3cea599a83484"
       ],
       "preflight_story_ids": [],
-      "publish_started_at": "2026-12-15T22:44:10+00:00",
-      "publish_started_epoch": 1797374650.6394992,
-      "verification_checks": 8,
-      "verification_last_check": "2026-12-15T22:47:15+00:00",
-      "preflight_completed_at": "2026-12-15T22:44:10+00:00",
+      "publish_started_at": "2026-12-15T23:05:03+00:00",
+      "publish_started_epoch": 1797375903.0905824,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-15T23:05:03+00:00",
       "reservation_key": "topplayer_asli:el9aVQm1UA8",
       "publish_error": "TypeError: 'NoneType' object is not subscriptable",
       "publish_traceback": "Traceback (most recent call last):\n  File \"/app/rubino_bridge.py\", line 1214, in _publish\n    result = self.rubino.add_post(\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 212, in wrapper\n    return _run_sync(coro)\n           ^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 150, in _run_sync\n    return _sync_loop.run(coro)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 67, in run\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 456, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/app/maxrubika/rubino/add_post.py\", line 169, in add_post\n    cover_upload = await self.upload_file(thumbnail_file, 'Picture', my_profile=my_profile)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/rubino/upload_file.py\", line 110, in upload_file\n    'hash_file_receive': final_packet[\"data\"][\"hash_file_receive\"]\n                         ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\nTypeError: 'NoneType' object is not subscriptable\n",
@@ -364,6 +364,17 @@
       "rubino_url": "https://rubika.ir/post/jHeQxLiQhz",
       "publish_mode": "post",
       "verified_at": "2026-12-15T22:38:03+00:00"
+    },
+    "topplayer_asli:el9aVQm1UA8": {
+      "job_id": "a4a4fa166523578e953552250765f3ef",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "el9aVQm1UA8",
+      "title": "نباید اینطوری میشد!",
+      "caption_hash": "86d02254948adc59373b2422d4a883305c38e417a45ddd932d0c46d80c856b90",
+      "sha256": "a1fcff6eca0f5a1c9697e82b563d241b4a5c8699c2a0d04f9a291aebbb8e72f3",
+      "status": "publishing",
+      "updated_at": "2026-12-15T23:05:03+00:00"
     }
   },
   "applied_recovery_actions": [
