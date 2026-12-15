@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:37:16+00:00",
+  "updated_at": "2026-12-15T21:37:46+00:00",
   "events": [
-    {
-      "id": "progress:cf7fe048ec804116830729ab82bde7a1:2:runflare_download:99",
-      "time": "2026-12-15T12:22:59+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 99%",
-      "job_id": "cf7fe048ec804116830729ab82bde7a1",
-      "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
-      "stage": "runflare_download",
-      "percent": 99,
-      "attempt": 2,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:cf7fe048ec804116830729ab82bde7a1:2:runflare_download:100",
       "time": "2026-12-15T12:23:04+00:00",
@@ -1825,6 +1813,18 @@
     {
       "id": "04dfa06342ec43e7b05e8fc23f1699fb",
       "time": "2026-12-15T21:37:16+00:00",
+      "type": "warning",
+      "message": "ویدیوی «ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts» برای این صفحه قبلاً ارسال شده یا هنوز در حال بررسی است؛ job تکراری بدون ارسال رد شد.",
+      "job_id": "3f59f43dfef14cb7be9d236aab77af28",
+      "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
+      "youtube_id": "FRXMqq8N-m4",
+      "rubino": "@barbariio_yt",
+      "duplicate_of": "08a9536b5e0354ad87058607a1576859",
+      "rubino_url": ""
+    },
+    {
+      "id": "706146fdde634bebaef199b787a518a9",
+      "time": "2026-12-15T21:37:46+00:00",
       "type": "warning",
       "message": "ویدیوی «ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts» برای این صفحه قبلاً ارسال شده یا هنوز در حال بررسی است؛ job تکراری بدون ارسال رد شد.",
       "job_id": "3f59f43dfef14cb7be9d236aab77af28",
