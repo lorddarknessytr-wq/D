@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T22:18:24+00:00",
+  "updated_at": "2026-12-15T22:18:51+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -92,7 +92,7 @@
       "counted_upload_page_key": "page:barbariio_yt"
     },
     "e93a2a5d9110597fbd20d373c43c822d": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-15T22:16:38+00:00",
       "event_key": "e93a2a5d9110597fbd20d373c43c822d",
       "account_id": "de74cf61db",
@@ -101,7 +101,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=pqVE2bp6wkI",
       "final_caption": "چه عددی بدست اوردی؟ 😂",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-15T22:16:38+00:00",
+      "updated_at": "2026-12-15T22:18:51+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/pqVE2bp6wkI.mp4",
@@ -109,7 +109,19 @@
       "sha256": "d87df7c8f6713e0feeb0a0e5ffbb632b69e1b95198d352a0a675babeed96c83c",
       "size_bytes": 19310158,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "چه عددی بدست اوردی؟ 😂",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-15T22:18:51+00:00",
+      "publish_started_epoch": 1797373131.0103927,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-15T22:18:51+00:00",
+      "reservation_key": "topplayer_asli:pqVE2bp6wkI"
     }
   },
   "channels": {},
@@ -146,6 +158,17 @@
       "rubino_url": "https://rubika.ir/post/GWsYwMwQPC",
       "publish_mode": "post",
       "verified_at": "2026-12-15T21:55:08+00:00"
+    },
+    "topplayer_asli:pqVE2bp6wkI": {
+      "job_id": "e93a2a5d9110597fbd20d373c43c822d",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "pqVE2bp6wkI",
+      "title": "چه عددی بدست اوردی؟ 😂",
+      "caption_hash": "9bbbdb1b51051650771bbee76ba44960c3dacb530b80a74680224d8a868dd35b",
+      "sha256": "d87df7c8f6713e0feeb0a0e5ffbb632b69e1b95198d352a0a675babeed96c83c",
+      "status": "publishing",
+      "updated_at": "2026-12-15T22:18:51+00:00"
     }
   },
   "applied_recovery_actions": [],
