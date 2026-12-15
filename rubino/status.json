@@ -1,22 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:23:09+00:00",
+  "updated_at": "2026-12-15T21:28:00+00:00",
   "events": [
-    {
-      "id": "verification-not-confirmed-cf7fe048ec804116830729ab82bde7a1",
-      "time": "2026-12-15T09:14:39+00:00",
-      "type": "error",
-      "message": "⚠️ پس از ۱۲ بررسی موفق/۱۰ دقیقه، نتیجه هنوز نامشخص است (نه تأییدشده و نه رد قطعی). YouTube ID lGx5uf4ga9Y قفل می‌ماند؛ ارسال مجدد نمی‌شود و ویدیوهای دیگر ادامه دارند.",
-      "job_id": "cf7fe048ec804116830729ab82bde7a1",
-      "title": "میتونم از وسطش رد بشم؟😂🔥 #shorts",
-      "youtube_id": "lGx5uf4ga9Y",
-      "rubino": "@BarBariio_yt",
-      "verification_checks": 17,
-      "verification_status": "not_confirmed",
-      "returned_item_id": null,
-      "returned_id_is_verified": false,
-      "retry_blocked": true
-    },
     {
       "id": "clear-uploaded-history-2a76ec85b198493da4734bf9cfadb202",
       "time": "2026-12-15T11:46:49+00:00",
@@ -1832,6 +1817,18 @@
       "verified_item_id": "6b21af91f912ff0521a1fb46",
       "verification_method": "profile_feed",
       "job_id": "69d5962bf08649c299d7e8640c5f552b"
+    },
+    {
+      "id": "34d9ece5fbb241eca887aaba6f1c248d",
+      "time": "2026-12-15T21:28:00+00:00",
+      "type": "warning",
+      "message": "ویدیوی «ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts» برای این صفحه قبلاً ارسال شده یا هنوز در حال بررسی است؛ job تکراری بدون ارسال رد شد.",
+      "job_id": "3f59f43dfef14cb7be9d236aab77af28",
+      "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
+      "youtube_id": "FRXMqq8N-m4",
+      "rubino": "@barbariio_yt",
+      "duplicate_of": "08a9536b5e0354ad87058607a1576859",
+      "rubino_url": ""
     }
   ],
   "progress": {
