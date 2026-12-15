@@ -235,6 +235,15 @@ def _run_ytdlp(
                     raise
 
                 selector = str(plan["selector"])
+                selected_video = plan.get("video") or {}
+                selected_audio = plan.get("audio") or {}
+                video_protocol = str(selected_video.get("protocol") or "").lower()
+                audio_protocol = str(selected_audio.get("protocol") or "").lower()
+                logger.info(
+                    "YouTube selected format: resolution=%sp video_id=%s video_protocol=%s audio_id=%s audio_protocol=%s",
+                    plan.get("resolution"), selected_video.get("format_id"), video_protocol or "default",
+                    selected_audio.get("format_id") or "embedded", audio_protocol or "embedded/default",
+                )
                 try:
                     ydl.params["format"] = selector
                     ydl.format_selector = ydl.build_format_selector(selector)
@@ -259,7 +268,10 @@ def _run_ytdlp(
                     raise RuntimeError("دانلود با فرمت انتخاب‌شده خروجی معتبری نداد.")
                 result["_tlp_selected_resolution"] = int(plan["resolution"])
                 result["_tlp_selected_format_id"] = selector
-                result["_tlp_download_protocol"] = "sabr" if sabr_fallback_used else "https-or-native"
+                result["_tlp_download_protocol"] = (
+                    "sabr" if sabr_fallback_used or "sabr" in {video_protocol, audio_protocol}
+                    else "https-or-native"
+                )
                 return result
 
         try:
@@ -656,11 +668,19 @@ def _select_video_format_plan(
         and fmt.get("format_id")
         and (preferred_protocol is None or str(fmt.get("protocol") or "").lower() == preferred_protocol)
     ]
-    if preferred_protocol is None:
-        non_sabr = [fmt for fmt in video_formats if str(fmt.get("protocol") or "").lower() != "sabr"]
-        if non_sabr:
-            video_formats = non_sabr
+    # Do not remove SABR formats globally. YouTube can expose (for example)
+    # 640p over HTTPS while 854p/1080p/1920p are available only through SABR.
+    # Filtering the whole list to non-SABR when *any* HTTPS format exists is
+    # exactly what made the menu show only the one lower HTTPS resolution.
+    # Keep every protocol here; _format_score prefers HTTPS only among formats
+    # at the same resolution, while SABR remains available as a per-resolution
+    # fallback.
     audio_format = _best_audio_format(formats, preferred_protocol=preferred_protocol)
+    if audio_format is None and preferred_protocol == "sabr":
+        # Some YouTube responses expose SABR video but only a regular audio
+        # stream. Keep the high-resolution SABR video and pair it with the
+        # available audio instead of hiding/failing that quality outright.
+        audio_format = _best_audio_format(formats)
 
     eligible = []
     for fmt in video_formats:
@@ -688,7 +708,19 @@ def _select_video_format_plan(
 
     actual_resolution = max(resolution for resolution, _ in eligible)
     resolution_candidates = [fmt for resolution, fmt in eligible if resolution == actual_resolution]
+    # Prefer a normal HTTPS/native video when that *same resolution* has one.
+    # If the only available stream at this resolution is SABR, keep it instead
+    # of silently dropping the quality from the menu.
     chosen_video = max(resolution_candidates, key=_format_score)
+
+    selected_video_protocol = str(chosen_video.get("protocol") or "").strip().lower()
+    if not _has_audio(chosen_video) and preferred_protocol is None and selected_video_protocol:
+        # Match the audio transport to the selected video whenever YouTube
+        # exposes an audio-only format over that protocol. If not, retain the
+        # best usable audio format selected above; mixed protocols are valid.
+        matching_audio = _best_audio_format(formats, preferred_protocol=selected_video_protocol)
+        if matching_audio is not None:
+            audio_format = matching_audio
 
     video_id = str(chosen_video.get("format_id") or "").strip()
     if not video_id:
@@ -727,7 +759,13 @@ def _select_video_format_plan(
 
 
 def get_available_quality_sizes(info: dict) -> dict[int, str]:
-    """Estimate the final H.264/AAC MP4 size, not YouTube's temporary source streams."""
+    """Return every distinct, actually selectable YouTube resolution.
+
+    A button is added only after _select_video_format_plan has found concrete
+    format IDs for the requested resolution. This keeps the menu, callback and
+    downloader aligned and includes SABR-only resolutions when no HTTPS stream
+    exists at that particular size.
+    """
     duration = _safe_number(info.get("duration"))
     formats = [item for item in (info.get("formats") or []) if isinstance(item, dict)]
     resolutions = {
@@ -737,21 +775,27 @@ def get_available_quality_sizes(info: dict) -> dict[int, str]:
         and MIN_VIDEO_HEIGHT <= _display_resolution(fmt) <= MAX_VIDEO_HEIGHT
     }
     result: dict[int, str] = {}
-    if duration <= 0:
-        return {resolution: "نامشخص" for resolution in sorted(resolutions, reverse=True)}
     for resolution in sorted(resolutions, reverse=True):
         try:
             plan = _select_video_format_plan(info, resolution, exact_quality=True)
-        except (ValueError, TypeError):
+        except (ValueError, TypeError) as exc:
+            logger.debug("YouTube quality %sp is not selectable: %s", resolution, exc)
             continue
-        # All delivered videos become H.264/AAC MP4. Estimate the encoded output
-        # using the same per-resolution target bitrate as FFmpeg, plus container overhead.
+        if duration <= 0:
+            result[resolution] = "سایز نامشخص"
+            continue
+        # Estimate the normalized H.264/AAC MP4 size, using the same bitrate
+        # policy as the final encoder. The estimate is display-only; the button
+        # always selects the concrete format IDs stored in the extraction.
         audio_bitrate = 128 if plan.get("audio") or _has_audio(plan.get("video") or {}) else 0
         total_bitrate = _target_video_bitrate_kbps(resolution) + audio_bitrate
         estimated_bytes = int(duration * total_bitrate * 1000 / 8 * 1.08)
         result[resolution] = _human_size(estimated_bytes)
+    logger.info(
+        "Telegram selectable YouTube qualities: count=%d resolutions=%s",
+        len(result), sorted(result, reverse=True),
+    )
     return result
-
 
 def estimate_quality_sizes(info: dict) -> dict[int, str]:
     """Backward-compatible alias used by earlier project modules."""

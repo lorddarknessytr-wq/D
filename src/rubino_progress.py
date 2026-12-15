@@ -1,8 +1,7 @@
-"""Live, single-message progress reporting for the Rubino preparation pipeline.
+"""Compact owner-facing progress for the GitHub-to-Runflare publishing queue.
 
-The progress bubble is deliberately edited in place. Normal inline-keyboard
-callbacks are handled separately and continue to create a fresh message per
-button press, as requested by the owner.
+Only the human-readable Telegram status is simplified here. Internal control
+states and the safety lock that prevents duplicate publication remain intact.
 """
 from __future__ import annotations
 
@@ -30,24 +29,25 @@ _STAGE_ORDER = (
     "complete",
 )
 _STAGE_LABELS = {
-    "queued": "در صف آماده‌سازی GitHub",
-    "youtube_info": "استخراج اطلاعات ویدیو از یوتیوب",
+    "queued": "در صف انتظار برای شروع",
+    "youtube_info": "دریافت اطلاعات ویدیو از یوتیوب",
     "quality": "انتخاب کیفیت ویدیو",
     "download": "دانلود ویدیو از یوتیوب",
-    "archive": "ذخیره و آرشیو ویدیو در GitHub",
-    "github_ready": "آماده‌سازی لینک فایل برای Runflare",
-    "runflare_download": "دریافت فایل آماده از GitHub در Runflare",
-    "rubino_preflight": "بررسی صفحه روبینو قبل از انتشار",
-    "rubino_upload": "ارسال ویدیو به روبینو",
-    "rubino_verify": "تأیید نهایی انتشار در صفحه روبینو",
-    "complete": "انتشار و ثبت گزارش نهایی",
-    "retry": "تلاش مجدد پس از خطای موقت",
-    "failed": "آماده‌سازی یا انتشار ناموفق شد",
-    "unknown": "نتیجه انتشار نیازمند بررسی است",
-    "duplicate": "انتشار تکراری مسدود شد",
+    "archive": "ذخیره و آرشیو در GitHub",
+    "github_ready": "آماده‌سازی فایل برای Runflare",
+    "runflare_download": "دریافت فایل در Runflare",
+    "rubino_preflight": "بررسی صفحه روبینو",
+    "rubino_upload": "آپلود در روبینو",
+    "rubino_verify": "بررسی نتیجه انتشار در روبینو",
+    "complete": "انتشار کامل شد",
+    "retry": "تلاش دوباره پس از خطای موقت",
+    "failed": "ناموفق",
+    # This is an internal control state. It is deliberately presented as an
+    # ongoing verification step, never as the word "unknown" to the owner.
+    "unknown": "بررسی نتیجه انتشار در روبینو",
+    "duplicate": "این ویدیو قبلاً منتشر شده است",
 }
 
-# job_id -> mutable data. This module runs on one aiogram event loop.
 _MESSAGES: dict[str, dict[str, Any]] = {}
 _LOCKS: dict[str, asyncio.Lock] = {}
 
@@ -69,9 +69,17 @@ def _owner_id() -> int | None:
         return None
 
 
-def _bar(percent: int, width: int = 12) -> str:
+def _bar(percent: int, width: int = 10) -> str:
     amount = max(0, min(width, int(round(max(0, min(100, percent)) / 100 * width))))
     return "█" * amount + "░" * (width - amount)
+
+
+def _last_completed_stage(stages: dict[str, dict[str, Any]]) -> str:
+    completed = [
+        stage for stage in _STAGE_ORDER
+        if stage != "complete" and int((stages.get(stage) or {}).get("percent") or 0) > 0
+    ]
+    return completed[-1] if completed else "queued"
 
 
 def render_progress(
@@ -82,83 +90,51 @@ def render_progress(
     percent: int,
     detail: str = "",
     final: dict[str, Any] | None = None,
+    next_title: str = "",
 ) -> str:
-    """Pure renderer kept independent of Telegram for unit tests."""
-    lines = ["🎬 <b>پیگیری آماده‌سازی و انتشار روبینو</b>", f"عنوان: {escape(str(title or 'ویدیوی یوتیوب')[:180])}"]
-    terminal = current_stage in {"failed", "unknown", "retry", "duplicate"}
-    current_idx = _STAGE_ORDER.index(current_stage) if current_stage in _STAGE_ORDER else -1
-    if terminal:
-        saved_indices = [i for i, stage in enumerate(_STAGE_ORDER) if int((stages.get(stage) or {}).get("percent") or 0) > 0]
-        current_idx = max(saved_indices, default=-1)
-    for idx, stage in enumerate(_STAGE_ORDER):
-        label = _STAGE_LABELS[stage]
-        saved = stages.get(stage) or {}
-        saved_percent = int(saved.get("percent") or 0)
-        if stage == "complete" and current_stage == "complete":
-            lines.append(f"✅ {label}")
-        elif idx < current_idx or saved_percent >= 100:
-            lines.append(f"✅ {label}")
-        elif stage == current_stage:
-            safe_percent = max(0, min(100, int(percent)))
-            lines.append(f"🔄 {label}: {safe_percent}%\n<code>{_bar(safe_percent)}</code>")
-        elif idx > current_idx:
-            lines.append(f"⏳ {label}")
+    """Render exactly one of: in progress, failed, duplicate, or published."""
+    safe_title = escape(str(title or "ویدیوی یوتیوب")[:180])
+    lines: list[str]
+
+    if current_stage == "complete":
+        lines = ["✅ <b>آپلود شد</b>", f"ویدیو: {safe_title}"]
+        lines.append("مرحله: انتشار در روبینو با موفقیت تأیید شد.")
+        if final:
+            rubino_url = final.get("rubino_url")
+            if isinstance(rubino_url, str) and rubino_url.startswith("https://") and len(rubino_url) < 1500:
+                lines.append(f"لینک روبینو: {escape(rubino_url)}")
+            if final.get("quality"):
+                lines.append(f"کیفیت: {escape(str(final['quality']))}p")
+            if final.get("publish_mode"):
+                mode = "استوری" if final.get("publish_mode") == "story" else "پست"
+                lines.append(f"نوع انتشار: {mode}")
+    elif current_stage == "failed":
+        lines = ["❌ <b>ناموفق</b>", f"ویدیو: {safe_title}"]
+        stopped_at = _last_completed_stage(stages)
+        lines.append(f"بخش: {escape(_STAGE_LABELS.get(stopped_at, 'آماده‌سازی/انتشار'))}")
+        if detail:
+            lines.append(f"علت: {escape(str(detail)[:500])}")
+    elif current_stage == "duplicate":
+        lines = ["⏭️ <b>تکراری؛ دوباره منتشر نشد</b>", f"ویدیو: {safe_title}"]
+        if detail:
+            lines.append(escape(str(detail)[:350]))
+    else:
+        lines = ["🔄 <b>در حال انجام</b>", f"ویدیو: {safe_title}"]
+        display_stage = "rubino_verify" if current_stage == "unknown" else current_stage
+        label = _STAGE_LABELS.get(display_stage, "در حال پردازش")
+        safe_percent = max(0, min(100, int(percent)))
+        if current_stage == "queued":
+            lines.append(f"مرحله: {escape(label)}")
         else:
-            lines.append(f"⏳ {label}")
-    if terminal:
-        icon = "⛔" if current_stage == "duplicate" else ("⚠️" if current_stage in {"failed", "unknown"} else "🔁")
-        terminal_label = _STAGE_LABELS.get(current_stage, current_stage)
-        lines.extend(["", f"{icon} {terminal_label}"])
-    if detail:
-        lines.extend(["", escape(str(detail)[:700])])
-    if final:
-        links = (
-            ("GitHub", final.get("github_url")),
-            ("روبینو", final.get("rubino_url")),
-            ("YouTube", final.get("youtube_url")),
-        )
-        lines.append("")
-        for label, url in links:
-            if isinstance(url, str) and url.startswith("https://") and len(url) < 1500:
-                lines.append(f"{label}: {escape(url)}")
-        page_name = final.get("account_key") or final.get("rubino")
-        if page_name:
-            lines.append(f"صفحه روبینو: {escape(str(page_name)[:100])}")
-        if final.get("post_id") or final.get("story_id"):
-            identifier = final.get("post_id") or final.get("story_id")
-            label = "شناسه پست" if final.get("post_id") else "شناسه استوری"
-            lines.append(f"{label}: <code>{escape(str(identifier)[:100])}</code>")
-        if final.get("youtube_id"):
-            lines.append(f"شناسه YouTube: <code>{escape(str(final['youtube_id'])[:80])}</code>")
-        if final.get("date"):
-            lines.append(f"تاریخ تأیید: {escape(str(final['date'])[:40])}")
-        if final.get("quality"):
-            lines.append(f"کیفیت: {escape(str(final['quality']))}p")
-        if final.get("publish_mode"):
-            mode = "استوری" if final.get("publish_mode") == "story" else "پست"
-            lines.append(f"نوع انتشار: {mode}")
-        if final.get("verification_status"):
-            verification_text = {
-                "verified": "✅ در صفحه روبینو تأیید شد",
-                "pending": "⏳ در انتظار بررسی صفحه روبینو؛ ارسال مجدد ممنوع است",
-                "pending_not_verified": "⚠️ هنوز تأیید نشده؛ ارسال مجدد خودکار ممنوع است",
-                "not_verified": "⚠️ پس از بررسی‌ها تأیید نشد؛ ارسال خودکار انجام نشد",
-            }.get(str(final.get("verification_status")), str(final.get("verification_status")))
-            lines.append(f"وضعیت تأیید: {escape(verification_text[:180])}")
-        if final.get("returned_item_id"):
-            lines.append(f"شناسه برگشتی API: <code>{escape(str(final['returned_item_id'])[:100])}</code>")
-        if final.get("duplicate_of"):
-            lines.append(f"مورد مشابه: <code>{escape(str(final['duplicate_of'])[:100])}</code>")
-        if final.get("error_type"):
-            lines.append(f"نوع خطا: {escape(str(final['error_type'])[:100])}")
-        if final.get("error_detail"):
-            lines.append(f"جزئیات: {escape(str(final['error_detail'])[:600])}")
-        if final.get("publish_attempt_count") is not None:
-            lines.append(f"تعداد تلاش‌های انتشار این ویدیو: {int(final['publish_attempt_count'])}")
-        if final.get("rate_count") is not None and final.get("rate_limit") is not None:
-            lines.append(f"درخواست‌های انتشار این صفحه در ۶ ساعت: {int(final['rate_count'])}/{int(final['rate_limit'])}")
-        if int(final.get("duplicate_match_count") or 0) > 1:
-            lines.append(f"⚠️ تعداد پست‌های مشابه پیدا‌شده: {int(final['duplicate_match_count'])}")
+            lines.append(f"مرحله: {escape(label)} — {safe_percent}%")
+            lines.append(f"<code>{_bar(safe_percent)}</code>")
+        if current_stage == "unknown" and not detail:
+            detail = "در حال بررسی نتیجه روبینو؛ برای جلوگیری از انتشار تکراری، ارسال مجدد متوقف است."
+        if detail:
+            lines.append(escape(str(detail)[:450]))
+
+    if next_title and current_stage not in {"complete", "failed", "duplicate"}:
+        lines.extend(["", f"ویدیوی بعدی در صف: {escape(str(next_title)[:180])}"])
     return "\n".join(lines)[:3900]
 
 
@@ -174,13 +150,16 @@ async def update_job_progress(
     force: bool = False,
     stage_history: dict[str, dict[str, Any]] | None = None,
     attempt: int | None = None,
+    next_title: str = "",
 ) -> None:
-    """Create the first bubble, then edit only that job's progress bubble."""
+    """Create one bubble per video and edit it while that video moves forward."""
     job_id = str(job_id or "").strip()
     if not job_id:
         return
     stage = stage if stage in _STAGE_LABELS else "retry"
     percent = max(0, min(100, int(percent)))
+    next_title = str(next_title or "").strip()
+
     async with _lock(job_id):
         current = _MESSAGES.get(job_id)
         now = time.monotonic()
@@ -189,21 +168,20 @@ async def update_job_progress(
             percent_gap = abs(percent - int(current.get("percent") or 0))
             elapsed = now - float(current.get("updated_at") or 0)
             attempt_changed = attempt is not None and int(attempt) != int(current.get("attempt") or 0)
-            if not force and not attempt_changed and same_stage and percent_gap < 3 and elapsed < 4:
+            next_changed = next_title != str(current.get("next_title") or "")
+            if not force and not attempt_changed and not next_changed and same_stage and percent_gap < 3 and elapsed < 4:
                 return
+
         chat_id = int(current["chat_id"]) if current else await asyncio.to_thread(_owner_id)
         if not chat_id:
             LOG.warning("Progress pending but Telegram owner chat is not known yet (job=%s)", job_id)
             return
+
         stages = dict(current.get("stages") or {}) if current else {}
         previous_attempt = int(current.get("attempt") or 0) if current else 0
-        # A retry inside Runflare repeats only the transfer/preflight/publish
-        # stages. Keep GitHub's completed preparation stages, but reset the
-        # Runflare portion so the bubble never shows stale ✅ marks.
         if attempt is not None and previous_attempt and int(attempt) > previous_attempt:
             for retry_stage in ("runflare_download", "rubino_preflight", "rubino_upload", "rubino_verify", "complete"):
                 stages.pop(retry_stage, None)
-        # A new GitHub preparation attempt restarts the full pipeline.
         if stage == "youtube_info" and percent == 0:
             stages = {}
         if isinstance(stage_history, dict):
@@ -211,6 +189,7 @@ async def update_job_progress(
                 if history_stage in _STAGE_LABELS and isinstance(history_value, dict):
                     stages[history_stage] = dict(history_value)
         stages[stage] = {"percent": percent, "detail": detail}
+
         text = render_progress(
             title=title,
             stages=stages,
@@ -218,6 +197,7 @@ async def update_job_progress(
             percent=percent,
             detail=detail,
             final=final,
+            next_title=next_title,
         )
         message_id = current.get("message_id") if current else None
         if message_id:
@@ -232,7 +212,8 @@ async def update_job_progress(
                 _MESSAGES[job_id] = {
                     "chat_id": chat_id, "message_id": message_id,
                     "stage": stage, "percent": percent, "updated_at": now,
-                    "stages": stages, "title": title, "attempt": attempt or previous_attempt,
+                    "stages": stages, "title": title,
+                    "attempt": attempt or previous_attempt, "next_title": next_title,
                 }
                 return
             except Exception as exc:
@@ -240,6 +221,7 @@ async def update_job_progress(
                     _MESSAGES[job_id].update({
                         "stage": stage, "percent": percent, "updated_at": now,
                         "stages": stages, "attempt": attempt or previous_attempt,
+                        "next_title": next_title,
                     })
                     return
                 LOG.warning("Could not edit progress bubble for job %s; sending one fallback bubble: %s", job_id, exc)
@@ -259,22 +241,35 @@ async def update_job_progress(
                 "stages": stages,
                 "title": title,
                 "attempt": attempt or previous_attempt,
+                "next_title": next_title,
             }
         except Exception:
             LOG.exception("Could not send progress bubble for job %s", job_id)
 
 
-async def rubino_status_loop(bot: Any) -> None:
-    """Turn Runflare progress/status events into one edited bubble per job.
+def _next_queued_title(jobs: list[dict[str, Any]], current_job_id: str) -> str:
+    """Return the next queued/ready title after the current job, if present."""
+    eligible = {"queued", "ready"}
+    current_index = next(
+        (i for i, item in enumerate(jobs) if str(item.get("id") or "") == current_job_id),
+        None,
+    )
+    start = (current_index + 1) if current_index is not None else 0
+    candidates = jobs[start:] + (jobs[:start] if current_index is not None else [])
+    for item in candidates:
+        if not isinstance(item, dict) or str(item.get("id") or "") == current_job_id:
+            continue
+        if str(item.get("status") or "") in eligible:
+            title = str(item.get("title") or item.get("youtube_id") or "").strip()
+            if title:
+                return title
+    return ""
 
-    Cursor persistence is local to the Actions runner; it is deliberately not
-    committed to main, so it cannot race with media archives or control.json.
-    """
+
+async def rubino_status_loop(bot: Any) -> None:
+    """Convert Runflare events into concise, one-bubble-per-video updates."""
     from src import rubino_control as control
 
-    # The cursor file used to be committed to main and could be stale after
-    # a previous worker wrote it concurrently. Each fresh Actions process starts
-    # at the current tail and then follows only events generated during this run.
     cursor = {"last_event_id": ""}
     initialized = False
     while True:
@@ -283,10 +278,9 @@ async def rubino_status_loop(bot: Any) -> None:
             events = [x for x in status.get("events", []) if isinstance(x, dict) and x.get("id")]
             ids = [str(x.get("id")) for x in events]
             last_id = str(cursor.get("last_event_id") or "")
+
             if not initialized:
-                # The Actions runner may restart after Runflare published a video.
-                # Recreate only the latest event per job that still exists in the
-                # control queue; never replay the whole historical event ring.
+                # Restore the latest event for still-relevant jobs after a runner restart.
                 try:
                     startup_control = await asyncio.to_thread(control.load_control)
                     relevant_ids = {
@@ -311,11 +305,16 @@ async def rubino_status_loop(bot: Any) -> None:
             elif last_id in ids:
                 pending = events[ids.index(last_id) + 1:]
             elif events:
-                # Cursor fell out of the bounded event ring. Keep only a small
-                # recent tail; progress updates are grouped by job below.
                 pending = events[-30:]
             else:
                 pending = []
+
+            try:
+                local_control = await asyncio.to_thread(control.load_control)
+            except Exception:
+                LOG.debug("Could not read local queue for next-video display", exc_info=True)
+                local_control = {"jobs": []}
+            jobs = [item for item in (local_control.get("jobs") or []) if isinstance(item, dict)]
 
             progress_batches: dict[str, list[dict[str, Any]]] = {}
             progress_positions: dict[str, int] = {}
@@ -331,11 +330,12 @@ async def rubino_status_loop(bot: Any) -> None:
                 elif kind in {"uploaded", "error", "uncertain", "warning", "duplicate"} and job_id:
                     final_events[job_id] = event
                     final_positions[job_id] = event_index
-                elif kind not in {"progress"}:
+                elif kind != "progress":
                     digest_events.append(event)
 
             progress_batches = dict(list(progress_batches.items())[-10:])
             final_events = dict(list(final_events.items())[-10:])
+
             for job_id, batch in progress_batches.items():
                 event = batch[-1]
                 latest_attempt = int(event.get("attempt") or 0)
@@ -356,75 +356,71 @@ async def rubino_status_loop(bot: Any) -> None:
                     str(event.get("stage") or "retry"), int(event.get("percent") or 0),
                     str(event.get("message") or ""),
                     stage_history=history,
-                    attempt=int(event.get("attempt") or 0) or None,
+                    attempt=latest_attempt or None,
+                    next_title=_next_queued_title(jobs, job_id),
                 )
+
             for job_id, event in final_events.items():
-                # Ignore an older warning/error if a newer progress event for
-                # the same job already arrived in this batch.
                 if progress_positions.get(job_id, -1) >= final_positions.get(job_id, -1):
                     continue
                 kind = str(event.get("type") or "")
+                title = str(event.get("title") or "ویدیوی روبینو")
                 if kind == "uploaded":
                     await update_job_progress(
-                        bot, job_id, str(event.get("title") or "ویدیوی روبینو"),
-                        "complete", 100,
-                        str(event.get("message") or "✅ انتشار با موفقیت در صفحه روبینو تأیید شد."),
-                        final=event,
-                        force=True,
+                        bot, job_id, title, "complete", 100,
+                        "انتشار با موفقیت در صفحه روبینو تأیید شد.",
+                        final=event, force=True,
                     )
                 elif kind == "uncertain":
                     await update_job_progress(
-                        bot, job_id, str(event.get("title") or "ویدیوی روبینو"),
-                        "unknown", 0,
-                        str(event.get("message") or "نتیجه انتشار قطعی نیست؛ قبل از تلاش دوباره صفحه را بررسی کن."),
-                        final=event,
-                        force=True,
+                        bot, job_id, title, "unknown", 0,
+                        "در حال بررسی نتیجه انتشار؛ برای جلوگیری از انتشار تکراری، ارسال دوباره متوقف است.",
+                        final=event, force=True,
+                        next_title=_next_queued_title(jobs, job_id),
                     )
                 elif kind == "error":
                     await update_job_progress(
-                        bot, job_id, str(event.get("title") or "ویدیوی روبینو"),
-                        "failed", 100, str(event.get("message") or "خطای انتشار"), final=event, force=True,
+                        bot, job_id, title, "failed", 100,
+                        str(event.get("message") or event.get("error_detail") or event.get("error") or "عملیات انتشار ناموفق شد."),
+                        final=event, force=True,
                     )
                 elif kind == "warning":
                     await update_job_progress(
-                        bot, job_id, str(event.get("title") or "ویدیوی روبینو"),
-                        "retry", 0, str(event.get("message") or "تلاش مجدد زمان‌بندی شد."), final=event, force=True,
+                        bot, job_id, title, "retry", 0,
+                        str(event.get("message") or "در حال تلاش دوباره پس از خطای موقت."),
+                        final=event, force=True,
+                        next_title=_next_queued_title(jobs, job_id),
                     )
                 elif kind == "duplicate":
                     await update_job_progress(
-                        bot, job_id, str(event.get("title") or "ویدیوی روبینو"),
-                        "duplicate", 100, str(event.get("message") or "ارسال تکراری مسدود شد."),
+                        bot, job_id, title, "duplicate", 100,
+                        str(event.get("message") or "عنوان یا ویدیوی مشابه قبلاً در صفحه منتشر شده است."),
                         final=event, force=True,
                     )
 
-            # Surface queued jobs even before the GitHub worker starts preparing
-            # them. This makes the Telegram owner see that a queued job is alive.
-            try:
-                local_control = await asyncio.to_thread(control.load_control)
-                queued_jobs = [
-                    item for item in (local_control.get("jobs") or [])
-                    if isinstance(item, dict) and item.get("status") == "queued" and item.get("id")
-                ]
-                for job in queued_jobs[:5]:
-                    job_id = str(job.get("id"))
-                    if job_id not in _MESSAGES:
-                        await update_job_progress(
-                            bot, job_id, str(job.get("title") or "ویدیوی یوتیوب"),
-                            "queued", 0, "درخواست ثبت شده؛ منتظر شروع آماده‌سازی در GitHub Actions…",
-                        )
-            except Exception:
-                LOG.debug("Could not read queued Rubino jobs for progress bubbles", exc_info=True)
+            # Show queued/ready titles without creating a noisy message for every item.
+            waiting_jobs = [
+                item for item in jobs
+                if str(item.get("status") or "") in {"queued", "ready"} and item.get("id")
+            ]
+            for job in waiting_jobs[:3]:
+                job_id = str(job.get("id"))
+                if job_id not in _MESSAGES:
+                    stage = "queued" if str(job.get("status")) == "queued" else "github_ready"
+                    await update_job_progress(
+                        bot, job_id, str(job.get("title") or job.get("youtube_id") or "ویدیوی یوتیوب"),
+                        stage, 0,
+                        "در صف؛ پس از پایان ویدیوی قبلی به‌ترتیب انجام می‌شود.",
+                        next_title=_next_queued_title(jobs, job_id),
+                    )
 
-            # Job-specific events are represented in the job's progress bubble.
-            # Only global events (pause/resume, account configuration warnings)
-            # create a separate compact notification.
             digest_events = [x for x in digest_events if not x.get("job_id")]
             if digest_events:
                 owner_id = await asyncio.to_thread(_owner_id)
                 if owner_id:
                     await bot.send_message(
                         owner_id,
-                        control._format_status_batch(digest_events, max_items=4),
+                        control._format_status_batch(digest_events, max_items=3),
                         disable_web_page_preview=True,
                         parse_mode="HTML",
                     )
