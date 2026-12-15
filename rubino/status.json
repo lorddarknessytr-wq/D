@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:55:22+00:00",
+  "updated_at": "2026-12-15T21:55:27+00:00",
   "events": [
     {
       "id": "progress:a860d28614564728a5bb727a4df848b4:1:runflare_download:0",
@@ -613,6 +613,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "1c9045a5eaf952bf888620fb3929d49a",
+      "time": "2026-12-15T21:55:27+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b21b72890c5ce3e2070ee7e قطعی شد. سهم این صفحه: 1/۸ در ۶ ساعت؛ باقی‌مانده: 7/۸.",
+      "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
+      "rubino": "@barbariio_yt",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/FRXMqq8N-m4.mp4",
+      "rubino_url": "https://rubika.ir/post/GWsYwMwQPC",
+      "date": "2026-12-15T21:55:16+00:00",
+      "youtube_url": "https://youtube.com/shorts/FRXMqq8N-m4?is=LvNlziMImETZ0k6X",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b21b72890c5ce3e2070ee7e",
+      "youtube_id": "FRXMqq8N-m4",
+      "account_id": "cc200492f7",
+      "page_key": "page:barbariio_yt",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 7,
+      "next_upload_slot_at": null,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b21b72890c5ce3e2070ee7e",
+      "verification_method": "profile_feed",
+      "job_id": "a860d28614564728a5bb727a4df848b4"
     }
   ],
   "progress": {
