@@ -9,8 +9,8 @@
     1797373174.732645,
     1797374294.6160932
   ],
-  "window_limit": 8,
-  "window_seconds": 21600,
+  "window_limit": 12,
+  "window_seconds": 43200,
   "upload_windows": {
     "page:barbariio_yt": [
       1797371718.57401
