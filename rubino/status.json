@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:32:33+00:00",
+  "updated_at": "2026-12-15T22:32:40+00:00",
   "events": [
     {
       "id": "progress:a860d28614564728a5bb727a4df848b4:1:runflare_download:0",
@@ -1687,6 +1687,24 @@
       "percent": 97,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "1c92039915b54400ae055ce18b22213a",
+      "time": "2026-12-15T22:32:40+00:00",
+      "type": "uncertain",
+      "message": "⚠️ نتیجه هنوز تأیید نشده؛ این به معنی اثباتِ منتشرنشدن نیست. YouTube ID Aa2DLrYHJUQ برای همین صفحه قفل شد؛ ارسال تکراری ممنوع و ویدیوهای دیگر در حال ادامه‌اند.",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Aa2DLrYHJUQ.mp4",
+      "youtube_url": "https://www.youtube.com/watch?v=Aa2DLrYHJUQ",
+      "rubino": "@topplayer_asli",
+      "publish_mode": "post",
+      "job_id": "cd910a1b44335806b8dd31ed9029152d",
+      "youtube_id": "Aa2DLrYHJUQ",
+      "returned_item_id": null,
+      "returned_id_is_verified": false,
+      "verification_status": "unknown",
+      "verification_checks": 8,
+      "retry_blocked": true
     }
   ],
   "progress": {
