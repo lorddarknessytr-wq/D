@@ -16,6 +16,7 @@ import shutil
 import subprocess
 import time
 import uuid
+import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -94,6 +95,25 @@ def _safe_positive_int(value: Any) -> int:
         return max(0, int(float(value or 0)))
     except (TypeError, ValueError, OverflowError):
         return 0
+
+
+def _rubino_title_key(value: Any) -> str:
+    """Normalize a YouTube title exactly as Runflare does for caption dedupe."""
+    text = unicodedata.normalize("NFKC", str(value or ""))
+    text = text.replace("\u200b", "").replace("\ufeff", "").replace("\u200c", " ")
+    text = text.replace("ي", "ی").replace("ى", "ی").replace("ك", "ک")
+    first_line = next((line.strip() for line in text.replace("\r", "").splitlines() if line.strip()), "")
+    return " ".join(first_line.split()).casefold()
+
+
+def _channel_auto_quality(account_settings: dict[str, Any], control: dict[str, Any]) -> int:
+    """Keep automatic channel downloads at least 1920p target; use best available below it."""
+    configured = account_settings.get("quality") or (control.get("global") or {}).get("preferred_quality") or 0
+    try:
+        configured_quality = int(float(configured))
+    except (TypeError, ValueError, OverflowError):
+        configured_quality = 0
+    return min(4320, max(1920, configured_quality))
 
 
 def _prepare_work_dir(job_id: str) -> Path:
@@ -1184,18 +1204,34 @@ def _seed_upload_epoch(channel_slug: str, seed_video_id: str) -> int | None:
 
 
 def _runflare_knows_video(
-    remote_state: dict[str, Any], account_id: str, video_id: str,
+    remote_state: dict[str, Any], account_id: str, video_id: str, title: str = "",
 ) -> tuple[bool, str]:
-    """Return whether Runflare already published or reserved this exact video."""
+    """Return whether a video is already published, reserved, or caption-duplicate."""
     ledger = remote_state.get("published_videos")
     ledger = ledger if isinstance(ledger, dict) else {}
     ledger_item = ledger.get(f"{account_id}:{video_id}")
     if isinstance(ledger_item, dict):
         return True, "published-ledger"
 
+    caption_duplicates = remote_state.get("caption_duplicates")
+    caption_duplicates = caption_duplicates if isinstance(caption_duplicates, dict) else {}
+    direct_duplicate = caption_duplicates.get(f"{account_id}:{video_id}")
+    if isinstance(direct_duplicate, dict):
+        return True, "caption-duplicate-video-id"
+    title_key = _rubino_title_key(title)
+    if title_key:
+        for duplicate in caption_duplicates.values():
+            if not isinstance(duplicate, dict):
+                continue
+            if str(duplicate.get("account_id") or "") != str(account_id):
+                continue
+            stored_key = str(duplicate.get("title_key") or _rubino_title_key(duplicate.get("title") or ""))
+            if stored_key and stored_key == title_key:
+                return True, "caption-duplicate-title"
+
     reservations = remote_state.get("video_reservations")
     reservations = reservations if isinstance(reservations, dict) else {}
-    locked_statuses = {"publishing", "unknown", "not_confirmed", "published"}
+    locked_statuses = {"publishing", "unknown", "not_confirmed", "published", "duplicate"}
     for reservation in reservations.values():
         if not isinstance(reservation, dict):
             continue
@@ -1373,7 +1409,7 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                         skipped_jobs += 1
                         continue
                     if not remote_state_unavailable:
-                        already_known, _reason = _runflare_knows_video(remote_state, account_id, video_id)
+                        already_known, _reason = _runflare_knows_video(remote_state, account_id, video_id, str(entry.get("title") or video_id))
                         if already_known:
                             skipped_runflare += 1
                             continue
@@ -1479,7 +1515,7 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                 resolved_ids: set[str] = set()
                 skipped = 0
                 max_batch = 25
-                terminal_statuses = {"published", "failed"}
+                terminal_statuses = {"published", "failed", "duplicate"}
                 active_job_count = sum(
                     1 for job in current_jobs
                     if str(job.get("status") or "").casefold() not in terminal_statuses
@@ -1495,7 +1531,7 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                         resolved_ids.add(video_id)
                         skipped += 1
                         continue
-                    already_known, reason = _runflare_knows_video(remote_state, account_id, video_id)
+                    already_known, reason = _runflare_knows_video(remote_state, account_id, video_id, str(item.get("title") or video_id))
                     if already_known:
                         resolved_ids.add(video_id)
                         skipped += 1
@@ -1544,7 +1580,7 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                         "caption": str(channel.get("caption") or ""),
                         "channel_slug": channel_slug,
                         "channel_handle": str(channel.get("handle") or channel_slug),
-                        "quality": int(account_settings.get("quality") or (current.get("global") or {}).get("preferred_quality") or 1080),
+                        "quality": _channel_auto_quality(account_settings, current),
                         "post_format": str(account_settings.get("format") or (current.get("global") or {}).get("post_format") or "Reels"),
                         "publish_mode": publish_mode,
                         "upload_date": str(item.get("upload_date") or ""),
