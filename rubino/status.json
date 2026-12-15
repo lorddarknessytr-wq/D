@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:20:44+00:00",
+  "updated_at": "2026-12-15T13:27:38+00:00",
   "events": [
-    {
-      "id": "progress:f243aa213d3d4affad5ccff0d11765ff:3:runflare_download:88",
-      "time": "2026-12-14T14:45:07+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 88%",
-      "job_id": "f243aa213d3d4affad5ccff0d11765ff",
-      "title": "ماینکرفت اما باید بلاک هارو نقاشی کنم😂🎨 #shorts",
-      "stage": "runflare_download",
-      "percent": 88,
-      "attempt": 3,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:f243aa213d3d4affad5ccff0d11765ff:3:runflare_download:91",
       "time": "2026-12-14T14:45:12+00:00",
@@ -1819,6 +1807,21 @@
       "returned_id_is_verified": false,
       "verification_status": "unknown",
       "verification_checks": 8,
+      "retry_blocked": true
+    },
+    {
+      "id": "verification-not-confirmed-08a9536b5e0354ad87058607a1576859",
+      "time": "2026-12-15T13:27:38+00:00",
+      "type": "error",
+      "message": "⚠️ پس از ۱۲ بررسی موفق/۱۰ دقیقه، نتیجه هنوز نامشخص است (نه تأییدشده و نه رد قطعی). YouTube ID FRXMqq8N-m4 قفل می‌ماند؛ ارسال مجدد نمی‌شود و ویدیوهای دیگر ادامه دارند.",
+      "job_id": "08a9536b5e0354ad87058607a1576859",
+      "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
+      "youtube_id": "FRXMqq8N-m4",
+      "rubino": "@BarBariio_yt",
+      "verification_checks": 17,
+      "verification_status": "not_confirmed",
+      "returned_item_id": null,
+      "returned_id_is_verified": false,
       "retry_blocked": true
     }
   ],
