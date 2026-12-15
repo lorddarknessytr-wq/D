@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:40:47+00:00",
+  "updated_at": "2026-12-15T23:40:53+00:00",
   "events": [
-    {
-      "id": "progress:a4a4fa166523578e953552250765f3ef:2:runflare_download:52",
-      "time": "2026-12-15T23:03:07+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 52%",
-      "job_id": "a4a4fa166523578e953552250765f3ef",
-      "title": "نباید اینطوری میشد!",
-      "stage": "runflare_download",
-      "percent": 52,
-      "attempt": 2,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:a4a4fa166523578e953552250765f3ef:2:runflare_download:55",
       "time": "2026-12-15T23:03:12+00:00",
@@ -1804,6 +1792,33 @@
       "percent": 100,
       "attempt": 5,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "df9c2f0e8e695feeb48bd47516223df4",
+      "time": "2026-12-15T23:40:53+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b21cfd812795893d75a6afb قطعی شد. سهم این صفحه: 4/12 در 12 ساعت؛ باقی‌مانده: 8.",
+      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Aa2DLrYHJUQ.mp4",
+      "rubino_url": "https://rubika.ir/post/ADYcKIPBbF",
+      "date": "2026-12-15T23:40:39+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=Aa2DLrYHJUQ",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b21cfd812795893d75a6afb",
+      "youtube_id": "Aa2DLrYHJUQ",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 4,
+      "remaining_uploads_6h": 8,
+      "next_upload_slot_at": null,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b21cfd812795893d75a6afb",
+      "verification_method": "profile_feed",
+      "job_id": "cd910a1b44335806b8dd31ed9029152d"
     }
   ],
   "progress": {
