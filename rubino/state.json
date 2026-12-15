@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T09:13:05+00:00",
+  "updated_at": "2026-12-15T09:13:51+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -219,12 +219,12 @@
       "preflight_story_ids": [],
       "publish_started_at": "2026-12-15T09:04:26+00:00",
       "publish_started_epoch": 1797325466.142439,
-      "verification_checks": 15,
-      "verification_last_check": "2026-12-15T09:13:05+00:00",
+      "verification_checks": 16,
+      "verification_last_check": "2026-12-15T09:13:51+00:00",
       "preflight_completed_at": "2026-12-15T09:04:26+00:00",
       "reservation_key": "barbariio_yt:lGx5uf4ga9Y",
       "publish_response_at": "2026-12-15T09:04:36+00:00",
-      "verification_last_check_epoch": 1797325982.682903,
+      "verification_last_check_epoch": 1797326030.7177684,
       "error": "TypeError: 'NoneType' object is not subscriptable"
     }
   },
@@ -281,7 +281,7 @@
       "caption_hash": "8f6a172fb01c4517394bbebd8004c11c8f6b74e0bb86d7318fa5192d15fba856",
       "sha256": "b8cbdcb293bf45e22ac50a42b299e8fd943cb997e08254afbe36545584d0abb5",
       "status": "unknown",
-      "updated_at": "2026-12-15T09:13:02+00:00",
+      "updated_at": "2026-12-15T09:13:50+00:00",
       "returned_item_id": null,
       "publish_started_epoch": 1797325466.142439,
       "verification_checks": 8
