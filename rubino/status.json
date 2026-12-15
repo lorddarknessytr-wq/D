@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:19:38+00:00",
+  "updated_at": "2026-12-15T22:19:43+00:00",
   "events": [
     {
       "id": "progress:a860d28614564728a5bb727a4df848b4:1:runflare_download:0",
@@ -1000,6 +1000,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "a19f45150e055dbba6f05c7196cd98bb",
+      "time": "2026-12-15T22:19:43+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b21bcd894382cf967a767de قطعی شد. سهم این صفحه: 1/۸ در ۶ ساعت؛ باقی‌مانده: 7/۸.",
+      "title": "چه عددی بدست اوردی؟ 😂",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/pqVE2bp6wkI.mp4",
+      "rubino_url": "https://rubika.ir/post/vMcRKXcMSQ",
+      "date": "2026-12-15T22:19:31+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=pqVE2bp6wkI",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b21bcd894382cf967a767de",
+      "youtube_id": "pqVE2bp6wkI",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 7,
+      "next_upload_slot_at": null,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b21bcd894382cf967a767de",
+      "verification_method": "profile_feed",
+      "job_id": "e93a2a5d9110597fbd20d373c43c822d"
     }
   ],
   "progress": {
