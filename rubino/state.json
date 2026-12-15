@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:22:25+00:00",
+  "updated_at": "2026-12-15T21:22:42+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -346,11 +346,13 @@
       "preflight_story_ids": [],
       "publish_started_at": "2026-12-15T21:22:10+00:00",
       "publish_started_epoch": 1797369730.0874662,
-      "verification_checks": 0,
-      "verification_last_check": null,
+      "verification_checks": 1,
+      "verification_last_check": "2026-12-15T21:22:42+00:00",
       "preflight_completed_at": "2026-12-15T21:22:10+00:00",
       "reservation_key": "barbariio_yt:lGx5uf4ga9Y",
-      "publish_response_at": "2026-12-15T21:22:25+00:00"
+      "publish_response_at": "2026-12-15T21:22:25+00:00",
+      "verification_last_check_epoch": 1797369762.3910556,
+      "verification_found_by": "profile_feed"
     }
   },
   "channels": {},
