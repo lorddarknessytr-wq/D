@@ -319,12 +319,16 @@ def _run_ytdlp(
 
             if (
                 not _is_rate_limit_error(exc, attempt_warnings)
-                and ("po token" in diagnostic_text or "potokenerror" in diagnostic_text)
+                and (
+                    "po token" in diagnostic_text
+                    or "potokenerror" in diagnostic_text
+                    or "video unavailable" in diagnostic_text
+                )
                 and client_idx < len(_FALLBACK_CLIENT_SETS)
             ):
                 client_idx += 1
                 logger.warning(
-                    "YouTube rejected the PO token for the selected stream; retrying with fallback player clients %s",
+                    "YouTube rejected this client (PO token / video unavailable); retrying with fallback player clients %s",
                     list(_FALLBACK_CLIENT_SETS[client_idx - 1]),
                 )
                 continue
