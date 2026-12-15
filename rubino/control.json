@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:59:42+00:00",
+  "updated_at": "2026-12-15T22:12:58+00:00",
   "global": {
-    "preferred_quality": 1080,
+    "preferred_quality": 1920,
     "batch_limit": 8,
     "post_format": "Reels",
     "publish_mode": "post"
@@ -15,7 +15,7 @@
       "slug": "barbariio_yt",
       "enabled": true,
       "settings": {
-        "quality": 1080,
+        "quality": 1920,
         "format": "Reels",
         "publish_mode": "post"
       },
@@ -29,7 +29,7 @@
       "slug": "topplayer_asli",
       "enabled": true,
       "settings": {
-        "quality": 1080,
+        "quality": 1920,
         "format": "Reels",
         "publish_mode": "post"
       },
