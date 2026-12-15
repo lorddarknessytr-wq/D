@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:06:03+00:00",
+  "updated_at": "2026-12-15T23:06:35+00:00",
   "events": [
-    {
-      "id": "progress:cd910a1b44335806b8dd31ed9029152d:1:rubino_preflight:0",
-      "time": "2026-12-15T22:29:08+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "cd910a1b44335806b8dd31ed9029152d",
-      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:cd910a1b44335806b8dd31ed9029152d:1:rubino_preflight:40",
       "time": "2026-12-15T22:29:20+00:00",
@@ -1838,6 +1826,13 @@
       "verified_item_id": "6b21c7b2c4bd8cd37ef7ea2f",
       "verification_method": "profile_feed",
       "job_id": "a4a4fa166523578e953552250765f3ef"
+    },
+    {
+      "id": "manual-recovery-2b416601393041aa8cc91f3dd4489353",
+      "time": "2026-12-15T23:06:35+00:00",
+      "type": "resumed",
+      "message": "درخواست cd910a1b44335806b8dd31ed9029152d پس از بررسی زندهٔ صفحه و تأیید مالک برای یک تلاش مجدد کنترل‌شده آماده شد.",
+      "job_id": "cd910a1b44335806b8dd31ed9029152d"
     }
   ],
   "progress": {
