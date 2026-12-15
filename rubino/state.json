@@ -3,7 +3,7 @@
   "updated_at": "2026-12-15T14:19:13+00:00",
   "paused": false,
   "pause_reason": null,
-  "batch_count": 1,
+  "batch_count": 0,
   "resume_token": "fabc8c2141b14d16bb5e20f1a1df0692",
   "seen_resume_token": "fabc8c2141b14d16bb5e20f1a1df0692",
   "jobs": {
@@ -377,9 +377,7 @@
     }
   },
   "upload_windows": {
-    "page:barbariio_yt": [
-      1797340092.5939975
-    ]
+    "page:barbariio_yt": []
   },
   "paused_accounts": {},
   "window_limit": 8,
