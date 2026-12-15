@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-15T22:34:32+00:00",
+  "updated_at": "2026-12-15T22:40:11+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -80,6 +80,32 @@
       "size_bytes": 23837471,
       "sha256": "3dc52f475be912d90182832e55e09241899c9a3e6fc5ffacb0bdefdd57190a18",
       "job_id": "e574ccb6493652c086a3d73e5427eb45"
+    },
+    {
+      "youtube_id": "el9aVQm1UA8",
+      "file": "downloads/rubino/toplayer/el9aVQm1UA8.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/el9aVQm1UA8.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/el9aVQm1UA8.mp4",
+      "title": "نباید اینطوری میشد!",
+      "caption": "",
+      "final_caption": "نباید اینطوری میشد!",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-15T22:40:11+00:00",
+      "upload_date": "20260601",
+      "upload_timestamp": 1780317091,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=el9aVQm1UA8",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 54,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 37961191,
+      "sha256": "a1fcff6eca0f5a1c9697e82b563d241b4a5c8699c2a0d04f9a291aebbb8e72f3",
+      "job_id": "a4a4fa166523578e953552250765f3ef"
     }
   ]
 }
