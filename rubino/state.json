@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:17:02+00:00",
+  "updated_at": "2026-12-15T13:17:26+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 1,
@@ -229,7 +229,7 @@
       "counted_upload_page_key": "page:barbariio_yt"
     },
     "08a9536b5e0354ad87058607a1576859": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-15T13:13:09+00:00",
       "event_key": "08a9536b5e0354ad87058607a1576859",
       "account_id": "77d50e6c88",
@@ -238,7 +238,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=FRXMqq8N-m4",
       "final_caption": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-15T13:13:09+00:00",
+      "updated_at": "2026-12-15T13:17:26+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/FRXMqq8N-m4.mp4",
@@ -246,7 +246,45 @@
       "sha256": "dcad75abe39fc8cf1dcae154e2875569d47c34f74a2d18255ba8c76fa5946b4e",
       "size_bytes": 49522567,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@BarBariio_yt",
+      "profile_id": "68374e473b775064471b1d08",
+      "preflight_post_ids": [
+        "68374e473b775064471b1d08",
+        "6af530e891fe0ab1db36723f",
+        "6af88ec0029b8fabca266ca9",
+        "6afc5efeb60087a3430078aa",
+        "6afd80708fb556f8e43d2a7e",
+        "6b01aec0a67aa5e74fa7d94e",
+        "6b073218f3ed001bb09f5eec",
+        "6b0891bcbea20c7353dfbd0e",
+        "6b09623a0e34d5d00f8c825f",
+        "6b0fc192dc766cb64b70080e",
+        "6b0fc2e320a815ac7fb618ab",
+        "6b0fc3bb70a5f7a08372076e",
+        "6b105151de21bae3f05741d9",
+        "6b11da5ca67b389083d18afa",
+        "6b1329e4ec07fa6ec395d677",
+        "6b15658cddee4ae26943c607",
+        "6b15bca2f176cdfbb293ae4d",
+        "6b17a2400bb5a2614305ad42",
+        "6b18f751ee9aef09194740f7",
+        "6b1ac0cbd965cb04bf9e0f49",
+        "6b1dcf1d02e20af2a9b974a9",
+        "6b1dcfe561c99ae2a1c4652d",
+        "6b1dd0020f35f2f97dcab369",
+        "6b1ff11064ace4117ee30bd7",
+        "6b213b9da56e228b29a82476"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-15T13:17:26+00:00",
+      "publish_started_epoch": 1797340646.3070982,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-15T13:17:26+00:00",
+      "reservation_key": "barbariio_yt:FRXMqq8N-m4"
     }
   },
   "channels": {},
@@ -313,6 +351,17 @@
       "rubino_url": "https://rubika.ir/post/ghVqwDejOG",
       "publish_mode": "post",
       "verified_at": "2026-12-15T13:08:02+00:00"
+    },
+    "barbariio_yt:FRXMqq8N-m4": {
+      "job_id": "08a9536b5e0354ad87058607a1576859",
+      "account_id": "77d50e6c88",
+      "profile_username": "@BarBariio_yt",
+      "youtube_id": "FRXMqq8N-m4",
+      "title": "ماینکرفت ولی دنیا حلقه ایه😂💍 #shorts",
+      "caption_hash": "3fcf9a1bbebc57332d85f62661cb8a7983298963cfc2cd48b66a5c75d12b2074",
+      "sha256": "dcad75abe39fc8cf1dcae154e2875569d47c34f74a2d18255ba8c76fa5946b4e",
+      "status": "publishing",
+      "updated_at": "2026-12-15T13:17:26+00:00"
     }
   },
   "upload_windows": {
