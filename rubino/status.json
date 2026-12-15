@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:17:15+00:00",
+  "updated_at": "2026-12-15T22:17:20+00:00",
   "events": [
     {
       "id": "progress:a860d28614564728a5bb727a4df848b4:1:runflare_download:0",
@@ -736,6 +736,18 @@
       "percent": 38,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e93a2a5d9110597fbd20d373c43c822d:1:runflare_download:43",
+      "time": "2026-12-15T22:17:20+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 43%",
+      "job_id": "e93a2a5d9110597fbd20d373c43c822d",
+      "title": "چه عددی بدست اوردی؟ 😂",
+      "stage": "runflare_download",
+      "percent": 43,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -780,18 +792,18 @@
       "job_id": "e93a2a5d9110597fbd20d373c43c822d",
       "title": "چه عددی بدست اوردی؟ 😂",
       "stage": "runflare_download",
-      "percent": 38,
-      "message": "دریافت فایل آماده از GitHub: 38%",
+      "percent": 43,
+      "message": "دریافت فایل آماده از GitHub: 43%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 38,
-          "message": "دریافت فایل آماده از GitHub: 38%",
-          "updated_at": "2026-12-15T22:17:15+00:00"
+          "percent": 43,
+          "message": "دریافت فایل آماده از GitHub: 43%",
+          "updated_at": "2026-12-15T22:17:20+00:00"
         }
       },
-      "updated_at": "2026-12-15T22:17:15+00:00"
+      "updated_at": "2026-12-15T22:17:20+00:00"
     }
   }
 }
