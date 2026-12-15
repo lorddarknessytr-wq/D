@@ -189,7 +189,7 @@ def _video_available_sizes(info: dict[str, Any]) -> list[int]:
             value = int(key)
         except (TypeError, ValueError):
             continue
-        if 144 <= value <= 4320:
+        if 90 <= value <= 4320:
             values.append(value)
     return sorted(set(values))
 
@@ -1782,3 +1782,202 @@ async def rubino_dispatch_loop(bot: Any) -> None:
         except Exception:
             LOG.exception("GitHub-side Rubino pipeline cycle failed")
         await asyncio.sleep(PIPELINE_POLL_SECONDS)
+
+async def enqueue_manual_telegram_video(
+    video_path: str | Path,
+    *,
+    file_unique_id: str,
+    title: str,
+    caption: str = "",
+    width: int = 0,
+    height: int = 0,
+    duration: int = 0,
+    file_name: str = "",
+) -> dict[str, Any]:
+    """Commit an owner-forwarded Telegram video and enqueue it for Runflare.
+
+    The binary is committed under downloads/rubino/telegram-manual/ first. Only
+    after that succeeds is a hash-verified ``ready`` job written to control.json,
+    so Runflare can never consume a job whose media has not reached GitHub.
+    """
+    video_path = Path(video_path).resolve()
+    if not video_path.is_file() or video_path.stat().st_size < 5_000:
+        raise ValueError("فایل ویدیوی تلگرام ناقص یا خالی است.")
+    if video_path.stat().st_size > MAX_GITHUB_VIDEO_BYTES:
+        raise ValueError("حجم فایل برای آرشیو مستقیم GitHub بیشتر از ۹۵ مگابایت است.")
+
+    # Use Telegram's stable file_unique_id for idempotency. The content hash is
+    # included as a second component so a changed file cannot reuse an old ID.
+    content_sha = await asyncio.to_thread(_sha256, video_path)
+    identity = str(file_unique_id or "").strip() or content_sha
+    video_id = "tg_" + hashlib.sha256(f"{identity}:{content_sha}".encode("utf-8")).hexdigest()[:24]
+
+    try:
+        width = max(0, int(width or 0))
+        height = max(0, int(height or 0))
+        duration = max(0, int(duration or 0))
+    except (TypeError, ValueError, OverflowError):
+        width = height = duration = 0
+
+    if not width or not height or not duration:
+        from src.downloader import _probe_media
+        probe = await asyncio.to_thread(_probe_media, video_path)
+        streams = probe.get("streams") or []
+        video_stream = next((item for item in streams if item.get("codec_type") == "video"), None)
+        if not video_stream:
+            raise ValueError("فایل ارسالی جریان ویدیویی معتبر ندارد.")
+        width = width or _safe_positive_int(video_stream.get("width"))
+        height = height or _safe_positive_int(video_stream.get("height"))
+        duration = duration or _safe_positive_int((probe.get("format") or {}).get("duration"))
+    if width <= 0 or height <= 0 or duration <= 0:
+        raise ValueError("مشخصات واقعی ویدیو (ابعاد یا مدت‌زمان) قابل استخراج نیست.")
+
+    long_edge = max(width, height)
+    clean_title = _format_title(str(title or "").strip()) or video_path.stem or "ویدیوی تلگرام"
+    clean_caption = _format_title(str(caption or "").strip())
+    title_key = _rubino_title_key(clean_title)
+    first_caption_line = _rubino_title_key(clean_caption)
+    final_caption = clean_caption if clean_caption and first_caption_line == title_key else _final_caption(clean_title, clean_caption)
+
+    async with _CONTROL_LOCK:
+        control = load_control()
+        accounts = [
+            item for item in (control.get("accounts") or [])
+            if isinstance(item, dict) and item.get("enabled", True) and str(item.get("id") or "").strip()
+        ]
+        if not accounts:
+            raise RuntimeError("هیچ حساب فعال روبینویی در تنظیمات GitHub ثبت نشده است.")
+        # TLP normally has one target page. If more than one is enabled, use the
+        # first configured account deterministically; no secret/session is read here.
+        account = accounts[0]
+        account_id = str(account.get("id") or "")
+        jobs = [item for item in (control.get("jobs") or []) if isinstance(item, dict)]
+        same_jobs = [
+            item for item in jobs
+            if str(item.get("account_id") or "") == account_id
+            and str(item.get("youtube_id") or "") == video_id
+        ]
+        active_statuses = {
+            "queued", "ready", "preparing", "downloading", "publishing",
+            "unknown", "not_confirmed", "published", "duplicate",
+        }
+        existing = next(
+            (item for item in reversed(same_jobs)
+             if str(item.get("status") or "").casefold() in active_statuses),
+            None,
+        )
+        if existing:
+            return {
+                "status": "already_queued",
+                "job_id": str(existing.get("id") or ""),
+                "title": str(existing.get("title") or clean_title),
+                "account_name": str(account.get("name") or account.get("username") or account_id),
+                "file_url": str(existing.get("file_url") or ""),
+            }
+
+        attempts = [
+            _safe_positive_int(item.get("attempt"))
+            for item in same_jobs
+        ]
+        attempt = max(attempts, default=0) + 1
+        job_seed = f"tlp-telegram-manual:{account_id}:{video_id}:attempt:{attempt}"
+        job_id = uuid.uuid5(uuid.NAMESPACE_URL, job_seed).hex
+        settings = account.get("settings") if isinstance(account.get("settings"), dict) else {}
+        global_settings = control.get("global") if isinstance(control.get("global"), dict) else {}
+        publish_mode = str(settings.get("publish_mode") or global_settings.get("publish_mode") or "post").strip().lower()
+        if publish_mode not in {"post", "story"}:
+            publish_mode = "post"
+        post_format = str(settings.get("format") or global_settings.get("post_format") or "Reels").strip()
+        if post_format not in {"Reels", "Simple"}:
+            post_format = "Reels"
+
+        info = {
+            "id": video_id,
+            "title": clean_title,
+            "description": clean_caption,
+            "width": width,
+            "height": height,
+            "duration": duration,
+            "channel": "Telegram manual upload",
+            "uploader": "Telegram",
+            "uploader_id": "telegram-manual",
+            "upload_date": "",
+        }
+        record = await asyncio.to_thread(
+            _write_channel_archive,
+            video_path,
+            channel_slug="telegram-manual",
+            info=info,
+            video_id=video_id,
+            youtube_url="",
+            title=clean_title,
+            caption=clean_caption,
+            final_caption=final_caption,
+            requested_quality=long_edge,
+            actual_quality=long_edge,
+            publish_mode=publish_mode,
+            post_format=post_format,
+            job_id=job_id,
+        )
+
+        job = {
+            "id": job_id,
+            "attempt": attempt,
+            "type": "upload_video",
+            "source": "telegram_manual",
+            "status": "ready",
+            "account_id": account_id,
+            "youtube_url": "",
+            "youtube_id": video_id,
+            "title": clean_title[:300],
+            "caption": clean_caption,
+            "final_caption": final_caption,
+            "channel_slug": "telegram-manual",
+            "channel_handle": "telegram-manual",
+            "file_name": Path(record["file"]).name,
+            "file_path": record["file"],
+            "file_url": record["file_url"],
+            "raw_url": record["file_url"],
+            "github_url": record["github_url"],
+            "sha256": record["sha256"],
+            "size_bytes": record["size_bytes"],
+            "quality": long_edge,
+            "requested_quality": long_edge,
+            "video_width": width,
+            "video_height": height,
+            "video_duration": duration,
+            "publish_mode": publish_mode,
+            "post_format": post_format,
+            "prepared_at": _now(),
+            "created_at": _now(),
+        }
+        control.setdefault("jobs", []).append(job)
+        # Keep active jobs; trim only oldest terminal records when needed.
+        terminal = {"published", "failed", "duplicate"}
+        while len(control["jobs"]) > 500:
+            removable = next(
+                (index for index, value in enumerate(control["jobs"])
+                 if isinstance(value, dict) and str(value.get("status") or "").casefold() in terminal),
+                None,
+            )
+            if removable is None:
+                break
+            control["jobs"].pop(removable)
+        ok, detail = await asyncio.to_thread(save_control, control, f"ثبت ویدیوی دستی تلگرام در صف روبینو: {clean_title[:80]}")
+        if not ok:
+            raise RuntimeError(f"فایل در GitHub آرشیو شد اما صف Runflare در control.json ثبت/Push نشد: {detail}")
+
+    LOG.info(
+        "Telegram manual video queued for Rubino: job=%s account=%s title=%s long_edge=%sp sha256=%s",
+        job_id, account_id, clean_title[:100], long_edge, record.get("sha256", "")[:12],
+    )
+    return {
+        "status": "ready",
+        "job_id": job_id,
+        "title": clean_title,
+        "account_name": str(account.get("name") or account.get("username") or account_id),
+        "file_url": str(record.get("file_url") or ""),
+        "quality": long_edge,
+        "size_bytes": int(record.get("size_bytes") or 0),
+    }
+

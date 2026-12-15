@@ -15,9 +15,9 @@ import yt_dlp
 
 # Common legacy values remain exported for channel/CLI compatibility.
 # Bot previews use the actual unique heights present in each video's formats.
-SUPPORTED_QUALITIES = (144, 240, 360, 480, 720, 1080, 1440, 2160, 4320)
+SUPPORTED_QUALITIES = (144, 240, 256, 360, 426, 480, 540, 640, 720, 854, 1080, 1280, 1440, 1920, 2160, 2560, 2880, 3840, 4320)
 MIN_VIDEO_HEIGHT = 90
-MAX_VIDEO_HEIGHT = 4320
+MAX_VIDEO_HEIGHT = 4320  # maximum supported long edge in pixels
 SUPPORTED_AUDIO_QUALITIES = (128, 320)
 VIDEO_EXTENSIONS = {".mp4", ".mkv", ".webm", ".mov", ".m4v", ".avi", ".3gp", ".mpeg", ".mpg", ".ts", ".m2ts", ".mts", ".flv", ".ogv", ".wmv", ".vob"}
 AUDIO_EXTENSIONS = {".mp3", ".m4a", ".opus", ".webm", ".wav"}
@@ -501,8 +501,12 @@ def _format_size(fmt: dict) -> int | None:
 
 # Delivery preserves the original YouTube container and codecs; no video transcoding is performed.
 _VIDEO_MAXRATE_KBPS = {
-    144: 140, 240: 240, 360: 420, 480: 650, 540: 800,
-    720: 1200, 1080: 2200, 1440: 3600, 2160: 6500, 4320: 12000,
+    # Keys use the same longest-edge labels shown in Telegram (portrait and
+    # landscape formats therefore share one consistent quality scale).
+    144: 140, 240: 200, 256: 220, 360: 320, 426: 420, 480: 500,
+    540: 650, 640: 800, 720: 950, 854: 1400, 1080: 2200,
+    1280: 3000, 1440: 3600, 1920: 5000, 2160: 6500,
+    2560: 8000, 2880: 9500, 3840: 12000, 4320: 16000,
 }
 
 def _resolve_binary(name: str) -> str | None:
@@ -588,12 +592,12 @@ def _has_audio(fmt: dict) -> bool:
 
 
 def _display_resolution(fmt: dict) -> int:
-    """Return the shorter known dimension used for standard portrait/landscape labels."""
+    """Return the longest actual video edge, matching TLP's quality labels (e.g. 1920p)."""
     width = _safe_number(fmt.get("width"))
     height = _safe_number(fmt.get("height"))
     if width <= 0 or height <= 0:
         return 0
-    return min(int(round(width)), int(round(height)))
+    return max(int(round(width)), int(round(height)))
 
 
 def _format_score(fmt: dict) -> tuple:
@@ -639,11 +643,11 @@ def _select_video_format_plan(
     exact_quality: bool = True,
     preferred_protocol: str | None = None,
 ) -> dict:
-    """Choose real format IDs from one extraction; never rely on `[res=...]`.
+    """Choose exact YouTube format IDs using the same longest-edge value shown in Telegram.
 
-    yt-dlp documents ``res`` as a format-sort field, while numeric format
-    filters are based on fields such as width and height. Since the UI uses the
-    shorter edge for Shorts, selecting by the exact format IDs is unambiguous.
+    This avoids format-filter ambiguity and keeps preview labels, downloaded
+    format selection, and post-download validation consistent for portrait and
+    landscape videos.
     """
     formats = [item for item in (info.get("formats") or []) if isinstance(item, dict)]
     video_formats = [
@@ -887,7 +891,7 @@ def _normalize_video_for_delivery(source: Path, resolution: int) -> Path:
 
     width = int(_safe_number(source_video.get("width")))
     height = int(_safe_number(source_video.get("height")))
-    source_resolution = min(width, height) if width > 0 and height > 0 else 0
+    source_resolution = max(width, height) if width > 0 and height > 0 else 0
     if source_resolution and source_resolution + 2 < requested_resolution:
         raise RuntimeError(
             f"کیفیت فایل دریافت‌شده {source_resolution}p است، اما {requested_resolution}p انتخاب شده بود؛ فایل ناقص/کیفیت اشتباه تحویل داده نمی‌شود."
@@ -981,7 +985,7 @@ def _normalize_video_for_delivery(source: Path, resolution: int) -> Path:
             raise RuntimeError("مدت‌زمان MP4 نهایی با ویدیوی اصلی تطابق ندارد؛ فایل ناقص است.")
         out_width = int(_safe_number(output_video.get("width")))
         out_height = int(_safe_number(output_video.get("height")))
-        out_resolution = min(out_width, out_height) if out_width > 0 and out_height > 0 else 0
+        out_resolution = max(out_width, out_height) if out_width > 0 and out_height > 0 else 0
         if out_resolution and out_resolution + 2 < requested_resolution:
             raise RuntimeError("رزولوشن MP4 نهایی کمتر از کیفیت انتخاب‌شده است.")
 

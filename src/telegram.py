@@ -48,6 +48,7 @@ from src.repository import (
 from src.db import Database
 from src.youtube_channels import poll_channels_once, resolve_channel
 from src.callbacks import answer_callback_once
+from src.rubino_pipeline import enqueue_manual_telegram_video
 
 logger = logging.getLogger(__name__)
 rt = Router()
@@ -69,6 +70,8 @@ class SupportState(StatesGroup):
 _pending: dict[str, dict] = {}
 _SUPPORT_SEND_LOCK = asyncio.Lock()
 TELEGRAM_UPLOAD_LIMIT = 48_000_000
+TELEGRAM_DOWNLOAD_LIMIT = 20_000_000  # Telegram Bot API getFile limit
+_pending_rubino_manual: dict[str, dict] = {}
 YOUTUBE_LINK_RE = re.compile(r"https?://(?:www\.|m\.)?(?:youtube\.com|youtu\.be)/[^\s<>]+", re.I)
 
 
@@ -321,13 +324,13 @@ async def receive_youtube_link(message: Message) -> None:
 @rt.callback_query(F.data == "join:check")
 async def check_required_join(call: CallbackQuery) -> None:
     if not call.message:
-        await answer_callback_once(call, )
+        await call.answer()
         return
     joined, _channel = await _is_joined(call.bot, call.from_user.id if call.from_user else 0)
     if joined:
-        await answer_callback_once(call, "عضویت تأیید شد ✅ لینک ویدیو را دوباره ارسال کن.", show_alert=True)
+        await call.answer("عضویت تأیید شد ✅ لینک ویدیو را دوباره ارسال کن.", show_alert=True)
     else:
-        await answer_callback_once(call, "هنوز عضویت در کانال تأیید نشده است. اگر عضو شده‌ای، چند لحظه بعد دوباره امتحان کن.", show_alert=True)
+        await call.answer("هنوز عضویت در کانال تأیید نشده است. اگر عضو شده‌ای، چند لحظه بعد دوباره امتحان کن.", show_alert=True)
 
 
 async def _download_and_send(
@@ -339,18 +342,18 @@ async def _download_and_send(
 ) -> None:
     request = _pending.get(key)
     if not request or time.time() - request.get("created", 0) > 3 * 60 * 60:
-        await answer_callback_once(call, "این پیش‌نمایش منقضی شده است؛ لینک را دوباره بفرست.", show_alert=True)
+        await call.answer("این پیش‌نمایش منقضی شده است؛ لینک را دوباره بفرست.", show_alert=True)
         return
     if not call.from_user or call.from_user.id != request.get("user_id"):
-        await answer_callback_once(call, "این دکمه متعلق به درخواست کاربر دیگری است.", show_alert=True)
+        await call.answer("این دکمه متعلق به درخواست کاربر دیگری است.", show_alert=True)
         return
     if not call.message:
-        await answer_callback_once(call, )
+        await call.answer()
         return
 
     joined, channel = await _is_joined(call.bot, call.from_user.id)
     if not joined and channel:
-        await answer_callback_once(call, "ابتدا باید عضو کانال اجباری شوی.", show_alert=True)
+        await call.answer("ابتدا باید عضو کانال اجباری شوی.", show_alert=True)
         await call.message.answer(
             "برای ادامه ابتدا عضو کانال شو و سپس لینک ویدیو را دوباره بفرست.",
             reply_markup=_join_keyboard(channel),
@@ -358,19 +361,19 @@ async def _download_and_send(
         return
 
     if request.get("processing"):
-        await answer_callback_once(call, "دانلود این درخواست قبلاً شروع شده است؛ لطفاً صبر کن.", show_alert=True)
+        await call.answer("دانلود این درخواست قبلاً شروع شده است؛ لطفاً صبر کن.", show_alert=True)
         return
 
     if media_type == "video" and quality not in request.get("sizes", {}):
-        await answer_callback_once(call, "این کیفیت در فهرست کیفیت‌های واقعی ویدیو وجود ندارد. لینک را دوباره بفرست.", show_alert=True)
+        await call.answer("این کیفیت در فهرست کیفیت‌های واقعی ویدیو وجود ندارد. لینک را دوباره بفرست.", show_alert=True)
         return
     if media_type == "audio" and audio_quality not in SUPPORTED_AUDIO_QUALITIES:
-        await answer_callback_once(call, "کیفیت صدا باید 128 یا 320 باشد.", show_alert=True)
+        await call.answer("کیفیت صدا باید 128 یا 320 باشد.", show_alert=True)
         return
 
     request["processing"] = True
     try:
-        await answer_callback_once(call, "درخواست ثبت شد…")
+        await call.answer("درخواست ثبت شد…")
     except Exception:
         request["processing"] = False
         logger.exception("Could not acknowledge Telegram download callback")
@@ -536,7 +539,7 @@ async def download_selected_quality(call: CallbackQuery) -> None:
         if quality < 90 or quality > 4320:
             raise ValueError
     except (ValueError, AttributeError):
-        await answer_callback_once(call, "کیفیت نامعتبر است.", show_alert=True)
+        await call.answer("کیفیت نامعتبر است.", show_alert=True)
         return
     await _download_and_send(call, key, "video", quality=quality)
 
@@ -547,7 +550,7 @@ async def download_audio_only(call: CallbackQuery) -> None:
         _, _, key, bitrate_text = call.data.split(":", 3)
         bitrate = int(bitrate_text)
     except (ValueError, IndexError, AttributeError):
-        await answer_callback_once(call, "درخواست نامعتبر است.", show_alert=True)
+        await call.answer("درخواست نامعتبر است.", show_alert=True)
         return
     await _download_and_send(call, key, "audio", audio_quality=bitrate)
 
@@ -588,7 +591,8 @@ async def tlp_help(message: Message) -> None:
         "<b>راهنمای اختصاصی مالک ربات TLP</b>\n\n"
         "<b>شروع و استفاده عمومی</b>\n"
         "/start — شروع ربات و ثبت کاربر\n"
-        "ارسال لینک یوتیوب — نمایش تصویر، عنوان و فقط کیفیت‌های موجود\n"
+        "ارسال لینک یوتیوب — نمایش تصویر، عنوان و تمام رزولوشن‌های واقعی موجود\n"
+        "فوروارد یا ارسال ویدیو به پیوی ربات — پیش‌نمایش و دکمه تأیید ارسال به صف روبینو (فقط مالک؛ تا ۲۰ مگابایت)\n"
         "ارتباط با پشتیبانی — ارسال متن، تصویر یا ویدیو برای بررسی مالک\n"
         "راهنما — توضیح روش دانلود برای کاربران\n"
         "دریافت MP3 — انتخاب کیفیت 128 یا 320 کیلوبیت\n"
@@ -609,7 +613,7 @@ async def tlp_help(message: Message) -> None:
         "/delchannel slug — حذف کانال از فهرست بررسی\n"
         "/checkchannels — بررسی فوری کانال‌ها\n"
         "/testallfile — ساخت فایل آزمایشی و تست دسترسی خواندن/نوشتن مخزن All-file\n\n"
-        "پایش کانال‌ها هر ۱۰ دقیقه انجام می‌شود؛ فقط ویدیوهای جدید بعد از ثبت کانال آرشیو می‌شوند و تاریخچه قبلی دانلود نخواهد شد."
+        "پایش کانال‌ها هر ۵ دقیقه انجام می‌شود؛ فقط ویدیوهای جدید بعد از نقطه شروع ثبت‌شده بررسی و آرشیو می‌شوند."
     )
     await message.answer(text)
 
@@ -805,7 +809,8 @@ async def help_handler(message: Message) -> None:
         return
     await message.answer(
         "لینک ویدیوی یوتیوب را ارسال کن.\n"
-        "ابتدا تصویر، عنوان و حجم هر کیفیت نمایش داده می‌شود.\n"
+        "ابتدا تصویر، عنوان و حجم هر کیفیت واقعی یوتیوب نمایش داده می‌شود.\n"
+        "مالک ربات می‌تواند ویدیو را هم به همین پیوی فوروارد کند و با تأیید، به صف روبینو بفرستد.\n"
         "فقط کیفیت‌های واقعاً موجود نمایش داده می‌شوند. برای صدا نیز MP3 با کیفیت 128 یا 320 کیلوبیت قابل انتخاب است."
     )
 
@@ -867,17 +872,17 @@ async def receive_support_content(message: Message, state: FSMContext) -> None:
 @rt.callback_query(SupportState.confirmation, F.data == "support:send")
 async def confirm_support_request(callback: CallbackQuery, state: FSMContext) -> None:
     if not callback.from_user or not callback.message:
-        await answer_callback_once(callback, "درخواست معتبر نیست.", show_alert=True)
+        await callback.answer("درخواست معتبر نیست.", show_alert=True)
         return
     async with _SUPPORT_SEND_LOCK:
         data = await state.get_data()
         source_message_id = data.get("support_message_id")
         owner_chat_id = get_owner_chat_id()
         if not owner_chat_id:
-            await answer_callback_once(callback, "ابتدا مالک باید یک‌بار /start را در پیوی ربات بفرستد.", show_alert=True)
+            await callback.answer("ابتدا مالک باید یک‌بار /start را در پیوی ربات بفرستد.", show_alert=True)
             return
         if not source_message_id:
-            await answer_callback_once(callback, "این درخواست قبلاً ارسال یا لغو شده است.", show_alert=True)
+            await callback.answer("این درخواست قبلاً ارسال یا لغو شده است.", show_alert=True)
             await state.clear()
             return
         user = callback.from_user
@@ -897,10 +902,10 @@ async def confirm_support_request(callback: CallbackQuery, state: FSMContext) ->
             await callback.bot.send_message(owner_chat_id, header)
         except Exception:
             logger.exception("Telegram support request forwarding failed")
-            await answer_callback_once(callback, "ارسال انجام نشد؛ لطفاً دوباره تلاش کن.", show_alert=True)
+            await callback.answer("ارسال انجام نشد؛ لطفاً دوباره تلاش کن.", show_alert=True)
             return
         await state.clear()
-        await answer_callback_once(callback, "برای پشتیبانی ارسال شد.")
+        await callback.answer("برای پشتیبانی ارسال شد.")
         try:
             await callback.message.edit_reply_markup(reply_markup=None)
         except Exception:
@@ -912,7 +917,7 @@ async def confirm_support_request(callback: CallbackQuery, state: FSMContext) ->
 async def cancel_support_request(callback: CallbackQuery, state: FSMContext) -> None:
     async with _SUPPORT_SEND_LOCK:
         await state.clear()
-        await answer_callback_once(callback, "درخواست لغو شد.")
+        await callback.answer("درخواست لغو شد.")
         if callback.message:
             try:
                 await callback.message.edit_reply_markup(reply_markup=None)
@@ -997,14 +1002,14 @@ async def process_broadcast_link(message: Message, state: FSMContext) -> None:
 @rt.callback_query(BroadcastState.confirmation, F.data == "broadcast:yes")
 async def process_send_broadcast(callback_query: CallbackQuery, state: FSMContext):
     if not callback_query.from_user or not is_owner_user(callback_query.from_user):
-        await answer_callback_once(callback_query, "دسترسی ندارید.", show_alert=True)
+        await callback_query.answer("دسترسی ندارید.", show_alert=True)
         return
     data = await state.get_data()
     text_value = data.get("text", "")
     photo = data.get("photo")
     link = data.get("link")
     markup = InlineKeyboardMarkup(inline_keyboard=[[InlineKeyboardButton(text="باز کردن لینک", url=link)]]) if link else None
-    await answer_callback_once(callback_query, "ارسال همگانی شروع شد.")
+    await callback_query.answer("ارسال همگانی شروع شد.")
     sent = failed = 0
     for user_id in db.get_all_users():
         try:
@@ -1031,12 +1036,189 @@ async def process_send_broadcast(callback_query: CallbackQuery, state: FSMContex
 @rt.callback_query(BroadcastState.confirmation, F.data == "broadcast:no")
 async def process_cancel_broadcast(callback_query: CallbackQuery, state: FSMContext):
     if not callback_query.from_user or not is_owner_user(callback_query.from_user):
-        await answer_callback_once(callback_query, "دسترسی ندارید.", show_alert=True)
+        await callback_query.answer("دسترسی ندارید.", show_alert=True)
         return
-    await answer_callback_once(callback_query, "لغو شد.")
+    await callback_query.answer("لغو شد.")
     if callback_query.message:
         await callback_query.message.answer("ارسال همگانی لغو شد.")
     await state.clear()
+
+
+# Manual Rubino upload from the owner's Telegram private chat. This is placed
+# after the Support FSM handlers so support videos continue to follow support flow.
+def _manual_video_source(message: Message) -> dict | None:
+    media = getattr(message, "video", None) or getattr(message, "video_note", None)
+    if media is not None:
+        return {
+            "file_id": str(getattr(media, "file_id", "") or ""),
+            "file_unique_id": str(getattr(media, "file_unique_id", "") or ""),
+            "file_size": int(getattr(media, "file_size", 0) or 0),
+            "file_name": str(getattr(media, "file_name", "") or "video.mp4"),
+            "mime_type": str(getattr(media, "mime_type", "") or "video/mp4"),
+            "width": int(getattr(media, "width", 0) or 0),
+            "height": int(getattr(media, "height", 0) or 0),
+            "duration": int(getattr(media, "duration", 0) or 0),
+        }
+    document = getattr(message, "document", None)
+    if document is not None:
+        name = str(getattr(document, "file_name", "") or "video.mp4")
+        mime = str(getattr(document, "mime_type", "") or "").casefold()
+        extension = Path(name).suffix.casefold()
+        allowed = {".mp4", ".mov", ".mkv", ".webm", ".avi", ".flv"}
+        # Documents are accepted only when their real extension is supported
+        # by the prepared-file bridge; never relabel an unknown container as MP4.
+        if extension not in allowed:
+            return None
+        return {
+            "file_id": str(getattr(document, "file_id", "") or ""),
+            "file_unique_id": str(getattr(document, "file_unique_id", "") or ""),
+            "file_size": int(getattr(document, "file_size", 0) or 0),
+            "file_name": name,
+            "mime_type": mime or "application/octet-stream",
+            "width": 0,
+            "height": 0,
+            "duration": 0,
+        }
+    return None
+
+
+@rt.message(F.video | F.video_note | F.document)
+async def receive_manual_rubino_video(message: Message) -> None:
+    if message.chat.type != "private" or not message.from_user or not is_owner_user(message.from_user):
+        return
+    await asyncio.to_thread(remember_owner_chat_id, message.chat.id)
+    media = _manual_video_source(message)
+    if not media or not media.get("file_id"):
+        if message.document:
+            await message.answer("فرمت سند پشتیبانی نمی‌شود. ویدیو را به‌شکل MP4، MKV، AVI، MOV، WEBM یا FLV بفرست.")
+        return
+    size = int(media.get("file_size") or 0)
+    if size > TELEGRAM_DOWNLOAD_LIMIT:
+        await message.answer(
+            "❌ فایل از محدودیت دانلود Telegram Bot API بزرگ‌تر است.\n"
+            "برای ارسال دستی، ویدیو باید حداکثر ۲۰ مگابایت باشد. لینک یوتیوب را می‌توانی جداگانه بفرستی."
+        )
+        return
+    if size and size < 5_000:
+        await message.answer("فایل ویدیویی خیلی کوچک یا ناقص است؛ یک ویدیوی معتبر بفرست.")
+        return
+    raw_caption = (message.caption or "").strip()
+    first_line = next((line.strip() for line in raw_caption.splitlines() if line.strip()), "")
+    file_stem = Path(media.get("file_name") or "video.mp4").stem.strip()
+    title = first_line or file_stem or "ویدیوی دستی تلگرام"
+    key = uuid.uuid4().hex[:10]
+    _pending_rubino_manual[key] = {
+        **media,
+        "title": title[:300],
+        "caption": raw_caption[:4000],
+        "user_id": message.from_user.id,
+        "created": time.time(),
+        "processing": False,
+    }
+    cutoff = time.time() - 60 * 60
+    for old_key in [k for k, value in _pending_rubino_manual.items() if value.get("created", 0) < cutoff]:
+        _pending_rubino_manual.pop(old_key, None)
+    keyboard = InlineKeyboardMarkup(inline_keyboard=[
+        [InlineKeyboardButton(text="✅ تأیید و ارسال به روبینو", callback_data=f"rubino:manual:send:{key}")],
+        [InlineKeyboardButton(text="لغو", callback_data=f"rubino:manual:cancel:{key}")],
+    ])
+    await message.answer(
+        "<b>ویدیوی دستی دریافت شد</b>\n\n"
+        f"عنوان: {html.quote(title[:250])}\n"
+        f"حجم: {size / (1024 * 1024):.2f} MB\n"
+        f"مشخصات اولیه: {int(media.get('width') or 0)}×{int(media.get('height') or 0)}\n\n"
+        "با تأیید، فایل در GitHub آرشیو می‌شود و سپس به صف انتشار حساب فعال روبینو می‌رود."
+        , reply_markup=keyboard
+    )
+
+
+@rt.callback_query(F.data.startswith("rubino:manual:"))
+async def confirm_manual_rubino_video(call: CallbackQuery) -> None:
+    if not call.from_user or not is_owner_user(call.from_user) or not call.message or call.message.chat.type != "private":
+        await answer_callback_once(call, "دسترسی غیرمجاز است.", show_alert=True)
+        return
+    parts = str(call.data or "").split(":")
+    if len(parts) != 4:
+        await answer_callback_once(call, "درخواست نامعتبر است.", show_alert=True)
+        return
+    action, key = parts[2], parts[3]
+    pending = _pending_rubino_manual.get(key)
+    if not pending or time.time() - pending.get("created", 0) > 60 * 60:
+        _pending_rubino_manual.pop(key, None)
+        await answer_callback_once(call, "این پیش‌نمایش منقضی شده است؛ ویدیو را دوباره بفرست.", show_alert=True)
+        return
+    if int(pending.get("user_id") or 0) != int(call.from_user.id):
+        await answer_callback_once(call, "این دکمه متعلق به درخواست دیگری است.", show_alert=True)
+        return
+    if action == "cancel":
+        _pending_rubino_manual.pop(key, None)
+        await answer_callback_once(call, "لغو شد.")
+        try:
+            await call.message.edit_text("ارسال دستی ویدیو لغو شد.", reply_markup=None)
+        except Exception:
+            await call.message.answer("ارسال دستی ویدیو لغو شد.")
+        return
+    if action != "send":
+        await answer_callback_once(call, "عملیات ناشناخته است.", show_alert=True)
+        return
+    if pending.get("processing"):
+        await answer_callback_once(call, "این ویدیو در حال آماده‌سازی است؛ کمی صبر کن.", show_alert=True)
+        return
+    pending["processing"] = True
+    await answer_callback_once(call, "آماده‌سازی فایل و ثبت در GitHub آغاز شد…")
+    status = call.message
+    try:
+        await status.edit_text("در حال دریافت فایل از تلگرام و بررسی ویدیو…", reply_markup=None)
+    except Exception:
+        pass
+    try:
+        with tempfile.TemporaryDirectory(prefix="telegram-rubino-manual-") as temp_dir:
+            requested_name = Path(str(pending.get("file_name") or "video.mp4")).name
+            extension = Path(requested_name).suffix.lower()
+            if extension not in {".mp4", ".mov", ".mkv", ".webm", ".avi", ".flv"}:
+                extension = ".mp4"
+            target = Path(temp_dir) / ("telegram_manual_video" + extension)
+            telegram_file = await call.bot.get_file(str(pending["file_id"]))
+            if not telegram_file.file_path:
+                raise RuntimeError("Telegram مسیر دانلود فایل را برنگرداند.")
+            await call.bot.download_file(telegram_file.file_path, destination=target)
+            if not target.is_file() or target.stat().st_size < 5_000:
+                raise RuntimeError("دریافت ویدیو از تلگرام ناقص بود یا فایل خالی است.")
+            if target.stat().st_size > TELEGRAM_DOWNLOAD_LIMIT:
+                raise RuntimeError("حجم فایل دانلودشده از حد ۲۰ مگابایت Telegram Bot API بیشتر است.")
+            result = await enqueue_manual_telegram_video(
+                target,
+                file_unique_id=str(pending.get("file_unique_id") or ""),
+                title=str(pending.get("title") or requested_name),
+                caption=str(pending.get("caption") or ""),
+                width=int(pending.get("width") or 0),
+                height=int(pending.get("height") or 0),
+                duration=int(pending.get("duration") or 0),
+                file_name=requested_name,
+            )
+        _pending_rubino_manual.pop(key, None)
+        if result.get("status") == "already_queued":
+            await status.edit_text(
+                "⏭️ این ویدیو قبلاً در صف روبینو ثبت شده است؛ درخواست تکراری ساخته نشد.\n"
+                f"عنوان: {html.quote(str(result.get('title') or pending.get('title') or '')[:250])}\n"
+                f"Job: <code>{html.quote(str(result.get('job_id') or ''))}</code>"
+            )
+        else:
+            await status.edit_text(
+                "✅ ویدیوی دستی در GitHub ذخیره و برای انتشار روبینو آماده شد.\n\n"
+                f"عنوان: {html.quote(str(result.get('title') or '')[:250])}\n"
+                f"حساب مقصد: {html.quote(str(result.get('account_name') or ''))}\n"
+                f"کیفیت واقعی: <b>{int(result.get('quality') or 0)}p</b>\n"
+                f"حجم: {int(result.get('size_bytes') or 0) / (1024 * 1024):.2f} MB\n"
+                f"Job: <code>{html.quote(str(result.get('job_id') or ''))}</code>\n"
+                f"آرشیو: {html.quote(str(result.get('file_url') or '')[:700])}\n\n"
+                "Runflare پس از دریافت درخواست، انتشار را طبق تنظیمات صفحه انجام می‌دهد."
+            )
+            await _notify_owner(call.bot, f"📤 ویدیوی دستی به صف روبینو اضافه شد: {html.quote(str(result.get('title') or '')[:250])}")
+    except Exception as exc:
+        pending["processing"] = False
+        logger.exception("Manual Telegram video enqueue failed")
+        await status.edit_text("❌ آماده‌سازی و ثبت ویدیوی دستی ناموفق بود:\n" + html.quote(str(exc)[:1200]))
 
 
 # Register this after all commands and FSM routes. Previously the function had
