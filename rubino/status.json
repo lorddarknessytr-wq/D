@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T01:05:57+00:00",
+  "updated_at": "2026-12-16T01:06:01+00:00",
   "events": [
-    {
-      "id": "progress:2e6cd9193c5d5216b0c35cff75b557b0:1:complete:100",
-      "time": "2026-12-16T00:31:23+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "2e6cd9193c5d5216b0c35cff75b557b0",
-      "title": "این ماب هیچوقت نباید اضافه میشد!!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "1b5dc089d3b05d85bc45b824e6720171",
       "time": "2026-12-16T00:31:27+00:00",
@@ -1876,6 +1864,17 @@
       "verified_item_id": "6b21e3caf5f29f10a2fc6ee0",
       "verification_method": "profile_feed",
       "job_id": "5e9549edc4c25a1780c225f060be79a4"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797373174",
+      "time": "2026-12-16T01:06:01+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 12/12 انتشار موفق در 12 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-16 10:19 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797416374,
+      "window_seconds": 43200,
+      "window_limit": 12
     }
   ],
   "progress": {
