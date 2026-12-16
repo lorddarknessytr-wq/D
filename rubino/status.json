@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:03:27+00:00",
+  "updated_at": "2026-12-16T00:03:32+00:00",
   "events": [
-    {
-      "id": "progress:cd910a1b44335806b8dd31ed9029152d:2:runflare_download:33",
-      "time": "2026-12-15T23:07:49+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 33%",
-      "job_id": "cd910a1b44335806b8dd31ed9029152d",
-      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
-      "stage": "runflare_download",
-      "percent": 33,
-      "attempt": 2,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:cd910a1b44335806b8dd31ed9029152d:2:runflare_download:35",
       "time": "2026-12-15T23:07:54+00:00",
@@ -1809,6 +1797,18 @@
       "percent": 69,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cf2bbb88c1d35f5c94761dd98303bdfe:1:runflare_download:71",
+      "time": "2026-12-16T00:03:32+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 71%",
+      "job_id": "cf2bbb88c1d35f5c94761dd98303bdfe",
+      "title": "ماینکرفت بدون راه رفتن؟!",
+      "stage": "runflare_download",
+      "percent": 71,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2001,18 +2001,18 @@
       "job_id": "cf2bbb88c1d35f5c94761dd98303bdfe",
       "title": "ماینکرفت بدون راه رفتن؟!",
       "stage": "runflare_download",
-      "percent": 69,
-      "message": "دریافت فایل آماده از GitHub: 69%",
+      "percent": 71,
+      "message": "دریافت فایل آماده از GitHub: 71%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 69,
-          "message": "دریافت فایل آماده از GitHub: 69%",
-          "updated_at": "2026-12-16T00:03:27+00:00"
+          "percent": 71,
+          "message": "دریافت فایل آماده از GitHub: 71%",
+          "updated_at": "2026-12-16T00:03:32+00:00"
         }
       },
-      "updated_at": "2026-12-16T00:03:27+00:00"
+      "updated_at": "2026-12-16T00:03:32+00:00"
     }
   }
 }
