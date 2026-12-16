@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-16T00:51:58+00:00",
+  "updated_at": "2026-12-16T01:00:37+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -288,6 +288,32 @@
       "size_bytes": 24228023,
       "sha256": "44109be1da31b8a73790420b82a9c2d62259dbe648432f4614b0585a328eff9b",
       "job_id": "b4fed1b70141516f89114e65c7af9caa"
+    },
+    {
+      "youtube_id": "VbV4WsXaYag",
+      "file": "downloads/rubino/toplayer/VbV4WsXaYag.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/VbV4WsXaYag.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/VbV4WsXaYag.mp4",
+      "title": "بدرد بخور ترین کار در تاریخ ماینکرفت!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "بدرد بخور ترین کار در تاریخ ماینکرفت!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-16T01:00:37+00:00",
+      "upload_date": "20260607",
+      "upload_timestamp": 1780833270,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=VbV4WsXaYag",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 58,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 37455374,
+      "sha256": "1a8d6fa181cb670b6b7747c7edb60c3a330e8a011c38cc7bfd6a898f6cd9ef91",
+      "job_id": "5e9549edc4c25a1780c225f060be79a4"
     }
   ]
 }
