@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T20:58:17+00:00",
+  "updated_at": "2026-12-16T21:01:44+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1374,7 +1374,14 @@
       "final_caption": "مگس ایده ندهههههههههههه!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-16T20:58:17+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/7qZkZFxWDjk.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/7qZkZFxWDjk.mp4",
+      "sha256": "86bda0a3b71ca08fc67cb098726c72a8a90e67fedc468692db741274584a2107",
+      "size_bytes": 31222235,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
