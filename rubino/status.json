@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T18:51:14+00:00",
+  "updated_at": "2026-12-16T18:51:19+00:00",
   "events": [
-    {
-      "id": "progress:79ed168fd0f358bc8d8668cc00e47362:1:runflare_download:83",
-      "time": "2026-12-16T15:23:16+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 83%",
-      "job_id": "79ed168fd0f358bc8d8668cc00e47362",
-      "title": "دارک واقعا بهترین پلیر ماینکرفته؟!",
-      "stage": "runflare_download",
-      "percent": 83,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:79ed168fd0f358bc8d8668cc00e47362:1:runflare_download:87",
       "time": "2026-12-16T15:23:21+00:00",
@@ -1834,6 +1822,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:5232518689db5f9f8ca3b8cbd9550fa0:1:rubino_verify:0",
+      "time": "2026-12-16T18:51:19+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
+      "title": "معما برای مگس و دارک",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2617,9 +2617,9 @@
     "5232518689db5f9f8ca3b8cbd9550fa0": {
       "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
       "title": "معما برای مگس و دارک",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -2637,9 +2637,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-16T18:51:14+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-16T18:51:19+00:00"
         }
       },
-      "updated_at": "2026-12-16T18:51:14+00:00"
+      "updated_at": "2026-12-16T18:51:19+00:00"
     }
   }
 }
