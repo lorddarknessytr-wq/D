@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T14:21:14+00:00",
+  "updated_at": "2026-12-16T14:21:19+00:00",
   "events": [
-    {
-      "id": "progress:78bdf2b0d98d5d779b5e09e9b32d0b21:1:rubino_preflight:40",
-      "time": "2026-12-16T11:04:23+00:00",
-      "type": "progress",
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-      "job_id": "78bdf2b0d98d5d779b5e09e9b32d0b21",
-      "title": "آيا دارک باهوشه یا نه؟!",
-      "stage": "rubino_preflight",
-      "percent": 40,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:78bdf2b0d98d5d779b5e09e9b32d0b21:1:rubino_preflight:100",
       "time": "2026-12-16T11:04:28+00:00",
@@ -1849,6 +1837,17 @@
       "verified_item_id": "6b229e26544a892edf6b7dd7",
       "verification_method": "profile_feed",
       "job_id": "7b4c6ca0c0a85ff1a3f07334116fa6c6"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797430864",
+      "time": "2026-12-16T14:21:19+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-16 15:21 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797434464,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
