@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:14:05+00:00",
+  "updated_at": "2026-12-16T00:14:10+00:00",
   "events": [
-    {
-      "id": "progress:cd910a1b44335806b8dd31ed9029152d:3:runflare_download:87",
-      "time": "2026-12-15T23:33:13+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 87%",
-      "job_id": "cd910a1b44335806b8dd31ed9029152d",
-      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
-      "stage": "runflare_download",
-      "percent": 87,
-      "attempt": 3,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:cd910a1b44335806b8dd31ed9029152d:3:runflare_download:89",
       "time": "2026-12-15T23:33:17+00:00",
@@ -1823,6 +1811,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "0683c68fdbf75d84890c158e8579e6a7",
+      "time": "2026-12-16T00:14:10+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b21d7a7767d591b2307db62 قطعی شد. سهم این صفحه: 6/12 در 12 ساعت؛ باقی‌مانده: 6.",
+      "title": "هیچکس وارد خونه مگس نمیشه!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/PIqJSZhzCt0.mp4",
+      "rubino_url": "https://rubika.ir/post/ppBqEirysx",
+      "date": "2026-12-16T00:13:57+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=PIqJSZhzCt0",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b21d7a7767d591b2307db62",
+      "youtube_id": "PIqJSZhzCt0",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 6,
+      "remaining_uploads_6h": 6,
+      "next_upload_slot_at": null,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b21d7a7767d591b2307db62",
+      "verification_method": "profile_feed",
+      "job_id": "eb595620d6165c15b75c887f37f90f7b"
     }
   ],
   "progress": {
