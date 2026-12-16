@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T17:33:43+00:00",
+  "updated_at": "2026-12-16T17:33:55+00:00",
   "events": [
-    {
-      "id": "progress:7b4c6ca0c0a85ff1a3f07334116fa6c6:1:runflare_download:33",
-      "time": "2026-12-16T14:17:44+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 33%",
-      "job_id": "7b4c6ca0c0a85ff1a3f07334116fa6c6",
-      "title": "دارک داستان تعریف کرد؟!",
-      "stage": "runflare_download",
-      "percent": 33,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7b4c6ca0c0a85ff1a3f07334116fa6c6:1:runflare_download:36",
       "time": "2026-12-16T14:17:49+00:00",
@@ -1834,6 +1822,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:5ecf39836f5a5da7b22685d9486b3ca6:1:rubino_preflight:40",
+      "time": "2026-12-16T17:33:55+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "5ecf39836f5a5da7b22685d9486b3ca6",
+      "title": "مگس چرا یهو نابغه شد!",
+      "stage": "rubino_preflight",
+      "percent": 40,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2581,8 +2581,8 @@
       "job_id": "5ecf39836f5a5da7b22685d9486b3ca6",
       "title": "مگس چرا یهو نابغه شد!",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -2592,12 +2592,12 @@
           "updated_at": "2026-12-16T17:33:34+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-16T17:33:43+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-16T17:33:55+00:00"
         }
       },
-      "updated_at": "2026-12-16T17:33:43+00:00"
+      "updated_at": "2026-12-16T17:33:55+00:00"
     }
   }
 }
