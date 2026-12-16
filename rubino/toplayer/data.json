@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-16T00:08:51+00:00",
+  "updated_at": "2026-12-16T00:16:56+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -158,6 +158,32 @@
       "size_bytes": 39653149,
       "sha256": "f1dbfe5dfc60c96fe66ca4f372287a2fa52ca0c10548b63c0ed16e8fe68dde09",
       "job_id": "eb595620d6165c15b75c887f37f90f7b"
+    },
+    {
+      "youtube_id": "LBE9mwxFI1M",
+      "file": "downloads/rubino/toplayer/LBE9mwxFI1M.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/LBE9mwxFI1M.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/LBE9mwxFI1M.mp4",
+      "title": "بیس مخفی مگس!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "بیس مخفی مگس!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-16T00:16:56+00:00",
+      "upload_date": "20260602",
+      "upload_timestamp": 1780410182,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=LBE9mwxFI1M",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 43,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 30032560,
+      "sha256": "7f3c61681c3905096a4de04d06cfd357aae9b3eacec697c0bcdbd8bb7598de3e",
+      "job_id": "8c915688aa0a5c78935b84c19c3872ce"
     }
   ]
 }
