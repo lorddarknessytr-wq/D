@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T11:05:18+00:00",
+  "updated_at": "2026-12-16T11:05:26+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -788,7 +788,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "78bdf2b0d98d5d779b5e09e9b32d0b21": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-16T11:00:40+00:00",
       "event_key": "78bdf2b0d98d5d779b5e09e9b32d0b21",
       "account_id": "de74cf61db",
@@ -797,7 +797,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=XS8Wy0YAKVw",
       "final_caption": "آيا دارک باهوشه یا نه؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-16T11:04:32+00:00",
+      "updated_at": "2026-12-16T11:05:26+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/XS8Wy0YAKVw.mp4",
@@ -835,7 +835,13 @@
       "reservation_key": "topplayer_asli:XS8Wy0YAKVw",
       "publish_response_at": "2026-12-16T11:05:02+00:00",
       "verification_last_check_epoch": 1797419118.4491043,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b22705d544a892edf6b7d58",
+      "rubino_url": "https://rubika.ir/post/DuYEWfOjEN",
+      "verified_after_response": true,
+      "verified_at": "2026-12-16T11:05:26+00:00",
+      "verified_item_id": "6b22705d544a892edf6b7d58",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -1048,6 +1054,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/slEEkrAAYq",
       "verified_at": "2026-12-16T02:10:41+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:XS8Wy0YAKVw": {
+      "job_id": "78bdf2b0d98d5d779b5e09e9b32d0b21",
+      "verified_item_id": "6b22705d544a892edf6b7d58",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/DuYEWfOjEN",
+      "verified_at": "2026-12-16T11:05:26+00:00"
+    },
+    "topplayer_asli:XS8Wy0YAKVw": {
+      "job_id": "78bdf2b0d98d5d779b5e09e9b32d0b21",
+      "verified_item_id": "6b22705d544a892edf6b7d58",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/DuYEWfOjEN",
+      "verified_at": "2026-12-16T11:05:26+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -1271,8 +1292,12 @@
       "title": "آيا دارک باهوشه یا نه؟!",
       "caption_hash": "adc452cd189d7cbf1fc578dfead2fb8f6480cab82798b4219f44665624fc8bdc",
       "sha256": "201518ac9c0c2a5538c458f3f2d057f7707ccbc110f4f207e3c912e1ba755d3f",
-      "status": "publishing",
-      "updated_at": "2026-12-16T11:04:32+00:00"
+      "status": "published",
+      "updated_at": "2026-12-16T11:05:26+00:00",
+      "verified_item_id": "6b22705d544a892edf6b7d58",
+      "rubino_url": "https://rubika.ir/post/DuYEWfOjEN",
+      "publish_mode": "post",
+      "verified_at": "2026-12-16T11:05:26+00:00"
     }
   },
   "applied_recovery_actions": [
