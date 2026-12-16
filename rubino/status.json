@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:06:40+00:00",
+  "updated_at": "2026-12-16T00:06:51+00:00",
   "events": [
-    {
-      "id": "progress:cd910a1b44335806b8dd31ed9029152d:2:runflare_download:100",
-      "time": "2026-12-15T23:10:06+00:00",
-      "type": "progress",
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-      "job_id": "cd910a1b44335806b8dd31ed9029152d",
-      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "attempt": 2,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:cd910a1b44335806b8dd31ed9029152d:2:rubino_preflight:0",
       "time": "2026-12-15T23:10:14+00:00",
@@ -1809,6 +1797,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cf2bbb88c1d35f5c94761dd98303bdfe:1:complete:100",
+      "time": "2026-12-16T00:06:51+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "cf2bbb88c1d35f5c94761dd98303bdfe",
+      "title": "ماینکرفت بدون راه رفتن؟!",
+      "stage": "complete",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2000,9 +2000,9 @@
     "cf2bbb88c1d35f5c94761dd98303bdfe": {
       "job_id": "cf2bbb88c1d35f5c94761dd98303bdfe",
       "title": "ماینکرفت بدون راه رفتن؟!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -2025,9 +2025,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-16T00:06:40+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-16T00:06:51+00:00"
         }
       },
-      "updated_at": "2026-12-16T00:06:40+00:00"
+      "updated_at": "2026-12-16T00:06:51+00:00"
     }
   }
 }
