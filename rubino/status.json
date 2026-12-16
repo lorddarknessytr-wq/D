@@ -1,25 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:10:17+00:00",
+  "updated_at": "2026-12-16T00:10:22+00:00",
   "events": [
-    {
-      "id": "ecdb5eb2d15b465cbf268ee9819c3295",
-      "time": "2026-12-15T23:13:47+00:00",
-      "type": "uncertain",
-      "message": "⚠️ نتیجه هنوز تأیید نشده؛ این به معنی اثباتِ منتشرنشدن نیست. YouTube ID Aa2DLrYHJUQ برای همین صفحه قفل شد؛ ارسال تکراری ممنوع و ویدیوهای دیگر در حال ادامه‌اند.",
-      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Aa2DLrYHJUQ.mp4",
-      "youtube_url": "https://www.youtube.com/watch?v=Aa2DLrYHJUQ",
-      "rubino": "@topplayer_asli",
-      "publish_mode": "post",
-      "job_id": "cd910a1b44335806b8dd31ed9029152d",
-      "youtube_id": "Aa2DLrYHJUQ",
-      "returned_item_id": null,
-      "returned_id_is_verified": false,
-      "verification_status": "unknown",
-      "verification_checks": 8,
-      "retry_blocked": true
-    },
     {
       "id": "manual-recovery-fd03d51df0db481db455b8d71550988b",
       "time": "2026-12-15T23:30:13+00:00",
@@ -1824,6 +1806,18 @@
       "percent": 31,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:eb595620d6165c15b75c887f37f90f7b:1:runflare_download:34",
+      "time": "2026-12-16T00:10:22+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 34%",
+      "job_id": "eb595620d6165c15b75c887f37f90f7b",
+      "title": "هیچکس وارد خونه مگس نمیشه!",
+      "stage": "runflare_download",
+      "percent": 34,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2053,18 +2047,18 @@
       "job_id": "eb595620d6165c15b75c887f37f90f7b",
       "title": "هیچکس وارد خونه مگس نمیشه!",
       "stage": "runflare_download",
-      "percent": 31,
-      "message": "دریافت فایل آماده از GitHub: 31%",
+      "percent": 34,
+      "message": "دریافت فایل آماده از GitHub: 34%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 31,
-          "message": "دریافت فایل آماده از GitHub: 31%",
-          "updated_at": "2026-12-16T00:10:17+00:00"
+          "percent": 34,
+          "message": "دریافت فایل آماده از GitHub: 34%",
+          "updated_at": "2026-12-16T00:10:22+00:00"
         }
       },
-      "updated_at": "2026-12-16T00:10:17+00:00"
+      "updated_at": "2026-12-16T00:10:22+00:00"
     }
   }
 }
