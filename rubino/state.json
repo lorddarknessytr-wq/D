@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T01:05:28+00:00",
+  "updated_at": "2026-12-16T01:05:36+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 11,
@@ -685,7 +685,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "5e9549edc4c25a1780c225f060be79a4": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-16T01:00:47+00:00",
       "event_key": "5e9549edc4c25a1780c225f060be79a4",
       "account_id": "de74cf61db",
@@ -694,7 +694,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=VbV4WsXaYag",
       "final_caption": "بدرد بخور ترین کار در تاریخ ماینکرفت!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-16T01:04:55+00:00",
+      "updated_at": "2026-12-16T01:05:36+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/VbV4WsXaYag.mp4",
@@ -730,7 +730,13 @@
       "reservation_key": "topplayer_asli:VbV4WsXaYag",
       "publish_response_at": "2026-12-16T01:05:14+00:00",
       "verification_last_check_epoch": 1797383128.1002107,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b21e3caf5f29f10a2fc6ee0",
+      "rubino_url": "https://rubika.ir/post/ZdtmfXPWje",
+      "verified_after_response": true,
+      "verified_at": "2026-12-16T01:05:36+00:00",
+      "verified_item_id": "6b21e3caf5f29f10a2fc6ee0",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -913,6 +919,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/fHgzGFDPkh",
       "verified_at": "2026-12-16T00:55:20+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:VbV4WsXaYag": {
+      "job_id": "5e9549edc4c25a1780c225f060be79a4",
+      "verified_item_id": "6b21e3caf5f29f10a2fc6ee0",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/ZdtmfXPWje",
+      "verified_at": "2026-12-16T01:05:36+00:00"
+    },
+    "topplayer_asli:VbV4WsXaYag": {
+      "job_id": "5e9549edc4c25a1780c225f060be79a4",
+      "verified_item_id": "6b21e3caf5f29f10a2fc6ee0",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/ZdtmfXPWje",
+      "verified_at": "2026-12-16T01:05:36+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -1106,8 +1127,12 @@
       "title": "بدرد بخور ترین کار در تاریخ ماینکرفت!",
       "caption_hash": "75d5ece07c133c4fcbdda464c0c359090a3743c942f93403b887aae354ff5900",
       "sha256": "1a8d6fa181cb670b6b7747c7edb60c3a330e8a011c38cc7bfd6a898f6cd9ef91",
-      "status": "publishing",
-      "updated_at": "2026-12-16T01:04:55+00:00"
+      "status": "published",
+      "updated_at": "2026-12-16T01:05:36+00:00",
+      "verified_item_id": "6b21e3caf5f29f10a2fc6ee0",
+      "rubino_url": "https://rubika.ir/post/ZdtmfXPWje",
+      "publish_mode": "post",
+      "verified_at": "2026-12-16T01:05:36+00:00"
     }
   },
   "applied_recovery_actions": [
