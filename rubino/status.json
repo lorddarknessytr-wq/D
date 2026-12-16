@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:02:07+00:00",
+  "updated_at": "2026-12-16T00:02:12+00:00",
   "events": [
-    {
-      "id": "progress:a4a4fa166523578e953552250765f3ef:2:complete:100",
-      "time": "2026-12-15T23:05:58+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "a4a4fa166523578e953552250765f3ef",
-      "title": "نباید اینطوری میشد!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 2,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "f59056064f5a58deb0739ee595d7c355",
       "time": "2026-12-15T23:06:03+00:00",
@@ -1819,6 +1807,18 @@
       "percent": 41,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cf2bbb88c1d35f5c94761dd98303bdfe:1:runflare_download:43",
+      "time": "2026-12-16T00:02:12+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 43%",
+      "job_id": "cf2bbb88c1d35f5c94761dd98303bdfe",
+      "title": "ماینکرفت بدون راه رفتن؟!",
+      "stage": "runflare_download",
+      "percent": 43,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2011,18 +2011,18 @@
       "job_id": "cf2bbb88c1d35f5c94761dd98303bdfe",
       "title": "ماینکرفت بدون راه رفتن؟!",
       "stage": "runflare_download",
-      "percent": 41,
-      "message": "دریافت فایل آماده از GitHub: 41%",
+      "percent": 43,
+      "message": "دریافت فایل آماده از GitHub: 43%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 41,
-          "message": "دریافت فایل آماده از GitHub: 41%",
-          "updated_at": "2026-12-16T00:02:07+00:00"
+          "percent": 43,
+          "message": "دریافت فایل آماده از GitHub: 43%",
+          "updated_at": "2026-12-16T00:02:12+00:00"
         }
       },
-      "updated_at": "2026-12-16T00:02:07+00:00"
+      "updated_at": "2026-12-16T00:02:12+00:00"
     }
   }
 }
