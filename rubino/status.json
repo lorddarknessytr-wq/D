@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T02:05:46+00:00",
+  "updated_at": "2026-12-16T02:06:16+00:00",
   "events": [
-    {
-      "id": "progress:b4fed1b70141516f89114e65c7af9caa:1:rubino_upload:100",
-      "time": "2026-12-16T00:55:03+00:00",
-      "type": "progress",
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-      "job_id": "b4fed1b70141516f89114e65c7af9caa",
-      "title": "مگس بازم بیس مخفی ساخت!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:b4fed1b70141516f89114e65c7af9caa:1:rubino_verify:0",
       "time": "2026-12-16T00:55:08+00:00",
@@ -1925,6 +1913,14 @@
       "remaining_uploads": 0,
       "window_limit": 8,
       "window_seconds": 21600
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797386774",
+      "time": "2026-12-16T02:06:15+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
