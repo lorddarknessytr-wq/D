@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T18:35:07+00:00",
+  "updated_at": "2026-12-16T18:46:27+00:00",
   "events": [
-    {
-      "id": "progress:7b4c6ca0c0a85ff1a3f07334116fa6c6:1:runflare_download:72",
-      "time": "2026-12-16T14:18:46+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 72%",
-      "job_id": "7b4c6ca0c0a85ff1a3f07334116fa6c6",
-      "title": "دارک داستان تعریف کرد؟!",
-      "stage": "runflare_download",
-      "percent": 72,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7b4c6ca0c0a85ff1a3f07334116fa6c6:1:runflare_download:76",
       "time": "2026-12-16T14:18:51+00:00",
@@ -1845,6 +1833,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:5232518689db5f9f8ca3b8cbd9550fa0:1:runflare_download:0",
+      "time": "2026-12-16T18:46:27+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
+      "title": "معما برای مگس و دارک",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2624,6 +2624,23 @@
         }
       },
       "updated_at": "2026-12-16T17:35:05+00:00"
+    },
+    "5232518689db5f9f8ca3b8cbd9550fa0": {
+      "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
+      "title": "معما برای مگس و دارک",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-16T18:46:27+00:00"
+        }
+      },
+      "updated_at": "2026-12-16T18:46:27+00:00"
     }
   }
 }
