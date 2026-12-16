@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T01:59:20+00:00",
+  "updated_at": "2026-12-16T01:59:49+00:00",
   "events": [
-    {
-      "id": "progress:b4fed1b70141516f89114e65c7af9caa:1:runflare_download:64",
-      "time": "2026-12-16T00:53:27+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 64%",
-      "job_id": "b4fed1b70141516f89114e65c7af9caa",
-      "title": "مگس بازم بیس مخفی ساخت!",
-      "stage": "runflare_download",
-      "percent": 64,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:b4fed1b70141516f89114e65c7af9caa:1:runflare_download:69",
       "time": "2026-12-16T00:53:32+00:00",
@@ -1903,6 +1891,19 @@
     {
       "id": "c91268d4cd5143c9bc918306353c236e",
       "time": "2026-12-16T01:59:20+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-16 02:05 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797386748,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 8,
+      "window_seconds": 21600
+    },
+    {
+      "id": "26a54194621e4bec8f0a442df20e8733",
+      "time": "2026-12-16T01:59:49+00:00",
       "type": "paused",
       "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-16 02:05 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
       "rubino": "@topplayer_asli",
