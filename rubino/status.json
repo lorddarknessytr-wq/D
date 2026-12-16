@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T19:53:17+00:00",
+  "updated_at": "2026-12-16T19:53:23+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797434736",
-      "time": "2026-12-16T15:25:51+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-16 16:25 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797438336,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "8399ce94ad584c1fad2e90094ffb5889",
       "time": "2026-12-16T15:26:28+00:00",
@@ -1830,6 +1819,18 @@
       "percent": 25,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:ef7150eb38ad5b07a802facad62f7c6a:1:runflare_download:29",
+      "time": "2026-12-16T19:53:22+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 29%",
+      "job_id": "ef7150eb38ad5b07a802facad62f7c6a",
+      "title": "کار همه موجودات تمومه!",
+      "stage": "runflare_download",
+      "percent": 29,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2651,18 +2652,18 @@
       "job_id": "ef7150eb38ad5b07a802facad62f7c6a",
       "title": "کار همه موجودات تمومه!",
       "stage": "runflare_download",
-      "percent": 25,
-      "message": "دریافت فایل آماده از GitHub: 25%",
+      "percent": 29,
+      "message": "دریافت فایل آماده از GitHub: 29%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 25,
-          "message": "دریافت فایل آماده از GitHub: 25%",
-          "updated_at": "2026-12-16T19:53:17+00:00"
+          "percent": 29,
+          "message": "دریافت فایل آماده از GitHub: 29%",
+          "updated_at": "2026-12-16T19:53:22+00:00"
         }
       },
-      "updated_at": "2026-12-16T19:53:17+00:00"
+      "updated_at": "2026-12-16T19:53:22+00:00"
     }
   }
 }
