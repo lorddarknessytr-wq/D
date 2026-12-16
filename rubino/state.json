@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T17:30:05+00:00",
+  "updated_at": "2026-12-16T17:30:10+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1161,6 +1161,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "5ecf39836f5a5da7b22685d9486b3ca6": {
+      "status": "downloading",
+      "created_at": "2026-12-16T17:30:09+00:00",
+      "event_key": "5ecf39836f5a5da7b22685d9486b3ca6",
+      "account_id": "de74cf61db",
+      "youtube_id": "R9cMrfiXciU",
+      "title": "مگس چرا یهو نابغه شد!",
+      "youtube_url": "https://www.youtube.com/watch?v=R9cMrfiXciU",
+      "final_caption": "مگس چرا یهو نابغه شد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-16T17:30:10+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
