@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T02:34:41+00:00",
+  "updated_at": "2026-12-16T02:38:26+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -591,7 +591,10 @@
       "post_format": "Reels",
       "publish_mode": "post",
       "upload_date": "",
-      "created_at": "2026-12-15T22:15:12+00:00"
+      "created_at": "2026-12-15T22:15:12+00:00",
+      "prepare_attempts": 1,
+      "retry_after": 1797388886,
+      "prepare_error": "DownloadError: ERROR: [youtube] DE3yjq1mads: Video unavailable. This content isn’t available."
     },
     {
       "id": "e9d2e0b0cb025f8882016653bc06c805",
