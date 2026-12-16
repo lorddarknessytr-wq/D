@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T01:44:14+00:00",
+  "updated_at": "2026-12-16T01:44:44+00:00",
   "events": [
-    {
-      "id": "progress:29f0c045faf05c5fb3ffd9c33fdf061c:1:runflare_download:88",
-      "time": "2026-12-16T00:42:32+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 88%",
-      "job_id": "29f0c045faf05c5fb3ffd9c33fdf061c",
-      "title": "مگس کوشته شد!",
-      "stage": "runflare_download",
-      "percent": 88,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:29f0c045faf05c5fb3ffd9c33fdf061c:1:runflare_download:93",
       "time": "2026-12-16T00:42:37+00:00",
@@ -1888,6 +1876,19 @@
     {
       "id": "9a780a1ec0cc49d29d55da5c81e8be7d",
       "time": "2026-12-16T01:44:14+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 12/12 انتشار موفق در 12 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-16 10:19 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797416374,
+      "successful_uploads": 12,
+      "remaining_uploads": 0,
+      "window_limit": 8,
+      "window_seconds": 21600
+    },
+    {
+      "id": "b59761507c024ddd9bb78ae73179b9a2",
+      "time": "2026-12-16T01:44:44+00:00",
       "type": "paused",
       "message": "⏸️ صفحهٔ @topplayer_asli: 12/12 انتشار موفق در 12 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-16 10:19 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
       "rubino": "@topplayer_asli",
