@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T16:29:57+00:00",
+  "updated_at": "2026-12-16T16:30:02+00:00",
   "events": [
-    {
-      "id": "progress:a1c8953c41c95d26a1ea3386121e3bc8:1:runflare_download:41",
-      "time": "2026-12-16T13:13:23+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 41%",
-      "job_id": "a1c8953c41c95d26a1ea3386121e3bc8",
-      "title": "مگس از کوزه آزاد شد!",
-      "stage": "runflare_download",
-      "percent": 41,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a1c8953c41c95d26a1ea3386121e3bc8:1:runflare_download:45",
       "time": "2026-12-16T13:13:28+00:00",
@@ -1849,6 +1837,17 @@
       "verified_item_id": "6b22bc56544a892edf6b7df9",
       "verification_method": "profile_feed",
       "job_id": "0a170412341f5b309cb75e0be5842390"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797438588",
+      "time": "2026-12-16T16:30:02+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-16 17:29 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797442188,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
