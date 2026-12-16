@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T00:54:12+00:00",
+  "updated_at": "2026-12-16T00:54:38+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 10,
@@ -627,7 +627,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "b4fed1b70141516f89114e65c7af9caa": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-16T00:52:07+00:00",
       "event_key": "b4fed1b70141516f89114e65c7af9caa",
       "account_id": "de74cf61db",
@@ -636,7 +636,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=K7E4VrgY9NU",
       "final_caption": "مگس بازم بیس مخفی ساخت!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-16T00:52:07+00:00",
+      "updated_at": "2026-12-16T00:54:38+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/K7E4VrgY9NU.mp4",
@@ -644,7 +644,31 @@
       "sha256": "44109be1da31b8a73790420b82a9c2d62259dbe648432f4614b0585a328eff9b",
       "size_bytes": 24228023,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "مگس بازم بیس مخفی ساخت!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b21bcd894382cf967a767de",
+        "6b21c13766e3cea599a83484",
+        "6b21c7b2c4bd8cd37ef7ea2f",
+        "6b21cfd812795893d75a6afb",
+        "6b21d5f6767d591b2307d222",
+        "6b21d7a7767d591b2307db62",
+        "6b21d981767d591b2307e2f0",
+        "6b21dbb44345fe59f70352fe",
+        "6b21dce7767d591b2307fb0b",
+        "6b21debc0da71157f20102e5"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-16T00:54:38+00:00",
+      "publish_started_epoch": 1797382478.536909,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-16T00:54:38+00:00",
+      "reservation_key": "topplayer_asli:K7E4VrgY9NU"
     }
   },
   "channels": {},
@@ -981,6 +1005,17 @@
       "rubino_url": "https://rubika.ir/post/miMbicppIB",
       "publish_mode": "post",
       "verified_at": "2026-12-16T00:44:04+00:00"
+    },
+    "topplayer_asli:K7E4VrgY9NU": {
+      "job_id": "b4fed1b70141516f89114e65c7af9caa",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "K7E4VrgY9NU",
+      "title": "مگس بازم بیس مخفی ساخت!",
+      "caption_hash": "af34ce5b01d9ae59e21dec8a287c2d2a1ba1173d9498caaf7d87bcb3a6f156dc",
+      "sha256": "44109be1da31b8a73790420b82a9c2d62259dbe648432f4614b0585a328eff9b",
+      "status": "publishing",
+      "updated_at": "2026-12-16T00:54:38+00:00"
     }
   },
   "applied_recovery_actions": [
