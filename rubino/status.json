@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:00:09+00:00",
+  "updated_at": "2026-12-16T00:00:14+00:00",
   "events": [
-    {
-      "id": "progress:a4a4fa166523578e953552250765f3ef:2:runflare_download:60",
-      "time": "2026-12-15T23:03:21+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 60%",
-      "job_id": "a4a4fa166523578e953552250765f3ef",
-      "title": "نباید اینطوری میشد!",
-      "stage": "runflare_download",
-      "percent": 60,
-      "attempt": 2,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:a4a4fa166523578e953552250765f3ef:2:runflare_download:63",
       "time": "2026-12-15T23:03:27+00:00",
@@ -1819,6 +1807,18 @@
       "percent": 1,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cf2bbb88c1d35f5c94761dd98303bdfe:1:runflare_download:3",
+      "time": "2026-12-16T00:00:14+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 3%",
+      "job_id": "cf2bbb88c1d35f5c94761dd98303bdfe",
+      "title": "ماینکرفت بدون راه رفتن؟!",
+      "stage": "runflare_download",
+      "percent": 3,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2011,18 +2011,18 @@
       "job_id": "cf2bbb88c1d35f5c94761dd98303bdfe",
       "title": "ماینکرفت بدون راه رفتن؟!",
       "stage": "runflare_download",
-      "percent": 1,
-      "message": "دریافت فایل آماده از GitHub: 1%",
+      "percent": 3,
+      "message": "دریافت فایل آماده از GitHub: 3%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 1,
-          "message": "دریافت فایل آماده از GitHub: 1%",
-          "updated_at": "2026-12-16T00:00:09+00:00"
+          "percent": 3,
+          "message": "دریافت فایل آماده از GitHub: 3%",
+          "updated_at": "2026-12-16T00:00:14+00:00"
         }
       },
-      "updated_at": "2026-12-16T00:00:09+00:00"
+      "updated_at": "2026-12-16T00:00:14+00:00"
     }
   }
 }
