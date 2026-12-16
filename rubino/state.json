@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T12:05:45+00:00",
+  "updated_at": "2026-12-16T12:05:49+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -846,6 +846,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "88c7d953aeae590bb71d14e3fe5aa836": {
+      "status": "downloading",
+      "created_at": "2026-12-16T12:05:49+00:00",
+      "event_key": "88c7d953aeae590bb71d14e3fe5aa836",
+      "account_id": "de74cf61db",
+      "youtube_id": "Wjv_9Ji_D5U",
+      "title": "مگس باز داستان غم انگیز گفت!",
+      "youtube_url": "https://www.youtube.com/watch?v=Wjv_9Ji_D5U",
+      "final_caption": "مگس باز داستان غم انگیز گفت!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-16T12:05:49+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
