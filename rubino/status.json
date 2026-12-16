@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:52:23+00:00",
+  "updated_at": "2026-12-16T00:52:28+00:00",
   "events": [
-    {
-      "id": "progress:8c915688aa0a5c78935b84c19c3872ce:1:runflare_download:48",
-      "time": "2026-12-16T00:18:24+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 48%",
-      "job_id": "8c915688aa0a5c78935b84c19c3872ce",
-      "title": "بیس مخفی مگس!",
-      "stage": "runflare_download",
-      "percent": 48,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8c915688aa0a5c78935b84c19c3872ce:1:runflare_download:52",
       "time": "2026-12-16T00:18:30+00:00",
@@ -1861,6 +1849,18 @@
       "percent": 8,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b4fed1b70141516f89114e65c7af9caa:1:runflare_download:12",
+      "time": "2026-12-16T00:52:28+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 12%",
+      "job_id": "b4fed1b70141516f89114e65c7af9caa",
+      "title": "مگس بازم بیس مخفی ساخت!",
+      "stage": "runflare_download",
+      "percent": 12,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2275,18 +2275,18 @@
       "job_id": "b4fed1b70141516f89114e65c7af9caa",
       "title": "مگس بازم بیس مخفی ساخت!",
       "stage": "runflare_download",
-      "percent": 8,
-      "message": "دریافت فایل آماده از GitHub: 8%",
+      "percent": 12,
+      "message": "دریافت فایل آماده از GitHub: 12%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 8,
-          "message": "دریافت فایل آماده از GitHub: 8%",
-          "updated_at": "2026-12-16T00:52:23+00:00"
+          "percent": 12,
+          "message": "دریافت فایل آماده از GitHub: 12%",
+          "updated_at": "2026-12-16T00:52:28+00:00"
         }
       },
-      "updated_at": "2026-12-16T00:52:23+00:00"
+      "updated_at": "2026-12-16T00:52:28+00:00"
     }
   }
 }
