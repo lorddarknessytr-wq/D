@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T17:34:53+00:00",
+  "updated_at": "2026-12-16T17:35:05+00:00",
   "events": [
-    {
-      "id": "progress:7b4c6ca0c0a85ff1a3f07334116fa6c6:1:runflare_download:56",
-      "time": "2026-12-16T14:18:21+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 56%",
-      "job_id": "7b4c6ca0c0a85ff1a3f07334116fa6c6",
-      "title": "دارک داستان تعریف کرد؟!",
-      "stage": "runflare_download",
-      "percent": 56,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7b4c6ca0c0a85ff1a3f07334116fa6c6:1:runflare_download:59",
       "time": "2026-12-16T14:18:26+00:00",
@@ -1834,6 +1822,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:5ecf39836f5a5da7b22685d9486b3ca6:1:complete:100",
+      "time": "2026-12-16T17:35:05+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "5ecf39836f5a5da7b22685d9486b3ca6",
+      "title": "مگس چرا یهو نابغه شد!",
+      "stage": "complete",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2580,9 +2580,9 @@
     "5ecf39836f5a5da7b22685d9486b3ca6": {
       "job_id": "5ecf39836f5a5da7b22685d9486b3ca6",
       "title": "مگس چرا یهو نابغه شد!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -2605,9 +2605,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-16T17:34:53+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-16T17:35:05+00:00"
         }
       },
-      "updated_at": "2026-12-16T17:34:53+00:00"
+      "updated_at": "2026-12-16T17:35:05+00:00"
     }
   }
 }
