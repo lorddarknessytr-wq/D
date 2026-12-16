@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T23:15:44+00:00",
+  "updated_at": "2026-12-16T23:15:50+00:00",
   "events": [
-    {
-      "id": "progress:ef7150eb38ad5b07a802facad62f7c6a:1:runflare_download:95",
-      "time": "2026-12-16T19:55:42+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 95%",
-      "job_id": "ef7150eb38ad5b07a802facad62f7c6a",
-      "title": "کار همه موجودات تمومه!",
-      "stage": "runflare_download",
-      "percent": 95,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:ef7150eb38ad5b07a802facad62f7c6a:1:runflare_download:99",
       "time": "2026-12-16T19:55:48+00:00",
@@ -1845,6 +1833,17 @@
       "verified_item_id": "6b231b55544a892edf6b7e39",
       "verification_method": "profile_feed",
       "job_id": "09ff9edb92c75849bc82971b9aafba09"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797462908",
+      "time": "2026-12-16T23:15:49+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-17 00:15 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797466508,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
