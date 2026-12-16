@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T00:13:41+00:00",
+  "updated_at": "2026-12-16T00:13:49+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 5,
@@ -352,7 +352,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "eb595620d6165c15b75c887f37f90f7b": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-16T00:09:10+00:00",
       "event_key": "eb595620d6165c15b75c887f37f90f7b",
       "account_id": "de74cf61db",
@@ -361,7 +361,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=PIqJSZhzCt0",
       "final_caption": "هیچکس وارد خونه مگس نمیشه!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-16T00:13:02+00:00",
+      "updated_at": "2026-12-16T00:13:49+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/PIqJSZhzCt0.mp4",
@@ -391,7 +391,13 @@
       "reservation_key": "topplayer_asli:PIqJSZhzCt0",
       "publish_response_at": "2026-12-16T00:13:27+00:00",
       "verification_last_check_epoch": 1797380021.465756,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b21d7a7767d591b2307db62",
+      "rubino_url": "https://rubika.ir/post/ppBqEirysx",
+      "verified_after_response": true,
+      "verified_at": "2026-12-16T00:13:49+00:00",
+      "verified_item_id": "6b21d7a7767d591b2307db62",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -484,6 +490,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/dOonhIFgmS",
       "verified_at": "2026-12-16T00:06:35+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:PIqJSZhzCt0": {
+      "job_id": "eb595620d6165c15b75c887f37f90f7b",
+      "verified_item_id": "6b21d7a7767d591b2307db62",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/ppBqEirysx",
+      "verified_at": "2026-12-16T00:13:49+00:00"
+    },
+    "topplayer_asli:PIqJSZhzCt0": {
+      "job_id": "eb595620d6165c15b75c887f37f90f7b",
+      "verified_item_id": "6b21d7a7767d591b2307db62",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/ppBqEirysx",
+      "verified_at": "2026-12-16T00:13:49+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -587,8 +608,12 @@
       "title": "هیچکس وارد خونه مگس نمیشه!",
       "caption_hash": "c6dacdd782d68685e1ecfe66db44aebf71eee1a35fa6751c551dfde9de5305e8",
       "sha256": "f1dbfe5dfc60c96fe66ca4f372287a2fa52ca0c10548b63c0ed16e8fe68dde09",
-      "status": "publishing",
-      "updated_at": "2026-12-16T00:13:02+00:00"
+      "status": "published",
+      "updated_at": "2026-12-16T00:13:49+00:00",
+      "verified_item_id": "6b21d7a7767d591b2307db62",
+      "rubino_url": "https://rubika.ir/post/ppBqEirysx",
+      "publish_mode": "post",
+      "verified_at": "2026-12-16T00:13:49+00:00"
     }
   },
   "applied_recovery_actions": [
