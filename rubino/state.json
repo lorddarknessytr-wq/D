@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T13:16:14+00:00",
+  "updated_at": "2026-12-16T13:16:22+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -926,7 +926,6 @@
       "sha256": "c78a049c0ebc9bd0810d6de4b2f29c559acd8e22e9a254e312af9e95cf2c0caa",
       "size_bytes": 32541035,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "مگس از کوزه آزاد شد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -964,7 +963,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-16T13:16:14+00:00",
       "verified_item_id": "6b228f05544a892edf6b7dc9",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "7569162e9e8359f89a50faefcd24921e",
+      "completion_notified": false
     }
   },
   "channels": {},
