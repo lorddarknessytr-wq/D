@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:54:43+00:00",
+  "updated_at": "2026-12-16T00:55:03+00:00",
   "events": [
-    {
-      "id": "progress:8c915688aa0a5c78935b84c19c3872ce:1:complete:100",
-      "time": "2026-12-16T00:22:00+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "8c915688aa0a5c78935b84c19c3872ce",
-      "title": "بیس مخفی مگس!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "1c120e5769e156328c46aea47e5fe223",
       "time": "2026-12-16T00:22:04+00:00",
@@ -1861,6 +1849,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b4fed1b70141516f89114e65c7af9caa:1:rubino_upload:100",
+      "time": "2026-12-16T00:55:03+00:00",
+      "type": "progress",
+      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "job_id": "b4fed1b70141516f89114e65c7af9caa",
+      "title": "مگس بازم بیس مخفی ساخت!",
+      "stage": "rubino_upload",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2275,8 +2275,8 @@
       "job_id": "b4fed1b70141516f89114e65c7af9caa",
       "title": "مگس بازم بیس مخفی ساخت!",
       "stage": "rubino_upload",
-      "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "percent": 100,
+      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -2291,12 +2291,12 @@
           "updated_at": "2026-12-16T00:54:34+00:00"
         },
         "rubino_upload": {
-          "percent": 0,
-          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-          "updated_at": "2026-12-16T00:54:43+00:00"
+          "percent": 100,
+          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+          "updated_at": "2026-12-16T00:55:03+00:00"
         }
       },
-      "updated_at": "2026-12-16T00:54:43+00:00"
+      "updated_at": "2026-12-16T00:55:03+00:00"
     }
   }
 }
