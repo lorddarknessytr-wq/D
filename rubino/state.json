@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T22:10:18+00:00",
+  "updated_at": "2026-12-16T22:10:33+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1484,8 +1484,8 @@
       "preflight_story_ids": [],
       "publish_started_at": "2026-12-16T22:10:00+00:00",
       "publish_started_epoch": 1797459000.2669628,
-      "verification_checks": 0,
-      "verification_last_check": null,
+      "verification_checks": 1,
+      "verification_last_check": "2026-12-16T22:10:33+00:00",
       "preflight_completed_at": "2026-12-16T22:10:00+00:00",
       "reservation_key": "topplayer_asli:4T013-FrzqQ",
       "publish_error": "UploadFailed: Rubino upload part 237/237 failed (Video); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}",
@@ -1493,7 +1493,9 @@
       "preflight_attempts": 1,
       "retry_after": 1797458952,
       "error": "آپلود فایل/کاور در روبینو ناموفق بود؛ پستی ساخته نشده و دوباره تلاش می‌شود: Rubino upload part 237/237 failed (Video); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}",
-      "publish_response_at": "2026-12-16T22:10:18+00:00"
+      "publish_response_at": "2026-12-16T22:10:18+00:00",
+      "verification_last_check_epoch": 1797459033.5204349,
+      "verification_found_by": "profile_feed"
     }
   },
   "channels": {},
