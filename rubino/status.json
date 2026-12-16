@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T19:56:35+00:00",
+  "updated_at": "2026-12-16T19:57:01+00:00",
   "events": [
-    {
-      "id": "progress:0a170412341f5b309cb75e0be5842390:1:runflare_download:87",
-      "time": "2026-12-16T16:28:04+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 87%",
-      "job_id": "0a170412341f5b309cb75e0be5842390",
-      "title": "باید سریع این کارو انجام بدی!",
-      "stage": "runflare_download",
-      "percent": 87,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:0a170412341f5b309cb75e0be5842390:1:runflare_download:91",
       "time": "2026-12-16T16:28:09+00:00",
@@ -1834,6 +1822,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:ef7150eb38ad5b07a802facad62f7c6a:1:rubino_upload:100",
+      "time": "2026-12-16T19:57:01+00:00",
+      "type": "progress",
+      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "job_id": "ef7150eb38ad5b07a802facad62f7c6a",
+      "title": "کار همه موجودات تمومه!",
+      "stage": "rubino_upload",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2655,8 +2655,8 @@
       "job_id": "ef7150eb38ad5b07a802facad62f7c6a",
       "title": "کار همه موجودات تمومه!",
       "stage": "rubino_upload",
-      "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "percent": 100,
+      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -2671,12 +2671,12 @@
           "updated_at": "2026-12-16T19:56:24+00:00"
         },
         "rubino_upload": {
-          "percent": 0,
-          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-          "updated_at": "2026-12-16T19:56:35+00:00"
+          "percent": 100,
+          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+          "updated_at": "2026-12-16T19:57:01+00:00"
         }
       },
-      "updated_at": "2026-12-16T19:56:35+00:00"
+      "updated_at": "2026-12-16T19:57:01+00:00"
     }
   }
 }
