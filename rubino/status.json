@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T02:06:27+00:00",
+  "updated_at": "2026-12-16T02:06:34+00:00",
   "events": [
-    {
-      "id": "progress:b4fed1b70141516f89114e65c7af9caa:1:rubino_verify:22",
-      "time": "2026-12-16T00:55:17+00:00",
-      "type": "progress",
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-      "job_id": "b4fed1b70141516f89114e65c7af9caa",
-      "title": "مگس بازم بیس مخفی ساخت!",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:b4fed1b70141516f89114e65c7af9caa:1:rubino_verify:100",
       "time": "2026-12-16T00:55:25+00:00",
@@ -1921,6 +1909,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:75197023e877524ea9c86b17649b33b8:1:runflare_download:2",
+      "time": "2026-12-16T02:06:34+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 2%",
+      "job_id": "75197023e877524ea9c86b17649b33b8",
+      "title": "هیچوقت چستو تو ماینکرفت باز نکن!!",
+      "stage": "runflare_download",
+      "percent": 2,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2409,18 +2409,18 @@
       "job_id": "75197023e877524ea9c86b17649b33b8",
       "title": "هیچوقت چستو تو ماینکرفت باز نکن!!",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 2,
+      "message": "دریافت فایل آماده از GitHub: 2%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-16T02:06:27+00:00"
+          "percent": 2,
+          "message": "دریافت فایل آماده از GitHub: 2%",
+          "updated_at": "2026-12-16T02:06:34+00:00"
         }
       },
-      "updated_at": "2026-12-16T02:06:27+00:00"
+      "updated_at": "2026-12-16T02:06:34+00:00"
     }
   }
 }
