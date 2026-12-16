@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T22:10:41+00:00",
+  "updated_at": "2026-12-16T22:10:50+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1450,7 +1450,6 @@
       "sha256": "64efb1e7b55da9ac37ef2afba824cd8cdfc71316186d7b65792c85a582ffdd98",
       "size_bytes": 31059053,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "خونه دارک غیر قابل وروده!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -1501,7 +1500,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-16T22:10:41+00:00",
       "verified_item_id": "6b230c49544a892edf6b7e2c",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "83863ba3fafb50c39e53d34f62eb3e89",
+      "completion_notified": false
     }
   },
   "channels": {},
