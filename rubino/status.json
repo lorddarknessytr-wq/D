@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:06:51+00:00",
+  "updated_at": "2026-12-16T00:06:56+00:00",
   "events": [
-    {
-      "id": "progress:cd910a1b44335806b8dd31ed9029152d:2:rubino_preflight:0",
-      "time": "2026-12-15T23:10:14+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "cd910a1b44335806b8dd31ed9029152d",
-      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 2,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:cd910a1b44335806b8dd31ed9029152d:2:rubino_preflight:40",
       "time": "2026-12-15T23:10:27+00:00",
@@ -1809,6 +1797,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "4eedf60071995d5a9329daf2336cc17b",
+      "time": "2026-12-16T00:06:56+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b21d5f6767d591b2307d222 قطعی شد. سهم این صفحه: 5/12 در 12 ساعت؛ باقی‌مانده: 7.",
+      "title": "ماینکرفت بدون راه رفتن؟!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/O2qeurw8O4I.mp4",
+      "rubino_url": "https://rubika.ir/post/dOonhIFgmS",
+      "date": "2026-12-16T00:06:43+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=O2qeurw8O4I",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b21d5f6767d591b2307d222",
+      "youtube_id": "O2qeurw8O4I",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 5,
+      "remaining_uploads_6h": 7,
+      "next_upload_slot_at": null,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b21d5f6767d591b2307d222",
+      "verification_method": "profile_feed",
+      "job_id": "cf2bbb88c1d35f5c94761dd98303bdfe"
     }
   ],
   "progress": {
