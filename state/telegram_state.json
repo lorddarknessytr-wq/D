@@ -1,21 +1,21 @@
 {
   "version": 1,
   "platform": "telegram",
-  "updated_at": "2026-12-16T05:34:25+03:30",
+  "updated_at": "2026-12-16T14:28:32+03:30",
   "owner_username": "TheLord_Darkness",
   "stats": {
     "users": 2,
-    "messages": 54,
+    "messages": 55,
     "downloads": 14,
     "video_downloads": 13,
     "audio_downloads": 1,
-    "membership_checks": 33
+    "membership_checks": 34
   },
   "users": {
     "391290e460ab8634800e8d9db83fe357": {
       "first_seen": "2026-12-09T22:43:15+03:30",
-      "messages": 48,
-      "last_seen": "2026-12-16T05:31:29+03:30"
+      "messages": 49,
+      "last_seen": "2026-12-16T14:28:31+03:30"
     },
     "1cc532d4cfa37f38dcb58030e6767d5f": {
       "first_seen": "2026-12-12T13:17:12+03:30",
@@ -32,7 +32,7 @@
     "391290e460ab8634800e8d9db83fe357": {
       "joined": true,
       "channel": "@TLP_Apps",
-      "checked_at": "2026-12-16T05:20:20+03:30"
+      "checked_at": "2026-12-16T14:28:32+03:30"
     }
   },
   "settings": {
