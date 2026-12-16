@@ -2,6 +2,8 @@ name: Telegram Bot
 
 on:
   workflow_dispatch:
+  repository_dispatch:
+    types: [start-bot]
   schedule:
     - cron: '0 */6 * * *'
 
@@ -16,7 +18,7 @@ jobs:
   run-bot:
     name: Run Telegram bot and GitHub Rubino preparation
     runs-on: ubuntu-24.04
-    timeout-minutes: 350
+    timeout-minutes: 358
     env:
       TOKEN: ${{ secrets.TOKEN }}
       ADMIN: ${{ secrets.ADMIN }}
@@ -63,16 +65,29 @@ jobs:
 
       # Restore a reusable Telegram-only Python environment. The cache key is
       # tied to requirements.txt so dependency changes cannot reuse stale packages.
-      - name: بازیابی محیط Python نصب‌شده از library
-        id: python-cache
-        uses: actions/cache/restore@v4
-        with:
-          path: |
-            library/venv-bot
-            library/pip-cache
-          key: tlp-v4-python-telegram-${{ runner.os }}-ubuntu24-py312.16-${{ hashFiles('requirements.txt') }}-${{ github.run_id }}
-          restore-keys: |
-            tlp-v4-python-telegram-${{ runner.os }}-ubuntu24-py312.16-${{ hashFiles('requirements.txt') }}-
+      # پیش‌نیازها (venv، FFmpeg، Deno، PO Token Provider) در برنچ مخصوص library-deps نگه‌داری می‌شوند،
+      # نه در Actions cache. هر اجرا فقط همان را دریافت و باز می‌کند و فقط در صورت تغییر دوباره ذخیره می‌کند.
+      - name: بازیابی پیش‌نیازها از برنچ library-deps
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE"
+          if git ls-remote --exit-code --heads origin library-deps >/dev/null 2>&1; then
+            TMP="$RUNNER_TEMP/libdl"; rm -rf "$TMP"
+            if git clone -q --depth 1 --branch library-deps "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$TMP" \
+               && (cat "$TMP"/library.tar.zst.part-* | zstd -d -q | tar -xf -); then
+              echo "پیش‌نیازها از برنچ library-deps بازیابی شدند."
+            else
+              echo "بازیابی ناموفق بود؛ مراحل بعدی نصب کامل انجام می‌دهند."
+              rm -rf library/venv-bot library/bin library/bgutil-pot-provider
+              mkdir -p library/bin library/deno-cache
+            fi
+            rm -rf "$TMP"
+          else
+            echo "برنچ library-deps هنوز وجود ندارد؛ در این اجرا نصب کامل انجام می‌شود و سپس ذخیره می‌شود."
+          fi
 
       - name: بررسی نسخه‌های اصلی و نصب فقط در صورت نیاز
         id: python-base-install
@@ -87,8 +102,8 @@ jobs:
             if "$VENV/bin/python" - <<'PY'
           import importlib.metadata as m
           import aiogram, yt_dlp, jdatetime, cryptography, PIL
-          assert m.version('yt-dlp') == '2026.12.12'
-          assert m.version('bgutil-ytdlp-pot-provider') == '2.0.2'
+          print('yt-dlp', m.version('yt-dlp'))
+          print('pot-provider', m.version('bgutil-ytdlp-pot-provider'))
           PY
             then READY=true; fi
           fi
@@ -105,35 +120,30 @@ jobs:
             "$VENV/bin/python" - <<'PY'
           import importlib.metadata as m
           import aiogram, yt_dlp, jdatetime, cryptography, PIL
-          assert m.version('yt-dlp') == '2026.12.12'
-          assert m.version('bgutil-ytdlp-pot-provider') == '2.0.2'
+          print('yt-dlp', m.version('yt-dlp'))
+          print('pot-provider', m.version('bgutil-ytdlp-pot-provider'))
           PY
             printf '%s' "$HASH" > "$MARKER"
             echo "save_required=true" >> "$GITHUB_OUTPUT"
           fi
           echo "$VENV/bin" >> "$GITHUB_PATH"
 
-      - name: ذخیره فوری کتابخانه‌های پایه در library
-        if: ${{ steps.python-base-install.outputs.save_required == 'true' }}
-        uses: actions/cache/save@v4
-        with:
-          path: |
-            library/venv-bot
-            library/pip-cache
-          key: tlp-v4-python-telegram-${{ runner.os }}-ubuntu24-py312.16-${{ hashFiles('requirements.txt') }}-${{ github.run_id }}
-
-      - name: بازیابی FFmpeg و FFprobe از library
-        id: ffmpeg-cache
-        uses: actions/cache/restore@v4
-        with:
-          path: |
-            library/bin/ffmpeg
-            library/bin/ffprobe
-            library/bin/.ffmpeg-version
-            library/bin/.ffprobe-version
-          key: tlp-v33-ffmpeg-${{ runner.os }}-${{ github.run_id }}
-          restore-keys: |
-            tlp-v33-ffmpeg-${{ runner.os }}-
+      - name: بررسی تازه‌بودن yt-dlp و PO Token Provider (فقط در صورت قدیمی‌بودن بروزرسانی می‌شود)
+        id: python-latest-check
+        shell: bash
+        run: |
+          VENV="$GITHUB_WORKSPACE/library/venv-bot"
+          UPDATED=false
+          for PKG in yt-dlp bgutil-ytdlp-pot-provider; do
+            INSTALLED="$("$VENV/bin/python" -c "import importlib.metadata as m;print(m.version('$PKG'))" 2>/dev/null || echo none)"
+            LATEST="$(curl -fsS --max-time 20 "https://pypi.org/pypi/$PKG/json" | "$VENV/bin/python" -c "import sys,json;print(json.load(sys.stdin)['info']['version'])" 2>/dev/null || true)"
+            echo "$PKG: نصب‌شده=$INSTALLED | جدیدترین=${LATEST:-نامشخص}"
+            if [ -n "$LATEST" ] && [ "$INSTALLED" != "$LATEST" ]; then
+              if "$VENV/bin/python" -m pip install --upgrade "$PKG==$LATEST"; then UPDATED=true; else echo "بروزرسانی ناموفق؛ نسخه فعلی حفظ شد."; fi
+            fi
+          done
+          "$VENV/bin/python" -m pip check || true
+          echo "save_required=$UPDATED" >> "$GITHUB_OUTPUT"
 
       - name: نصب FFmpeg فقط اگر در library موجود نباشد
         id: ffmpeg-install
@@ -175,29 +185,6 @@ jobs:
             echo "save_required=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: ذخیره فوری FFmpeg و FFprobe در library
-        if: ${{ steps.ffmpeg-install.outputs.save_required == 'true' }}
-        uses: actions/cache/save@v4
-        with:
-          path: |
-            library/bin/ffmpeg
-            library/bin/ffprobe
-            library/bin/.ffmpeg-version
-            library/bin/.ffprobe-version
-          key: tlp-v33-ffmpeg-${{ runner.os }}-${{ github.run_id }}
-
-      - name: بازیابی Deno از library
-        id: deno-cache
-        uses: actions/cache/restore@v4
-        with:
-          path: |
-            library/bin/deno
-            library/bin/.deno-version
-            library/deno-cache
-          key: tlp-v33-deno-${{ runner.os }}-${{ github.run_id }}
-          restore-keys: |
-            tlp-v33-deno-${{ runner.os }}-
-
       - name: بررسی نسخه Deno موجود در library
         id: deno-check
         shell: bash
@@ -232,24 +219,6 @@ jobs:
           fi
           echo "$GITHUB_WORKSPACE/library/bin" >> "$GITHUB_PATH"
 
-      - name: ذخیره کش Deno بلافاصله پس از نصب
-        if: ${{ steps.deno-install.outputs.save_required == 'true' }}
-        uses: actions/cache/save@v4
-        with:
-          path: |
-            library/bin/deno
-            library/bin/.deno-version
-            library/deno-cache
-          key: tlp-v33-deno-${{ runner.os }}-${{ github.run_id }}
-
-      - name: بازیابی کش PO Token Provider از library
-        id: bgutil-cache
-        uses: actions/cache/restore@v4
-        with:
-          path: library/bgutil-pot-provider
-          key: tlp-bgutil-pot-2.0.2-${{ runner.os }}-${{ github.run_id }}
-          restore-keys: |
-            tlp-bgutil-pot-2.0.2-${{ runner.os }}-
       - name: نصب PO Token Provider فقط در صورت نبود نسخه سالم
         id: bgutil-install
         shell: bash
@@ -267,14 +236,33 @@ jobs:
             printf '2.0.2\n' > "$MARKER"
             echo "save_required=true" >> "$GITHUB_OUTPUT"
           fi
-      - name: ذخیره فوری PO Token Provider و وابستگی‌های Deno
-        if: ${{ steps.bgutil-install.outputs.save_required == 'true' }}
-        uses: actions/cache/save@v4
-        with:
-          path: |
-            library/bgutil-pot-provider
-            library/deno-cache
-          key: tlp-bgutil-pot-2.0.2-${{ runner.os }}-${{ github.run_id }}
+      - name: ذخیره پیش‌نیازها در برنچ library-deps (فقط اگر چیزی نصب یا بروز شده باشد)
+        if: ${{ steps.python-base-install.outputs.save_required == 'true' || steps.python-latest-check.outputs.save_required == 'true' || steps.ffmpeg-install.outputs.save_required == 'true' || steps.deno-install.outputs.save_required == 'true' || steps.bgutil-install.outputs.save_required == 'true' }}
+        continue-on-error: true
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE"
+          TMP="$RUNNER_TEMP/libsave"; rm -rf "$TMP"; mkdir -p "$TMP/repo"
+          PATHS=""
+          for P in library/venv-bot library/bin library/deno-cache library/bgutil-pot-provider; do
+            [ -e "$P" ] && PATHS="$PATHS $P"
+          done
+          tar -cf - $PATHS | zstd -T0 -10 -q -o "$TMP/library.tar.zst"
+          split -b 90m -d -a 3 "$TMP/library.tar.zst" "$TMP/repo/library.tar.zst.part-"
+          cd "$TMP/repo"
+          printf 'updated=%s\n' "$(date -u +%FT%TZ)" > MANIFEST.txt
+          git init -q -b library-deps
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "پیش‌نیازهای پروژه (library) - $(date -u +%F)"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push -q --force origin library-deps
+          echo "پیش‌نیازها در برنچ library-deps ذخیره شدند."
+
       - name: راه‌اندازی سرویس محلی PO Token
         shell: bash
         run: |
