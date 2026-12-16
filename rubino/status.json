@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T17:31:00+00:00",
+  "updated_at": "2026-12-16T17:31:06+00:00",
   "events": [
-    {
-      "id": "progress:a1c8953c41c95d26a1ea3386121e3bc8:1:runflare_download:80",
-      "time": "2026-12-16T13:14:23+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 80%",
-      "job_id": "a1c8953c41c95d26a1ea3386121e3bc8",
-      "title": "مگس از کوزه آزاد شد!",
-      "stage": "runflare_download",
-      "percent": 80,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a1c8953c41c95d26a1ea3386121e3bc8:1:runflare_download:83",
       "time": "2026-12-16T13:14:29+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 22,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:5ecf39836f5a5da7b22685d9486b3ca6:1:runflare_download:25",
+      "time": "2026-12-16T17:31:06+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 25%",
+      "job_id": "5ecf39836f5a5da7b22685d9486b3ca6",
+      "title": "مگس چرا یهو نابغه شد!",
+      "stage": "runflare_download",
+      "percent": 25,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2592,18 +2592,18 @@
       "job_id": "5ecf39836f5a5da7b22685d9486b3ca6",
       "title": "مگس چرا یهو نابغه شد!",
       "stage": "runflare_download",
-      "percent": 22,
-      "message": "دریافت فایل آماده از GitHub: 22%",
+      "percent": 25,
+      "message": "دریافت فایل آماده از GitHub: 25%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 22,
-          "message": "دریافت فایل آماده از GitHub: 22%",
-          "updated_at": "2026-12-16T17:31:00+00:00"
+          "percent": 25,
+          "message": "دریافت فایل آماده از GitHub: 25%",
+          "updated_at": "2026-12-16T17:31:06+00:00"
         }
       },
-      "updated_at": "2026-12-16T17:31:00+00:00"
+      "updated_at": "2026-12-16T17:31:06+00:00"
     }
   }
 }
