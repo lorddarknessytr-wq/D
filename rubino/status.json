@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:19:35+00:00",
+  "updated_at": "2026-12-16T00:19:39+00:00",
   "events": [
-    {
-      "id": "df9c2f0e8e695feeb48bd47516223df4",
-      "time": "2026-12-15T23:40:53+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b21cfd812795893d75a6afb قطعی شد. سهم این صفحه: 4/12 در 12 ساعت؛ باقی‌مانده: 8.",
-      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Aa2DLrYHJUQ.mp4",
-      "rubino_url": "https://rubika.ir/post/ADYcKIPBbF",
-      "date": "2026-12-15T23:40:39+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=Aa2DLrYHJUQ",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b21cfd812795893d75a6afb",
-      "youtube_id": "Aa2DLrYHJUQ",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 4,
-      "remaining_uploads_6h": 8,
-      "next_upload_slot_at": null,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b21cfd812795893d75a6afb",
-      "verification_method": "profile_feed",
-      "job_id": "cd910a1b44335806b8dd31ed9029152d"
-    },
     {
       "id": "progress:cf2bbb88c1d35f5c94761dd98303bdfe:1:runflare_download:0",
       "time": "2026-12-16T00:00:00+00:00",
@@ -1846,6 +1819,18 @@
       "percent": 97,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:8c915688aa0a5c78935b84c19c3872ce:1:runflare_download:99",
+      "time": "2026-12-16T00:19:39+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 99%",
+      "job_id": "8c915688aa0a5c78935b84c19c3872ce",
+      "title": "بیس مخفی مگس!",
+      "stage": "runflare_download",
+      "percent": 99,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2112,18 +2097,18 @@
       "job_id": "8c915688aa0a5c78935b84c19c3872ce",
       "title": "بیس مخفی مگس!",
       "stage": "runflare_download",
-      "percent": 97,
-      "message": "دریافت فایل آماده از GitHub: 97%",
+      "percent": 99,
+      "message": "دریافت فایل آماده از GitHub: 99%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 97,
-          "message": "دریافت فایل آماده از GitHub: 97%",
-          "updated_at": "2026-12-16T00:19:35+00:00"
+          "percent": 99,
+          "message": "دریافت فایل آماده از GitHub: 99%",
+          "updated_at": "2026-12-16T00:19:39+00:00"
         }
       },
-      "updated_at": "2026-12-16T00:19:35+00:00"
+      "updated_at": "2026-12-16T00:19:39+00:00"
     }
   }
 }
