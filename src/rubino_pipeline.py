@@ -84,6 +84,9 @@ def _sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
+_SEED_TS_RETRY_AFTER: dict[str, float] = {}
+
+
 def _refresh_job_caption(job: dict[str, Any]) -> None:
     """Queued jobs keep a caption snapshot from creation time. Before preparing a job,
     use the channel's CURRENT caption (edited via the bot) so captions never go out stale/empty."""
@@ -1230,6 +1233,8 @@ def _seed_upload_epoch(channel_slug: str, seed_video_id: str) -> int | None:
     # New channels may not have an archive record for their seed yet. Resolve
     # its metadata once through the existing yt-dlp path (no YouTube API key),
     # then persist the exact timestamp in dispatch_state for later restarts.
+    if time.time() < _SEED_TS_RETRY_AFTER.get(seed_video_id, 0.0):
+        return None  # failed recently: do not hammer YouTube on every 5-minute scan
     try:
         info = extract_video_info(f"https://www.youtube.com/watch?v={seed_video_id}")
         epoch = _entry_precise_upload_epoch(info if isinstance(info, dict) else {})
@@ -1238,6 +1243,7 @@ def _seed_upload_epoch(channel_slug: str, seed_video_id: str) -> int | None:
         return _entry_upload_epoch(info if isinstance(info, dict) else {})
     except Exception as exc:
         LOG.warning("Could not resolve exact timestamp for seed %s: %s", seed_video_id, exc)
+        _SEED_TS_RETRY_AFTER[seed_video_id] = time.time() + 6 * 3600
     return None
 
 

@@ -44,6 +44,8 @@ def classify(text: str) -> tuple[str, str]:
         return "info", "#ذخیره_ویدیو"
     if "روبینو" in t[:80] or "Runflare" in t[:120]:
         return "info", "#ارسال_روبینو"
+    if "عضو" in t[:80] and ("کاربر" in t[:80] or "👤" in t[:10]):
+        return "info", "#عضویت_جدید"
     if "دانلود جدید" in t[:60]:
         return "info", "#دانلود_کاربر"
     return "info", "#گزارش"

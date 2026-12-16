@@ -154,32 +154,8 @@ async def tlp_help_owner(message: Message) -> None:
     """Owner help for the YouTube-to-Runflare queue and existing bot controls."""
     if not _is_owner_private(message):
         return
-    text = (
-        "<b>راهنمای مالک TLP Downloader</b>\n\n"
-        "<b>پایش یوتیوب و روبینو</b>\n"
-        "/check @Handle 10 — نمایش ۱۰ ویدیوی جدیدتر کانال همراه عنوان و لینک\n"
-        "/rubino_check — درخواست اسکن فوری همه کانال‌های متصل\n"
-        "/rubino_watch — گزارش پایش، آخرین اسکن، صف و وضعیت انتشار\n"
-        "/rubino_channels — نمایش حساب‌های روبینو، کانال‌ها و لینک شروع\n"
-        "/rubino_seed CHANNEL_ID YOUTUBE_URL — تعیین لینک مرز؛ خود آن ویدیو منتشر نمی‌شود\n"
-        "پایش خودکار هنگام روشن‌شدن انجام می‌شود و سپس هر ۵ دقیقه تکرار می‌شود.\n"
-        "تمام ویدیوهای بعد از لینک شروع به‌ترتیب قدیمی به جدید بررسی و صف‌بندی می‌شوند.\n\n"
-        "<b>صف و انتشار</b>\n"
-        "/rubino_queue — شمارش وضعیت‌های صف\n"
-        "/rubino_jobs — جزئیات Jobها و خطاها\n"
-        "/rubino_retry JOB_ID CONFIRM_NOT_PUBLISHED — تلاش مجدد فقط پس از اطمینان دستی از منتشرنشدن\n"
-        "/rubino_clear_uploaded CONFIRM — پاک‌کردن سابقهٔ انتشار تأییدشده؛ بدون حذف پست یا فایل آرشیو\n"
-        "دکمهٔ «ادامه صف» هم Runflare را ادامه می‌دهد و هم اسکن دوباره از لینک شروع را درخواست می‌کند.\n\n"
-        "<b>ربات تلگرام</b>\n"
-        "/start — شروع ربات\n"
-        "ارسال لینک یوتیوب — نمایش مشخصات و انتخاب کیفیت دانلود\n"
-        "/status — آمار کلی ربات\n"
-        "/sender — پیام همگانی\n"
-        "/setjoin @Channel — فعال‌کردن عضویت اجباری\n"
-        "/unsetjoin — غیرفعال‌کردن عضویت اجباری\n"
-        "/joinstatus — وضعیت عضویت اجباری\n"
-        "/TLPhelp — نمایش همین راهنما"
-    )
+    from src.help_text import OWNER_HELP
+    text = OWNER_HELP
     await message.answer(text, disable_web_page_preview=True)
 
 
@@ -564,4 +540,58 @@ async def rubino_window(message: Message) -> None:
     await message.answer(
         ("✅ " if ok else "❌ ") + f"سقف {html.escape(str(account.get('username') or target))}: <b>{limit}</b> ویدیو در هر <b>{hours}</b> ساعت\n"
         + html.escape(str(detail)[:300])
+    )
+
+
+_CHANNEL_MODES = {"video": "video", "ویدیو": "video", "link": "link", "لینک": "link",
+                  "reply": "reply", "ریپلای": "reply", "post": "post", "پست": "post", "share": "post", "اشتراک": "post", "off": "off", "خاموش": "off"}
+
+
+@router.message(Command("rubino_channel"))
+async def rubino_channel(message: Message) -> None:
+    """Self-bot posting to the main Rubika channel after each confirmed Rubino publish."""
+    if not _is_owner_private(message):
+        return
+    parts = (message.text or "").strip().split(maxsplit=3)
+    if len(parts) < 2:
+        await message.answer("نمونه: <code>/rubino_channel @username mode video</code>\nراهنما: /TLPhelp")
+        return
+    target = parts[1].strip().lstrip("@").casefold()
+    async with control._CONTROL_LOCK:
+        saved = control.load_control()
+        account = next((a for a in saved.get("accounts", []) if isinstance(a, dict)
+                        and target in {str(a.get("username") or "").lstrip("@").casefold(),
+                                       str(a.get("slug") or "").casefold(), str(a.get("id") or "").casefold()}), None)
+        if not account:
+            await message.answer("❌ صفحه روبینو پیدا نشد.")
+            return
+        st = account.setdefault("settings", {})
+        if len(parts) >= 4:
+            sub, value = parts[2].strip().lower(), parts[3].strip()
+            if sub == "mode" and value.lower() in _CHANNEL_MODES:
+                st["channel_post_mode"] = _CHANNEL_MODES[value.lower()]
+            elif sub == "target":
+                st["channel_target"] = value.split()[0]
+            elif sub == "caption":
+                if value == "-":
+                    st.pop("channel_caption", None)
+                else:
+                    st["channel_caption"] = value
+            elif sub == "link":
+                st["channel_link"] = value.split()[0]
+            else:
+                await message.answer("❌ زیرفرمان نامعتبر. گزینه‌ها: mode | target | caption | link")
+                return
+            ok, detail = await asyncio.to_thread(control.save_control, saved, "تنظیم ارسال به کانال اصلی سلف‌بات")
+        else:
+            ok, detail = True, ""
+    mode_fa = {"video": "ارسال ویدیو", "link": "ارسال متن لینک", "post": "اشتراک‌گذاری خود پست", "reply": "اشتراک پست + ریپلای", "off": "خاموش"}
+    cur = st.get("channel_post_mode") or "off"
+    await message.answer(
+        ("✅ " if ok else "❌ ") + f"<b>{html.escape(str(account.get('username') or target))}</b>\n"
+        f"حالت: <b>{mode_fa.get(cur, cur)}</b>\n"
+        f"مقصد: <code>{html.escape(str(st.get('channel_target') or '-'))}</code>\n"
+        f"لینک کانال: <code>{html.escape(str(st.get('channel_link') or '-'))}</code>\n"
+        f"کپشن اختصاصی: {html.escape(str(st.get('channel_caption') or '-')[:200])}\n"
+        + html.escape(str(detail)[:200])
     )

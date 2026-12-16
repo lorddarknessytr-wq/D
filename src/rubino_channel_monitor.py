@@ -210,6 +210,9 @@ def _install_full_channel_extractor(youtube_channels) -> None:
     youtube_channels._extract_channel = extract_full
 
 
+_FULL_SCAN_CACHE: dict[str, tuple[float, list]] = {}
+
+
 def _install_capture(pipeline) -> None:
     original_raw = pipeline._raw_channel_entries
     if getattr(original_raw, "_tlp_capture_channel_entries", False):
@@ -218,8 +221,18 @@ def _install_capture(pipeline) -> None:
     def raw_with_capture(channel: dict[str, Any]) -> list[dict[str, Any]]:
         channel_label = str(channel.get("handle") or channel.get("slug") or channel.get("channel_id") or "unknown")
         LOG.info("Scanning YouTube uploads for Rubino channel %s", channel_label)
-        entries = original_raw(channel)
-        LOG.info("YouTube uploads scan completed for %s: %s entries", channel_label, len(entries))
+        cached = _FULL_SCAN_CACHE.get(channel_label)
+        try:
+            ttl = float(os.getenv("RUBINO_FULL_SCAN_TTL", "900"))
+        except ValueError:
+            ttl = 900.0
+        if cached and (time.time() - cached[0]) < ttl:
+            entries = cached[1]
+            LOG.info("Reusing recent uploads scan for %s (%s entries); next full scan in <= %ss", channel_label, len(entries), int(ttl))
+        else:
+            entries = original_raw(channel)
+            _FULL_SCAN_CACHE[channel_label] = (time.time(), entries)
+            LOG.info("YouTube uploads scan completed for %s: %s entries", channel_label, len(entries))
         refs = {
             _norm(channel.get("channel_id")),
             _norm(channel.get("reference")),
