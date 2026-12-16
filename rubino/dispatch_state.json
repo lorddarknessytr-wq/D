@@ -6,14 +6,7 @@
       "seed_video_id": "HI5sw_MYh1o",
       "last_scan": 1797418672,
       "warned_seed_missing": false,
-      "pending_videos": [
-        {
-          "id": "X-lq--vpzaQ",
-          "title": "برفرندر چی از جونم میخواد؟",
-          "upload_date": "",
-          "timestamp": null
-        }
-      ],
+      "pending_videos": [],
       "seed_upload_timestamp": 1779974705,
       "seed_upload_timestamp_video_id": "HI5sw_MYh1o",
       "needs_manual_recovery": false,
@@ -1130,5 +1123,5 @@
       "monitor_version": 1
     }
   },
-  "updated_at": "2026-12-16T10:58:23+00:00"
+  "updated_at": "2026-12-16T10:58:28+00:00"
 }
