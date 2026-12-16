@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T00:44:04+00:00",
+  "updated_at": "2026-12-16T00:44:12+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 9,
@@ -587,7 +587,6 @@
       "sha256": "2f51d750d05dd06bd5ed582f47b287dfd87f3084957a4b4dd77958878c717355",
       "size_bytes": 23630082,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "مگس کوشته شد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -619,7 +618,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-16T00:44:04+00:00",
       "verified_item_id": "6b21debc0da71157f20102e5",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "87966a6ea7015da8bb0097009b09064e",
+      "completion_notified": false
     }
   },
   "channels": {},
