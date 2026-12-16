@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T22:05:51+00:00",
+  "updated_at": "2026-12-16T22:05:58+00:00",
   "events": [
-    {
-      "id": "progress:5232518689db5f9f8ca3b8cbd9550fa0:1:runflare_download:16",
-      "time": "2026-12-16T18:47:04+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 16%",
-      "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
-      "title": "معما برای مگس و دارک",
-      "stage": "runflare_download",
-      "percent": 16,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:5232518689db5f9f8ca3b8cbd9550fa0:1:runflare_download:19",
       "time": "2026-12-16T18:47:11+00:00",
@@ -1834,6 +1822,18 @@
       "percent": 64,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b3eca55dbb265ae8b0017dadaf9ae87f:1:runflare_download:67",
+      "time": "2026-12-16T22:05:58+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 67%",
+      "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f",
+      "title": "خونه دارک غیر قابل وروده!!",
+      "stage": "runflare_download",
+      "percent": 67,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2729,18 +2729,18 @@
       "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f",
       "title": "خونه دارک غیر قابل وروده!!",
       "stage": "runflare_download",
-      "percent": 64,
-      "message": "دریافت فایل آماده از GitHub: 64%",
+      "percent": 67,
+      "message": "دریافت فایل آماده از GitHub: 67%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 64,
-          "message": "دریافت فایل آماده از GitHub: 64%",
-          "updated_at": "2026-12-16T22:05:51+00:00"
+          "percent": 67,
+          "message": "دریافت فایل آماده از GitHub: 67%",
+          "updated_at": "2026-12-16T22:05:58+00:00"
         }
       },
-      "updated_at": "2026-12-16T22:05:51+00:00"
+      "updated_at": "2026-12-16T22:05:58+00:00"
     }
   }
 }
