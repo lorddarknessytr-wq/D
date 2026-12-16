@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T00:05:05+00:00",
+  "updated_at": "2026-12-16T00:05:31+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 4,
@@ -300,7 +300,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "cf2bbb88c1d35f5c94761dd98303bdfe": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-15T23:59:56+00:00",
       "event_key": "cf2bbb88c1d35f5c94761dd98303bdfe",
       "account_id": "de74cf61db",
@@ -309,7 +309,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=O2qeurw8O4I",
       "final_caption": "ماینکرفت بدون راه رفتن؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-15T23:59:57+00:00",
+      "updated_at": "2026-12-16T00:05:31+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/O2qeurw8O4I.mp4",
@@ -317,7 +317,25 @@
       "sha256": "161178782844aa9cee3b1bc09d55dd3444bd7504c553f9866bf161833835ed94",
       "size_bytes": 60375950,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "ماینکرفت بدون راه رفتن؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b21bcd894382cf967a767de",
+        "6b21c13766e3cea599a83484",
+        "6b21c7b2c4bd8cd37ef7ea2f",
+        "6b21cfd812795893d75a6afb"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-16T00:05:31+00:00",
+      "publish_started_epoch": 1797379531.7820325,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-16T00:05:31+00:00",
+      "reservation_key": "topplayer_asli:O2qeurw8O4I"
     }
   },
   "channels": {},
@@ -474,6 +492,17 @@
       "rubino_url": "https://rubika.ir/post/ADYcKIPBbF",
       "publish_mode": "post",
       "verified_at": "2026-12-15T23:40:31+00:00"
+    },
+    "topplayer_asli:O2qeurw8O4I": {
+      "job_id": "cf2bbb88c1d35f5c94761dd98303bdfe",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "O2qeurw8O4I",
+      "title": "ماینکرفت بدون راه رفتن؟!",
+      "caption_hash": "aa0dde92e7ca904379a8f01c15bf829f3f0a347d8c4465e0b2933219348e5d18",
+      "sha256": "161178782844aa9cee3b1bc09d55dd3444bd7504c553f9866bf161833835ed94",
+      "status": "publishing",
+      "updated_at": "2026-12-16T00:05:31+00:00"
     }
   },
   "applied_recovery_actions": [
