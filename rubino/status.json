@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T20:58:43+00:00",
+  "updated_at": "2026-12-16T20:58:50+00:00",
   "events": [
-    {
-      "id": "e2d36bd7367658b6abf25aead27b1ba8",
-      "time": "2026-12-16T16:29:57+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b22bc56544a892edf6b7df9 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "باید سریع این کارو انجام بدی!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/pvPkIGNCNmQ.mp4",
-      "rubino_url": "https://rubika.ir/post/UGPsyKPaSC",
-      "date": "2026-12-16T16:29:44+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=pvPkIGNCNmQ",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b22bc56544a892edf6b7df9",
-      "youtube_id": "pvPkIGNCNmQ",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797442188,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b22bc56544a892edf6b7df9",
-      "verification_method": "profile_feed",
-      "job_id": "0a170412341f5b309cb75e0be5842390"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797438588",
       "time": "2026-12-16T16:30:02+00:00",
@@ -1845,6 +1818,18 @@
       "percent": 10,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:07d877b1f8795cfea41388210f4be472:1:runflare_download:13",
+      "time": "2026-12-16T20:58:50+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 13%",
+      "job_id": "07d877b1f8795cfea41388210f4be472",
+      "title": "مگس ایده ندهههههههههههه!!",
+      "stage": "runflare_download",
+      "percent": 13,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2703,18 +2688,18 @@
       "job_id": "07d877b1f8795cfea41388210f4be472",
       "title": "مگس ایده ندهههههههههههه!!",
       "stage": "runflare_download",
-      "percent": 10,
-      "message": "دریافت فایل آماده از GitHub: 10%",
+      "percent": 13,
+      "message": "دریافت فایل آماده از GitHub: 13%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 10,
-          "message": "دریافت فایل آماده از GitHub: 10%",
-          "updated_at": "2026-12-16T20:58:43+00:00"
+          "percent": 13,
+          "message": "دریافت فایل آماده از GitHub: 13%",
+          "updated_at": "2026-12-16T20:58:50+00:00"
         }
       },
-      "updated_at": "2026-12-16T20:58:43+00:00"
+      "updated_at": "2026-12-16T20:58:50+00:00"
     }
   }
 }
