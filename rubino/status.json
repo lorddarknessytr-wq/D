@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T18:48:34+00:00",
+  "updated_at": "2026-12-16T18:48:39+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797434472",
-      "time": "2026-12-16T15:21:13+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:79ed168fd0f358bc8d8668cc00e47362:1:runflare_download:0",
       "time": "2026-12-16T15:21:28+00:00",
@@ -1830,6 +1822,18 @@
       "percent": 55,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:5232518689db5f9f8ca3b8cbd9550fa0:1:runflare_download:58",
+      "time": "2026-12-16T18:48:39+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 58%",
+      "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
+      "title": "معما برای مگس و دارک",
+      "stage": "runflare_download",
+      "percent": 58,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2614,18 +2618,18 @@
       "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
       "title": "معما برای مگس و دارک",
       "stage": "runflare_download",
-      "percent": 55,
-      "message": "دریافت فایل آماده از GitHub: 55%",
+      "percent": 58,
+      "message": "دریافت فایل آماده از GitHub: 58%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 55,
-          "message": "دریافت فایل آماده از GitHub: 55%",
-          "updated_at": "2026-12-16T18:48:34+00:00"
+          "percent": 58,
+          "message": "دریافت فایل آماده از GitHub: 58%",
+          "updated_at": "2026-12-16T18:48:39+00:00"
         }
       },
-      "updated_at": "2026-12-16T18:48:34+00:00"
+      "updated_at": "2026-12-16T18:48:39+00:00"
     }
   }
 }
