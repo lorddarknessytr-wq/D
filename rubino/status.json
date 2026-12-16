@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T22:11:04+00:00",
+  "updated_at": "2026-12-16T22:11:08+00:00",
   "events": [
-    {
-      "id": "progress:5232518689db5f9f8ca3b8cbd9550fa0:1:runflare_download:96",
-      "time": "2026-12-16T18:50:02+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 96%",
-      "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
-      "title": "معما برای مگس و دارک",
-      "stage": "runflare_download",
-      "percent": 96,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:5232518689db5f9f8ca3b8cbd9550fa0:1:runflare_download:99",
       "time": "2026-12-16T18:50:08+00:00",
@@ -1845,6 +1833,17 @@
       "verified_item_id": "6b230c49544a892edf6b7e2c",
       "verification_method": "profile_feed",
       "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797459053",
+      "time": "2026-12-16T22:11:08+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-16 23:10 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797462653,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
