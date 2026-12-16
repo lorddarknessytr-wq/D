@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T15:25:23+00:00",
+  "updated_at": "2026-12-16T15:25:32+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1051,7 +1051,6 @@
       "sha256": "2e5429e7008d9267a7fc7f67636c1a8388c47d2a6e35f9f010e5e809712b7073",
       "size_bytes": 25124622,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "دارک واقعا بهترین پلیر ماینکرفته؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -1091,7 +1090,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-16T15:25:23+00:00",
       "verified_item_id": "6b22ad40e4aa8a2a9d6b7e0e",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "6ae8cbd1c62e5395b7bf0ef8d5d8dd62",
+      "completion_notified": false
     }
   },
   "channels": {},
