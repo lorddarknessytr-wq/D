@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T00:06:35+00:00",
+  "updated_at": "2026-12-16T00:06:43+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 4,
@@ -317,7 +317,6 @@
       "sha256": "161178782844aa9cee3b1bc09d55dd3444bd7504c553f9866bf161833835ed94",
       "size_bytes": 60375950,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "ماینکرفت بدون راه رفتن؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -344,7 +343,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-16T00:06:35+00:00",
       "verified_item_id": "6b21d5f6767d591b2307d222",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "4eedf60071995d5a9329daf2336cc17b",
+      "completion_notified": false
     }
   },
   "channels": {},
