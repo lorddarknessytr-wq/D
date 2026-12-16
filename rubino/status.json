@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T02:06:44+00:00",
+  "updated_at": "2026-12-16T02:06:49+00:00",
   "events": [
-    {
-      "id": "bbb66a2b6e185cde90d5f40c5b0ba573",
-      "time": "2026-12-16T00:55:41+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b21e1623deb322faefa7c08 قطعی شد. سهم این صفحه: 11/12 در 12 ساعت؛ باقی‌مانده: 1.",
-      "title": "مگس بازم بیس مخفی ساخت!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/K7E4VrgY9NU.mp4",
-      "rubino_url": "https://rubika.ir/post/fHgzGFDPkh",
-      "date": "2026-12-16T00:55:28+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=K7E4VrgY9NU",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b21e1623deb322faefa7c08",
-      "youtube_id": "K7E4VrgY9NU",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 11,
-      "remaining_uploads_6h": 1,
-      "next_upload_slot_at": null,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b21e1623deb322faefa7c08",
-      "verification_method": "profile_feed",
-      "job_id": "b4fed1b70141516f89114e65c7af9caa"
-    },
     {
       "id": "progress:5e9549edc4c25a1780c225f060be79a4:1:runflare_download:0",
       "time": "2026-12-16T01:00:52+00:00",
@@ -1921,6 +1894,18 @@
       "percent": 8,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:75197023e877524ea9c86b17649b33b8:1:runflare_download:11",
+      "time": "2026-12-16T02:06:49+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 11%",
+      "job_id": "75197023e877524ea9c86b17649b33b8",
+      "title": "هیچوقت چستو تو ماینکرفت باز نکن!!",
+      "stage": "runflare_download",
+      "percent": 11,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2409,18 +2394,18 @@
       "job_id": "75197023e877524ea9c86b17649b33b8",
       "title": "هیچوقت چستو تو ماینکرفت باز نکن!!",
       "stage": "runflare_download",
-      "percent": 8,
-      "message": "دریافت فایل آماده از GitHub: 8%",
+      "percent": 11,
+      "message": "دریافت فایل آماده از GitHub: 11%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 8,
-          "message": "دریافت فایل آماده از GitHub: 8%",
-          "updated_at": "2026-12-16T02:06:44+00:00"
+          "percent": 11,
+          "message": "دریافت فایل آماده از GitHub: 11%",
+          "updated_at": "2026-12-16T02:06:49+00:00"
         }
       },
-      "updated_at": "2026-12-16T02:06:44+00:00"
+      "updated_at": "2026-12-16T02:06:49+00:00"
     }
   }
 }
