@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T00:21:35+00:00",
+  "updated_at": "2026-12-16T00:21:43+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 6,
@@ -405,7 +405,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "8c915688aa0a5c78935b84c19c3872ce": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-16T00:17:06+00:00",
       "event_key": "8c915688aa0a5c78935b84c19c3872ce",
       "account_id": "de74cf61db",
@@ -414,7 +414,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=LBE9mwxFI1M",
       "final_caption": "بیس مخفی مگس!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-16T00:20:13+00:00",
+      "updated_at": "2026-12-16T00:21:43+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/LBE9mwxFI1M.mp4",
@@ -445,7 +445,13 @@
       "reservation_key": "topplayer_asli:LBE9mwxFI1M",
       "publish_response_at": "2026-12-16T00:21:21+00:00",
       "verification_last_check_epoch": 1797380495.875872,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b21d981767d591b2307e2f0",
+      "rubino_url": "https://rubika.ir/post/llwcAOjCFn",
+      "verified_after_response": true,
+      "verified_at": "2026-12-16T00:21:43+00:00",
+      "verified_item_id": "6b21d981767d591b2307e2f0",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -553,6 +559,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/ppBqEirysx",
       "verified_at": "2026-12-16T00:13:49+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:LBE9mwxFI1M": {
+      "job_id": "8c915688aa0a5c78935b84c19c3872ce",
+      "verified_item_id": "6b21d981767d591b2307e2f0",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/llwcAOjCFn",
+      "verified_at": "2026-12-16T00:21:43+00:00"
+    },
+    "topplayer_asli:LBE9mwxFI1M": {
+      "job_id": "8c915688aa0a5c78935b84c19c3872ce",
+      "verified_item_id": "6b21d981767d591b2307e2f0",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/llwcAOjCFn",
+      "verified_at": "2026-12-16T00:21:43+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -671,8 +692,12 @@
       "title": "بیس مخفی مگس!",
       "caption_hash": "b0df1fd754d78b498dc0df43163da309ef2e1f2e3a1eb83212584549c23a693d",
       "sha256": "7f3c61681c3905096a4de04d06cfd357aae9b3eacec697c0bcdbd8bb7598de3e",
-      "status": "publishing",
-      "updated_at": "2026-12-16T00:20:13+00:00"
+      "status": "published",
+      "updated_at": "2026-12-16T00:21:43+00:00",
+      "verified_item_id": "6b21d981767d591b2307e2f0",
+      "rubino_url": "https://rubika.ir/post/llwcAOjCFn",
+      "publish_mode": "post",
+      "verified_at": "2026-12-16T00:21:43+00:00"
     }
   },
   "applied_recovery_actions": [
