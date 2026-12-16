@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T20:59:05+00:00",
+  "updated_at": "2026-12-16T20:59:11+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797442201",
-      "time": "2026-12-16T17:30:02+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:5ecf39836f5a5da7b22685d9486b3ca6:1:runflare_download:0",
       "time": "2026-12-16T17:30:15+00:00",
@@ -1830,6 +1822,18 @@
       "percent": 20,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:07d877b1f8795cfea41388210f4be472:1:runflare_download:23",
+      "time": "2026-12-16T20:59:11+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 23%",
+      "job_id": "07d877b1f8795cfea41388210f4be472",
+      "title": "مگس ایده ندهههههههههههه!!",
+      "stage": "runflare_download",
+      "percent": 23,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2688,18 +2692,18 @@
       "job_id": "07d877b1f8795cfea41388210f4be472",
       "title": "مگس ایده ندهههههههههههه!!",
       "stage": "runflare_download",
-      "percent": 20,
-      "message": "دریافت فایل آماده از GitHub: 20%",
+      "percent": 23,
+      "message": "دریافت فایل آماده از GitHub: 23%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 20,
-          "message": "دریافت فایل آماده از GitHub: 20%",
-          "updated_at": "2026-12-16T20:59:05+00:00"
+          "percent": 23,
+          "message": "دریافت فایل آماده از GitHub: 23%",
+          "updated_at": "2026-12-16T20:59:11+00:00"
         }
       },
-      "updated_at": "2026-12-16T20:59:05+00:00"
+      "updated_at": "2026-12-16T20:59:11+00:00"
     }
   }
 }
