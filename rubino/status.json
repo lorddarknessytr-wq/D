@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:18:04+00:00",
+  "updated_at": "2026-12-16T00:18:09+00:00",
   "events": [
-    {
-      "id": "29d77fdea7a840e5b56e15fda79b4dde",
-      "time": "2026-12-15T23:34:50+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 60 ثانیه دیگر انجام می‌شود.",
-      "job_id": "cd910a1b44335806b8dd31ed9029152d",
-      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!"
-    },
     {
       "id": "progress:cd910a1b44335806b8dd31ed9029152d:4:runflare_download:100",
       "time": "2026-12-15T23:36:03+00:00",
@@ -1838,6 +1830,18 @@
       "percent": 34,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:8c915688aa0a5c78935b84c19c3872ce:1:runflare_download:38",
+      "time": "2026-12-16T00:18:09+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 38%",
+      "job_id": "8c915688aa0a5c78935b84c19c3872ce",
+      "title": "بیس مخفی مگس!",
+      "stage": "runflare_download",
+      "percent": 38,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2104,18 +2108,18 @@
       "job_id": "8c915688aa0a5c78935b84c19c3872ce",
       "title": "بیس مخفی مگس!",
       "stage": "runflare_download",
-      "percent": 34,
-      "message": "دریافت فایل آماده از GitHub: 34%",
+      "percent": 38,
+      "message": "دریافت فایل آماده از GitHub: 38%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 34,
-          "message": "دریافت فایل آماده از GitHub: 34%",
-          "updated_at": "2026-12-16T00:18:04+00:00"
+          "percent": 38,
+          "message": "دریافت فایل آماده از GitHub: 38%",
+          "updated_at": "2026-12-16T00:18:09+00:00"
         }
       },
-      "updated_at": "2026-12-16T00:18:04+00:00"
+      "updated_at": "2026-12-16T00:18:09+00:00"
     }
   }
 }
