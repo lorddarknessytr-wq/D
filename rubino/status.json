@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T19:52:42+00:00",
+  "updated_at": "2026-12-16T19:52:48+00:00",
   "events": [
-    {
-      "id": "progress:79ed168fd0f358bc8d8668cc00e47362:1:rubino_verify:0",
-      "time": "2026-12-16T15:25:03+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "79ed168fd0f358bc8d8668cc00e47362",
-      "title": "دارک واقعا بهترین پلیر ماینکرفته؟!",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:79ed168fd0f358bc8d8668cc00e47362:1:rubino_verify:22",
       "time": "2026-12-16T15:25:19+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 7,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:ef7150eb38ad5b07a802facad62f7c6a:1:runflare_download:11",
+      "time": "2026-12-16T19:52:48+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 11%",
+      "job_id": "ef7150eb38ad5b07a802facad62f7c6a",
+      "title": "کار همه موجودات تمومه!",
+      "stage": "runflare_download",
+      "percent": 11,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2666,18 +2666,18 @@
       "job_id": "ef7150eb38ad5b07a802facad62f7c6a",
       "title": "کار همه موجودات تمومه!",
       "stage": "runflare_download",
-      "percent": 7,
-      "message": "دریافت فایل آماده از GitHub: 7%",
+      "percent": 11,
+      "message": "دریافت فایل آماده از GitHub: 11%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 7,
-          "message": "دریافت فایل آماده از GitHub: 7%",
-          "updated_at": "2026-12-16T19:52:42+00:00"
+          "percent": 11,
+          "message": "دریافت فایل آماده از GitHub: 11%",
+          "updated_at": "2026-12-16T19:52:48+00:00"
         }
       },
-      "updated_at": "2026-12-16T19:52:42+00:00"
+      "updated_at": "2026-12-16T19:52:48+00:00"
     }
   }
 }
