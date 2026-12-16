@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T18:48:45+00:00",
+  "updated_at": "2026-12-16T18:48:53+00:00",
   "events": [
-    {
-      "id": "progress:79ed168fd0f358bc8d8668cc00e47362:1:runflare_download:4",
-      "time": "2026-12-16T15:21:36+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 4%",
-      "job_id": "79ed168fd0f358bc8d8668cc00e47362",
-      "title": "دارک واقعا بهترین پلیر ماینکرفته؟!",
-      "stage": "runflare_download",
-      "percent": 4,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:79ed168fd0f358bc8d8668cc00e47362:1:runflare_download:8",
       "time": "2026-12-16T15:21:41+00:00",
@@ -1834,6 +1822,18 @@
       "percent": 60,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:5232518689db5f9f8ca3b8cbd9550fa0:1:runflare_download:63",
+      "time": "2026-12-16T18:48:53+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 63%",
+      "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
+      "title": "معما برای مگس و دارک",
+      "stage": "runflare_download",
+      "percent": 63,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2618,18 +2618,18 @@
       "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
       "title": "معما برای مگس و دارک",
       "stage": "runflare_download",
-      "percent": 60,
-      "message": "دریافت فایل آماده از GitHub: 60%",
+      "percent": 63,
+      "message": "دریافت فایل آماده از GitHub: 63%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 60,
-          "message": "دریافت فایل آماده از GitHub: 60%",
-          "updated_at": "2026-12-16T18:48:45+00:00"
+          "percent": 63,
+          "message": "دریافت فایل آماده از GitHub: 63%",
+          "updated_at": "2026-12-16T18:48:53+00:00"
         }
       },
-      "updated_at": "2026-12-16T18:48:45+00:00"
+      "updated_at": "2026-12-16T18:48:53+00:00"
     }
   }
 }
