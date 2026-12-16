@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T15:22:44+00:00",
+  "updated_at": "2026-12-16T15:22:50+00:00",
   "events": [
-    {
-      "id": "progress:88c7d953aeae590bb71d14e3fe5aa836:1:runflare_download:15",
-      "time": "2026-12-16T12:06:28+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 15%",
-      "job_id": "88c7d953aeae590bb71d14e3fe5aa836",
-      "title": "مگس باز داستان غم انگیز گفت!",
-      "stage": "runflare_download",
-      "percent": 15,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:88c7d953aeae590bb71d14e3fe5aa836:1:runflare_download:18",
       "time": "2026-12-16T12:06:33+00:00",
@@ -1834,6 +1822,18 @@
       "percent": 58,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:79ed168fd0f358bc8d8668cc00e47362:1:runflare_download:62",
+      "time": "2026-12-16T15:22:50+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 62%",
+      "job_id": "79ed168fd0f358bc8d8668cc00e47362",
+      "title": "دارک واقعا بهترین پلیر ماینکرفته؟!",
+      "stage": "runflare_download",
+      "percent": 62,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2507,18 +2507,18 @@
       "job_id": "79ed168fd0f358bc8d8668cc00e47362",
       "title": "دارک واقعا بهترین پلیر ماینکرفته؟!",
       "stage": "runflare_download",
-      "percent": 58,
-      "message": "دریافت فایل آماده از GitHub: 58%",
+      "percent": 62,
+      "message": "دریافت فایل آماده از GitHub: 62%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 58,
-          "message": "دریافت فایل آماده از GitHub: 58%",
-          "updated_at": "2026-12-16T15:22:44+00:00"
+          "percent": 62,
+          "message": "دریافت فایل آماده از GitHub: 62%",
+          "updated_at": "2026-12-16T15:22:50+00:00"
         }
       },
-      "updated_at": "2026-12-16T15:22:44+00:00"
+      "updated_at": "2026-12-16T15:22:50+00:00"
     }
   }
 }
