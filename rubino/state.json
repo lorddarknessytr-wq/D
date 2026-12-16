@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T00:26:16+00:00",
+  "updated_at": "2026-12-16T00:29:58+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 7,
@@ -469,7 +469,14 @@
       "final_caption": "این ماب هیچوقت نباید اضافه میشد!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-16T00:26:16+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/MPLuAw7zvW4.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/MPLuAw7zvW4.mp4",
+      "sha256": "5cd4c00f8f63ffe3bc6abb3e6453331161ba78b56cb3c195d13a652eaaa4453b",
+      "size_bytes": 45167781,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
