@@ -717,7 +717,17 @@ def _is_permanently_unavailable(error: BaseException) -> bool:
     return any(marker in message for marker in markers)
 
 
-async def _notify_owner(bot: Any, message: str) -> None:
+async def _notify_owner(bot, message: str) -> None:
+    """PM only for new videos/errors; all other events go to the log group."""
+    from src.log_router import route
+
+    async def _send(text: str) -> None:
+        await _notify_owner_raw(bot, text)
+
+    await route(bot, str(message), _send)
+
+
+async def _notify_owner_raw(bot: Any, message: str) -> None:
     try:
         owner_chat_id = await asyncio.to_thread(get_owner_chat_id)
         if owner_chat_id:

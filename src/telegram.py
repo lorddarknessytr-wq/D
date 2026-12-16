@@ -156,7 +156,17 @@ def _thumbnail_url(info: dict) -> str:
     return str(info.get("thumbnail") or "")
 
 
-async def _notify_owner(bot, text: str) -> None:
+async def _notify_owner(bot, message: str) -> None:
+    """PM only for new videos/errors; all other events go to the log group."""
+    from src.log_router import route
+
+    async def _send(text: str) -> None:
+        await _notify_owner_raw(bot, text)
+
+    await route(bot, str(message), _send)
+
+
+async def _notify_owner_raw(bot, text: str) -> None:
     owner_chat_id = get_owner_chat_id()
     if not owner_chat_id:
         logger.warning("Owner chat ID is not known yet; ask @TheLord_Darkness to send /start.")

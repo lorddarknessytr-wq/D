@@ -177,7 +177,11 @@ async def update_job_progress(
             if not force and not attempt_changed and not next_changed and same_stage and percent_gap < 3 and elapsed < 4:
                 return
 
-        chat_id = int(current["chat_id"]) if current else await asyncio.to_thread(_owner_id)
+        if current:
+            chat_id = int(current["chat_id"])
+        else:
+            from src.log_router import group_id as _log_group_id
+            chat_id = _log_group_id() or await asyncio.to_thread(_owner_id)
         if not chat_id:
             LOG.warning("Progress pending but Telegram owner chat is not known yet (job=%s)", job_id)
             return
@@ -421,11 +425,12 @@ async def rubino_status_loop(bot: Any) -> None:
 
             digest_events = [x for x in digest_events if not x.get("job_id")]
             if digest_events:
-                owner_id = await asyncio.to_thread(_owner_id)
+                from src.log_router import group_id as _log_group_id
+                owner_id = _log_group_id() or await asyncio.to_thread(_owner_id)
                 if owner_id:
                     await bot.send_message(
                         owner_id,
-                        control._format_status_batch(digest_events, max_items=3),
+                        "#ارسال_روبینو\n" + control._format_status_batch(digest_events, max_items=3),
                         disable_web_page_preview=True,
                         parse_mode="HTML",
                     )

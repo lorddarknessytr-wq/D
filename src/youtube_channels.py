@@ -236,7 +236,17 @@ def resolve_channel(reference: str) -> dict:
         "watch_started_at": datetime.now(ZoneInfo("Asia/Tehran")).isoformat(timespec="seconds"),
     }
 
-async def _notify_owner(bot: Bot, text: str) -> None:
+async def _notify_owner(bot, message: str) -> None:
+    """PM only for new videos/errors; all other events go to the log group."""
+    from src.log_router import route
+
+    async def _send(text: str) -> None:
+        await _notify_owner_raw(bot, text)
+
+    await route(bot, str(message), _send)
+
+
+async def _notify_owner_raw(bot: Bot, text: str) -> None:
     """Notify the saved owner in Telegram; Runflare handles Rubino publishing."""
     owner_chat_id = get_owner_chat_id()
     if not owner_chat_id:
