@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T21:03:21+00:00",
+  "updated_at": "2026-12-16T21:03:37+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1381,7 +1381,6 @@
       "sha256": "86bda0a3b71ca08fc67cb098726c72a8a90e67fedc468692db741274584a2107",
       "size_bytes": 31222235,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "مگس ایده ندهههههههههههه!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -1426,7 +1425,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-16T21:03:21+00:00",
       "verified_item_id": "6b22fc6e544a892edf6b7e1f",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "8aba986d031450b2b0b5cc8288f713a5",
+      "completion_notified": false
     }
   },
   "channels": {},
