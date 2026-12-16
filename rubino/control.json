@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T09:59:41+00:00",
+  "updated_at": "2026-12-16T10:04:11+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -846,8 +846,8 @@
       "publish_mode": "post",
       "upload_date": "",
       "created_at": "2026-12-15T22:16:45+00:00",
-      "prepare_attempts": 4,
-      "retry_after": 1797414414,
+      "prepare_attempts": 5,
+      "retry_after": 1797418331,
       "prepare_error": "DownloadError: ERROR: [youtube] XS8Wy0YAKVw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
     },
     {
