@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-16T00:40:15+00:00",
+  "updated_at": "2026-12-16T00:51:58+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -262,6 +262,32 @@
       "size_bytes": 23630082,
       "sha256": "2f51d750d05dd06bd5ed582f47b287dfd87f3084957a4b4dd77958878c717355",
       "job_id": "29f0c045faf05c5fb3ffd9c33fdf061c"
+    },
+    {
+      "youtube_id": "K7E4VrgY9NU",
+      "file": "downloads/rubino/toplayer/K7E4VrgY9NU.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/K7E4VrgY9NU.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/K7E4VrgY9NU.mp4",
+      "title": "مگس بازم بیس مخفی ساخت!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "مگس بازم بیس مخفی ساخت!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-16T00:51:58+00:00",
+      "upload_date": "20260606",
+      "upload_timestamp": 1780747583,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=K7E4VrgY9NU",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 36,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 24228023,
+      "sha256": "44109be1da31b8a73790420b82a9c2d62259dbe648432f4614b0585a328eff9b",
+      "job_id": "b4fed1b70141516f89114e65c7af9caa"
     }
   ]
 }
