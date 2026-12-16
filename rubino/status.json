@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T16:29:52+00:00",
+  "updated_at": "2026-12-16T16:29:57+00:00",
   "events": [
-    {
-      "id": "progress:a1c8953c41c95d26a1ea3386121e3bc8:1:runflare_download:38",
-      "time": "2026-12-16T13:13:18+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 38%",
-      "job_id": "a1c8953c41c95d26a1ea3386121e3bc8",
-      "title": "مگس از کوزه آزاد شد!",
-      "stage": "runflare_download",
-      "percent": 38,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a1c8953c41c95d26a1ea3386121e3bc8:1:runflare_download:41",
       "time": "2026-12-16T13:13:23+00:00",
@@ -1834,6 +1822,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "e2d36bd7367658b6abf25aead27b1ba8",
+      "time": "2026-12-16T16:29:57+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b22bc56544a892edf6b7df9 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "باید سریع این کارو انجام بدی!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/pvPkIGNCNmQ.mp4",
+      "rubino_url": "https://rubika.ir/post/UGPsyKPaSC",
+      "date": "2026-12-16T16:29:44+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=pvPkIGNCNmQ",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b22bc56544a892edf6b7df9",
+      "youtube_id": "pvPkIGNCNmQ",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797442188,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b22bc56544a892edf6b7df9",
+      "verification_method": "profile_feed",
+      "job_id": "0a170412341f5b309cb75e0be5842390"
     }
   ],
   "progress": {
