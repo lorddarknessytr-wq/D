@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:42:42+00:00",
+  "updated_at": "2026-12-16T00:42:47+00:00",
   "events": [
-    {
-      "id": "0683c68fdbf75d84890c158e8579e6a7",
-      "time": "2026-12-16T00:14:10+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b21d7a7767d591b2307db62 قطعی شد. سهم این صفحه: 6/12 در 12 ساعت؛ باقی‌مانده: 6.",
-      "title": "هیچکس وارد خونه مگس نمیشه!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/PIqJSZhzCt0.mp4",
-      "rubino_url": "https://rubika.ir/post/ppBqEirysx",
-      "date": "2026-12-16T00:13:57+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=PIqJSZhzCt0",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b21d7a7767d591b2307db62",
-      "youtube_id": "PIqJSZhzCt0",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 6,
-      "remaining_uploads_6h": 6,
-      "next_upload_slot_at": null,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b21d7a7767d591b2307db62",
-      "verification_method": "profile_feed",
-      "job_id": "eb595620d6165c15b75c887f37f90f7b"
-    },
     {
       "id": "progress:8c915688aa0a5c78935b84c19c3872ce:1:runflare_download:0",
       "time": "2026-12-16T00:17:11+00:00",
@@ -1861,6 +1834,18 @@
       "percent": 97,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:29f0c045faf05c5fb3ffd9c33fdf061c:1:runflare_download:99",
+      "time": "2026-12-16T00:42:47+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 99%",
+      "job_id": "29f0c045faf05c5fb3ffd9c33fdf061c",
+      "title": "مگس کوشته شد!",
+      "stage": "runflare_download",
+      "percent": 99,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2238,18 +2223,18 @@
       "job_id": "29f0c045faf05c5fb3ffd9c33fdf061c",
       "title": "مگس کوشته شد!",
       "stage": "runflare_download",
-      "percent": 97,
-      "message": "دریافت فایل آماده از GitHub: 97%",
+      "percent": 99,
+      "message": "دریافت فایل آماده از GitHub: 99%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 97,
-          "message": "دریافت فایل آماده از GitHub: 97%",
-          "updated_at": "2026-12-16T00:42:42+00:00"
+          "percent": 99,
+          "message": "دریافت فایل آماده از GitHub: 99%",
+          "updated_at": "2026-12-16T00:42:47+00:00"
         }
       },
-      "updated_at": "2026-12-16T00:42:42+00:00"
+      "updated_at": "2026-12-16T00:42:47+00:00"
     }
   }
 }
