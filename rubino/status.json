@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T14:21:57+00:00",
+  "updated_at": "2026-12-16T15:21:13+00:00",
   "events": [
-    {
-      "id": "progress:78bdf2b0d98d5d779b5e09e9b32d0b21:1:rubino_upload:0",
-      "time": "2026-12-16T11:04:38+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "78bdf2b0d98d5d779b5e09e9b32d0b21",
-      "title": "آيا دارک باهوشه یا نه؟!",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:78bdf2b0d98d5d779b5e09e9b32d0b21:1:rubino_upload:100",
       "time": "2026-12-16T11:05:06+00:00",
@@ -1849,6 +1837,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797434472",
+      "time": "2026-12-16T15:21:13+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
