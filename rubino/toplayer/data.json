@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-16T11:10:29+00:00",
+  "updated_at": "2026-12-16T12:18:03+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -392,6 +392,32 @@
       "size_bytes": 39976658,
       "sha256": "8f2260e7c2f4aa266e335f5fab9e8ea67b21509b13ae58c329ca2f5ec8c58289",
       "job_id": "88c7d953aeae590bb71d14e3fe5aa836"
+    },
+    {
+      "youtube_id": "lv1lBA-Zq48",
+      "file": "downloads/rubino/toplayer/lv1lBA-Zq48.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/lv1lBA-Zq48.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/lv1lBA-Zq48.mp4",
+      "title": "مگس از کوزه آزاد شد!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "مگس از کوزه آزاد شد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-16T12:18:03+00:00",
+      "upload_date": "20260622",
+      "upload_timestamp": 1782126719,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=lv1lBA-Zq48",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 51,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 32541035,
+      "sha256": "c78a049c0ebc9bd0810d6de4b2f29c559acd8e22e9a254e312af9e95cf2c0caa",
+      "job_id": "a1c8953c41c95d26a1ea3386121e3bc8"
     }
   ]
 }
