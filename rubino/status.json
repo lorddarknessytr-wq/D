@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:33:42+00:00",
+  "updated_at": "2026-12-16T00:33:47+00:00",
   "events": [
-    {
-      "id": "4eedf60071995d5a9329daf2336cc17b",
-      "time": "2026-12-16T00:06:56+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b21d5f6767d591b2307d222 قطعی شد. سهم این صفحه: 5/12 در 12 ساعت؛ باقی‌مانده: 7.",
-      "title": "ماینکرفت بدون راه رفتن؟!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/O2qeurw8O4I.mp4",
-      "rubino_url": "https://rubika.ir/post/dOonhIFgmS",
-      "date": "2026-12-16T00:06:43+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=O2qeurw8O4I",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b21d5f6767d591b2307d222",
-      "youtube_id": "O2qeurw8O4I",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 5,
-      "remaining_uploads_6h": 7,
-      "next_upload_slot_at": null,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b21d5f6767d591b2307d222",
-      "verification_method": "profile_feed",
-      "job_id": "cf2bbb88c1d35f5c94761dd98303bdfe"
-    },
     {
       "id": "progress:eb595620d6165c15b75c887f37f90f7b:1:runflare_download:0",
       "time": "2026-12-16T00:09:14+00:00",
@@ -1861,6 +1834,18 @@
       "percent": 16,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:8357d49ddb96527d997ecd4278141f76:1:runflare_download:21",
+      "time": "2026-12-16T00:33:47+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 21%",
+      "job_id": "8357d49ddb96527d997ecd4278141f76",
+      "title": "داری اشتباه میکنی!!",
+      "stage": "runflare_download",
+      "percent": 21,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2201,18 +2186,18 @@
       "job_id": "8357d49ddb96527d997ecd4278141f76",
       "title": "داری اشتباه میکنی!!",
       "stage": "runflare_download",
-      "percent": 16,
-      "message": "دریافت فایل آماده از GitHub: 16%",
+      "percent": 21,
+      "message": "دریافت فایل آماده از GitHub: 21%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 16,
-          "message": "دریافت فایل آماده از GitHub: 16%",
-          "updated_at": "2026-12-16T00:33:42+00:00"
+          "percent": 21,
+          "message": "دریافت فایل آماده از GitHub: 21%",
+          "updated_at": "2026-12-16T00:33:47+00:00"
         }
       },
-      "updated_at": "2026-12-16T00:33:42+00:00"
+      "updated_at": "2026-12-16T00:33:47+00:00"
     }
   }
 }
