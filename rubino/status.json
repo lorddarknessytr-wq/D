@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T22:07:33+00:00",
+  "updated_at": "2026-12-16T22:08:18+00:00",
   "events": [
-    {
-      "id": "progress:5232518689db5f9f8ca3b8cbd9550fa0:1:runflare_download:60",
-      "time": "2026-12-16T18:48:45+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 60%",
-      "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
-      "title": "معما برای مگس و دارک",
-      "stage": "runflare_download",
-      "percent": 60,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:5232518689db5f9f8ca3b8cbd9550fa0:1:runflare_download:63",
       "time": "2026-12-16T18:48:53+00:00",
@@ -1834,6 +1822,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b3eca55dbb265ae8b0017dadaf9ae87f:1:retry:0",
+      "time": "2026-12-16T22:08:17+00:00",
+      "type": "progress",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 60 ثانیه.",
+      "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f",
+      "title": "خونه دارک غیر قابل وروده!!",
+      "stage": "retry",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2728,9 +2728,9 @@
     "b3eca55dbb265ae8b0017dadaf9ae87f": {
       "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f",
       "title": "خونه دارک غیر قابل وروده!!",
-      "stage": "rubino_upload",
+      "stage": "retry",
       "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 60 ثانیه.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -2750,7 +2750,7 @@
           "updated_at": "2026-12-16T22:07:33+00:00"
         }
       },
-      "updated_at": "2026-12-16T22:07:33+00:00"
+      "updated_at": "2026-12-16T22:08:17+00:00"
     }
   }
 }
