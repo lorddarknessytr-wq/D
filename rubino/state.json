@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T11:05:26+00:00",
+  "updated_at": "2026-12-16T11:05:35+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -805,7 +805,6 @@
       "sha256": "201518ac9c0c2a5538c458f3f2d057f7707ccbc110f4f207e3c912e1ba755d3f",
       "size_bytes": 37629966,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "آيا دارک باهوشه یا نه؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -841,7 +840,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-16T11:05:26+00:00",
       "verified_item_id": "6b22705d544a892edf6b7d58",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "9a14e23e53675472a4190d944fd5de8e",
+      "completion_notified": false
     }
   },
   "channels": {},
