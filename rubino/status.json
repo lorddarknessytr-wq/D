@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T11:05:06+00:00",
+  "updated_at": "2026-12-16T11:05:11+00:00",
   "events": [
-    {
-      "id": "66c69dbc2e2a4114be221f192e31544a",
-      "time": "2026-12-16T01:45:44+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 12/12 انتشار موفق در 12 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-16 10:19 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797416374,
-      "successful_uploads": 12,
-      "remaining_uploads": 0,
-      "window_limit": 8,
-      "window_seconds": 21600
-    },
     {
       "id": "b10fcdd518e24ba3b3f1f280ebb61b7a",
       "time": "2026-12-16T01:46:14+00:00",
@@ -1865,6 +1852,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:78bdf2b0d98d5d779b5e09e9b32d0b21:1:rubino_verify:0",
+      "time": "2026-12-16T11:05:11+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "78bdf2b0d98d5d779b5e09e9b32d0b21",
+      "title": "آيا دارک باهوشه یا نه؟!",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2389,9 +2388,9 @@
     "78bdf2b0d98d5d779b5e09e9b32d0b21": {
       "job_id": "78bdf2b0d98d5d779b5e09e9b32d0b21",
       "title": "آيا دارک باهوشه یا نه؟!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -2409,9 +2408,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-16T11:05:06+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-16T11:05:11+00:00"
         }
       },
-      "updated_at": "2026-12-16T11:05:06+00:00"
+      "updated_at": "2026-12-16T11:05:11+00:00"
     }
   }
 }
