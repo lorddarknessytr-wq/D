@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T22:05:05+00:00",
+  "updated_at": "2026-12-16T22:05:11+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797442500",
-      "time": "2026-12-16T17:35:16+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-16 18:35 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797446100,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "46a42bfd98e1404ea4a4775c04876a6f",
       "time": "2026-12-16T17:35:49+00:00",
@@ -1830,6 +1819,18 @@
       "percent": 33,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b3eca55dbb265ae8b0017dadaf9ae87f:1:runflare_download:37",
+      "time": "2026-12-16T22:05:10+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 37%",
+      "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f",
+      "title": "خونه دارک غیر قابل وروده!!",
+      "stage": "runflare_download",
+      "percent": 37,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2725,18 +2726,18 @@
       "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f",
       "title": "خونه دارک غیر قابل وروده!!",
       "stage": "runflare_download",
-      "percent": 33,
-      "message": "دریافت فایل آماده از GitHub: 33%",
+      "percent": 37,
+      "message": "دریافت فایل آماده از GitHub: 37%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 33,
-          "message": "دریافت فایل آماده از GitHub: 33%",
-          "updated_at": "2026-12-16T22:05:05+00:00"
+          "percent": 37,
+          "message": "دریافت فایل آماده از GitHub: 37%",
+          "updated_at": "2026-12-16T22:05:10+00:00"
         }
       },
-      "updated_at": "2026-12-16T22:05:05+00:00"
+      "updated_at": "2026-12-16T22:05:10+00:00"
     }
   }
 }
