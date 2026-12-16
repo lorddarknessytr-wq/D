@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:02:12+00:00",
+  "updated_at": "2026-12-16T00:02:17+00:00",
   "events": [
-    {
-      "id": "f59056064f5a58deb0739ee595d7c355",
-      "time": "2026-12-15T23:06:03+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b21c7b2c4bd8cd37ef7ea2f قطعی شد. سهم این صفحه: 3/۸ در ۶ ساعت؛ باقی‌مانده: 9/۸.",
-      "title": "نباید اینطوری میشد!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/el9aVQm1UA8.mp4",
-      "rubino_url": "https://rubika.ir/post/MronraTJMJ",
-      "date": "2026-12-15T23:05:50+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=el9aVQm1UA8",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b21c7b2c4bd8cd37ef7ea2f",
-      "youtube_id": "el9aVQm1UA8",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 3,
-      "remaining_uploads_6h": 9,
-      "next_upload_slot_at": null,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b21c7b2c4bd8cd37ef7ea2f",
-      "verification_method": "profile_feed",
-      "job_id": "a4a4fa166523578e953552250765f3ef"
-    },
     {
       "id": "manual-recovery-2b416601393041aa8cc91f3dd4489353",
       "time": "2026-12-15T23:06:35+00:00",
@@ -1819,6 +1792,18 @@
       "percent": 43,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cf2bbb88c1d35f5c94761dd98303bdfe:1:runflare_download:45",
+      "time": "2026-12-16T00:02:17+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 45%",
+      "job_id": "cf2bbb88c1d35f5c94761dd98303bdfe",
+      "title": "ماینکرفت بدون راه رفتن؟!",
+      "stage": "runflare_download",
+      "percent": 45,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2011,18 +1996,18 @@
       "job_id": "cf2bbb88c1d35f5c94761dd98303bdfe",
       "title": "ماینکرفت بدون راه رفتن؟!",
       "stage": "runflare_download",
-      "percent": 43,
-      "message": "دریافت فایل آماده از GitHub: 43%",
+      "percent": 45,
+      "message": "دریافت فایل آماده از GitHub: 45%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 43,
-          "message": "دریافت فایل آماده از GitHub: 43%",
-          "updated_at": "2026-12-16T00:02:12+00:00"
+          "percent": 45,
+          "message": "دریافت فایل آماده از GitHub: 45%",
+          "updated_at": "2026-12-16T00:02:17+00:00"
         }
       },
-      "updated_at": "2026-12-16T00:02:12+00:00"
+      "updated_at": "2026-12-16T00:02:17+00:00"
     }
   }
 }
