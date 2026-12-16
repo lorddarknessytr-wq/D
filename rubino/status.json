@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T02:13:09+00:00",
+  "updated_at": "2026-12-16T02:13:39+00:00",
   "events": [
-    {
-      "id": "progress:5e9549edc4c25a1780c225f060be79a4:1:complete:100",
-      "time": "2026-12-16T01:05:52+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "5e9549edc4c25a1780c225f060be79a4",
-      "title": "بدرد بخور ترین کار در تاریخ ماینکرفت!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "dba098d770a25722853fbdb5b77bd1c9",
       "time": "2026-12-16T01:05:57+00:00",
@@ -1915,6 +1903,19 @@
     {
       "id": "c1d5274bc215419da3a32137afa28d95",
       "time": "2026-12-16T02:13:09+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-16 03:10 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797390653,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 8,
+      "window_seconds": 21600
+    },
+    {
+      "id": "3f52a8451a9e4387b3d4d958b3ac64eb",
+      "time": "2026-12-16T02:13:39+00:00",
       "type": "paused",
       "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-16 03:10 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
       "rubino": "@topplayer_asli",
