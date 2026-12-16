@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T13:14:59+00:00",
+  "updated_at": "2026-12-16T13:15:25+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -909,7 +909,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "a1c8953c41c95d26a1ea3386121e3bc8": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-16T13:12:08+00:00",
       "event_key": "a1c8953c41c95d26a1ea3386121e3bc8",
       "account_id": "de74cf61db",
@@ -918,7 +918,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=lv1lBA-Zq48",
       "final_caption": "مگس از کوزه آزاد شد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-16T13:12:09+00:00",
+      "updated_at": "2026-12-16T13:15:25+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/lv1lBA-Zq48.mp4",
@@ -926,7 +926,36 @@
       "sha256": "c78a049c0ebc9bd0810d6de4b2f29c559acd8e22e9a254e312af9e95cf2c0caa",
       "size_bytes": 32541035,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "مگس از کوزه آزاد شد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b21bcd894382cf967a767de",
+        "6b21c13766e3cea599a83484",
+        "6b21c7b2c4bd8cd37ef7ea2f",
+        "6b21cfd812795893d75a6afb",
+        "6b21d5f6767d591b2307d222",
+        "6b21d7a7767d591b2307db62",
+        "6b21d981767d591b2307e2f0",
+        "6b21dbb44345fe59f70352fe",
+        "6b21dce7767d591b2307fb0b",
+        "6b21debc0da71157f20102e5",
+        "6b21e1623deb322faefa7c08",
+        "6b21e3caf5f29f10a2fc6ee0",
+        "6b21f30af1605d4226c5f309",
+        "6b22705d544a892edf6b7d58",
+        "6b227fdb544a892edf6b7d85"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-16T13:15:25+00:00",
+      "publish_started_epoch": 1797426925.8096504,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-16T13:15:25+00:00",
+      "reservation_key": "topplayer_asli:lv1lBA-Zq48"
     }
   },
   "channels": {},
@@ -1413,6 +1442,17 @@
       "rubino_url": "https://rubika.ir/post/PdWhpjvcUJ",
       "publish_mode": "post",
       "verified_at": "2026-12-16T12:11:32+00:00"
+    },
+    "topplayer_asli:lv1lBA-Zq48": {
+      "job_id": "a1c8953c41c95d26a1ea3386121e3bc8",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "lv1lBA-Zq48",
+      "title": "مگس از کوزه آزاد شد!",
+      "caption_hash": "69a6e58f07b4c4858a469458e5892441e4c7e0c9ea564fd8eda81a77b655bcac",
+      "sha256": "c78a049c0ebc9bd0810d6de4b2f29c559acd8e22e9a254e312af9e95cf2c0caa",
+      "status": "publishing",
+      "updated_at": "2026-12-16T13:15:25+00:00"
     }
   },
   "applied_recovery_actions": [
