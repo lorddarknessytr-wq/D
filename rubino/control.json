@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T04:17:41+00:00",
+  "updated_at": "2026-12-16T04:21:35+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -680,8 +680,8 @@
       "publish_mode": "post",
       "upload_date": "",
       "created_at": "2026-12-15T22:15:12+00:00",
-      "prepare_attempts": 2,
-      "retry_after": 1797394563,
+      "prepare_attempts": 3,
+      "retry_after": 1797395615,
       "prepare_error": "DownloadError: ERROR: [youtube] DyxuTS7tfFw: Video unavailable. This content isn’t available."
     },
     {
