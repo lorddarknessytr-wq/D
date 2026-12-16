@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T22:05:15+00:00",
+  "updated_at": "2026-12-16T22:05:21+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797446106",
-      "time": "2026-12-16T18:35:07+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:5232518689db5f9f8ca3b8cbd9550fa0:1:runflare_download:0",
       "time": "2026-12-16T18:46:27+00:00",
@@ -1830,6 +1822,18 @@
       "percent": 40,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b3eca55dbb265ae8b0017dadaf9ae87f:1:runflare_download:43",
+      "time": "2026-12-16T22:05:21+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 43%",
+      "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f",
+      "title": "خونه دارک غیر قابل وروده!!",
+      "stage": "runflare_download",
+      "percent": 43,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2725,18 +2729,18 @@
       "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f",
       "title": "خونه دارک غیر قابل وروده!!",
       "stage": "runflare_download",
-      "percent": 40,
-      "message": "دریافت فایل آماده از GitHub: 40%",
+      "percent": 43,
+      "message": "دریافت فایل آماده از GitHub: 43%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 40,
-          "message": "دریافت فایل آماده از GitHub: 40%",
-          "updated_at": "2026-12-16T22:05:15+00:00"
+          "percent": 43,
+          "message": "دریافت فایل آماده از GitHub: 43%",
+          "updated_at": "2026-12-16T22:05:21+00:00"
         }
       },
-      "updated_at": "2026-12-16T22:05:15+00:00"
+      "updated_at": "2026-12-16T22:05:21+00:00"
     }
   }
 }
