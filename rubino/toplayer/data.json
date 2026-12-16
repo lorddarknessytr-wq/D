@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-16T13:19:53+00:00",
+  "updated_at": "2026-12-16T14:22:45+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -444,6 +444,32 @@
       "size_bytes": 31660316,
       "sha256": "845f1c6fef03f34a55f25033843d37dbfd9fc95c67e6288ef823a8e13c003793",
       "job_id": "7b4c6ca0c0a85ff1a3f07334116fa6c6"
+    },
+    {
+      "youtube_id": "JvkIOaYnV_s",
+      "file": "downloads/rubino/toplayer/JvkIOaYnV_s.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/JvkIOaYnV_s.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/JvkIOaYnV_s.mp4",
+      "title": "دارک واقعا بهترین پلیر ماینکرفته؟!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "دارک واقعا بهترین پلیر ماینکرفته؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-16T14:22:45+00:00",
+      "upload_date": "20260626",
+      "upload_timestamp": 1782474713,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=JvkIOaYnV_s",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 36,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 25124622,
+      "sha256": "2e5429e7008d9267a7fc7f67636c1a8388c47d2a6e35f9f010e5e809712b7073",
+      "job_id": "79ed168fd0f358bc8d8668cc00e47362"
     }
   ]
 }
