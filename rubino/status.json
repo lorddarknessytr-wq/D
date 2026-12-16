@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T18:48:09+00:00",
+  "updated_at": "2026-12-16T18:48:15+00:00",
   "events": [
-    {
-      "id": "progress:7b4c6ca0c0a85ff1a3f07334116fa6c6:1:complete:100",
-      "time": "2026-12-16T14:21:09+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "7b4c6ca0c0a85ff1a3f07334116fa6c6",
-      "title": "دارک داستان تعریف کرد؟!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "6c5918c03b1856c6abdc4c41c48274cb",
       "time": "2026-12-16T14:21:14+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 44,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:5232518689db5f9f8ca3b8cbd9550fa0:1:runflare_download:47",
+      "time": "2026-12-16T18:48:15+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 47%",
+      "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
+      "title": "معما برای مگس و دارک",
+      "stage": "runflare_download",
+      "percent": 47,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2629,18 +2629,18 @@
       "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
       "title": "معما برای مگس و دارک",
       "stage": "runflare_download",
-      "percent": 44,
-      "message": "دریافت فایل آماده از GitHub: 44%",
+      "percent": 47,
+      "message": "دریافت فایل آماده از GitHub: 47%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 44,
-          "message": "دریافت فایل آماده از GitHub: 44%",
-          "updated_at": "2026-12-16T18:48:09+00:00"
+          "percent": 47,
+          "message": "دریافت فایل آماده از GitHub: 47%",
+          "updated_at": "2026-12-16T18:48:15+00:00"
         }
       },
-      "updated_at": "2026-12-16T18:48:09+00:00"
+      "updated_at": "2026-12-16T18:48:15+00:00"
     }
   }
 }
