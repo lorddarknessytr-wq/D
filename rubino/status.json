@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T21:04:30+00:00",
+  "updated_at": "2026-12-16T22:03:58+00:00",
   "events": [
-    {
-      "id": "progress:5ecf39836f5a5da7b22685d9486b3ca6:1:runflare_download:99",
-      "time": "2026-12-16T17:33:29+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 99%",
-      "job_id": "5ecf39836f5a5da7b22685d9486b3ca6",
-      "title": "مگس چرا یهو نابغه شد!",
-      "stage": "runflare_download",
-      "percent": 99,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:5ecf39836f5a5da7b22685d9486b3ca6:1:runflare_download:100",
       "time": "2026-12-16T17:33:34+00:00",
@@ -1849,6 +1837,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797458637",
+      "time": "2026-12-16T22:03:58+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
