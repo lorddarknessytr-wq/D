@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T11:03:42+00:00",
+  "updated_at": "2026-12-16T11:03:47+00:00",
   "events": [
-    {
-      "id": "b3b3884bcd4244c580a3b45b90cc9715",
-      "time": "2026-12-16T01:41:13+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 12/12 انتشار موفق در 12 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-16 10:19 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797416374,
-      "successful_uploads": 12,
-      "remaining_uploads": 0,
-      "window_limit": 8,
-      "window_seconds": 21600
-    },
     {
       "id": "ac3a399d31de4871acfb111172fe372b",
       "time": "2026-12-16T01:41:44+00:00",
@@ -1874,6 +1861,18 @@
       "percent": 91,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:78bdf2b0d98d5d779b5e09e9b32d0b21:1:runflare_download:94",
+      "time": "2026-12-16T11:03:47+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 94%",
+      "job_id": "78bdf2b0d98d5d779b5e09e9b32d0b21",
+      "title": "آيا دارک باهوشه یا نه؟!",
+      "stage": "runflare_download",
+      "percent": 94,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2399,18 +2398,18 @@
       "job_id": "78bdf2b0d98d5d779b5e09e9b32d0b21",
       "title": "آيا دارک باهوشه یا نه؟!",
       "stage": "runflare_download",
-      "percent": 91,
-      "message": "دریافت فایل آماده از GitHub: 91%",
+      "percent": 94,
+      "message": "دریافت فایل آماده از GitHub: 94%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 91,
-          "message": "دریافت فایل آماده از GitHub: 91%",
-          "updated_at": "2026-12-16T11:03:42+00:00"
+          "percent": 94,
+          "message": "دریافت فایل آماده از GitHub: 94%",
+          "updated_at": "2026-12-16T11:03:47+00:00"
         }
       },
-      "updated_at": "2026-12-16T11:03:42+00:00"
+      "updated_at": "2026-12-16T11:03:47+00:00"
     }
   }
 }
