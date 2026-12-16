@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T00:36:05+00:00",
+  "updated_at": "2026-12-16T00:36:13+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 8,
@@ -514,7 +514,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "8357d49ddb96527d997ecd4278141f76": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-16T00:33:20+00:00",
       "event_key": "8357d49ddb96527d997ecd4278141f76",
       "account_id": "de74cf61db",
@@ -523,7 +523,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=ssOOm3kPrZU",
       "final_caption": "داری اشتباه میکنی!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-16T00:35:37+00:00",
+      "updated_at": "2026-12-16T00:36:13+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/ssOOm3kPrZU.mp4",
@@ -556,7 +556,13 @@
       "reservation_key": "topplayer_asli:ssOOm3kPrZU",
       "publish_response_at": "2026-12-16T00:35:51+00:00",
       "verification_last_check_epoch": 1797381365.04584,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b21dce7767d591b2307fb0b",
+      "rubino_url": "https://rubika.ir/post/EfzlHmGECr",
+      "verified_after_response": true,
+      "verified_at": "2026-12-16T00:36:13+00:00",
+      "verified_item_id": "6b21dce7767d591b2307fb0b",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -694,6 +700,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/aqFCnSFjWr",
       "verified_at": "2026-12-16T00:31:07+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:ssOOm3kPrZU": {
+      "job_id": "8357d49ddb96527d997ecd4278141f76",
+      "verified_item_id": "6b21dce7767d591b2307fb0b",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/EfzlHmGECr",
+      "verified_at": "2026-12-16T00:36:13+00:00"
+    },
+    "topplayer_asli:ssOOm3kPrZU": {
+      "job_id": "8357d49ddb96527d997ecd4278141f76",
+      "verified_item_id": "6b21dce7767d591b2307fb0b",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/EfzlHmGECr",
+      "verified_at": "2026-12-16T00:36:13+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -842,8 +863,12 @@
       "title": "داری اشتباه میکنی!!",
       "caption_hash": "358a5b9e910cd6e7685c7edfb1bf1b47366198d9da27e0b43ebddb869a6b08d3",
       "sha256": "2ec7189711e23e50bc90eefaf6a42aa9c79cc948a4515d3937182c8a10422779",
-      "status": "publishing",
-      "updated_at": "2026-12-16T00:35:37+00:00"
+      "status": "published",
+      "updated_at": "2026-12-16T00:36:13+00:00",
+      "verified_item_id": "6b21dce7767d591b2307fb0b",
+      "rubino_url": "https://rubika.ir/post/EfzlHmGECr",
+      "publish_mode": "post",
+      "verified_at": "2026-12-16T00:36:13+00:00"
     }
   },
   "applied_recovery_actions": [
