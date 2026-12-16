@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T14:16:39+00:00",
+  "updated_at": "2026-12-16T14:16:45+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -969,6 +969,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "7b4c6ca0c0a85ff1a3f07334116fa6c6": {
+      "status": "downloading",
+      "created_at": "2026-12-16T14:16:44+00:00",
+      "event_key": "7b4c6ca0c0a85ff1a3f07334116fa6c6",
+      "account_id": "de74cf61db",
+      "youtube_id": "RlUO6pVdbD8",
+      "title": "دارک داستان تعریف کرد؟!",
+      "youtube_url": "https://www.youtube.com/watch?v=RlUO6pVdbD8",
+      "final_caption": "دارک داستان تعریف کرد؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-16T14:16:45+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
