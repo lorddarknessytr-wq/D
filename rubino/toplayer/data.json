@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-16T22:16:11+00:00",
+  "updated_at": "2026-12-16T23:20:22+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -652,6 +652,32 @@
       "size_bytes": 27133193,
       "sha256": "2e5d58965f217266221cd9a145f615db47274f61aafa2f33d42daa35ddcc3245",
       "job_id": "09ff9edb92c75849bc82971b9aafba09"
+    },
+    {
+      "youtube_id": "CGOb40cNvEQ",
+      "file": "downloads/rubino/toplayer/CGOb40cNvEQ.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/CGOb40cNvEQ.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/CGOb40cNvEQ.mp4",
+      "title": "وریتی vs دارک",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "وریتی vs دارک\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-16T23:20:22+00:00",
+      "upload_date": "20260705",
+      "upload_timestamp": 1783251856,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=CGOb40cNvEQ",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 59,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 39800964,
+      "sha256": "6491788881e8243500650bbddb2ec42e5b7d9c21995060432f8e43d5af13c89e",
+      "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab"
     }
   ]
 }
