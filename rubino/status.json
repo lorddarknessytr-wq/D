@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T15:21:52+00:00",
+  "updated_at": "2026-12-16T15:21:57+00:00",
   "events": [
-    {
-      "id": "9a14e23e53675472a4190d944fd5de8e",
-      "time": "2026-12-16T11:05:49+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b22705d544a892edf6b7d58 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "آيا دارک باهوشه یا نه؟!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/XS8Wy0YAKVw.mp4",
-      "rubino_url": "https://rubika.ir/post/DuYEWfOjEN",
-      "date": "2026-12-16T11:05:35+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=XS8Wy0YAKVw",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b22705d544a892edf6b7d58",
-      "youtube_id": "XS8Wy0YAKVw",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797422739,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b22705d544a892edf6b7d58",
-      "verification_method": "profile_feed",
-      "job_id": "78bdf2b0d98d5d779b5e09e9b32d0b21"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797419139",
       "time": "2026-12-16T11:05:54+00:00",
@@ -1845,6 +1818,18 @@
       "percent": 16,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:79ed168fd0f358bc8d8668cc00e47362:1:runflare_download:20",
+      "time": "2026-12-16T15:21:57+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 20%",
+      "job_id": "79ed168fd0f358bc8d8668cc00e47362",
+      "title": "دارک واقعا بهترین پلیر ماینکرفته؟!",
+      "stage": "runflare_download",
+      "percent": 20,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2518,18 +2503,18 @@
       "job_id": "79ed168fd0f358bc8d8668cc00e47362",
       "title": "دارک واقعا بهترین پلیر ماینکرفته؟!",
       "stage": "runflare_download",
-      "percent": 16,
-      "message": "دریافت فایل آماده از GitHub: 16%",
+      "percent": 20,
+      "message": "دریافت فایل آماده از GitHub: 20%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 16,
-          "message": "دریافت فایل آماده از GitHub: 16%",
-          "updated_at": "2026-12-16T15:21:52+00:00"
+          "percent": 20,
+          "message": "دریافت فایل آماده از GitHub: 20%",
+          "updated_at": "2026-12-16T15:21:57+00:00"
         }
       },
-      "updated_at": "2026-12-16T15:21:52+00:00"
+      "updated_at": "2026-12-16T15:21:57+00:00"
     }
   }
 }
