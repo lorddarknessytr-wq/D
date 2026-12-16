@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T12:32:54+00:00",
+  "updated_at": "2026-12-16T12:35:11+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -17,7 +17,8 @@
       "settings": {
         "quality": 1920,
         "format": "Reels",
-        "publish_mode": "post"
+        "publish_mode": "post",
+        "channel_post_mode": "reply"
       },
       "channels": [
         {
