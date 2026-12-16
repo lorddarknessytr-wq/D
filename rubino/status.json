@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T22:04:55+00:00",
+  "updated_at": "2026-12-16T22:04:59+00:00",
   "events": [
-    {
-      "id": "progress:5ecf39836f5a5da7b22685d9486b3ca6:1:complete:100",
-      "time": "2026-12-16T17:35:05+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "5ecf39836f5a5da7b22685d9486b3ca6",
-      "title": "مگس چرا یهو نابغه شد!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "1d1766bddaba5e2e9c1065e50b16fc1a",
       "time": "2026-12-16T17:35:11+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 27,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b3eca55dbb265ae8b0017dadaf9ae87f:1:runflare_download:30",
+      "time": "2026-12-16T22:04:59+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 30%",
+      "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f",
+      "title": "خونه دارک غیر قابل وروده!!",
+      "stage": "runflare_download",
+      "percent": 30,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2740,18 +2740,18 @@
       "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f",
       "title": "خونه دارک غیر قابل وروده!!",
       "stage": "runflare_download",
-      "percent": 27,
-      "message": "دریافت فایل آماده از GitHub: 27%",
+      "percent": 30,
+      "message": "دریافت فایل آماده از GitHub: 30%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 27,
-          "message": "دریافت فایل آماده از GitHub: 27%",
-          "updated_at": "2026-12-16T22:04:55+00:00"
+          "percent": 30,
+          "message": "دریافت فایل آماده از GitHub: 30%",
+          "updated_at": "2026-12-16T22:04:59+00:00"
         }
       },
-      "updated_at": "2026-12-16T22:04:55+00:00"
+      "updated_at": "2026-12-16T22:04:59+00:00"
     }
   }
 }
