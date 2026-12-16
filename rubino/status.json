@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T02:11:02+00:00",
+  "updated_at": "2026-12-16T02:11:07+00:00",
   "events": [
-    {
-      "id": "progress:5e9549edc4c25a1780c225f060be79a4:1:rubino_upload:0",
-      "time": "2026-12-16T01:05:00+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "5e9549edc4c25a1780c225f060be79a4",
-      "title": "بدرد بخور ترین کار در تاریخ ماینکرفت!",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:5e9549edc4c25a1780c225f060be79a4:1:rubino_upload:100",
       "time": "2026-12-16T01:05:18+00:00",
@@ -1921,6 +1909,17 @@
       "verified_item_id": "6b21f30af1605d4226c5f309",
       "verification_method": "profile_feed",
       "job_id": "75197023e877524ea9c86b17649b33b8"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797387053",
+      "time": "2026-12-16T02:11:07+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-16 03:10 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797390653,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
