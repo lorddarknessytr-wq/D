@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T23:59:57+00:00",
+  "updated_at": "2026-12-16T00:05:05+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 4,
@@ -310,7 +310,14 @@
       "final_caption": "ماینکرفت بدون راه رفتن؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-15T23:59:57+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/O2qeurw8O4I.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/O2qeurw8O4I.mp4",
+      "sha256": "161178782844aa9cee3b1bc09d55dd3444bd7504c553f9866bf161833835ed94",
+      "size_bytes": 60375950,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
