@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T18:46:54+00:00",
+  "updated_at": "2026-12-16T18:46:59+00:00",
   "events": [
-    {
-      "id": "progress:7b4c6ca0c0a85ff1a3f07334116fa6c6:1:runflare_download:89",
-      "time": "2026-12-16T14:19:12+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 89%",
-      "job_id": "7b4c6ca0c0a85ff1a3f07334116fa6c6",
-      "title": "دارک داستان تعریف کرد؟!",
-      "stage": "runflare_download",
-      "percent": 89,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7b4c6ca0c0a85ff1a3f07334116fa6c6:1:runflare_download:92",
       "time": "2026-12-16T14:19:17+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 11,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:5232518689db5f9f8ca3b8cbd9550fa0:1:runflare_download:13",
+      "time": "2026-12-16T18:46:59+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 13%",
+      "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
+      "title": "معما برای مگس و دارک",
+      "stage": "runflare_download",
+      "percent": 13,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2629,18 +2629,18 @@
       "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
       "title": "معما برای مگس و دارک",
       "stage": "runflare_download",
-      "percent": 11,
-      "message": "دریافت فایل آماده از GitHub: 11%",
+      "percent": 13,
+      "message": "دریافت فایل آماده از GitHub: 13%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 11,
-          "message": "دریافت فایل آماده از GitHub: 11%",
-          "updated_at": "2026-12-16T18:46:54+00:00"
+          "percent": 13,
+          "message": "دریافت فایل آماده از GitHub: 13%",
+          "updated_at": "2026-12-16T18:46:59+00:00"
         }
       },
-      "updated_at": "2026-12-16T18:46:54+00:00"
+      "updated_at": "2026-12-16T18:46:59+00:00"
     }
   }
 }
