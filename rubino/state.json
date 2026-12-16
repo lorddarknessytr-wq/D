@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T22:07:00+00:00",
+  "updated_at": "2026-12-16T22:07:28+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1433,7 +1433,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "b3eca55dbb265ae8b0017dadaf9ae87f": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-16T22:04:05+00:00",
       "event_key": "b3eca55dbb265ae8b0017dadaf9ae87f",
       "account_id": "de74cf61db",
@@ -1442,7 +1442,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=4T013-FrzqQ",
       "final_caption": "خونه دارک غیر قابل وروده!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-16T22:04:06+00:00",
+      "updated_at": "2026-12-16T22:07:28+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/4T013-FrzqQ.mp4",
@@ -1450,7 +1450,44 @@
       "sha256": "64efb1e7b55da9ac37ef2afba824cd8cdfc71316186d7b65792c85a582ffdd98",
       "size_bytes": 31059053,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "خونه دارک غیر قابل وروده!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b21bcd894382cf967a767de",
+        "6b21c13766e3cea599a83484",
+        "6b21c7b2c4bd8cd37ef7ea2f",
+        "6b21cfd812795893d75a6afb",
+        "6b21d5f6767d591b2307d222",
+        "6b21d7a7767d591b2307db62",
+        "6b21d981767d591b2307e2f0",
+        "6b21dbb44345fe59f70352fe",
+        "6b21dce7767d591b2307fb0b",
+        "6b21debc0da71157f20102e5",
+        "6b21e1623deb322faefa7c08",
+        "6b21e3caf5f29f10a2fc6ee0",
+        "6b21f30af1605d4226c5f309",
+        "6b22705d544a892edf6b7d58",
+        "6b227fdb544a892edf6b7d85",
+        "6b228f05544a892edf6b7dc9",
+        "6b229e26544a892edf6b7dd7",
+        "6b22ad40e4aa8a2a9d6b7e0e",
+        "6b22bc56544a892edf6b7df9",
+        "6b22cba01f9d36818b6b7d77",
+        "6b22dd9c544a892edf6b7e06",
+        "6b22ed07544a892edf6b7e14",
+        "6b22fc6e544a892edf6b7e1f"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-16T22:07:28+00:00",
+      "publish_started_epoch": 1797458848.0471191,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-16T22:07:28+00:00",
+      "reservation_key": "topplayer_asli:4T013-FrzqQ"
     }
   },
   "channels": {},
@@ -2177,6 +2214,17 @@
       "rubino_url": "https://rubika.ir/post/cyEXdtWyOZ",
       "publish_mode": "post",
       "verified_at": "2026-12-16T21:03:21+00:00"
+    },
+    "topplayer_asli:4T013-FrzqQ": {
+      "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "4T013-FrzqQ",
+      "title": "خونه دارک غیر قابل وروده!!",
+      "caption_hash": "5051103f43b122dbe4e8267986dd9dd21293bf58a7f709d74d1e89784bcd13ef",
+      "sha256": "64efb1e7b55da9ac37ef2afba824cd8cdfc71316186d7b65792c85a582ffdd98",
+      "status": "publishing",
+      "updated_at": "2026-12-16T22:07:28+00:00"
     }
   },
   "applied_recovery_actions": [
