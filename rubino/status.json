@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:44:20+00:00",
+  "updated_at": "2026-12-16T00:44:24+00:00",
   "events": [
-    {
-      "id": "progress:8c915688aa0a5c78935b84c19c3872ce:1:runflare_download:34",
-      "time": "2026-12-16T00:18:04+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 34%",
-      "job_id": "8c915688aa0a5c78935b84c19c3872ce",
-      "title": "بیس مخفی مگس!",
-      "stage": "runflare_download",
-      "percent": 34,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8c915688aa0a5c78935b84c19c3872ce:1:runflare_download:38",
       "time": "2026-12-16T00:18:09+00:00",
@@ -1846,6 +1834,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "87966a6ea7015da8bb0097009b09064e",
+      "time": "2026-12-16T00:44:24+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b21debc0da71157f20102e5 قطعی شد. سهم این صفحه: 10/12 در 12 ساعت؛ باقی‌مانده: 2.",
+      "title": "مگس کوشته شد!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/wO_VH6hQQ8U.mp4",
+      "rubino_url": "https://rubika.ir/post/miMbicppIB",
+      "date": "2026-12-16T00:44:12+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=wO_VH6hQQ8U",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b21debc0da71157f20102e5",
+      "youtube_id": "wO_VH6hQQ8U",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 10,
+      "remaining_uploads_6h": 2,
+      "next_upload_slot_at": null,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b21debc0da71157f20102e5",
+      "verification_method": "profile_feed",
+      "job_id": "29f0c045faf05c5fb3ffd9c33fdf061c"
     }
   ],
   "progress": {
