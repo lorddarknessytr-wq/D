@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:17:19+00:00",
+  "updated_at": "2026-12-16T00:17:24+00:00",
   "events": [
-    {
-      "id": "progress:cd910a1b44335806b8dd31ed9029152d:3:runflare_download:94",
-      "time": "2026-12-15T23:33:27+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 94%",
-      "job_id": "cd910a1b44335806b8dd31ed9029152d",
-      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
-      "stage": "runflare_download",
-      "percent": 94,
-      "attempt": 3,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:cd910a1b44335806b8dd31ed9029152d:3:runflare_download:97",
       "time": "2026-12-15T23:33:32+00:00",
@@ -1838,6 +1826,18 @@
       "percent": 3,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:8c915688aa0a5c78935b84c19c3872ce:1:runflare_download:6",
+      "time": "2026-12-16T00:17:24+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 6%",
+      "job_id": "8c915688aa0a5c78935b84c19c3872ce",
+      "title": "بیس مخفی مگس!",
+      "stage": "runflare_download",
+      "percent": 6,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2104,18 +2104,18 @@
       "job_id": "8c915688aa0a5c78935b84c19c3872ce",
       "title": "بیس مخفی مگس!",
       "stage": "runflare_download",
-      "percent": 3,
-      "message": "دریافت فایل آماده از GitHub: 3%",
+      "percent": 6,
+      "message": "دریافت فایل آماده از GitHub: 6%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 3,
-          "message": "دریافت فایل آماده از GitHub: 3%",
-          "updated_at": "2026-12-16T00:17:19+00:00"
+          "percent": 6,
+          "message": "دریافت فایل آماده از GitHub: 6%",
+          "updated_at": "2026-12-16T00:17:24+00:00"
         }
       },
-      "updated_at": "2026-12-16T00:17:19+00:00"
+      "updated_at": "2026-12-16T00:17:24+00:00"
     }
   }
 }
