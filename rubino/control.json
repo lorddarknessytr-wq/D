@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T08:08:06+00:00",
+  "updated_at": "2026-12-16T08:12:38+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -717,9 +717,9 @@
       "publish_mode": "post",
       "upload_date": "",
       "created_at": "2026-12-15T22:15:12+00:00",
-      "prepare_attempts": 6,
-      "retry_after": 1797408297,
-      "prepare_error": "DownloadError: ERROR: [youtube] HC7JFlKP0ZE: Video unavailable. This content isn’t available."
+      "prepare_attempts": 7,
+      "retry_after": 1797411638,
+      "prepare_error": "DownloadError: ERROR: [youtube] HC7JFlKP0ZE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
     },
     {
       "id": "5c4aa000abc550da9fe0381a21e1867a",
