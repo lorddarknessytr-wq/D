@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T19:58:54+00:00",
+  "updated_at": "2026-12-16T20:58:06+00:00",
   "events": [
-    {
-      "id": "progress:0a170412341f5b309cb75e0be5842390:1:rubino_upload:100",
-      "time": "2026-12-16T16:29:16+00:00",
-      "type": "progress",
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-      "job_id": "0a170412341f5b309cb75e0be5842390",
-      "title": "باید سریع این کارو انجام بدی!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:0a170412341f5b309cb75e0be5842390:1:rubino_verify:0",
       "time": "2026-12-16T16:29:21+00:00",
@@ -1849,6 +1837,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797454685",
+      "time": "2026-12-16T20:58:06+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
