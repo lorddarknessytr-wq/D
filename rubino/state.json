@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T19:57:21+00:00",
+  "updated_at": "2026-12-16T19:57:31+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1296,7 +1296,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "ef7150eb38ad5b07a802facad62f7c6a": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-16T19:52:15+00:00",
       "event_key": "ef7150eb38ad5b07a802facad62f7c6a",
       "account_id": "de74cf61db",
@@ -1305,7 +1305,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=IDDCRJDFvZQ",
       "final_caption": "کار همه موجودات تمومه!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-16T19:56:28+00:00",
+      "updated_at": "2026-12-16T19:57:31+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/IDDCRJDFvZQ.mp4",
@@ -1351,7 +1351,13 @@
       "reservation_key": "topplayer_asli:IDDCRJDFvZQ",
       "publish_response_at": "2026-12-16T19:56:56+00:00",
       "verification_last_check_epoch": 1797451041.0503182,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b22ed07544a892edf6b7e14",
+      "rubino_url": "https://rubika.ir/post/hYUtqpizew",
+      "verified_after_response": true,
+      "verified_at": "2026-12-16T19:57:31+00:00",
+      "verified_item_id": "6b22ed07544a892edf6b7e14",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -1684,6 +1690,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/vmJYSrRdnm",
       "verified_at": "2026-12-16T18:51:40+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:IDDCRJDFvZQ": {
+      "job_id": "ef7150eb38ad5b07a802facad62f7c6a",
+      "verified_item_id": "6b22ed07544a892edf6b7e14",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/hYUtqpizew",
+      "verified_at": "2026-12-16T19:57:31+00:00"
+    },
+    "topplayer_asli:IDDCRJDFvZQ": {
+      "job_id": "ef7150eb38ad5b07a802facad62f7c6a",
+      "verified_item_id": "6b22ed07544a892edf6b7e14",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/hYUtqpizew",
+      "verified_at": "2026-12-16T19:57:31+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -2027,8 +2048,12 @@
       "title": "کار همه موجودات تمومه!",
       "caption_hash": "e3abcee87518cca4e6ea5cd6ee32300df59dbbb112da85d5e4e63d00770d172d",
       "sha256": "492ce4bac4b0d5f2e1fedcdc48ee5fdfe8ddc7fe075246a468565edd4a10d57c",
-      "status": "publishing",
-      "updated_at": "2026-12-16T19:56:28+00:00"
+      "status": "published",
+      "updated_at": "2026-12-16T19:57:31+00:00",
+      "verified_item_id": "6b22ed07544a892edf6b7e14",
+      "rubino_url": "https://rubika.ir/post/hYUtqpizew",
+      "publish_mode": "post",
+      "verified_at": "2026-12-16T19:57:31+00:00"
     }
   },
   "applied_recovery_actions": [
