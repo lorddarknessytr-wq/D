@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T00:06:59+00:00",
+  "updated_at": "2026-12-16T00:09:10+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 5,
@@ -350,6 +350,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "eb595620d6165c15b75c887f37f90f7b": {
+      "status": "downloading",
+      "created_at": "2026-12-16T00:09:10+00:00",
+      "event_key": "eb595620d6165c15b75c887f37f90f7b",
+      "account_id": "de74cf61db",
+      "youtube_id": "PIqJSZhzCt0",
+      "title": "هیچکس وارد خونه مگس نمیشه!",
+      "youtube_url": "https://www.youtube.com/watch?v=PIqJSZhzCt0",
+      "final_caption": "هیچکس وارد خونه مگس نمیشه!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-16T00:09:10+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
