@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T18:48:15+00:00",
+  "updated_at": "2026-12-16T18:48:21+00:00",
   "events": [
-    {
-      "id": "6c5918c03b1856c6abdc4c41c48274cb",
-      "time": "2026-12-16T14:21:14+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b229e26544a892edf6b7dd7 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "دارک داستان تعریف کرد؟!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/RlUO6pVdbD8.mp4",
-      "rubino_url": "https://rubika.ir/post/MtAFqwZlVy",
-      "date": "2026-12-16T14:21:01+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=RlUO6pVdbD8",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b229e26544a892edf6b7dd7",
-      "youtube_id": "RlUO6pVdbD8",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797434464,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b229e26544a892edf6b7dd7",
-      "verification_method": "profile_feed",
-      "job_id": "7b4c6ca0c0a85ff1a3f07334116fa6c6"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797430864",
       "time": "2026-12-16T14:21:19+00:00",
@@ -1845,6 +1818,18 @@
       "percent": 47,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:5232518689db5f9f8ca3b8cbd9550fa0:1:runflare_download:49",
+      "time": "2026-12-16T18:48:21+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 49%",
+      "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
+      "title": "معما برای مگس و دارک",
+      "stage": "runflare_download",
+      "percent": 49,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2629,18 +2614,18 @@
       "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
       "title": "معما برای مگس و دارک",
       "stage": "runflare_download",
-      "percent": 47,
-      "message": "دریافت فایل آماده از GitHub: 47%",
+      "percent": 49,
+      "message": "دریافت فایل آماده از GitHub: 49%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 47,
-          "message": "دریافت فایل آماده از GitHub: 47%",
-          "updated_at": "2026-12-16T18:48:15+00:00"
+          "percent": 49,
+          "message": "دریافت فایل آماده از GitHub: 49%",
+          "updated_at": "2026-12-16T18:48:21+00:00"
         }
       },
-      "updated_at": "2026-12-16T18:48:15+00:00"
+      "updated_at": "2026-12-16T18:48:21+00:00"
     }
   }
 }
