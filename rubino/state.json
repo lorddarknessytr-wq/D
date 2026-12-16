@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T23:14:56+00:00",
+  "updated_at": "2026-12-16T23:15:04+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1525,7 +1525,6 @@
       "sha256": "2e5d58965f217266221cd9a145f615db47274f61aafa2f33d42daa35ddcc3245",
       "size_bytes": 27133193,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "مگس نباید این کارو میکرد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -1572,7 +1571,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-16T23:14:56+00:00",
       "verified_item_id": "6b231b55544a892edf6b7e39",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "f4657e144d3e5f7bb41ef3b27b083035",
+      "completion_notified": false
     }
   },
   "channels": {},
