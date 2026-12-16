@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T00:31:07+00:00",
+  "updated_at": "2026-12-16T00:31:15+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 7,
@@ -476,7 +476,6 @@
       "sha256": "5cd4c00f8f63ffe3bc6abb3e6453331161ba78b56cb3c195d13a652eaaa4453b",
       "size_bytes": 45167781,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "این ماب هیچوقت نباید اضافه میشد!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -506,7 +505,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-16T00:31:07+00:00",
       "verified_item_id": "6b21dbb44345fe59f70352fe",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "1b5dc089d3b05d85bc45b824e6720171",
+      "completion_notified": false
     }
   },
   "channels": {},
