@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T08:03:26+00:00",
+  "updated_at": "2026-12-16T08:08:06+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -805,9 +805,9 @@
       "publish_mode": "post",
       "upload_date": "",
       "created_at": "2026-12-15T22:16:45+00:00",
-      "prepare_attempts": 2,
-      "retry_after": 1797406458,
-      "prepare_error": "DownloadError: ERROR: [youtube] lv1lBA-Zq48: Video unavailable. This content isn’t available."
+      "prepare_attempts": 3,
+      "retry_after": 1797409206,
+      "prepare_error": "DownloadError: ERROR: [youtube] lv1lBA-Zq48: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
     },
     {
       "id": "7b4c6ca0c0a85ff1a3f07334116fa6c6",
