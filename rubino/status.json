@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:33:37+00:00",
+  "updated_at": "2026-12-16T00:33:42+00:00",
   "events": [
-    {
-      "id": "progress:cf2bbb88c1d35f5c94761dd98303bdfe:1:complete:100",
-      "time": "2026-12-16T00:06:51+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "cf2bbb88c1d35f5c94761dd98303bdfe",
-      "title": "ماینکرفت بدون راه رفتن؟!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "4eedf60071995d5a9329daf2336cc17b",
       "time": "2026-12-16T00:06:56+00:00",
@@ -1861,6 +1849,18 @@
       "percent": 10,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:8357d49ddb96527d997ecd4278141f76:1:runflare_download:16",
+      "time": "2026-12-16T00:33:42+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 16%",
+      "job_id": "8357d49ddb96527d997ecd4278141f76",
+      "title": "داری اشتباه میکنی!!",
+      "stage": "runflare_download",
+      "percent": 16,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2201,18 +2201,18 @@
       "job_id": "8357d49ddb96527d997ecd4278141f76",
       "title": "داری اشتباه میکنی!!",
       "stage": "runflare_download",
-      "percent": 10,
-      "message": "دریافت فایل آماده از GitHub: 10%",
+      "percent": 16,
+      "message": "دریافت فایل آماده از GitHub: 16%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 10,
-          "message": "دریافت فایل آماده از GitHub: 10%",
-          "updated_at": "2026-12-16T00:33:37+00:00"
+          "percent": 16,
+          "message": "دریافت فایل آماده از GitHub: 16%",
+          "updated_at": "2026-12-16T00:33:42+00:00"
         }
       },
-      "updated_at": "2026-12-16T00:33:37+00:00"
+      "updated_at": "2026-12-16T00:33:42+00:00"
     }
   }
 }
