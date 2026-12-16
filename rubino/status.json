@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T14:19:39+00:00",
+  "updated_at": "2026-12-16T14:19:50+00:00",
   "events": [
-    {
-      "id": "progress:78bdf2b0d98d5d779b5e09e9b32d0b21:1:runflare_download:83",
-      "time": "2026-12-16T11:03:27+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 83%",
-      "job_id": "78bdf2b0d98d5d779b5e09e9b32d0b21",
-      "title": "آيا دارک باهوشه یا نه؟!",
-      "stage": "runflare_download",
-      "percent": 83,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:78bdf2b0d98d5d779b5e09e9b32d0b21:1:runflare_download:86",
       "time": "2026-12-16T11:03:32+00:00",
@@ -1834,6 +1822,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7b4c6ca0c0a85ff1a3f07334116fa6c6:1:rubino_preflight:40",
+      "time": "2026-12-16T14:19:50+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "7b4c6ca0c0a85ff1a3f07334116fa6c6",
+      "title": "دارک داستان تعریف کرد؟!",
+      "stage": "rubino_preflight",
+      "percent": 40,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2470,8 +2470,8 @@
       "job_id": "7b4c6ca0c0a85ff1a3f07334116fa6c6",
       "title": "دارک داستان تعریف کرد؟!",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -2481,12 +2481,12 @@
           "updated_at": "2026-12-16T14:19:28+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-16T14:19:39+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-16T14:19:50+00:00"
         }
       },
-      "updated_at": "2026-12-16T14:19:39+00:00"
+      "updated_at": "2026-12-16T14:19:50+00:00"
     }
   }
 }
