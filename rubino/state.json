@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T02:09:31+00:00",
+  "updated_at": "2026-12-16T02:09:58+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -731,7 +731,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "75197023e877524ea9c86b17649b33b8": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-16T02:06:22+00:00",
       "event_key": "75197023e877524ea9c86b17649b33b8",
       "account_id": "de74cf61db",
@@ -740,7 +740,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=XVzm2H2A8s4",
       "final_caption": "هیچوقت چستو تو ماینکرفت باز نکن!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-16T02:06:22+00:00",
+      "updated_at": "2026-12-16T02:09:58+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/XVzm2H2A8s4.mp4",
@@ -748,7 +748,33 @@
       "sha256": "58dc1f26acf19a9deb306a6f461b79cefb80a566335a3cdc6b4c0ad7b503742f",
       "size_bytes": 35470631,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "هیچوقت چستو تو ماینکرفت باز نکن!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b21bcd894382cf967a767de",
+        "6b21c13766e3cea599a83484",
+        "6b21c7b2c4bd8cd37ef7ea2f",
+        "6b21cfd812795893d75a6afb",
+        "6b21d5f6767d591b2307d222",
+        "6b21d7a7767d591b2307db62",
+        "6b21d981767d591b2307e2f0",
+        "6b21dbb44345fe59f70352fe",
+        "6b21dce7767d591b2307fb0b",
+        "6b21debc0da71157f20102e5",
+        "6b21e1623deb322faefa7c08",
+        "6b21e3caf5f29f10a2fc6ee0"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-16T02:09:58+00:00",
+      "publish_started_epoch": 1797386998.5472038,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-16T02:09:58+00:00",
+      "reservation_key": "topplayer_asli:XVzm2H2A8s4"
     }
   },
   "channels": {},
@@ -1145,6 +1171,17 @@
       "rubino_url": "https://rubika.ir/post/ZdtmfXPWje",
       "publish_mode": "post",
       "verified_at": "2026-12-16T01:05:36+00:00"
+    },
+    "topplayer_asli:XVzm2H2A8s4": {
+      "job_id": "75197023e877524ea9c86b17649b33b8",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "XVzm2H2A8s4",
+      "title": "هیچوقت چستو تو ماینکرفت باز نکن!!",
+      "caption_hash": "dfb011d07360a69359a875968366a81cda55bf3883ace81fdcb9e08b49a35523",
+      "sha256": "58dc1f26acf19a9deb306a6f461b79cefb80a566335a3cdc6b4c0ad7b503742f",
+      "status": "publishing",
+      "updated_at": "2026-12-16T02:09:58+00:00"
     }
   },
   "applied_recovery_actions": [
