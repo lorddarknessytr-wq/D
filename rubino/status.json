@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T17:35:11+00:00",
+  "updated_at": "2026-12-16T17:35:16+00:00",
   "events": [
-    {
-      "id": "progress:7b4c6ca0c0a85ff1a3f07334116fa6c6:1:runflare_download:62",
-      "time": "2026-12-16T14:18:31+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 62%",
-      "job_id": "7b4c6ca0c0a85ff1a3f07334116fa6c6",
-      "title": "دارک داستان تعریف کرد؟!",
-      "stage": "runflare_download",
-      "percent": 62,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7b4c6ca0c0a85ff1a3f07334116fa6c6:1:runflare_download:66",
       "time": "2026-12-16T14:18:36+00:00",
@@ -1849,6 +1837,17 @@
       "verified_item_id": "6b22cba01f9d36818b6b7d77",
       "verification_method": "profile_feed",
       "job_id": "5ecf39836f5a5da7b22685d9486b3ca6"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797442500",
+      "time": "2026-12-16T17:35:16+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-16 18:35 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797446100,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
