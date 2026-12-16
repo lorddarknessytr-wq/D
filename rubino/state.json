@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T01:00:47+00:00",
+  "updated_at": "2026-12-16T01:04:29+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 11,
@@ -695,7 +695,14 @@
       "final_caption": "بدرد بخور ترین کار در تاریخ ماینکرفت!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-16T01:00:47+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/VbV4WsXaYag.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/VbV4WsXaYag.mp4",
+      "sha256": "1a8d6fa181cb670b6b7747c7edb60c3a330e8a011c38cc7bfd6a898f6cd9ef91",
+      "size_bytes": 37455374,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
