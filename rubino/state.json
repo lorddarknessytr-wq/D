@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T00:31:31+00:00",
+  "updated_at": "2026-12-16T00:33:20+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 8,
@@ -512,6 +512,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "8357d49ddb96527d997ecd4278141f76": {
+      "status": "downloading",
+      "created_at": "2026-12-16T00:33:20+00:00",
+      "event_key": "8357d49ddb96527d997ecd4278141f76",
+      "account_id": "de74cf61db",
+      "youtube_id": "ssOOm3kPrZU",
+      "title": "داری اشتباه میکنی!!",
+      "youtube_url": "https://www.youtube.com/watch?v=ssOOm3kPrZU",
+      "final_caption": "داری اشتباه میکنی!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-16T00:33:20+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
