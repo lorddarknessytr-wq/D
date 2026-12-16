@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:36:29+00:00",
+  "updated_at": "2026-12-16T00:36:34+00:00",
   "events": [
-    {
-      "id": "progress:eb595620d6165c15b75c887f37f90f7b:1:runflare_download:66",
-      "time": "2026-12-16T00:11:21+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 66%",
-      "job_id": "eb595620d6165c15b75c887f37f90f7b",
-      "title": "هیچکس وارد خونه مگس نمیشه!",
-      "stage": "runflare_download",
-      "percent": 66,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:eb595620d6165c15b75c887f37f90f7b:1:runflare_download:68",
       "time": "2026-12-16T00:11:26+00:00",
@@ -1846,6 +1834,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "4080bc9c4d2a5ec784a6d30ab9687936",
+      "time": "2026-12-16T00:36:34+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b21dce7767d591b2307fb0b قطعی شد. سهم این صفحه: 9/12 در 12 ساعت؛ باقی‌مانده: 3.",
+      "title": "داری اشتباه میکنی!!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/ssOOm3kPrZU.mp4",
+      "rubino_url": "https://rubika.ir/post/EfzlHmGECr",
+      "date": "2026-12-16T00:36:21+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=ssOOm3kPrZU",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b21dce7767d591b2307fb0b",
+      "youtube_id": "ssOOm3kPrZU",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 9,
+      "remaining_uploads_6h": 3,
+      "next_upload_slot_at": null,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b21dce7767d591b2307fb0b",
+      "verification_method": "profile_feed",
+      "job_id": "8357d49ddb96527d997ecd4278141f76"
     }
   ],
   "progress": {
