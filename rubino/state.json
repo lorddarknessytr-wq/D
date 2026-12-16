@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T00:17:06+00:00",
+  "updated_at": "2026-12-16T00:19:48+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 6,
@@ -415,7 +415,14 @@
       "final_caption": "بیس مخفی مگس!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-16T00:17:06+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/LBE9mwxFI1M.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/LBE9mwxFI1M.mp4",
+      "sha256": "7f3c61681c3905096a4de04d06cfd357aae9b3eacec697c0bcdbd8bb7598de3e",
+      "size_bytes": 30032560,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
