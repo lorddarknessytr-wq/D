@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T16:29:27+00:00",
+  "updated_at": "2026-12-16T16:29:36+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1098,7 +1098,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "0a170412341f5b309cb75e0be5842390": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-16T16:26:05+00:00",
       "event_key": "0a170412341f5b309cb75e0be5842390",
       "account_id": "de74cf61db",
@@ -1107,7 +1107,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=pvPkIGNCNmQ",
       "final_caption": "باید سریع این کارو انجام بدی!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-16T16:28:51+00:00",
+      "updated_at": "2026-12-16T16:29:36+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/pvPkIGNCNmQ.mp4",
@@ -1150,7 +1150,13 @@
       "reservation_key": "topplayer_asli:pvPkIGNCNmQ",
       "publish_response_at": "2026-12-16T16:29:10+00:00",
       "verification_last_check_epoch": 1797438567.069257,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b22bc56544a892edf6b7df9",
+      "rubino_url": "https://rubika.ir/post/UGPsyKPaSC",
+      "verified_after_response": true,
+      "verified_at": "2026-12-16T16:29:36+00:00",
+      "verified_item_id": "6b22bc56544a892edf6b7df9",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -1438,6 +1444,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/sLZgSVmZxW",
       "verified_at": "2026-12-16T15:25:23+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:pvPkIGNCNmQ": {
+      "job_id": "0a170412341f5b309cb75e0be5842390",
+      "verified_item_id": "6b22bc56544a892edf6b7df9",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/UGPsyKPaSC",
+      "verified_at": "2026-12-16T16:29:36+00:00"
+    },
+    "topplayer_asli:pvPkIGNCNmQ": {
+      "job_id": "0a170412341f5b309cb75e0be5842390",
+      "verified_item_id": "6b22bc56544a892edf6b7df9",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/UGPsyKPaSC",
+      "verified_at": "2026-12-16T16:29:36+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -1736,8 +1757,12 @@
       "title": "باید سریع این کارو انجام بدی!",
       "caption_hash": "31564fa52de617806c9377beb2c5efd24fe5b598cf0ad6bfbdf787ed7f81b492",
       "sha256": "5e47dac82d7f5584a0daa727f9a1315f7d399e5cd34ce0167948dfa0c9357f78",
-      "status": "publishing",
-      "updated_at": "2026-12-16T16:28:51+00:00"
+      "status": "published",
+      "updated_at": "2026-12-16T16:29:36+00:00",
+      "verified_item_id": "6b22bc56544a892edf6b7df9",
+      "rubino_url": "https://rubika.ir/post/UGPsyKPaSC",
+      "publish_mode": "post",
+      "verified_at": "2026-12-16T16:29:36+00:00"
     }
   },
   "applied_recovery_actions": [
