@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T15:21:28+00:00",
+  "updated_at": "2026-12-16T15:21:36+00:00",
   "events": [
-    {
-      "id": "progress:78bdf2b0d98d5d779b5e09e9b32d0b21:1:rubino_verify:0",
-      "time": "2026-12-16T11:05:11+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "78bdf2b0d98d5d779b5e09e9b32d0b21",
-      "title": "آيا دارک باهوشه یا نه؟!",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:78bdf2b0d98d5d779b5e09e9b32d0b21:1:rubino_verify:22",
       "time": "2026-12-16T11:05:22+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:79ed168fd0f358bc8d8668cc00e47362:1:runflare_download:4",
+      "time": "2026-12-16T15:21:36+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 4%",
+      "job_id": "79ed168fd0f358bc8d8668cc00e47362",
+      "title": "دارک واقعا بهترین پلیر ماینکرفته؟!",
+      "stage": "runflare_download",
+      "percent": 4,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2518,18 +2518,18 @@
       "job_id": "79ed168fd0f358bc8d8668cc00e47362",
       "title": "دارک واقعا بهترین پلیر ماینکرفته؟!",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 4,
+      "message": "دریافت فایل آماده از GitHub: 4%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-16T15:21:28+00:00"
+          "percent": 4,
+          "message": "دریافت فایل آماده از GitHub: 4%",
+          "updated_at": "2026-12-16T15:21:36+00:00"
         }
       },
-      "updated_at": "2026-12-16T15:21:28+00:00"
+      "updated_at": "2026-12-16T15:21:36+00:00"
     }
   }
 }
