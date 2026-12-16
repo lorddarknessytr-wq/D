@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T16:27:43+00:00",
+  "updated_at": "2026-12-16T16:27:48+00:00",
   "events": [
-    {
-      "id": "bf6abbd7931551fc88aa053eb3d68df0",
-      "time": "2026-12-16T12:11:54+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b227fdb544a892edf6b7d85 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "مگس باز داستان غم انگیز گفت!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Wjv_9Ji_D5U.mp4",
-      "rubino_url": "https://rubika.ir/post/PdWhpjvcUJ",
-      "date": "2026-12-16T12:11:40+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=Wjv_9Ji_D5U",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b227fdb544a892edf6b7d85",
-      "youtube_id": "Wjv_9Ji_D5U",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797426704,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b227fdb544a892edf6b7d85",
-      "verification_method": "profile_feed",
-      "job_id": "88c7d953aeae590bb71d14e3fe5aa836"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797423104",
       "time": "2026-12-16T12:11:59+00:00",
@@ -1845,6 +1818,18 @@
       "percent": 70,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:0a170412341f5b309cb75e0be5842390:1:runflare_download:74",
+      "time": "2026-12-16T16:27:48+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 74%",
+      "job_id": "0a170412341f5b309cb75e0be5842390",
+      "title": "باید سریع این کارو انجام بدی!",
+      "stage": "runflare_download",
+      "percent": 74,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2555,18 +2540,18 @@
       "job_id": "0a170412341f5b309cb75e0be5842390",
       "title": "باید سریع این کارو انجام بدی!",
       "stage": "runflare_download",
-      "percent": 70,
-      "message": "دریافت فایل آماده از GitHub: 70%",
+      "percent": 74,
+      "message": "دریافت فایل آماده از GitHub: 74%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 70,
-          "message": "دریافت فایل آماده از GitHub: 70%",
-          "updated_at": "2026-12-16T16:27:43+00:00"
+          "percent": 74,
+          "message": "دریافت فایل آماده از GitHub: 74%",
+          "updated_at": "2026-12-16T16:27:48+00:00"
         }
       },
-      "updated_at": "2026-12-16T16:27:43+00:00"
+      "updated_at": "2026-12-16T16:27:48+00:00"
     }
   }
 }
