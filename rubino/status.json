@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T16:26:23+00:00",
+  "updated_at": "2026-12-16T16:26:29+00:00",
   "events": [
-    {
-      "id": "progress:88c7d953aeae590bb71d14e3fe5aa836:1:runflare_download:86",
-      "time": "2026-12-16T12:09:11+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 86%",
-      "job_id": "88c7d953aeae590bb71d14e3fe5aa836",
-      "title": "مگس باز داستان غم انگیز گفت!",
-      "stage": "runflare_download",
-      "percent": 86,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:88c7d953aeae590bb71d14e3fe5aa836:1:runflare_download:89",
       "time": "2026-12-16T12:09:16+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 8,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:0a170412341f5b309cb75e0be5842390:1:runflare_download:12",
+      "time": "2026-12-16T16:26:29+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 12%",
+      "job_id": "0a170412341f5b309cb75e0be5842390",
+      "title": "باید سریع این کارو انجام بدی!",
+      "stage": "runflare_download",
+      "percent": 12,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2555,18 +2555,18 @@
       "job_id": "0a170412341f5b309cb75e0be5842390",
       "title": "باید سریع این کارو انجام بدی!",
       "stage": "runflare_download",
-      "percent": 8,
-      "message": "دریافت فایل آماده از GitHub: 8%",
+      "percent": 12,
+      "message": "دریافت فایل آماده از GitHub: 12%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 8,
-          "message": "دریافت فایل آماده از GitHub: 8%",
-          "updated_at": "2026-12-16T16:26:23+00:00"
+          "percent": 12,
+          "message": "دریافت فایل آماده از GitHub: 12%",
+          "updated_at": "2026-12-16T16:26:29+00:00"
         }
       },
-      "updated_at": "2026-12-16T16:26:23+00:00"
+      "updated_at": "2026-12-16T16:26:29+00:00"
     }
   }
 }
