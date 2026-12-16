@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:11:31+00:00",
+  "updated_at": "2026-12-16T00:11:36+00:00",
   "events": [
-    {
-      "id": "progress:cd910a1b44335806b8dd31ed9029152d:3:runflare_download:33",
-      "time": "2026-12-15T23:31:30+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 33%",
-      "job_id": "cd910a1b44335806b8dd31ed9029152d",
-      "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
-      "stage": "runflare_download",
-      "percent": 33,
-      "attempt": 3,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:cd910a1b44335806b8dd31ed9029152d:3:runflare_download:35",
       "time": "2026-12-15T23:31:35+00:00",
@@ -1823,6 +1811,18 @@
       "percent": 71,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:eb595620d6165c15b75c887f37f90f7b:1:runflare_download:74",
+      "time": "2026-12-16T00:11:36+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 74%",
+      "job_id": "eb595620d6165c15b75c887f37f90f7b",
+      "title": "هیچکس وارد خونه مگس نمیشه!",
+      "stage": "runflare_download",
+      "percent": 74,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2052,18 +2052,18 @@
       "job_id": "eb595620d6165c15b75c887f37f90f7b",
       "title": "هیچکس وارد خونه مگس نمیشه!",
       "stage": "runflare_download",
-      "percent": 71,
-      "message": "دریافت فایل آماده از GitHub: 71%",
+      "percent": 74,
+      "message": "دریافت فایل آماده از GitHub: 74%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 71,
-          "message": "دریافت فایل آماده از GitHub: 71%",
-          "updated_at": "2026-12-16T00:11:31+00:00"
+          "percent": 74,
+          "message": "دریافت فایل آماده از GitHub: 74%",
+          "updated_at": "2026-12-16T00:11:36+00:00"
         }
       },
-      "updated_at": "2026-12-16T00:11:31+00:00"
+      "updated_at": "2026-12-16T00:11:36+00:00"
     }
   }
 }
