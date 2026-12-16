@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T21:03:06+00:00",
+  "updated_at": "2026-12-16T21:03:21+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1364,7 +1364,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "07d877b1f8795cfea41388210f4be472": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-16T20:58:15+00:00",
       "event_key": "07d877b1f8795cfea41388210f4be472",
       "account_id": "de74cf61db",
@@ -1373,7 +1373,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=7qZkZFxWDjk",
       "final_caption": "مگس ایده ندهههههههههههه!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-16T21:02:16+00:00",
+      "updated_at": "2026-12-16T21:03:21+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/7qZkZFxWDjk.mp4",
@@ -1420,7 +1420,13 @@
       "reservation_key": "topplayer_asli:7qZkZFxWDjk",
       "publish_response_at": "2026-12-16T21:02:41+00:00",
       "verification_last_check_epoch": 1797454986.9448647,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b22fc6e544a892edf6b7e1f",
+      "rubino_url": "https://rubika.ir/post/cyEXdtWyOZ",
+      "verified_after_response": true,
+      "verified_at": "2026-12-16T21:03:21+00:00",
+      "verified_item_id": "6b22fc6e544a892edf6b7e1f",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -1768,6 +1774,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/hYUtqpizew",
       "verified_at": "2026-12-16T19:57:31+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:7qZkZFxWDjk": {
+      "job_id": "07d877b1f8795cfea41388210f4be472",
+      "verified_item_id": "6b22fc6e544a892edf6b7e1f",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/cyEXdtWyOZ",
+      "verified_at": "2026-12-16T21:03:21+00:00"
+    },
+    "topplayer_asli:7qZkZFxWDjk": {
+      "job_id": "07d877b1f8795cfea41388210f4be472",
+      "verified_item_id": "6b22fc6e544a892edf6b7e1f",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/cyEXdtWyOZ",
+      "verified_at": "2026-12-16T21:03:21+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -2126,8 +2147,12 @@
       "title": "مگس ایده ندهههههههههههه!!",
       "caption_hash": "b8365d7c0fe3f7c49bf09022e90b7d3b45de795921f3c0b34f5e040f6020e0ac",
       "sha256": "86bda0a3b71ca08fc67cb098726c72a8a90e67fedc468692db741274584a2107",
-      "status": "publishing",
-      "updated_at": "2026-12-16T21:02:16+00:00"
+      "status": "published",
+      "updated_at": "2026-12-16T21:03:21+00:00",
+      "verified_item_id": "6b22fc6e544a892edf6b7e1f",
+      "rubino_url": "https://rubika.ir/post/cyEXdtWyOZ",
+      "publish_mode": "post",
+      "verified_at": "2026-12-16T21:03:21+00:00"
     }
   },
   "applied_recovery_actions": [
