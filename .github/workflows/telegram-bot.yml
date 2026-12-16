@@ -16,9 +16,9 @@ concurrency:
 
 jobs:
   run-bot:
-    name: Run Telegram bot and GitHub Rubino preparation
+    name: Run TLP_Downloaderbot
     runs-on: ubuntu-24.04
-    timeout-minutes: 358
+    timeout-minutes: 358.7
     env:
       TOKEN: ${{ secrets.TOKEN }}
       ADMIN: ${{ secrets.ADMIN }}
@@ -325,7 +325,7 @@ jobs:
           test -n "$OWNER_USERNAME" || (echo 'OWNER_USERNAME تنظیم نشده است.' && exit 1)
           echo 'ربات تلگرام و آماده‌سازی ویدیوهای روبینو در GitHub فعال هستند؛ انتشار نهایی را self-bot رانفلر انجام می‌دهد.'
 
-      - name: اجرای ربات تلگرام و آماده‌سازی ویدیوهای روبینو با Python داخل library
+      - name: Run Bot
         run: '"$GITHUB_WORKSPACE/library/venv-bot/bin/python" main.py'
 
       - name: ذخیره checkpoint دانلودهای روبینو برای اجرای بعدی
