@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-16T00:16:56+00:00",
+  "updated_at": "2026-12-16T00:25:52+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -184,6 +184,32 @@
       "size_bytes": 30032560,
       "sha256": "7f3c61681c3905096a4de04d06cfd357aae9b3eacec697c0bcdbd8bb7598de3e",
       "job_id": "8c915688aa0a5c78935b84c19c3872ce"
+    },
+    {
+      "youtube_id": "MPLuAw7zvW4",
+      "file": "downloads/rubino/toplayer/MPLuAw7zvW4.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/MPLuAw7zvW4.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/MPLuAw7zvW4.mp4",
+      "title": "این ماب هیچوقت نباید اضافه میشد!!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "این ماب هیچوقت نباید اضافه میشد!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-16T00:25:52+00:00",
+      "upload_date": "20260603",
+      "upload_timestamp": 1780485852,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=MPLuAw7zvW4",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 66,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 45167781,
+      "sha256": "5cd4c00f8f63ffe3bc6abb3e6453331161ba78b56cb3c195d13a652eaaa4453b",
+      "job_id": "2e6cd9193c5d5216b0c35cff75b557b0"
     }
   ]
 }
