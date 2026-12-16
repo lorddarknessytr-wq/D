@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:44:24+00:00",
+  "updated_at": "2026-12-16T00:52:11+00:00",
   "events": [
-    {
-      "id": "progress:8c915688aa0a5c78935b84c19c3872ce:1:runflare_download:38",
-      "time": "2026-12-16T00:18:09+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 38%",
-      "job_id": "8c915688aa0a5c78935b84c19c3872ce",
-      "title": "بیس مخفی مگس!",
-      "stage": "runflare_download",
-      "percent": 38,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8c915688aa0a5c78935b84c19c3872ce:1:runflare_download:41",
       "time": "2026-12-16T00:18:14+00:00",
@@ -1861,6 +1849,18 @@
       "verified_item_id": "6b21debc0da71157f20102e5",
       "verification_method": "profile_feed",
       "job_id": "29f0c045faf05c5fb3ffd9c33fdf061c"
+    },
+    {
+      "id": "progress:b4fed1b70141516f89114e65c7af9caa:1:runflare_download:0",
+      "time": "2026-12-16T00:52:11+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "b4fed1b70141516f89114e65c7af9caa",
+      "title": "مگس بازم بیس مخفی ساخت!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2270,6 +2270,23 @@
         }
       },
       "updated_at": "2026-12-16T00:44:20+00:00"
+    },
+    "b4fed1b70141516f89114e65c7af9caa": {
+      "job_id": "b4fed1b70141516f89114e65c7af9caa",
+      "title": "مگس بازم بیس مخفی ساخت!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-16T00:52:11+00:00"
+        }
+      },
+      "updated_at": "2026-12-16T00:52:11+00:00"
     }
   }
 }
