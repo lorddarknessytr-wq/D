@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T13:14:29+00:00",
+  "updated_at": "2026-12-16T13:14:34+00:00",
   "events": [
-    {
-      "id": "872a64d3e8fd52fd86707b9c48c22dde",
-      "time": "2026-12-16T02:11:02+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b21f30af1605d4226c5f309 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "هیچوقت چستو تو ماینکرفت باز نکن!!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/XVzm2H2A8s4.mp4",
-      "rubino_url": "https://rubika.ir/post/slEEkrAAYq",
-      "date": "2026-12-16T02:10:49+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=XVzm2H2A8s4",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b21f30af1605d4226c5f309",
-      "youtube_id": "XVzm2H2A8s4",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797390653,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b21f30af1605d4226c5f309",
-      "verification_method": "profile_feed",
-      "job_id": "75197023e877524ea9c86b17649b33b8"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797387053",
       "time": "2026-12-16T02:11:07+00:00",
@@ -1850,6 +1823,18 @@
       "percent": 83,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a1c8953c41c95d26a1ea3386121e3bc8:1:runflare_download:87",
+      "time": "2026-12-16T13:14:34+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 87%",
+      "job_id": "a1c8953c41c95d26a1ea3386121e3bc8",
+      "title": "مگس از کوزه آزاد شد!",
+      "stage": "runflare_download",
+      "percent": 87,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2449,18 +2434,18 @@
       "job_id": "a1c8953c41c95d26a1ea3386121e3bc8",
       "title": "مگس از کوزه آزاد شد!",
       "stage": "runflare_download",
-      "percent": 83,
-      "message": "دریافت فایل آماده از GitHub: 83%",
+      "percent": 87,
+      "message": "دریافت فایل آماده از GitHub: 87%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 83,
-          "message": "دریافت فایل آماده از GitHub: 83%",
-          "updated_at": "2026-12-16T13:14:29+00:00"
+          "percent": 87,
+          "message": "دریافت فایل آماده از GitHub: 87%",
+          "updated_at": "2026-12-16T13:14:34+00:00"
         }
       },
-      "updated_at": "2026-12-16T13:14:29+00:00"
+      "updated_at": "2026-12-16T13:14:34+00:00"
     }
   }
 }
