@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T20:58:36+00:00",
+  "updated_at": "2026-12-16T20:58:43+00:00",
   "events": [
-    {
-      "id": "progress:0a170412341f5b309cb75e0be5842390:1:complete:100",
-      "time": "2026-12-16T16:29:52+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "0a170412341f5b309cb75e0be5842390",
-      "title": "باید سریع این کارو انجام بدی!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "e2d36bd7367658b6abf25aead27b1ba8",
       "time": "2026-12-16T16:29:57+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 6,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:07d877b1f8795cfea41388210f4be472:1:runflare_download:10",
+      "time": "2026-12-16T20:58:43+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 10%",
+      "job_id": "07d877b1f8795cfea41388210f4be472",
+      "title": "مگس ایده ندهههههههههههه!!",
+      "stage": "runflare_download",
+      "percent": 10,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2703,18 +2703,18 @@
       "job_id": "07d877b1f8795cfea41388210f4be472",
       "title": "مگس ایده ندهههههههههههه!!",
       "stage": "runflare_download",
-      "percent": 6,
-      "message": "دریافت فایل آماده از GitHub: 6%",
+      "percent": 10,
+      "message": "دریافت فایل آماده از GitHub: 10%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 6,
-          "message": "دریافت فایل آماده از GitHub: 6%",
-          "updated_at": "2026-12-16T20:58:36+00:00"
+          "percent": 10,
+          "message": "دریافت فایل آماده از GitHub: 10%",
+          "updated_at": "2026-12-16T20:58:43+00:00"
         }
       },
-      "updated_at": "2026-12-16T20:58:36+00:00"
+      "updated_at": "2026-12-16T20:58:43+00:00"
     }
   }
 }
