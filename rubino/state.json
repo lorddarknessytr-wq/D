@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T18:50:13+00:00",
+  "updated_at": "2026-12-16T18:50:41+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1229,7 +1229,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "5232518689db5f9f8ca3b8cbd9550fa0": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-16T18:46:18+00:00",
       "event_key": "5232518689db5f9f8ca3b8cbd9550fa0",
       "account_id": "de74cf61db",
@@ -1238,7 +1238,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=r1W89zaXVyc",
       "final_caption": "معما برای مگس و دارک\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-16T18:46:20+00:00",
+      "updated_at": "2026-12-16T18:50:41+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/r1W89zaXVyc.mp4",
@@ -1246,7 +1246,41 @@
       "sha256": "0f3ae429f1bb1510d3eeb35e3ecf5ac994ec540cac165a62ed59b1453b25091b",
       "size_bytes": 37905806,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "معما برای مگس و دارک\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b21bcd894382cf967a767de",
+        "6b21c13766e3cea599a83484",
+        "6b21c7b2c4bd8cd37ef7ea2f",
+        "6b21cfd812795893d75a6afb",
+        "6b21d5f6767d591b2307d222",
+        "6b21d7a7767d591b2307db62",
+        "6b21d981767d591b2307e2f0",
+        "6b21dbb44345fe59f70352fe",
+        "6b21dce7767d591b2307fb0b",
+        "6b21debc0da71157f20102e5",
+        "6b21e1623deb322faefa7c08",
+        "6b21e3caf5f29f10a2fc6ee0",
+        "6b21f30af1605d4226c5f309",
+        "6b22705d544a892edf6b7d58",
+        "6b227fdb544a892edf6b7d85",
+        "6b228f05544a892edf6b7dc9",
+        "6b229e26544a892edf6b7dd7",
+        "6b22ad40e4aa8a2a9d6b7e0e",
+        "6b22bc56544a892edf6b7df9",
+        "6b22cba01f9d36818b6b7d77"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-16T18:50:41+00:00",
+      "publish_started_epoch": 1797447041.4476898,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-16T18:50:41+00:00",
+      "reservation_key": "topplayer_asli:r1W89zaXVyc"
     }
   },
   "channels": {},
@@ -1883,6 +1917,17 @@
       "rubino_url": "https://rubika.ir/post/cJBTXRDsRF",
       "publish_mode": "post",
       "verified_at": "2026-12-16T17:34:48+00:00"
+    },
+    "topplayer_asli:r1W89zaXVyc": {
+      "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "r1W89zaXVyc",
+      "title": "معما برای مگس و دارک",
+      "caption_hash": "994aaa6133773acfd2c784d139059d59118dcd9fa1d7c2aaf9dd3d8e711bcb36",
+      "sha256": "0f3ae429f1bb1510d3eeb35e3ecf5ac994ec540cac165a62ed59b1453b25091b",
+      "status": "publishing",
+      "updated_at": "2026-12-16T18:50:41+00:00"
     }
   },
   "applied_recovery_actions": [
