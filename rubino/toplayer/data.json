@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-16T01:19:46+00:00",
+  "updated_at": "2026-12-16T11:00:26+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -340,6 +340,32 @@
       "size_bytes": 35470631,
       "sha256": "58dc1f26acf19a9deb306a6f461b79cefb80a566335a3cdc6b4c0ad7b503742f",
       "job_id": "75197023e877524ea9c86b17649b33b8"
+    },
+    {
+      "youtube_id": "XS8Wy0YAKVw",
+      "file": "downloads/rubino/toplayer/XS8Wy0YAKVw.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/XS8Wy0YAKVw.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/XS8Wy0YAKVw.mp4",
+      "title": "آيا دارک باهوشه یا نه؟!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "آيا دارک باهوشه یا نه؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-16T11:00:26+00:00",
+      "upload_date": "20260625",
+      "upload_timestamp": 1782387006,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=XS8Wy0YAKVw",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 59,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 37629966,
+      "sha256": "201518ac9c0c2a5538c458f3f2d057f7707ccbc110f4f207e3c912e1ba755d3f",
+      "job_id": "78bdf2b0d98d5d779b5e09e9b32d0b21"
     }
   ]
 }
