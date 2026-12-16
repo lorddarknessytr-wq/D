@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T13:16:05+00:00",
+  "updated_at": "2026-12-16T13:16:14+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -909,7 +909,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "a1c8953c41c95d26a1ea3386121e3bc8": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-16T13:12:08+00:00",
       "event_key": "a1c8953c41c95d26a1ea3386121e3bc8",
       "account_id": "de74cf61db",
@@ -918,7 +918,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=lv1lBA-Zq48",
       "final_caption": "مگس از کوزه آزاد شد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-16T13:15:25+00:00",
+      "updated_at": "2026-12-16T13:16:14+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/lv1lBA-Zq48.mp4",
@@ -958,7 +958,13 @@
       "reservation_key": "topplayer_asli:lv1lBA-Zq48",
       "publish_response_at": "2026-12-16T13:15:50+00:00",
       "verification_last_check_epoch": 1797426965.8087785,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b228f05544a892edf6b7dc9",
+      "rubino_url": "https://rubika.ir/post/udHZMlJlKu",
+      "verified_after_response": true,
+      "verified_at": "2026-12-16T13:16:14+00:00",
+      "verified_item_id": "6b228f05544a892edf6b7dc9",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -1201,6 +1207,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/PdWhpjvcUJ",
       "verified_at": "2026-12-16T12:11:32+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:lv1lBA-Zq48": {
+      "job_id": "a1c8953c41c95d26a1ea3386121e3bc8",
+      "verified_item_id": "6b228f05544a892edf6b7dc9",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/udHZMlJlKu",
+      "verified_at": "2026-12-16T13:16:14+00:00"
+    },
+    "topplayer_asli:lv1lBA-Zq48": {
+      "job_id": "a1c8953c41c95d26a1ea3386121e3bc8",
+      "verified_item_id": "6b228f05544a892edf6b7dc9",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/udHZMlJlKu",
+      "verified_at": "2026-12-16T13:16:14+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -1454,8 +1475,12 @@
       "title": "مگس از کوزه آزاد شد!",
       "caption_hash": "69a6e58f07b4c4858a469458e5892441e4c7e0c9ea564fd8eda81a77b655bcac",
       "sha256": "c78a049c0ebc9bd0810d6de4b2f29c559acd8e22e9a254e312af9e95cf2c0caa",
-      "status": "publishing",
-      "updated_at": "2026-12-16T13:15:25+00:00"
+      "status": "published",
+      "updated_at": "2026-12-16T13:16:14+00:00",
+      "verified_item_id": "6b228f05544a892edf6b7dc9",
+      "rubino_url": "https://rubika.ir/post/udHZMlJlKu",
+      "publish_mode": "post",
+      "verified_at": "2026-12-16T13:16:14+00:00"
     }
   },
   "applied_recovery_actions": [
