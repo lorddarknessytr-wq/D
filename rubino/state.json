@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T00:48:10+00:00",
+  "updated_at": "2026-12-16T00:52:07+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 10,
@@ -625,6 +625,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "b4fed1b70141516f89114e65c7af9caa": {
+      "status": "downloading",
+      "created_at": "2026-12-16T00:52:07+00:00",
+      "event_key": "b4fed1b70141516f89114e65c7af9caa",
+      "account_id": "de74cf61db",
+      "youtube_id": "K7E4VrgY9NU",
+      "title": "مگس بازم بیس مخفی ساخت!",
+      "youtube_url": "https://www.youtube.com/watch?v=K7E4VrgY9NU",
+      "final_caption": "مگس بازم بیس مخفی ساخت!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-16T00:52:07+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
