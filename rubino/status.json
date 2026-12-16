@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T11:05:44+00:00",
+  "updated_at": "2026-12-16T11:05:49+00:00",
   "events": [
-    {
-      "id": "b24ad2b967a649a58b2f3d6c537d6c30",
-      "time": "2026-12-16T01:47:51+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 12/12 انتشار موفق در 12 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-16 10:19 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797416374,
-      "successful_uploads": 12,
-      "remaining_uploads": 0,
-      "window_limit": 8,
-      "window_seconds": 21600
-    },
     {
       "id": "f721c1953b12466f89a01ec8f7143e2a",
       "time": "2026-12-16T01:48:21+00:00",
@@ -1861,6 +1848,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "9a14e23e53675472a4190d944fd5de8e",
+      "time": "2026-12-16T11:05:49+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b22705d544a892edf6b7d58 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "آيا دارک باهوشه یا نه؟!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/XS8Wy0YAKVw.mp4",
+      "rubino_url": "https://rubika.ir/post/DuYEWfOjEN",
+      "date": "2026-12-16T11:05:35+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=XS8Wy0YAKVw",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b22705d544a892edf6b7d58",
+      "youtube_id": "XS8Wy0YAKVw",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797422739,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b22705d544a892edf6b7d58",
+      "verification_method": "profile_feed",
+      "job_id": "78bdf2b0d98d5d779b5e09e9b32d0b21"
     }
   ],
   "progress": {
