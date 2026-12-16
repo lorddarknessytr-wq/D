@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:42:37+00:00",
+  "updated_at": "2026-12-16T00:42:42+00:00",
   "events": [
-    {
-      "id": "progress:eb595620d6165c15b75c887f37f90f7b:1:complete:100",
-      "time": "2026-12-16T00:14:05+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "eb595620d6165c15b75c887f37f90f7b",
-      "title": "هیچکس وارد خونه مگس نمیشه!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "0683c68fdbf75d84890c158e8579e6a7",
       "time": "2026-12-16T00:14:10+00:00",
@@ -1861,6 +1849,18 @@
       "percent": 93,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:29f0c045faf05c5fb3ffd9c33fdf061c:1:runflare_download:97",
+      "time": "2026-12-16T00:42:42+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 97%",
+      "job_id": "29f0c045faf05c5fb3ffd9c33fdf061c",
+      "title": "مگس کوشته شد!",
+      "stage": "runflare_download",
+      "percent": 97,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2238,18 +2238,18 @@
       "job_id": "29f0c045faf05c5fb3ffd9c33fdf061c",
       "title": "مگس کوشته شد!",
       "stage": "runflare_download",
-      "percent": 93,
-      "message": "دریافت فایل آماده از GitHub: 93%",
+      "percent": 97,
+      "message": "دریافت فایل آماده از GitHub: 97%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 93,
-          "message": "دریافت فایل آماده از GitHub: 93%",
-          "updated_at": "2026-12-16T00:42:37+00:00"
+          "percent": 97,
+          "message": "دریافت فایل آماده از GitHub: 97%",
+          "updated_at": "2026-12-16T00:42:42+00:00"
         }
       },
-      "updated_at": "2026-12-16T00:42:37+00:00"
+      "updated_at": "2026-12-16T00:42:42+00:00"
     }
   }
 }
