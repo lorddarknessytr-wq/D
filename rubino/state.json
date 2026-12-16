@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T18:51:29+00:00",
+  "updated_at": "2026-12-16T18:51:40+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1229,7 +1229,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "5232518689db5f9f8ca3b8cbd9550fa0": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-16T18:46:18+00:00",
       "event_key": "5232518689db5f9f8ca3b8cbd9550fa0",
       "account_id": "de74cf61db",
@@ -1238,7 +1238,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=r1W89zaXVyc",
       "final_caption": "معما برای مگس و دارک\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-16T18:50:41+00:00",
+      "updated_at": "2026-12-16T18:51:40+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/r1W89zaXVyc.mp4",
@@ -1283,7 +1283,13 @@
       "reservation_key": "topplayer_asli:r1W89zaXVyc",
       "publish_response_at": "2026-12-16T18:51:09+00:00",
       "verification_last_check_epoch": 1797447089.081979,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b22dd9c544a892edf6b7e06",
+      "rubino_url": "https://rubika.ir/post/vmJYSrRdnm",
+      "verified_after_response": true,
+      "verified_at": "2026-12-16T18:51:40+00:00",
+      "verified_item_id": "6b22dd9c544a892edf6b7e06",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -1601,6 +1607,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/cJBTXRDsRF",
       "verified_at": "2026-12-16T17:34:48+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:r1W89zaXVyc": {
+      "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
+      "verified_item_id": "6b22dd9c544a892edf6b7e06",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/vmJYSrRdnm",
+      "verified_at": "2026-12-16T18:51:40+00:00"
+    },
+    "topplayer_asli:r1W89zaXVyc": {
+      "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
+      "verified_item_id": "6b22dd9c544a892edf6b7e06",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/vmJYSrRdnm",
+      "verified_at": "2026-12-16T18:51:40+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -1929,8 +1950,12 @@
       "title": "معما برای مگس و دارک",
       "caption_hash": "994aaa6133773acfd2c784d139059d59118dcd9fa1d7c2aaf9dd3d8e711bcb36",
       "sha256": "0f3ae429f1bb1510d3eeb35e3ecf5ac994ec540cac165a62ed59b1453b25091b",
-      "status": "publishing",
-      "updated_at": "2026-12-16T18:50:41+00:00"
+      "status": "published",
+      "updated_at": "2026-12-16T18:51:40+00:00",
+      "verified_item_id": "6b22dd9c544a892edf6b7e06",
+      "rubino_url": "https://rubika.ir/post/vmJYSrRdnm",
+      "publish_mode": "post",
+      "verified_at": "2026-12-16T18:51:40+00:00"
     }
   },
   "applied_recovery_actions": [
