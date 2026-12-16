@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T16:29:36+00:00",
+  "updated_at": "2026-12-16T16:29:44+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1115,7 +1115,6 @@
       "sha256": "5e47dac82d7f5584a0daa727f9a1315f7d399e5cd34ce0167948dfa0c9357f78",
       "size_bytes": 25222017,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "باید سریع این کارو انجام بدی!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -1156,7 +1155,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-16T16:29:36+00:00",
       "verified_item_id": "6b22bc56544a892edf6b7df9",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "e2d36bd7367658b6abf25aead27b1ba8",
+      "completion_notified": false
     }
   },
   "channels": {},
