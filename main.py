@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import asyncio
+import os
 import logging
 import sys
 
@@ -65,6 +66,8 @@ async def main() -> None:
     # Telegram + GitHub Actions. Runflare is the only Rubino publishing worker.
     # The old src.rubika module is retained in the repository for compatibility,
     # but its independent MAXRubika polling thread is intentionally not started.
+    from src.log_group import router as log_group_router
+    dispatcher.include_router(log_group_router)
     dispatcher.include_router(rubino_admin_router)
     dispatcher.include_router(rubino_router)
     dispatcher.include_router(telegram_router)
@@ -102,7 +105,18 @@ async def main() -> None:
     )
     try:
         await bot.delete_webhook(drop_pending_updates=False)
-        await dispatcher.start_polling(bot, allowed_updates=dispatcher.resolve_used_update_types())
+        async def _graceful_stop() -> None:
+            # Stop before GitHub's 6h job limit; an external scheduler starts the next run.
+            limit = max(600, int(os.getenv("BOT_MAX_RUNTIME_SECONDS", "21300") or 21300))
+            await asyncio.sleep(limit)
+            logger.info("Maximum runtime reached (%ss); shutting down cleanly for the next scheduled run", limit)
+            await dispatcher.stop_polling()
+
+        stopper = asyncio.create_task(_graceful_stop(), name="runtime-limit")
+        try:
+            await dispatcher.start_polling(bot, allowed_updates=dispatcher.resolve_used_update_types())
+        finally:
+            stopper.cancel()
     finally:
         for task in (watcher, state_flusher, rubino_status, rubino_dispatch):
             task.cancel()
