@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T10:08:53+00:00",
+  "updated_at": "2026-12-16T10:13:34+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -780,8 +780,8 @@
       "publish_mode": "post",
       "upload_date": "",
       "created_at": "2026-12-15T22:15:12+00:00",
-      "prepare_attempts": 6,
-      "retry_after": 1797415576,
+      "prepare_attempts": 7,
+      "retry_after": 1797418894,
       "prepare_error": "DownloadError: ERROR: [youtube] Wjv_9Ji_D5U: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
     },
     {
