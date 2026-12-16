@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-16T20:03:18+00:00",
+  "updated_at": "2026-12-16T21:06:19+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -600,6 +600,32 @@
       "size_bytes": 31222235,
       "sha256": "86bda0a3b71ca08fc67cb098726c72a8a90e67fedc468692db741274584a2107",
       "job_id": "07d877b1f8795cfea41388210f4be472"
+    },
+    {
+      "youtube_id": "4T013-FrzqQ",
+      "file": "downloads/rubino/toplayer/4T013-FrzqQ.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/4T013-FrzqQ.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/4T013-FrzqQ.mp4",
+      "title": "خونه دارک غیر قابل وروده!!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "خونه دارک غیر قابل وروده!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-16T21:06:19+00:00",
+      "upload_date": "20260702",
+      "upload_timestamp": 1782992193,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=4T013-FrzqQ",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 48,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 31059053,
+      "sha256": "64efb1e7b55da9ac37ef2afba824cd8cdfc71316186d7b65792c85a582ffdd98",
+      "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f"
     }
   ]
 }
