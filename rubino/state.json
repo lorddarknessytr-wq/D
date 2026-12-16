@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T23:11:06+00:00",
+  "updated_at": "2026-12-16T23:11:13+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1506,6 +1506,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "09ff9edb92c75849bc82971b9aafba09": {
+      "status": "downloading",
+      "created_at": "2026-12-16T23:11:10+00:00",
+      "event_key": "09ff9edb92c75849bc82971b9aafba09",
+      "account_id": "de74cf61db",
+      "youtube_id": "HajOcq2MSmI",
+      "title": "مگس نباید این کارو میکرد!",
+      "youtube_url": "https://www.youtube.com/watch?v=HajOcq2MSmI",
+      "final_caption": "مگس نباید این کارو میکرد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-16T23:11:13+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
