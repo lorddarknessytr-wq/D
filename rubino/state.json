@@ -23,9 +23,7 @@
   "window_limit": 12,
   "window_seconds": 43200,
   "upload_windows": {
-    "page:barbariio_yt": [
-      1797371718.57401
-    ],
+    "page:barbariio_yt": [],
     "page:topplayer_asli": []
   },
   "paused_accounts": {},
