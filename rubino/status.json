@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T02:18:07+00:00",
+  "updated_at": "2026-12-16T02:18:37+00:00",
   "events": [
-    {
-      "id": "df86dbccf6af4721884174e34426dbd1",
-      "time": "2026-12-16T01:22:25+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 12/12 انتشار موفق در 12 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-16 10:19 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797416374,
-      "successful_uploads": 12,
-      "remaining_uploads": 0,
-      "window_limit": 8,
-      "window_seconds": 21600
-    },
     {
       "id": "e13baad2616d484eaa1497e5c3cfd280",
       "time": "2026-12-16T01:22:55+00:00",
@@ -1904,6 +1891,19 @@
     {
       "id": "f67583acbbc54cf18d52e6b05c824459",
       "time": "2026-12-16T02:18:07+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-16 03:10 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797390653,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 8,
+      "window_seconds": 21600
+    },
+    {
+      "id": "8ebaf648cd9041dbb9c7a5cf8a5d338a",
+      "time": "2026-12-16T02:18:37+00:00",
       "type": "paused",
       "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-16 03:10 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
       "rubino": "@topplayer_asli",
