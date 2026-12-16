@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T23:13:32+00:00",
+  "updated_at": "2026-12-16T23:13:37+00:00",
   "events": [
-    {
-      "id": "progress:ef7150eb38ad5b07a802facad62f7c6a:1:runflare_download:55",
-      "time": "2026-12-16T19:54:14+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 55%",
-      "job_id": "ef7150eb38ad5b07a802facad62f7c6a",
-      "title": "کار همه موجودات تمومه!",
-      "stage": "runflare_download",
-      "percent": 55,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:ef7150eb38ad5b07a802facad62f7c6a:1:runflare_download:58",
       "time": "2026-12-16T19:54:19+00:00",
@@ -1830,6 +1818,18 @@
       "percent": 99,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:09ff9edb92c75849bc82971b9aafba09:1:runflare_download:100",
+      "time": "2026-12-16T23:13:37+00:00",
+      "type": "progress",
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "job_id": "09ff9edb92c75849bc82971b9aafba09",
+      "title": "مگس نباید این کارو میکرد!",
+      "stage": "runflare_download",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2762,18 +2762,18 @@
       "job_id": "09ff9edb92c75849bc82971b9aafba09",
       "title": "مگس نباید این کارو میکرد!",
       "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "percent": 100,
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-16T23:13:32+00:00"
+          "percent": 100,
+          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+          "updated_at": "2026-12-16T23:13:37+00:00"
         }
       },
-      "updated_at": "2026-12-16T23:13:32+00:00"
+      "updated_at": "2026-12-16T23:13:37+00:00"
     }
   }
 }
