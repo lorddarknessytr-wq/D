@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T15:22:07+00:00",
+  "updated_at": "2026-12-16T15:22:12+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797422740",
-      "time": "2026-12-16T12:05:41+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:88c7d953aeae590bb71d14e3fe5aa836:1:runflare_download:0",
       "time": "2026-12-16T12:05:54+00:00",
@@ -1830,6 +1822,18 @@
       "percent": 29,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:79ed168fd0f358bc8d8668cc00e47362:1:runflare_download:33",
+      "time": "2026-12-16T15:22:12+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 33%",
+      "job_id": "79ed168fd0f358bc8d8668cc00e47362",
+      "title": "دارک واقعا بهترین پلیر ماینکرفته؟!",
+      "stage": "runflare_download",
+      "percent": 33,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2503,18 +2507,18 @@
       "job_id": "79ed168fd0f358bc8d8668cc00e47362",
       "title": "دارک واقعا بهترین پلیر ماینکرفته؟!",
       "stage": "runflare_download",
-      "percent": 29,
-      "message": "دریافت فایل آماده از GitHub: 29%",
+      "percent": 33,
+      "message": "دریافت فایل آماده از GitHub: 33%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 29,
-          "message": "دریافت فایل آماده از GitHub: 29%",
-          "updated_at": "2026-12-16T15:22:07+00:00"
+          "percent": 33,
+          "message": "دریافت فایل آماده از GitHub: 33%",
+          "updated_at": "2026-12-16T15:22:12+00:00"
         }
       },
-      "updated_at": "2026-12-16T15:22:07+00:00"
+      "updated_at": "2026-12-16T15:22:12+00:00"
     }
   }
 }
