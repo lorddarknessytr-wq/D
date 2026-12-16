@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T12:11:59+00:00",
+  "updated_at": "2026-12-16T12:12:31+00:00",
   "events": [
-    {
-      "id": "progress:75197023e877524ea9c86b17649b33b8:1:runflare_download:47",
-      "time": "2026-12-16T02:07:49+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 47%",
-      "job_id": "75197023e877524ea9c86b17649b33b8",
-      "title": "هیچوقت چستو تو ماینکرفت باز نکن!!",
-      "stage": "runflare_download",
-      "percent": 47,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:75197023e877524ea9c86b17649b33b8:1:runflare_download:50",
       "time": "2026-12-16T02:07:54+00:00",
@@ -1853,6 +1841,19 @@
       "pause_until": 1797426704,
       "window_seconds": 3600,
       "window_limit": 1
+    },
+    {
+      "id": "a3f35b0a966a41499138523516ac76ce",
+      "time": "2026-12-16T12:12:31+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-16 13:11 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797426704,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 3600
     }
   ],
   "progress": {
