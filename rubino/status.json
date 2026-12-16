@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T23:11:02+00:00",
+  "updated_at": "2026-12-16T23:11:18+00:00",
   "events": [
-    {
-      "id": "progress:5232518689db5f9f8ca3b8cbd9550fa0:1:rubino_preflight:40",
-      "time": "2026-12-16T18:50:30+00:00",
-      "type": "progress",
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-      "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
-      "title": "معما برای مگس و دارک",
-      "stage": "rubino_preflight",
-      "percent": 40,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:5232518689db5f9f8ca3b8cbd9550fa0:1:rubino_preflight:100",
       "time": "2026-12-16T18:50:37+00:00",
@@ -1841,6 +1829,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:09ff9edb92c75849bc82971b9aafba09:1:runflare_download:0",
+      "time": "2026-12-16T23:11:18+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "09ff9edb92c75849bc82971b9aafba09",
+      "title": "مگس نباید این کارو میکرد!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2768,6 +2768,23 @@
         }
       },
       "updated_at": "2026-12-16T22:10:58+00:00"
+    },
+    "09ff9edb92c75849bc82971b9aafba09": {
+      "job_id": "09ff9edb92c75849bc82971b9aafba09",
+      "title": "مگس نباید این کارو میکرد!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-16T23:11:18+00:00"
+        }
+      },
+      "updated_at": "2026-12-16T23:11:18+00:00"
     }
   }
 }
