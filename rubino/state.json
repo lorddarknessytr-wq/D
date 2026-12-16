@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T00:33:20+00:00",
+  "updated_at": "2026-12-16T00:35:10+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 8,
@@ -524,7 +524,14 @@
       "final_caption": "داری اشتباه میکنی!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-16T00:33:20+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/ssOOm3kPrZU.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/ssOOm3kPrZU.mp4",
+      "sha256": "2ec7189711e23e50bc90eefaf6a42aa9c79cc948a4515d3937182c8a10422779",
+      "size_bytes": 19406942,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
