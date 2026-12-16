@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T13:12:04+00:00",
+  "updated_at": "2026-12-16T13:12:09+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -907,6 +907,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "a1c8953c41c95d26a1ea3386121e3bc8": {
+      "status": "downloading",
+      "created_at": "2026-12-16T13:12:08+00:00",
+      "event_key": "a1c8953c41c95d26a1ea3386121e3bc8",
+      "account_id": "de74cf61db",
+      "youtube_id": "lv1lBA-Zq48",
+      "title": "مگس از کوزه آزاد شد!",
+      "youtube_url": "https://www.youtube.com/watch?v=lv1lBA-Zq48",
+      "final_caption": "مگس از کوزه آزاد شد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-16T13:12:09+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
