@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T01:05:36+00:00",
+  "updated_at": "2026-12-16T01:05:44+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 11,
@@ -702,7 +702,6 @@
       "sha256": "1a8d6fa181cb670b6b7747c7edb60c3a330e8a011c38cc7bfd6a898f6cd9ef91",
       "size_bytes": 37455374,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "بدرد بخور ترین کار در تاریخ ماینکرفت!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -736,7 +735,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-16T01:05:36+00:00",
       "verified_item_id": "6b21e3caf5f29f10a2fc6ee0",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "dba098d770a25722853fbdb5b77bd1c9",
+      "completion_notified": false
     }
   },
   "channels": {},
