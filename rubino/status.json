@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T15:23:52+00:00",
+  "updated_at": "2026-12-16T15:24:06+00:00",
   "events": [
-    {
-      "id": "progress:88c7d953aeae590bb71d14e3fe5aa836:1:runflare_download:47",
-      "time": "2026-12-16T12:07:57+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 47%",
-      "job_id": "88c7d953aeae590bb71d14e3fe5aa836",
-      "title": "مگس باز داستان غم انگیز گفت!",
-      "stage": "runflare_download",
-      "percent": 47,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:88c7d953aeae590bb71d14e3fe5aa836:1:runflare_download:49",
       "time": "2026-12-16T12:08:02+00:00",
@@ -1834,6 +1822,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:79ed168fd0f358bc8d8668cc00e47362:1:rubino_preflight:40",
+      "time": "2026-12-16T15:24:06+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "79ed168fd0f358bc8d8668cc00e47362",
+      "title": "دارک واقعا بهترین پلیر ماینکرفته؟!",
+      "stage": "rubino_preflight",
+      "percent": 40,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2507,8 +2507,8 @@
       "job_id": "79ed168fd0f358bc8d8668cc00e47362",
       "title": "دارک واقعا بهترین پلیر ماینکرفته؟!",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -2518,12 +2518,12 @@
           "updated_at": "2026-12-16T15:23:42+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-16T15:23:52+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-16T15:24:06+00:00"
         }
       },
-      "updated_at": "2026-12-16T15:23:52+00:00"
+      "updated_at": "2026-12-16T15:24:06+00:00"
     }
   }
 }
