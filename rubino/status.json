@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T12:05:41+00:00",
+  "updated_at": "2026-12-16T12:05:55+00:00",
   "events": [
-    {
-      "id": "ee60448afdcf4bdbb634fd490ed87e7d",
-      "time": "2026-12-16T01:49:51+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 12/12 انتشار موفق در 12 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-16 10:19 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797416374,
-      "successful_uploads": 12,
-      "remaining_uploads": 0,
-      "window_limit": 8,
-      "window_seconds": 21600
-    },
     {
       "id": "b1a07b35a3ad403eb5fe434304143278",
       "time": "2026-12-16T01:50:21+00:00",
@@ -1868,6 +1855,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:88c7d953aeae590bb71d14e3fe5aa836:1:runflare_download:0",
+      "time": "2026-12-16T12:05:54+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "88c7d953aeae590bb71d14e3fe5aa836",
+      "title": "مگس باز داستان غم انگیز گفت!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2425,6 +2424,23 @@
         }
       },
       "updated_at": "2026-12-16T11:05:44+00:00"
+    },
+    "88c7d953aeae590bb71d14e3fe5aa836": {
+      "job_id": "88c7d953aeae590bb71d14e3fe5aa836",
+      "title": "مگس باز داستان غم انگیز گفت!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-16T12:05:54+00:00"
+        }
+      },
+      "updated_at": "2026-12-16T12:05:54+00:00"
     }
   }
 }
