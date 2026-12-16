@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T14:18:56+00:00",
+  "updated_at": "2026-12-16T14:19:02+00:00",
   "events": [
-    {
-      "id": "progress:78bdf2b0d98d5d779b5e09e9b32d0b21:1:runflare_download:64",
-      "time": "2026-12-16T11:02:49+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 64%",
-      "job_id": "78bdf2b0d98d5d779b5e09e9b32d0b21",
-      "title": "آيا دارک باهوشه یا نه؟!",
-      "stage": "runflare_download",
-      "percent": 64,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:78bdf2b0d98d5d779b5e09e9b32d0b21:1:runflare_download:66",
       "time": "2026-12-16T11:02:54+00:00",
@@ -1834,6 +1822,18 @@
       "percent": 79,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7b4c6ca0c0a85ff1a3f07334116fa6c6:1:runflare_download:82",
+      "time": "2026-12-16T14:19:02+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 82%",
+      "job_id": "7b4c6ca0c0a85ff1a3f07334116fa6c6",
+      "title": "دارک داستان تعریف کرد؟!",
+      "stage": "runflare_download",
+      "percent": 82,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2470,18 +2470,18 @@
       "job_id": "7b4c6ca0c0a85ff1a3f07334116fa6c6",
       "title": "دارک داستان تعریف کرد؟!",
       "stage": "runflare_download",
-      "percent": 79,
-      "message": "دریافت فایل آماده از GitHub: 79%",
+      "percent": 82,
+      "message": "دریافت فایل آماده از GitHub: 82%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 79,
-          "message": "دریافت فایل آماده از GitHub: 79%",
-          "updated_at": "2026-12-16T14:18:56+00:00"
+          "percent": 82,
+          "message": "دریافت فایل آماده از GitHub: 82%",
+          "updated_at": "2026-12-16T14:19:02+00:00"
         }
       },
-      "updated_at": "2026-12-16T14:18:56+00:00"
+      "updated_at": "2026-12-16T14:19:02+00:00"
     }
   }
 }
