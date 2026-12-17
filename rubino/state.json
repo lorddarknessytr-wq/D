@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T00:15:16+00:00",
+  "updated_at": "2026-12-17T00:15:27+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1577,6 +1577,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "a10b318a57ec5d7c8bf503ca5dc12dab": {
+      "status": "downloading",
+      "created_at": "2026-12-17T00:15:20+00:00",
+      "event_key": "a10b318a57ec5d7c8bf503ca5dc12dab",
+      "account_id": "de74cf61db",
+      "youtube_id": "CGOb40cNvEQ",
+      "title": "وریتی vs دارک",
+      "youtube_url": "https://www.youtube.com/watch?v=CGOb40cNvEQ",
+      "final_caption": "وریتی vs دارک\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-17T00:15:27+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
