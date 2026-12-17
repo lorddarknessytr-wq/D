@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T06:52:57+00:00",
+  "updated_at": "2026-12-17T06:53:09+00:00",
   "events": [
-    {
-      "id": "progress:b737e8a0d25d560a847e539ab1c1a4c8:1:rubino_preflight:40",
-      "time": "2026-12-17T03:32:14+00:00",
-      "type": "progress",
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-      "job_id": "b737e8a0d25d560a847e539ab1c1a4c8",
-      "title": "هی نه صبر کن این نباید!!! نه!!!",
-      "stage": "rubino_preflight",
-      "percent": 40,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:b737e8a0d25d560a847e539ab1c1a4c8:1:rubino_preflight:100",
       "time": "2026-12-17T03:32:20+00:00",
@@ -1826,6 +1814,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e568f1ae934253798f151e980bcc0ba9:1:complete:100",
+      "time": "2026-12-17T06:53:09+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "e568f1ae934253798f151e980bcc0ba9",
+      "title": "بدردنخور ترین اطلاعات جهان!",
+      "stage": "complete",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3016,9 +3016,9 @@
     "e568f1ae934253798f151e980bcc0ba9": {
       "job_id": "e568f1ae934253798f151e980bcc0ba9",
       "title": "بدردنخور ترین اطلاعات جهان!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3041,9 +3041,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-17T06:52:57+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-17T06:53:09+00:00"
         }
       },
-      "updated_at": "2026-12-17T06:52:57+00:00"
+      "updated_at": "2026-12-17T06:53:09+00:00"
     }
   }
 }
