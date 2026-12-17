@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T15:38:37+00:00",
+  "updated_at": "2026-12-17T15:38:42+00:00",
   "events": [
-    {
-      "id": "progress:9dc847e768ef5548bc59929976744831:1:runflare_download:9",
-      "time": "2026-12-17T07:53:32+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 9%",
-      "job_id": "9dc847e768ef5548bc59929976744831",
-      "title": "شغل جدید مگس!",
-      "stage": "runflare_download",
-      "percent": 9,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9dc847e768ef5548bc59929976744831:1:runflare_download:14",
       "time": "2026-12-17T07:53:38+00:00",
@@ -1849,6 +1837,17 @@
       "verified_item_id": "6b2401cbe4aa8a2a9d6b7e9f",
       "verification_method": "profile_feed",
       "job_id": "479c82b06ae555d8bbf669287d13efe7"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797521906",
+      "time": "2026-12-17T15:38:42+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-17 16:38 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797525506,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
