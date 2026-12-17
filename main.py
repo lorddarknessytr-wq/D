@@ -112,11 +112,40 @@ async def main() -> None:
             logger.info("Maximum runtime reached (%ss); shutting down cleanly for the next scheduled run", limit)
             await dispatcher.stop_polling()
 
+        async def _alert_pump() -> None:
+            """Session-problem alerts -> owner PM; one startup summary of the upload queue -> log group."""
+            import json as _json
+            from pathlib import Path as _Path
+            from src.alerts import pop_alerts
+            from src.log_router import to_group
+            from src.rubino_progress import _owner_id
+            await asyncio.sleep(20)
+            try:
+                control = _json.loads((_Path(__file__).resolve().parent / "rubino" / "control.json").read_text(encoding="utf-8"))
+                waiting = [j for j in control.get("jobs", []) if isinstance(j, dict) and j.get("status") in {"queued", "ready"}]
+                if waiting:
+                    titles = "\n".join(f"• {str(j.get('title') or j.get('youtube_id'))[:70]}" for j in waiting[:5])
+                    more = f"\n… و {len(waiting) - 5} ویدیوی دیگر" if len(waiting) > 5 else ""
+                    await to_group(bot, f"📥 {len(waiting)} ویدیو در صف قرار گرفتند و در حال آپلود هستند:\n{titles}{more}", "#صف_آپلود")
+            except Exception:
+                logger.exception("Startup queue summary failed")
+            while True:
+                for text in pop_alerts():
+                    owner = await asyncio.to_thread(_owner_id)
+                    if owner:
+                        try:
+                            await bot.send_message(owner, "#خطا\n" + text)
+                        except Exception:
+                            logger.exception("Could not send alert to owner")
+                await asyncio.sleep(30)
+
+        pump = asyncio.create_task(_alert_pump(), name="alert-pump")
         stopper = asyncio.create_task(_graceful_stop(), name="runtime-limit")
         try:
             await dispatcher.start_polling(bot, allowed_updates=dispatcher.resolve_used_update_types())
         finally:
             stopper.cancel()
+            pump.cancel()
     finally:
         for task in (watcher, state_flusher, rubino_status, rubino_dispatch):
             task.cancel()
