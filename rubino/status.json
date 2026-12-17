@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T01:21:51+00:00",
+  "updated_at": "2026-12-17T01:21:58+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797455021",
-      "time": "2026-12-16T21:03:56+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-16 22:03 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797458621,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "9b3962266af74f08b64992bc8a239391",
       "time": "2026-12-16T21:04:30+00:00",
@@ -1826,6 +1815,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2b9bbed808ac5e97be46914d4f2aa0c9:1:runflare_download:4",
+      "time": "2026-12-17T01:21:58+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 4%",
+      "job_id": "2b9bbed808ac5e97be46914d4f2aa0c9",
+      "title": "این ویدیو دارای شخصیتی کلفت است!",
+      "stage": "runflare_download",
+      "percent": 4,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2832,18 +2833,18 @@
       "job_id": "2b9bbed808ac5e97be46914d4f2aa0c9",
       "title": "این ویدیو دارای شخصیتی کلفت است!",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 4,
+      "message": "دریافت فایل آماده از GitHub: 4%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-17T01:21:51+00:00"
+          "percent": 4,
+          "message": "دریافت فایل آماده از GitHub: 4%",
+          "updated_at": "2026-12-17T01:21:58+00:00"
         }
       },
-      "updated_at": "2026-12-17T01:21:51+00:00"
+      "updated_at": "2026-12-17T01:21:58+00:00"
     }
   }
 }
