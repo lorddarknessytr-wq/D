@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T20:58:56+00:00",
+  "updated_at": "2026-12-17T20:59:01+00:00",
   "events": [
-    {
-      "id": "progress:effefd642bcb556990945b908b4cfae0:1:runflare_download:29",
-      "time": "2026-12-17T16:39:23+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 29%",
-      "job_id": "effefd642bcb556990945b908b4cfae0",
-      "title": "مگس عاشقشه!",
-      "stage": "runflare_download",
-      "percent": 29,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:effefd642bcb556990945b908b4cfae0:1:runflare_download:35",
       "time": "2026-12-17T16:39:29+00:00",
@@ -1841,6 +1829,14 @@
       "percent": 0,
       "attempt": 2,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "21a15b9cffec47bb844a94ac1ca8b8b0",
+      "time": "2026-12-17T20:59:01+00:00",
+      "type": "warning",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 120 ثانیه دیگر انجام می‌شود.",
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!"
     }
   ],
   "progress": {
