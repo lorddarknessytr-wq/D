@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T17:46:06+00:00",
+  "updated_at": "2026-12-17T18:45:42+00:00",
   "events": [
-    {
-      "id": "progress:4bf2524921e85dd0800bf25276e2c371:1:rubino_verify:0",
-      "time": "2026-12-17T08:59:57+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "4bf2524921e85dd0800bf25276e2c371",
-      "title": "مگس دیگه مثل قبل نمیشه 😭",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:4bf2524921e85dd0800bf25276e2c371:1:rubino_verify:22",
       "time": "2026-12-17T09:00:10+00:00",
@@ -1860,6 +1848,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797533141",
+      "time": "2026-12-17T18:45:42+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
