@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T03:33:06+00:00",
+  "updated_at": "2026-12-17T03:34:25+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1792,7 +1792,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "b737e8a0d25d560a847e539ab1c1a4c8": {
-      "status": "queued",
+      "status": "downloading",
       "created_at": "2026-12-17T03:30:15+00:00",
       "event_key": "b737e8a0d25d560a847e539ab1c1a4c8",
       "account_id": "de74cf61db",
@@ -1801,8 +1801,8 @@
       "youtube_url": "https://www.youtube.com/watch?v=EgFzjdlbrpo",
       "final_caption": "هی نه صبر کن این نباید!!! نه!!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-17T03:33:06+00:00",
-      "runflare_attempts": 1,
+      "updated_at": "2026-12-17T03:34:25+00:00",
+      "runflare_attempts": 2,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/EgFzjdlbrpo.mp4",
       "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/EgFzjdlbrpo.mp4",
