@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T01:25:11+00:00",
+  "updated_at": "2026-12-17T01:25:16+00:00",
   "events": [
-    {
-      "id": "progress:b3eca55dbb265ae8b0017dadaf9ae87f:1:runflare_download:91",
-      "time": "2026-12-16T22:06:34+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 91%",
-      "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f",
-      "title": "خونه دارک غیر قابل وروده!!",
-      "stage": "runflare_download",
-      "percent": 91,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:b3eca55dbb265ae8b0017dadaf9ae87f:1:runflare_download:94",
       "time": "2026-12-16T22:06:40+00:00",
@@ -1830,6 +1818,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "df07515c9e3c503d81ada9d8f7af9c55",
+      "time": "2026-12-17T01:25:16+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2339ce45fc5c59f26b7d85 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "این ویدیو دارای شخصیتی کلفت است!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Y8UsmNBEKw8.mp4",
+      "rubino_url": "https://rubika.ir/post/pOlRGwaQNT",
+      "date": "2026-12-17T01:25:03+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=Y8UsmNBEKw8",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b2339ce45fc5c59f26b7d85",
+      "youtube_id": "Y8UsmNBEKw8",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797474306,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b2339ce45fc5c59f26b7d85",
+      "verification_method": "profile_feed",
+      "job_id": "2b9bbed808ac5e97be46914d4f2aa0c9"
     }
   ],
   "progress": {
