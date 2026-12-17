@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T18:48:20+00:00",
+  "updated_at": "2026-12-17T18:48:29+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2529,7 +2529,6 @@
       "sha256": "eb1ad66560b3845b4df0851c1e68839e92d88e823ca33324191eea357ae9b330",
       "size_bytes": 11337768,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "سم ترین ویدیو تاریخ ماینکرفت😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -2576,7 +2575,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-17T18:48:20+00:00",
       "verified_item_id": "6b242e57e4aa8a2a9d6b7eba",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "c8e9ded539be5ea9ade9b3f8ffb8b73a",
+      "completion_notified": false
     }
   },
   "channels": {},
