@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T01:25:55+00:00",
+  "updated_at": "2026-12-17T02:25:32+00:00",
   "events": [
-    {
-      "id": "progress:b3eca55dbb265ae8b0017dadaf9ae87f:1:runflare_download:99",
-      "time": "2026-12-16T22:06:50+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 99%",
-      "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f",
-      "title": "خونه دارک غیر قابل وروده!!",
-      "stage": "runflare_download",
-      "percent": 99,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:b3eca55dbb265ae8b0017dadaf9ae87f:1:runflare_download:100",
       "time": "2026-12-16T22:06:56+00:00",
@@ -1845,6 +1833,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797474330",
+      "time": "2026-12-17T02:25:32+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
