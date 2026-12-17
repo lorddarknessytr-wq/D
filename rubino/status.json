@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T06:53:09+00:00",
+  "updated_at": "2026-12-17T06:53:14+00:00",
   "events": [
-    {
-      "id": "progress:b737e8a0d25d560a847e539ab1c1a4c8:1:rubino_preflight:100",
-      "time": "2026-12-17T03:32:20+00:00",
-      "type": "progress",
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-      "job_id": "b737e8a0d25d560a847e539ab1c1a4c8",
-      "title": "هی نه صبر کن این نباید!!! نه!!!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:b737e8a0d25d560a847e539ab1c1a4c8:1:rubino_upload:0",
       "time": "2026-12-17T03:32:29+00:00",
@@ -1826,6 +1814,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "83455232d19354918356282fe9f42b26",
+      "time": "2026-12-17T06:53:14+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2386a793e00ec9af6b7d4a قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "بدردنخور ترین اطلاعات جهان!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/gIaafURlPRY.mp4",
+      "rubino_url": "https://rubika.ir/post/qxMYUgbYrb",
+      "date": "2026-12-17T06:53:00+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=gIaafURlPRY",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b2386a793e00ec9af6b7d4a",
+      "youtube_id": "gIaafURlPRY",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797493984,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b2386a793e00ec9af6b7d4a",
+      "verification_method": "profile_feed",
+      "job_id": "e568f1ae934253798f151e980bcc0ba9"
     }
   ],
   "progress": {
