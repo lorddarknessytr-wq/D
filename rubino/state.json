@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T08:59:47+00:00",
+  "updated_at": "2026-12-17T09:00:05+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2209,11 +2209,13 @@
       "preflight_story_ids": [],
       "publish_started_at": "2026-12-17T08:59:32+00:00",
       "publish_started_epoch": 1797497972.1826131,
-      "verification_checks": 0,
-      "verification_last_check": null,
+      "verification_checks": 1,
+      "verification_last_check": "2026-12-17T09:00:05+00:00",
       "preflight_completed_at": "2026-12-17T08:59:32+00:00",
       "reservation_key": "topplayer_asli:w1CnEWfiIk0",
-      "publish_response_at": "2026-12-17T08:59:47+00:00"
+      "publish_response_at": "2026-12-17T08:59:47+00:00",
+      "verification_last_check_epoch": 1797498005.031067,
+      "verification_found_by": "profile_feed"
     }
   },
   "channels": {},
