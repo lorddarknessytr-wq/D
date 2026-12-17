@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T02:29:25+00:00",
+  "updated_at": "2026-12-17T02:29:34+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1721,7 +1721,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "ce824264272c52399d7b09dfc86955b7": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-17T02:25:39+00:00",
       "event_key": "ce824264272c52399d7b09dfc86955b7",
       "account_id": "de74cf61db",
@@ -1730,7 +1730,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=qE6pRqfCv7k",
       "final_caption": "تو ماینکرفت میتونیم بشینیم!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-17T02:28:47+00:00",
+      "updated_at": "2026-12-17T02:29:34+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/qE6pRqfCv7k.mp4",
@@ -1779,7 +1779,13 @@
       "reservation_key": "topplayer_asli:qE6pRqfCv7k",
       "publish_response_at": "2026-12-17T02:29:08+00:00",
       "verification_last_check_epoch": 1797474565.5022888,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b2348f3e4aa8a2a9d6b7e6a",
+      "rubino_url": "https://rubika.ir/post/BlDzCipStu",
+      "verified_after_response": true,
+      "verified_at": "2026-12-17T02:29:34+00:00",
+      "verified_item_id": "6b2348f3e4aa8a2a9d6b7e6a",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -2202,6 +2208,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/pOlRGwaQNT",
       "verified_at": "2026-12-17T01:24:54+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:qE6pRqfCv7k": {
+      "job_id": "ce824264272c52399d7b09dfc86955b7",
+      "verified_item_id": "6b2348f3e4aa8a2a9d6b7e6a",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/BlDzCipStu",
+      "verified_at": "2026-12-17T02:29:34+00:00"
+    },
+    "topplayer_asli:qE6pRqfCv7k": {
+      "job_id": "ce824264272c52399d7b09dfc86955b7",
+      "verified_item_id": "6b2348f3e4aa8a2a9d6b7e6a",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/BlDzCipStu",
+      "verified_at": "2026-12-17T02:29:34+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -2635,8 +2656,12 @@
       "title": "تو ماینکرفت میتونیم بشینیم!!",
       "caption_hash": "e3256dff01af8d41bb27ba123fcbfaa6829f5ac83ad4590a174d21a2e2b1da02",
       "sha256": "74602f17897180cb713039628f2098cbf79797c2c9af4ea1d8d9e672e718c7fe",
-      "status": "publishing",
-      "updated_at": "2026-12-17T02:28:47+00:00"
+      "status": "published",
+      "updated_at": "2026-12-17T02:29:34+00:00",
+      "verified_item_id": "6b2348f3e4aa8a2a9d6b7e6a",
+      "rubino_url": "https://rubika.ir/post/BlDzCipStu",
+      "publish_mode": "post",
+      "verified_at": "2026-12-17T02:29:34+00:00"
     }
   },
   "applied_recovery_actions": [
