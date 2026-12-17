@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T16:41:22+00:00",
+  "updated_at": "2026-12-17T16:41:27+00:00",
   "events": [
-    {
-      "id": "progress:9dc847e768ef5548bc59929976744831:1:rubino_verify:0",
-      "time": "2026-12-17T07:56:20+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "9dc847e768ef5548bc59929976744831",
-      "title": "شغل جدید مگس!",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9dc847e768ef5548bc59929976744831:1:rubino_verify:22",
       "time": "2026-12-17T07:56:31+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:effefd642bcb556990945b908b4cfae0:1:rubino_verify:0",
+      "time": "2026-12-17T16:41:27+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "effefd642bcb556990945b908b4cfae0",
+      "title": "مگس عاشقشه!",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3220,9 +3220,9 @@
     "effefd642bcb556990945b908b4cfae0": {
       "job_id": "effefd642bcb556990945b908b4cfae0",
       "title": "مگس عاشقشه!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3240,9 +3240,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-17T16:41:22+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-17T16:41:27+00:00"
         }
       },
-      "updated_at": "2026-12-17T16:41:22+00:00"
+      "updated_at": "2026-12-17T16:41:27+00:00"
     }
   }
 }
