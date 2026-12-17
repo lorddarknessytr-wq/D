@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-17T00:22:36+00:00",
+  "updated_at": "2026-12-17T01:27:51+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -704,6 +704,32 @@
       "size_bytes": 22067789,
       "sha256": "30cfe5a6e7a882433b69f0c8b0cf88bffb1364dc52d3de1db05ed01cf41e9281",
       "job_id": "2b9bbed808ac5e97be46914d4f2aa0c9"
+    },
+    {
+      "youtube_id": "qE6pRqfCv7k",
+      "file": "downloads/rubino/toplayer/qE6pRqfCv7k.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/qE6pRqfCv7k.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/qE6pRqfCv7k.mp4",
+      "title": "تو ماینکرفت میتونیم بشینیم!!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "تو ماینکرفت میتونیم بشینیم!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-17T01:27:51+00:00",
+      "upload_date": "20260708",
+      "upload_timestamp": 1783526435,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=qE6pRqfCv7k",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 45,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 29194596,
+      "sha256": "74602f17897180cb713039628f2098cbf79797c2c9af4ea1d8d9e672e718c7fe",
+      "job_id": "ce824264272c52399d7b09dfc86955b7"
     }
   ]
 }
