@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T18:45:46+00:00",
+  "updated_at": "2026-12-17T18:45:51+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2510,6 +2510,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "a4889a9761bf549e8731da5b50b971b3": {
+      "status": "downloading",
+      "created_at": "2026-12-17T18:45:50+00:00",
+      "event_key": "a4889a9761bf549e8731da5b50b971b3",
+      "account_id": "de74cf61db",
+      "youtube_id": "PjJRTsmTpbQ",
+      "title": "سم ترین ویدیو تاریخ ماینکرفت😭",
+      "youtube_url": "https://www.youtube.com/watch?v=PjJRTsmTpbQ",
+      "final_caption": "سم ترین ویدیو تاریخ ماینکرفت😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-17T18:45:51+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
