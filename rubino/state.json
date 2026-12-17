@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T02:25:35+00:00",
+  "updated_at": "2026-12-17T02:25:40+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1719,6 +1719,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "ce824264272c52399d7b09dfc86955b7": {
+      "status": "downloading",
+      "created_at": "2026-12-17T02:25:39+00:00",
+      "event_key": "ce824264272c52399d7b09dfc86955b7",
+      "account_id": "de74cf61db",
+      "youtube_id": "qE6pRqfCv7k",
+      "title": "تو ماینکرفت میتونیم بشینیم!!",
+      "youtube_url": "https://www.youtube.com/watch?v=qE6pRqfCv7k",
+      "final_caption": "تو ماینکرفت میتونیم بشینیم!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-17T02:25:40+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
