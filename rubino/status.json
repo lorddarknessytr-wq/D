@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T19:49:55+00:00",
+  "updated_at": "2026-12-17T19:50:01+00:00",
   "events": [
-    {
-      "id": "progress:2a7be9bf11315a0f8edc2710e68c6427:1:rubino_upload:100",
-      "time": "2026-12-17T14:33:08+00:00",
-      "type": "progress",
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-      "job_id": "2a7be9bf11315a0f8edc2710e68c6427",
-      "title": "کی بهتر آبشو پر میکنه؟!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2a7be9bf11315a0f8edc2710e68c6427:1:rubino_verify:0",
       "time": "2026-12-17T14:33:12+00:00",
@@ -1856,6 +1844,18 @@
       "percent": 37,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:1d1de71801f45fc3b8561665f4633e45:1:runflare_download:41",
+      "time": "2026-12-17T19:50:01+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 41%",
+      "job_id": "1d1de71801f45fc3b8561665f4633e45",
+      "title": "مگس دیگه اون مگس قبلی نمیشه!",
+      "stage": "runflare_download",
+      "percent": 41,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3343,18 +3343,18 @@
       "job_id": "1d1de71801f45fc3b8561665f4633e45",
       "title": "مگس دیگه اون مگس قبلی نمیشه!",
       "stage": "runflare_download",
-      "percent": 37,
-      "message": "دریافت فایل آماده از GitHub: 37%",
+      "percent": 41,
+      "message": "دریافت فایل آماده از GitHub: 41%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 37,
-          "message": "دریافت فایل آماده از GitHub: 37%",
-          "updated_at": "2026-12-17T19:49:55+00:00"
+          "percent": 41,
+          "message": "دریافت فایل آماده از GitHub: 41%",
+          "updated_at": "2026-12-17T19:50:01+00:00"
         }
       },
-      "updated_at": "2026-12-17T19:49:55+00:00"
+      "updated_at": "2026-12-17T19:50:01+00:00"
     }
   }
 }
