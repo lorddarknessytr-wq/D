@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T02:26:13+00:00",
+  "updated_at": "2026-12-17T02:26:18+00:00",
   "events": [
-    {
-      "id": "6eb9ab8113d14fd0920fcca55d4c0856",
-      "time": "2026-12-16T22:08:22+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 60 ثانیه دیگر انجام می‌شود.",
-      "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f",
-      "title": "خونه دارک غیر قابل وروده!!"
-    },
     {
       "id": "progress:b3eca55dbb265ae8b0017dadaf9ae87f:2:runflare_download:100",
       "time": "2026-12-16T22:09:37+00:00",
@@ -1841,6 +1833,18 @@
       "percent": 17,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:ce824264272c52399d7b09dfc86955b7:1:runflare_download:21",
+      "time": "2026-12-17T02:26:18+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 21%",
+      "job_id": "ce824264272c52399d7b09dfc86955b7",
+      "title": "تو ماینکرفت میتونیم بشینیم!!",
+      "stage": "runflare_download",
+      "percent": 21,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2884,18 +2888,18 @@
       "job_id": "ce824264272c52399d7b09dfc86955b7",
       "title": "تو ماینکرفت میتونیم بشینیم!!",
       "stage": "runflare_download",
-      "percent": 17,
-      "message": "دریافت فایل آماده از GitHub: 17%",
+      "percent": 21,
+      "message": "دریافت فایل آماده از GitHub: 21%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 17,
-          "message": "دریافت فایل آماده از GitHub: 17%",
-          "updated_at": "2026-12-17T02:26:13+00:00"
+          "percent": 21,
+          "message": "دریافت فایل آماده از GitHub: 21%",
+          "updated_at": "2026-12-17T02:26:18+00:00"
         }
       },
-      "updated_at": "2026-12-17T02:26:13+00:00"
+      "updated_at": "2026-12-17T02:26:18+00:00"
     }
   }
 }
