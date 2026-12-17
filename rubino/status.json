@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T16:41:39+00:00",
+  "updated_at": "2026-12-17T16:41:49+00:00",
   "events": [
-    {
-      "id": "progress:9dc847e768ef5548bc59929976744831:1:rubino_verify:100",
-      "time": "2026-12-17T07:56:40+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "9dc847e768ef5548bc59929976744831",
-      "title": "شغل جدید مگس!",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9dc847e768ef5548bc59929976744831:1:complete:100",
       "time": "2026-12-17T07:56:54+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 22,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:effefd642bcb556990945b908b4cfae0:1:rubino_verify:100",
+      "time": "2026-12-17T16:41:49+00:00",
+      "type": "progress",
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "job_id": "effefd642bcb556990945b908b4cfae0",
+      "title": "مگس عاشقشه!",
+      "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3221,8 +3221,8 @@
       "job_id": "effefd642bcb556990945b908b4cfae0",
       "title": "مگس عاشقشه!",
       "stage": "rubino_verify",
-      "percent": 22,
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+      "percent": 100,
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3242,12 +3242,12 @@
           "updated_at": "2026-12-17T16:41:22+00:00"
         },
         "rubino_verify": {
-          "percent": 22,
-          "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-          "updated_at": "2026-12-17T16:41:39+00:00"
+          "percent": 100,
+          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+          "updated_at": "2026-12-17T16:41:49+00:00"
         }
       },
-      "updated_at": "2026-12-17T16:41:39+00:00"
+      "updated_at": "2026-12-17T16:41:49+00:00"
     }
   }
 }
