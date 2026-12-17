@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T21:52:14+00:00",
+  "updated_at": "2026-12-17T22:03:43+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2710,8 +2710,8 @@
       "verification_last_check": null,
       "preflight_completed_at": "2026-12-17T21:52:14+00:00",
       "reservation_key": "topplayer_asli:KuiVqKYDxr8",
-      "publish_error": "UploadFailed: Rubino upload part 104/104 failed (Video); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}",
-      "publish_traceback": "Traceback (most recent call last):\n  File \"/app/rubino_bridge.py\", line 1227, in _publish\n    result = self.rubino.add_post(\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 212, in wrapper\n    return _run_sync(coro)\n           ^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 150, in _run_sync\n    return _sync_loop.run(coro)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 67, in run\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 456, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/app/maxrubika/rubino/add_post.py\", line 143, in add_post\n    main_upload = await self.upload_file(file, file_type, my_profile=my_profile)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/rubino/upload_file.py\", line 129, in upload_file\n    raise UploadFailed(\nmaxrubika.rubino.upload_file.UploadFailed: Rubino upload part 104/104 failed (Video); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}\n",
+      "publish_error": "UploadFailed: Rubino upload part 1/1 failed (Picture); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}",
+      "publish_traceback": "Traceback (most recent call last):\n  File \"/app/rubino_bridge.py\", line 1227, in _publish\n    result = self.rubino.add_post(\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 212, in wrapper\n    return _run_sync(coro)\n           ^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 150, in _run_sync\n    return _sync_loop.run(coro)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 67, in run\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 456, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/app/maxrubika/rubino/add_post.py\", line 171, in add_post\n    thumb_cover_upload = await self.upload_file(thumbnail_file, 'Picture', my_profile=my_profile)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/rubino/upload_file.py\", line 129, in upload_file\n    raise UploadFailed(\nmaxrubika.rubino.upload_file.UploadFailed: Rubino upload part 1/1 failed (Picture); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}\n",
       "preflight_attempts": 6,
       "retry_after": 1797544291,
       "error": "آپلود فایل/کاور در روبینو ناموفق بود؛ پستی ساخته نشده و دوباره تلاش می‌شود: Rubino upload part 104/104 failed (Video); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}"
@@ -3951,17 +3951,6 @@
       "rubino_url": "https://rubika.ir/post/kFByfkcPtS",
       "publish_mode": "post",
       "verified_at": "2026-12-17T19:53:06+00:00"
-    },
-    "topplayer_asli:KuiVqKYDxr8": {
-      "job_id": "30c213e65267538d83a4a71a77fb211d",
-      "account_id": "de74cf61db",
-      "profile_username": "@topplayer_asli",
-      "youtube_id": "KuiVqKYDxr8",
-      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "caption_hash": "e6ca0e79b46ad582da39b78ece1b023d1191a7c69c7e875f151e5242c09eeeb4",
-      "sha256": "2ed346ae19e33124a0c4ddef37fd75baca1dc5807a6b74a1840e30d2d90d2582",
-      "status": "publishing",
-      "updated_at": "2026-12-17T21:52:14+00:00"
     }
   },
   "applied_recovery_actions": [
