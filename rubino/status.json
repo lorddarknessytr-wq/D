@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T02:27:09+00:00",
+  "updated_at": "2026-12-17T02:27:15+00:00",
   "events": [
-    {
-      "id": "83863ba3fafb50c39e53d34f62eb3e89",
-      "time": "2026-12-16T22:11:04+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b230c49544a892edf6b7e2c قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "خونه دارک غیر قابل وروده!!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/4T013-FrzqQ.mp4",
-      "rubino_url": "https://rubika.ir/post/YUtFHYNOdQ",
-      "date": "2026-12-16T22:10:50+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=4T013-FrzqQ",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b230c49544a892edf6b7e2c",
-      "youtube_id": "4T013-FrzqQ",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797462653,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b230c49544a892edf6b7e2c",
-      "verification_method": "profile_feed",
-      "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797459053",
       "time": "2026-12-16T22:11:08+00:00",
@@ -1845,6 +1818,18 @@
       "percent": 57,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:ce824264272c52399d7b09dfc86955b7:1:runflare_download:61",
+      "time": "2026-12-17T02:27:15+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 61%",
+      "job_id": "ce824264272c52399d7b09dfc86955b7",
+      "title": "تو ماینکرفت میتونیم بشینیم!!",
+      "stage": "runflare_download",
+      "percent": 61,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2888,18 +2873,18 @@
       "job_id": "ce824264272c52399d7b09dfc86955b7",
       "title": "تو ماینکرفت میتونیم بشینیم!!",
       "stage": "runflare_download",
-      "percent": 57,
-      "message": "دریافت فایل آماده از GitHub: 57%",
+      "percent": 61,
+      "message": "دریافت فایل آماده از GitHub: 61%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 57,
-          "message": "دریافت فایل آماده از GitHub: 57%",
-          "updated_at": "2026-12-17T02:27:09+00:00"
+          "percent": 61,
+          "message": "دریافت فایل آماده از GitHub: 61%",
+          "updated_at": "2026-12-17T02:27:15+00:00"
         }
       },
-      "updated_at": "2026-12-17T02:27:09+00:00"
+      "updated_at": "2026-12-17T02:27:15+00:00"
     }
   }
 }
