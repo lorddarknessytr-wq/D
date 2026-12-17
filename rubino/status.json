@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T21:06:55+00:00",
+  "updated_at": "2026-12-17T21:07:06+00:00",
   "events": [
-    {
-      "id": "progress:effefd642bcb556990945b908b4cfae0:1:runflare_download:81",
-      "time": "2026-12-17T16:40:10+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 81%",
-      "job_id": "effefd642bcb556990945b908b4cfae0",
-      "title": "مگس عاشقشه!",
-      "stage": "runflare_download",
-      "percent": 81,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:effefd642bcb556990945b908b4cfae0:1:runflare_download:87",
       "time": "2026-12-17T16:40:15+00:00",
@@ -1833,6 +1821,18 @@
       "percent": 100,
       "attempt": 4,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:30c213e65267538d83a4a71a77fb211d:4:rubino_preflight:0",
+      "time": "2026-12-17T21:07:06+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "attempt": 4,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -3356,9 +3356,9 @@
     "30c213e65267538d83a4a71a77fb211d": {
       "job_id": "30c213e65267538d83a4a71a77fb211d",
       "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 4,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -3366,9 +3366,14 @@
           "percent": 100,
           "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
           "updated_at": "2026-12-17T21:06:55+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-17T21:07:06+00:00"
         }
       },
-      "updated_at": "2026-12-17T21:06:55+00:00"
+      "updated_at": "2026-12-17T21:07:06+00:00"
     }
   }
 }
