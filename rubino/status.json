@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T18:49:23+00:00",
+  "updated_at": "2026-12-17T19:48:39+00:00",
   "events": [
-    {
-      "id": "progress:2a7be9bf11315a0f8edc2710e68c6427:1:runflare_download:68",
-      "time": "2026-12-17T14:31:34+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 68%",
-      "job_id": "2a7be9bf11315a0f8edc2710e68c6427",
-      "title": "کی بهتر آبشو پر میکنه؟!",
-      "stage": "runflare_download",
-      "percent": 68,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2a7be9bf11315a0f8edc2710e68c6427:1:runflare_download:72",
       "time": "2026-12-17T14:31:39+00:00",
@@ -1860,6 +1848,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797536918",
+      "time": "2026-12-17T19:48:39+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
