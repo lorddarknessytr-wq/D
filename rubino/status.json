@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T18:46:03+00:00",
+  "updated_at": "2026-12-17T18:46:09+00:00",
   "events": [
-    {
-      "id": "progress:4bf2524921e85dd0800bf25276e2c371:1:complete:100",
-      "time": "2026-12-17T09:00:31+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "4bf2524921e85dd0800bf25276e2c371",
-      "title": "مگس دیگه مثل قبل نمیشه 😭",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "2c856b5624d2539f8ee866a01fea6bec",
       "time": "2026-12-17T09:00:36+00:00",
@@ -1856,6 +1844,18 @@
       "percent": 9,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a4889a9761bf549e8731da5b50b971b3:1:runflare_download:18",
+      "time": "2026-12-17T18:46:09+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 18%",
+      "job_id": "a4889a9761bf549e8731da5b50b971b3",
+      "title": "سم ترین ویدیو تاریخ ماینکرفت😭",
+      "stage": "runflare_download",
+      "percent": 18,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3306,18 +3306,18 @@
       "job_id": "a4889a9761bf549e8731da5b50b971b3",
       "title": "سم ترین ویدیو تاریخ ماینکرفت😭",
       "stage": "runflare_download",
-      "percent": 9,
-      "message": "دریافت فایل آماده از GitHub: 9%",
+      "percent": 18,
+      "message": "دریافت فایل آماده از GitHub: 18%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 9,
-          "message": "دریافت فایل آماده از GitHub: 9%",
-          "updated_at": "2026-12-17T18:46:03+00:00"
+          "percent": 18,
+          "message": "دریافت فایل آماده از GitHub: 18%",
+          "updated_at": "2026-12-17T18:46:09+00:00"
         }
       },
-      "updated_at": "2026-12-17T18:46:03+00:00"
+      "updated_at": "2026-12-17T18:46:09+00:00"
     }
   }
 }
