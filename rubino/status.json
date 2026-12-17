@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T20:53:27+00:00",
+  "updated_at": "2026-12-17T20:53:43+00:00",
   "events": [
-    {
-      "id": "progress:479c82b06ae555d8bbf669287d13efe7:1:runflare_download:76",
-      "time": "2026-12-17T15:36:12+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 76%",
-      "job_id": "479c82b06ae555d8bbf669287d13efe7",
-      "title": "دارک ترین ویدیو تاریخ!",
-      "stage": "runflare_download",
-      "percent": 76,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:479c82b06ae555d8bbf669287d13efe7:1:runflare_download:79",
       "time": "2026-12-17T15:36:17+00:00",
@@ -1856,6 +1844,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:30c213e65267538d83a4a71a77fb211d:1:runflare_download:0",
+      "time": "2026-12-17T20:53:43+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3375,6 +3375,23 @@
         }
       },
       "updated_at": "2026-12-17T19:53:25+00:00"
+    },
+    "30c213e65267538d83a4a71a77fb211d": {
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-17T20:53:43+00:00"
+        }
+      },
+      "updated_at": "2026-12-17T20:53:43+00:00"
     }
   }
 }
