@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T07:56:35+00:00",
+  "updated_at": "2026-12-17T07:56:44+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2103,7 +2103,6 @@
       "sha256": "6424133ffa699e62a4d6294e83e5b7a6f63cf386cbc35d9e483d0bdd7a180077",
       "size_bytes": 21255180,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "شغل جدید مگس!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -2150,7 +2149,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-17T07:56:35+00:00",
       "verified_item_id": "6b2395991f9d36818b6b7d90",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "ed8fdefaf63f555eb31540e22cec3b31",
+      "completion_notified": false
     }
   },
   "channels": {},
