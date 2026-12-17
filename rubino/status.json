@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T14:32:42+00:00",
+  "updated_at": "2026-12-17T14:32:50+00:00",
   "events": [
-    {
-      "id": "progress:977dc55372aa5ecc8eff4e8947f65f99:1:rubino_verify:0",
-      "time": "2026-12-17T05:47:55+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "977dc55372aa5ecc8eff4e8947f65f99",
-      "title": "وریتی نباید میفهمید!",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:977dc55372aa5ecc8eff4e8947f65f99:1:rubino_verify:22",
       "time": "2026-12-17T05:48:05+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2a7be9bf11315a0f8edc2710e68c6427:1:rubino_upload:0",
+      "time": "2026-12-17T14:32:50+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "2a7be9bf11315a0f8edc2710e68c6427",
+      "title": "کی بهتر آبشو پر میکنه؟!",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3146,9 +3146,9 @@
     "2a7be9bf11315a0f8edc2710e68c6427": {
       "job_id": "2a7be9bf11315a0f8edc2710e68c6427",
       "title": "کی بهتر آبشو پر میکنه؟!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3161,9 +3161,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-17T14:32:42+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-17T14:32:50+00:00"
         }
       },
-      "updated_at": "2026-12-17T14:32:42+00:00"
+      "updated_at": "2026-12-17T14:32:50+00:00"
     }
   }
 }
