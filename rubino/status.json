@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T05:44:34+00:00",
+  "updated_at": "2026-12-17T05:44:39+00:00",
   "events": [
-    {
-      "id": "progress:2b9bbed808ac5e97be46914d4f2aa0c9:1:complete:100",
-      "time": "2026-12-17T01:25:11+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "2b9bbed808ac5e97be46914d4f2aa0c9",
-      "title": "این ویدیو دارای شخصیتی کلفت است!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "df07515c9e3c503d81ada9d8f7af9c55",
       "time": "2026-12-17T01:25:16+00:00",
@@ -1837,6 +1825,18 @@
       "percent": 29,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:977dc55372aa5ecc8eff4e8947f65f99:1:runflare_download:33",
+      "time": "2026-12-17T05:44:39+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 33%",
+      "job_id": "977dc55372aa5ecc8eff4e8947f65f99",
+      "title": "وریتی نباید میفهمید!",
+      "stage": "runflare_download",
+      "percent": 33,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2991,18 +2991,18 @@
       "job_id": "977dc55372aa5ecc8eff4e8947f65f99",
       "title": "وریتی نباید میفهمید!",
       "stage": "runflare_download",
-      "percent": 29,
-      "message": "دریافت فایل آماده از GitHub: 29%",
+      "percent": 33,
+      "message": "دریافت فایل آماده از GitHub: 33%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 29,
-          "message": "دریافت فایل آماده از GitHub: 29%",
-          "updated_at": "2026-12-17T05:44:34+00:00"
+          "percent": 33,
+          "message": "دریافت فایل آماده از GitHub: 33%",
+          "updated_at": "2026-12-17T05:44:39+00:00"
         }
       },
-      "updated_at": "2026-12-17T05:44:34+00:00"
+      "updated_at": "2026-12-17T05:44:39+00:00"
     }
   }
 }
