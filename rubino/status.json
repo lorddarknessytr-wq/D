@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T22:03:53+00:00",
+  "updated_at": "2026-12-17T22:03:58+00:00",
   "events": [
-    {
-      "id": "progress:684cd909233050bcb49e14d1b5d00022:1:runflare_download:73",
-      "time": "2026-12-17T17:43:17+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 73%",
-      "job_id": "684cd909233050bcb49e14d1b5d00022",
-      "title": "چرا روباه من اینطوری شده؟! 😭",
-      "stage": "runflare_download",
-      "percent": 73,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:684cd909233050bcb49e14d1b5d00022:1:runflare_download:81",
       "time": "2026-12-17T17:43:23+00:00",
@@ -1810,6 +1798,14 @@
       "percent": 0,
       "attempt": 7,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "57ae9ab462254df4a0fc2cb2897869d2",
+      "time": "2026-12-17T22:03:58+00:00",
+      "type": "warning",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!"
     }
   ],
   "progress": {
