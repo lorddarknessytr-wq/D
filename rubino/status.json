@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T19:53:25+00:00",
+  "updated_at": "2026-12-17T19:53:31+00:00",
   "events": [
-    {
-      "id": "progress:479c82b06ae555d8bbf669287d13efe7:1:runflare_download:62",
-      "time": "2026-12-17T15:35:51+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 62%",
-      "job_id": "479c82b06ae555d8bbf669287d13efe7",
-      "title": "دارک ترین ویدیو تاریخ!",
-      "stage": "runflare_download",
-      "percent": 62,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:479c82b06ae555d8bbf669287d13efe7:1:runflare_download:65",
       "time": "2026-12-17T15:35:56+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "1f5339676f2e5360a6e15bc8fc06aae2",
+      "time": "2026-12-17T19:53:31+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b243d84544a892edf6b7e8d قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "مگس دیگه اون مگس قبلی نمیشه!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/cZD9jIbUHPw.mp4",
+      "rubino_url": "https://rubika.ir/post/kFByfkcPtS",
+      "date": "2026-12-17T19:53:16+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=cZD9jIbUHPw",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b243d84544a892edf6b7e8d",
+      "youtube_id": "cZD9jIbUHPw",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797540800,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b243d84544a892edf6b7e8d",
+      "verification_method": "profile_feed",
+      "job_id": "1d1de71801f45fc3b8561665f4633e45"
     }
   ],
   "progress": {
