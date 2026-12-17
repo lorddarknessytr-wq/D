@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T01:24:54+00:00",
+  "updated_at": "2026-12-17T01:25:03+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1667,7 +1667,6 @@
       "sha256": "30cfe5a6e7a882433b69f0c8b0cf88bffb1364dc52d3de1db05ed01cf41e9281",
       "size_bytes": 22067789,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "این ویدیو دارای شخصیتی کلفت است!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -1714,7 +1713,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-17T01:24:54+00:00",
       "verified_item_id": "6b2339ce45fc5c59f26b7d85",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "df07515c9e3c503d81ada9d8f7af9c55",
+      "completion_notified": false
     }
   },
   "channels": {},
