@@ -348,6 +348,11 @@ def _run_ytdlp(
                 # instead of hammering YouTube (which prolongs the block).
                 _WORKING_CLIENT_IDX = 0
                 _extend_youtube_cooldown(180, "all YouTube player clients returned 403")
+                try:
+                    from src.alerts import queue_alert
+                    queue_alert("youtube-session", "❌ نشست یوتیوب مشکل دارد: همه کلاینت‌ها 403 دادند (کوکی منقضی یا آی‌پی بلاک). کوکی YOUTUBE_COOKIES را تازه کنید یا YOUTUBE_PROXY بگذارید.")
+                except Exception:
+                    pass
 
             if _is_rate_limit_error(exc, attempt_warnings):
                 if rate_retries_used >= rate_retry_count:

@@ -232,6 +232,32 @@ def _choose_quality(info: dict[str, Any], requested: int) -> int:
     return min(available)
 
 
+def _fit_quality_to_github(info: dict[str, Any], quality: int) -> int:
+    """Lower the quality until the estimated file fits the GitHub size limit (long videos)."""
+    try:
+        limit = int(MAX_GITHUB_VIDEO_BYTES * 0.88)
+        duration = float(info.get("duration") or 0)
+        formats = [f for f in (info.get("formats") or []) if isinstance(f, dict)]
+
+        def size_of(fmt: dict[str, Any]) -> float:
+            value = fmt.get("filesize") or fmt.get("filesize_approx")
+            if value:
+                return float(value)
+            tbr = float(fmt.get("tbr") or 0)
+            return tbr * 1000 / 8 * duration if tbr and duration else 0.0
+
+        audio = max([size_of(f) for f in formats if f.get("vcodec") in (None, "none") and f.get("acodec") not in (None, "none")] or [0.0])
+        heights = sorted({int(f.get("height") or 0) for f in formats if f.get("vcodec") not in (None, "none") and int(f.get("height") or 0) > 0}, reverse=True)
+        for height in [h for h in heights if h <= quality]:
+            video = max([size_of(f) for f in formats if int(f.get("height") or 0) == height and f.get("vcodec") not in (None, "none")] or [0.0])
+            if video <= 0 or video + audio <= limit:
+                return height
+        lower = [h for h in heights if h <= quality]
+        return min(lower) if lower else quality
+    except Exception:
+        return quality
+
+
 def _raw_file_url(relative_path: str) -> str:
     safe_repo = REPOSITORY.strip("/")
     safe_branch = BRANCH.strip("/")
@@ -513,6 +539,7 @@ def _prepare_job(job: dict[str, Any]) -> dict[str, Any]:
             if job.get("youtube_id") and str(job["youtube_id"]) != video_id:
                 raise RuntimeError("شناسهٔ ویدیو با لینک ثبت‌شده یکسان نیست؛ درخواست متوقف شد.")
             selected_quality = _choose_quality(info, requested_quality)
+            selected_quality = _fit_quality_to_github(info, selected_quality)
             title = _format_title(str(job.get("title") or info.get("title") or video_id))
             caption = str(job.get("caption") or "").strip()
             final_caption = _final_caption(title, caption)
@@ -616,6 +643,7 @@ def _prepare_job(job: dict[str, Any]) -> dict[str, Any]:
         "video_width": record.get("video_width") or 0,
         "video_height": record.get("video_height") or actual_quality,
         "video_duration": record.get("video_duration") or 0,
+        "is_long": int(record.get("video_duration") or 0) > 300,
         "publish_mode": publish_mode,
         "post_format": post_format,
         "prepared_at": _now(),

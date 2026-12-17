@@ -70,6 +70,7 @@ async def to_group(bot: Any, text: str, tag: str | None = None) -> bool:
 
 async def route(bot: Any, text: str, send_owner: Callable[[str], Awaitable[None]]) -> None:
     kind, tag = classify(text)
-    await to_group(bot, text, tag)
+    if kind in {"error", "new"} or os.getenv("TLP_GROUP_INFO", "0") == "1":
+        await to_group(bot, text, tag)
     if kind in {"error", "new"} or os.getenv("TLP_PM_INFO", "0") == "1":
         await send_owner(text)

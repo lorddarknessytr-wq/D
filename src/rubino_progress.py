@@ -5,6 +5,7 @@ states and the safety lock that prevents duplicate publication remain intact.
 """
 from __future__ import annotations
 
+import os
 import asyncio
 import logging
 import time
@@ -177,6 +178,8 @@ async def update_job_progress(
             if not force and not attempt_changed and not next_changed and same_stage and percent_gap < 3 and elapsed < 4:
                 return
 
+        if not current and os.getenv("RUBINO_PROGRESS_BUBBLES", "0") != "1":
+            return  # progress bubbles are off by default (only new videos/errors are reported)
         if current:
             chat_id = int(current["chat_id"])
         else:
@@ -425,15 +428,24 @@ async def rubino_status_loop(bot: Any) -> None:
 
             digest_events = [x for x in digest_events if not x.get("job_id")]
             if digest_events:
-                from src.log_router import group_id as _log_group_id
-                owner_id = _log_group_id() or await asyncio.to_thread(_owner_id)
-                if owner_id:
-                    await bot.send_message(
-                        owner_id,
-                        "#ارسال_روبینو\n" + control._format_status_batch(digest_events, max_items=3),
-                        disable_web_page_preview=True,
-                        parse_mode="HTML",
-                    )
+                _digest_text = control._format_status_batch(digest_events, max_items=3)
+                # Only problems are reported (new videos are announced elsewhere); quota pauses etc. stay silent.
+                if "❌" in _digest_text or "⚠️" in _digest_text:
+                    from src.log_router import group_id as _log_group_id
+                    owner_id = await asyncio.to_thread(_owner_id)
+                    if owner_id:
+                        await bot.send_message(
+                            owner_id,
+                            "#خطا\n" + _digest_text,
+                            disable_web_page_preview=True,
+                            parse_mode="HTML",
+                        )
+                        _gid = _log_group_id()
+                        if _gid:
+                            try:
+                                await bot.send_message(_gid, "#خطا\n" + _digest_text, disable_web_page_preview=True, parse_mode="HTML")
+                            except Exception:
+                                pass
             if pending:
                 cursor["last_event_id"] = str(pending[-1]["id"])
                 await asyncio.to_thread(control._save_status_cursor, cursor)

@@ -577,10 +577,15 @@ async def rubino_channel(message: Message) -> None:
                     st.pop("channel_caption", None)
                 else:
                     st["channel_caption"] = value
+            elif sub in {"caption_long", "captionlong"}:
+                if value == "-":
+                    st.pop("channel_caption_long", None)
+                else:
+                    st["channel_caption_long"] = value
             elif sub == "link":
                 st["channel_link"] = value.split()[0]
             else:
-                await message.answer("❌ زیرفرمان نامعتبر. گزینه‌ها: mode | target | caption | link")
+                await message.answer("❌ زیرفرمان نامعتبر. گزینه‌ها: mode | target | caption | caption_long | link")
                 return
             ok, detail = await asyncio.to_thread(control.save_control, saved, "تنظیم ارسال به کانال اصلی سلف‌بات")
         else:
@@ -593,5 +598,6 @@ async def rubino_channel(message: Message) -> None:
         f"مقصد: <code>{html.escape(str(st.get('channel_target') or '-'))}</code>\n"
         f"لینک کانال: <code>{html.escape(str(st.get('channel_link') or '-'))}</code>\n"
         f"کپشن اختصاصی: {html.escape(str(st.get('channel_caption') or '-')[:200])}\n"
+        f"کپشن ویدیوی بلند (بالای ۵ دقیقه): {html.escape(str(st.get('channel_caption_long') or '-')[:200])}\n"
         + html.escape(str(detail)[:200])
     )

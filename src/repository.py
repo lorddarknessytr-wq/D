@@ -299,11 +299,19 @@ def _commit_current_repo_locked(paths: list[str], message: str) -> tuple[bool, s
             # A manual-download workflow and the long-running bot can append to
             # data.json close together. Rebase once to handle non-conflicting pushes.
             _git_run(["fetch", "origin", branch])
-            rebase = _git_run(["rebase", f"origin/{branch}"])
+            # -X theirs while rebasing = our (local) version wins on conflicting hunks (state files).
+            rebase = _git_run(["rebase", "-X", "theirs", f"origin/{branch}"])
             if rebase.returncode == 0:
                 push = _git_run(["push", "origin", branch])
             else:
                 _git_run(["rebase", "--abort"])
+                # Last resort: drop the pile of local commits, keep the working tree, and
+                # re-commit ONLY the requested paths on top of the remote branch.
+                _git_run(["reset", "--mixed", f"origin/{branch}"])
+                _git_run(["add", "--", *paths])
+                if _git_run(["diff", "--cached", "--quiet"]).returncode != 0:
+                    _git_run(["commit", "-m", message])
+                push = _git_run(["push", "origin", branch])
             if push.returncode != 0:
                 return False, (push.stderr or push.stdout or "git push ناموفق بود؛ ممکن است مجوز نوشتن یا Branch protection مانع شده باشد.")[-700:]
         return True, "در مخزن GitHub ثبت شد."
