@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T00:16:16+00:00",
+  "updated_at": "2026-12-17T00:16:21+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797451064",
-      "time": "2026-12-16T19:58:09+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-16 20:57 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797454664,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "6a7283a9e2c14481874437ede47ccf86",
       "time": "2026-12-16T19:58:54+00:00",
@@ -1826,6 +1815,18 @@
       "percent": 21,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a10b318a57ec5d7c8bf503ca5dc12dab:1:runflare_download:23",
+      "time": "2026-12-17T00:16:21+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 23%",
+      "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab",
+      "title": "وریتی vs دارک",
+      "stage": "runflare_download",
+      "percent": 23,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2795,18 +2796,18 @@
       "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab",
       "title": "وریتی vs دارک",
       "stage": "runflare_download",
-      "percent": 21,
-      "message": "دریافت فایل آماده از GitHub: 21%",
+      "percent": 23,
+      "message": "دریافت فایل آماده از GitHub: 23%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 21,
-          "message": "دریافت فایل آماده از GitHub: 21%",
-          "updated_at": "2026-12-17T00:16:16+00:00"
+          "percent": 23,
+          "message": "دریافت فایل آماده از GitHub: 23%",
+          "updated_at": "2026-12-17T00:16:21+00:00"
         }
       },
-      "updated_at": "2026-12-17T00:16:16+00:00"
+      "updated_at": "2026-12-17T00:16:21+00:00"
     }
   }
 }
