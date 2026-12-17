@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T20:56:22+00:00",
+  "updated_at": "2026-12-17T20:56:28+00:00",
   "events": [
-    {
-      "id": "2a4d23add7aa4a7fa46fee169360463b",
-      "time": "2026-12-17T15:39:16+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-17 16:38 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797525506,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797525519",
       "time": "2026-12-17T16:38:41+00:00",
@@ -1842,6 +1829,14 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "7417698fa4f249d6b6c0e39cba5526c6",
+      "time": "2026-12-17T20:56:28+00:00",
+      "type": "warning",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 60 ثانیه دیگر انجام می‌شود.",
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!"
     }
   ],
   "progress": {
