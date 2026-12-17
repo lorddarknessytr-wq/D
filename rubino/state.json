@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T04:40:42+00:00",
+  "updated_at": "2026-12-17T04:42:01+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1868,7 +1868,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "9b0d6c7ff6865067b13cb3caf58afc82": {
-      "status": "queued",
+      "status": "downloading",
       "created_at": "2026-12-17T04:36:25+00:00",
       "event_key": "9b0d6c7ff6865067b13cb3caf58afc82",
       "account_id": "de74cf61db",
@@ -1877,8 +1877,8 @@
       "youtube_url": "https://www.youtube.com/watch?v=FRcr17cehHc",
       "final_caption": "آیا مگس مغز دارد؟! 3 نمره\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-17T04:40:42+00:00",
-      "runflare_attempts": 1,
+      "updated_at": "2026-12-17T04:42:01+00:00",
+      "runflare_attempts": 2,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/FRcr17cehHc.mp4",
       "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/FRcr17cehHc.mp4",
