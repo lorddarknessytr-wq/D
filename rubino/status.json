@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T23:16:24+00:00",
+  "updated_at": "2026-12-17T00:15:13+00:00",
   "events": [
-    {
-      "id": "progress:ef7150eb38ad5b07a802facad62f7c6a:1:rubino_preflight:0",
-      "time": "2026-12-16T19:56:01+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "ef7150eb38ad5b07a802facad62f7c6a",
-      "title": "کار همه موجودات تمومه!",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:ef7150eb38ad5b07a802facad62f7c6a:1:rubino_preflight:40",
       "time": "2026-12-16T19:56:16+00:00",
@@ -1845,6 +1833,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797466511",
+      "time": "2026-12-17T00:15:13+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
