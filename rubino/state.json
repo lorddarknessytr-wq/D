@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T01:21:46+00:00",
+  "updated_at": "2026-12-17T01:23:45+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1660,7 +1660,14 @@
       "final_caption": "این ویدیو دارای شخصیتی کلفت است!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-17T01:21:46+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/Y8UsmNBEKw8.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Y8UsmNBEKw8.mp4",
+      "sha256": "30cfe5a6e7a882433b69f0c8b0cf88bffb1364dc52d3de1db05ed01cf41e9281",
+      "size_bytes": 22067789,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
