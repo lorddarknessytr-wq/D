@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T05:44:49+00:00",
+  "updated_at": "2026-12-17T05:44:54+00:00",
   "events": [
-    {
-      "id": "2a5e84fc5f7b4e59ba875b410b7262f1",
-      "time": "2026-12-17T01:25:55+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-17 02:25 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797474306,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797474330",
       "time": "2026-12-17T02:25:32+00:00",
@@ -1823,6 +1810,18 @@
       "percent": 41,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:977dc55372aa5ecc8eff4e8947f65f99:1:runflare_download:45",
+      "time": "2026-12-17T05:44:54+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 45%",
+      "job_id": "977dc55372aa5ecc8eff4e8947f65f99",
+      "title": "وریتی نباید میفهمید!",
+      "stage": "runflare_download",
+      "percent": 45,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2977,18 +2976,18 @@
       "job_id": "977dc55372aa5ecc8eff4e8947f65f99",
       "title": "وریتی نباید میفهمید!",
       "stage": "runflare_download",
-      "percent": 41,
-      "message": "دریافت فایل آماده از GitHub: 41%",
+      "percent": 45,
+      "message": "دریافت فایل آماده از GitHub: 45%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 41,
-          "message": "دریافت فایل آماده از GitHub: 41%",
-          "updated_at": "2026-12-17T05:44:49+00:00"
+          "percent": 45,
+          "message": "دریافت فایل آماده از GitHub: 45%",
+          "updated_at": "2026-12-17T05:44:54+00:00"
         }
       },
-      "updated_at": "2026-12-17T05:44:49+00:00"
+      "updated_at": "2026-12-17T05:44:54+00:00"
     }
   }
 }
