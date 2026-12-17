@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T04:43:07+00:00",
+  "updated_at": "2026-12-17T04:43:16+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1868,7 +1868,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "9b0d6c7ff6865067b13cb3caf58afc82": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-17T04:36:25+00:00",
       "event_key": "9b0d6c7ff6865067b13cb3caf58afc82",
       "account_id": "de74cf61db",
@@ -1877,7 +1877,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=FRcr17cehHc",
       "final_caption": "آیا مگس مغز دارد؟! 3 نمره\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-17T04:42:30+00:00",
+      "updated_at": "2026-12-17T04:43:16+00:00",
       "runflare_attempts": 2,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/FRcr17cehHc.mp4",
@@ -1931,7 +1931,13 @@
       "error": "آپلود فایل/کاور در روبینو ناموفق بود؛ پستی ساخته نشده و دوباره تلاش می‌شود: Rubino upload part 1/1 failed (Picture); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}",
       "publish_response_at": "2026-12-17T04:42:49+00:00",
       "verification_last_check_epoch": 1797482587.8999717,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b236849e4aa8a2a9d6b7e7b",
+      "rubino_url": "https://rubika.ir/post/RDrPxdfAoe",
+      "verified_after_response": true,
+      "verified_at": "2026-12-17T04:43:16+00:00",
+      "verified_item_id": "6b236849e4aa8a2a9d6b7e7b",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -2384,6 +2390,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/wxFLSOqsIF",
       "verified_at": "2026-12-17T03:35:39+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:FRcr17cehHc": {
+      "job_id": "9b0d6c7ff6865067b13cb3caf58afc82",
+      "verified_item_id": "6b236849e4aa8a2a9d6b7e7b",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/RDrPxdfAoe",
+      "verified_at": "2026-12-17T04:43:16+00:00"
+    },
+    "topplayer_asli:FRcr17cehHc": {
+      "job_id": "9b0d6c7ff6865067b13cb3caf58afc82",
+      "verified_item_id": "6b236849e4aa8a2a9d6b7e7b",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/RDrPxdfAoe",
+      "verified_at": "2026-12-17T04:43:16+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -2847,8 +2868,12 @@
       "title": "آیا مگس مغز دارد؟! 3 نمره",
       "caption_hash": "637cabf703d060dc73bee83435cc66a00fd680d324b681bf2069f4fd943e246a",
       "sha256": "50e32c0a26654097e710301537eda62113916cc2692251fa0e296795eca12034",
-      "status": "publishing",
-      "updated_at": "2026-12-17T04:42:30+00:00"
+      "status": "published",
+      "updated_at": "2026-12-17T04:43:16+00:00",
+      "verified_item_id": "6b236849e4aa8a2a9d6b7e7b",
+      "rubino_url": "https://rubika.ir/post/RDrPxdfAoe",
+      "publish_mode": "post",
+      "verified_at": "2026-12-17T04:43:16+00:00"
     }
   },
   "applied_recovery_actions": [
