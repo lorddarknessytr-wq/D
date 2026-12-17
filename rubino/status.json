@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T06:50:21+00:00",
+  "updated_at": "2026-12-17T06:50:27+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797478206",
-      "time": "2026-12-17T03:30:08+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:b737e8a0d25d560a847e539ab1c1a4c8:1:runflare_download:0",
       "time": "2026-12-17T03:30:21+00:00",
@@ -1822,6 +1814,18 @@
       "percent": 58,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e568f1ae934253798f151e980bcc0ba9:1:runflare_download:62",
+      "time": "2026-12-17T06:50:27+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 62%",
+      "job_id": "e568f1ae934253798f151e980bcc0ba9",
+      "title": "بدردنخور ترین اطلاعات جهان!",
+      "stage": "runflare_download",
+      "percent": 62,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3013,18 +3017,18 @@
       "job_id": "e568f1ae934253798f151e980bcc0ba9",
       "title": "بدردنخور ترین اطلاعات جهان!",
       "stage": "runflare_download",
-      "percent": 58,
-      "message": "دریافت فایل آماده از GitHub: 58%",
+      "percent": 62,
+      "message": "دریافت فایل آماده از GitHub: 62%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 58,
-          "message": "دریافت فایل آماده از GitHub: 58%",
-          "updated_at": "2026-12-17T06:50:21+00:00"
+          "percent": 62,
+          "message": "دریافت فایل آماده از GitHub: 62%",
+          "updated_at": "2026-12-17T06:50:27+00:00"
         }
       },
-      "updated_at": "2026-12-17T06:50:21+00:00"
+      "updated_at": "2026-12-17T06:50:27+00:00"
     }
   }
 }
