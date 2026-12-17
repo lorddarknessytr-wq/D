@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T05:43:50+00:00",
+  "updated_at": "2026-12-17T05:46:09+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1954,7 +1954,14 @@
       "final_caption": "وریتی نباید میفهمید!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-17T05:43:50+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/Ek6_HkWauEs.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Ek6_HkWauEs.mp4",
+      "sha256": "1e165add3211a797f4bb1493f6af7f478b51921755cdc2216c52b0d325f77596",
+      "size_bytes": 25158282,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
