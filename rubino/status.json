@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T19:51:30+00:00",
+  "updated_at": "2026-12-17T19:51:42+00:00",
   "events": [
-    {
-      "id": "progress:479c82b06ae555d8bbf669287d13efe7:1:runflare_download:31",
-      "time": "2026-12-17T15:35:04+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 31%",
-      "job_id": "479c82b06ae555d8bbf669287d13efe7",
-      "title": "دارک ترین ویدیو تاریخ!",
-      "stage": "runflare_download",
-      "percent": 31,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:479c82b06ae555d8bbf669287d13efe7:1:runflare_download:34",
       "time": "2026-12-17T15:35:10+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 99,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:1d1de71801f45fc3b8561665f4633e45:1:rubino_preflight:0",
+      "time": "2026-12-17T19:51:42+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "1d1de71801f45fc3b8561665f4633e45",
+      "title": "مگس دیگه اون مگس قبلی نمیشه!",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3331,9 +3331,9 @@
     "1d1de71801f45fc3b8561665f4633e45": {
       "job_id": "1d1de71801f45fc3b8561665f4633e45",
       "title": "مگس دیگه اون مگس قبلی نمیشه!",
-      "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3341,9 +3341,14 @@
           "percent": 99,
           "message": "دریافت فایل آماده از GitHub: 99%",
           "updated_at": "2026-12-17T19:51:30+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-17T19:51:42+00:00"
         }
       },
-      "updated_at": "2026-12-17T19:51:30+00:00"
+      "updated_at": "2026-12-17T19:51:42+00:00"
     }
   }
 }
