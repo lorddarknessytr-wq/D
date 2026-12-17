@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T22:57:01+00:00",
+  "updated_at": "2026-12-17T22:57:06+00:00",
   "events": [
-    {
-      "id": "progress:684cd909233050bcb49e14d1b5d00022:1:complete:100",
-      "time": "2026-12-17T17:45:22+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "684cd909233050bcb49e14d1b5d00022",
-      "title": "چرا روباه من اینطوری شده؟! 😭",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "668e4f4e10f25f4c83e3f17c5dc5b382",
       "time": "2026-12-17T17:45:27+00:00",
@@ -1802,6 +1790,18 @@
       "percent": 100,
       "attempt": 9,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:30c213e65267538d83a4a71a77fb211d:9:rubino_verify:0",
+      "time": "2026-12-17T22:57:05+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "attempt": 9,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -3325,9 +3325,9 @@
     "30c213e65267538d83a4a71a77fb211d": {
       "job_id": "30c213e65267538d83a4a71a77fb211d",
       "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 9,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -3345,9 +3345,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-17T22:57:00+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-17T22:57:05+00:00"
         }
       },
-      "updated_at": "2026-12-17T22:57:00+00:00"
+      "updated_at": "2026-12-17T22:57:05+00:00"
     }
   }
 }
