@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T01:21:41+00:00",
+  "updated_at": "2026-12-17T01:21:46+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1648,6 +1648,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "2b9bbed808ac5e97be46914d4f2aa0c9": {
+      "status": "downloading",
+      "created_at": "2026-12-17T01:21:45+00:00",
+      "event_key": "2b9bbed808ac5e97be46914d4f2aa0c9",
+      "account_id": "de74cf61db",
+      "youtube_id": "Y8UsmNBEKw8",
+      "title": "این ویدیو دارای شخصیتی کلفت است!",
+      "youtube_url": "https://www.youtube.com/watch?v=Y8UsmNBEKw8",
+      "final_caption": "این ویدیو دارای شخصیتی کلفت است!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-17T01:21:46+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
