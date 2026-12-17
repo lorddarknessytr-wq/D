@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T00:21:33+00:00",
+  "updated_at": "2026-12-17T00:21:38+00:00",
   "events": [
-    {
-      "id": "progress:07d877b1f8795cfea41388210f4be472:1:rubino_verify:22",
-      "time": "2026-12-16T21:03:17+00:00",
-      "type": "progress",
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-      "job_id": "07d877b1f8795cfea41388210f4be472",
-      "title": "مگس ایده ندهههههههههههه!!",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:07d877b1f8795cfea41388210f4be472:1:rubino_verify:100",
       "time": "2026-12-16T21:03:29+00:00",
@@ -1845,6 +1833,17 @@
       "verified_item_id": "6b232ac645fc5c59f26b7d7a",
       "verification_method": "profile_feed",
       "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797466883",
+      "time": "2026-12-17T00:21:38+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-17 01:21 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797470483,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
