@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T07:54:27+00:00",
+  "updated_at": "2026-12-17T07:54:33+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797482177",
-      "time": "2026-12-17T04:36:18+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:9b0d6c7ff6865067b13cb3caf58afc82:1:runflare_download:0",
       "time": "2026-12-17T04:36:31+00:00",
@@ -1826,6 +1818,18 @@
       "percent": 59,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9dc847e768ef5548bc59929976744831:1:runflare_download:64",
+      "time": "2026-12-17T07:54:33+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 64%",
+      "job_id": "9dc847e768ef5548bc59929976744831",
+      "title": "شغل جدید مگس!",
+      "stage": "runflare_download",
+      "percent": 64,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3054,18 +3058,18 @@
       "job_id": "9dc847e768ef5548bc59929976744831",
       "title": "شغل جدید مگس!",
       "stage": "runflare_download",
-      "percent": 59,
-      "message": "دریافت فایل آماده از GitHub: 59%",
+      "percent": 64,
+      "message": "دریافت فایل آماده از GitHub: 64%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 59,
-          "message": "دریافت فایل آماده از GitHub: 59%",
-          "updated_at": "2026-12-17T07:54:27+00:00"
+          "percent": 64,
+          "message": "دریافت فایل آماده از GitHub: 64%",
+          "updated_at": "2026-12-17T07:54:33+00:00"
         }
       },
-      "updated_at": "2026-12-17T07:54:27+00:00"
+      "updated_at": "2026-12-17T07:54:33+00:00"
     }
   }
 }
