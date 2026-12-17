@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T04:36:39+00:00",
+  "updated_at": "2026-12-17T04:36:43+00:00",
   "events": [
-    {
-      "id": "progress:a10b318a57ec5d7c8bf503ca5dc12dab:1:runflare_download:55",
-      "time": "2026-12-17T00:17:22+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 55%",
-      "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab",
-      "title": "وریتی vs دارک",
-      "stage": "runflare_download",
-      "percent": 55,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a10b318a57ec5d7c8bf503ca5dc12dab:1:runflare_download:57",
       "time": "2026-12-17T00:17:27+00:00",
@@ -1841,6 +1829,18 @@
       "percent": 2,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9b0d6c7ff6865067b13cb3caf58afc82:1:runflare_download:5",
+      "time": "2026-12-17T04:36:43+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 5%",
+      "job_id": "9b0d6c7ff6865067b13cb3caf58afc82",
+      "title": "آیا مگس مغز دارد؟! 3 نمره",
+      "stage": "runflare_download",
+      "percent": 5,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2958,18 +2958,18 @@
       "job_id": "9b0d6c7ff6865067b13cb3caf58afc82",
       "title": "آیا مگس مغز دارد؟! 3 نمره",
       "stage": "runflare_download",
-      "percent": 2,
-      "message": "دریافت فایل آماده از GitHub: 2%",
+      "percent": 5,
+      "message": "دریافت فایل آماده از GitHub: 5%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 2,
-          "message": "دریافت فایل آماده از GitHub: 2%",
-          "updated_at": "2026-12-17T04:36:38+00:00"
+          "percent": 5,
+          "message": "دریافت فایل آماده از GitHub: 5%",
+          "updated_at": "2026-12-17T04:36:43+00:00"
         }
       },
-      "updated_at": "2026-12-17T04:36:38+00:00"
+      "updated_at": "2026-12-17T04:36:43+00:00"
     }
   }
 }
