@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T07:54:14+00:00",
+  "updated_at": "2026-12-17T07:54:19+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797478553",
-      "time": "2026-12-17T03:36:08+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-17 04:35 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797482153,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "4f085a3825cd4cd2b86a4e9e3a620477",
       "time": "2026-12-17T03:36:42+00:00",
@@ -1826,6 +1815,18 @@
       "percent": 49,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9dc847e768ef5548bc59929976744831:1:runflare_download:54",
+      "time": "2026-12-17T07:54:19+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 54%",
+      "job_id": "9dc847e768ef5548bc59929976744831",
+      "title": "شغل جدید مگس!",
+      "stage": "runflare_download",
+      "percent": 54,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3054,18 +3055,18 @@
       "job_id": "9dc847e768ef5548bc59929976744831",
       "title": "شغل جدید مگس!",
       "stage": "runflare_download",
-      "percent": 49,
-      "message": "دریافت فایل آماده از GitHub: 49%",
+      "percent": 54,
+      "message": "دریافت فایل آماده از GitHub: 54%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 49,
-          "message": "دریافت فایل آماده از GitHub: 49%",
-          "updated_at": "2026-12-17T07:54:14+00:00"
+          "percent": 54,
+          "message": "دریافت فایل آماده از GitHub: 54%",
+          "updated_at": "2026-12-17T07:54:19+00:00"
         }
       },
-      "updated_at": "2026-12-17T07:54:14+00:00"
+      "updated_at": "2026-12-17T07:54:19+00:00"
     }
   }
 }
