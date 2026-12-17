@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T16:40:20+00:00",
+  "updated_at": "2026-12-17T16:40:26+00:00",
   "events": [
-    {
-      "id": "progress:9dc847e768ef5548bc59929976744831:1:runflare_download:100",
-      "time": "2026-12-17T07:55:24+00:00",
-      "type": "progress",
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-      "job_id": "9dc847e768ef5548bc59929976744831",
-      "title": "شغل جدید مگس!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9dc847e768ef5548bc59929976744831:1:rubino_preflight:0",
       "time": "2026-12-17T07:55:33+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 93,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:effefd642bcb556990945b908b4cfae0:1:runflare_download:99",
+      "time": "2026-12-17T16:40:26+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 99%",
+      "job_id": "effefd642bcb556990945b908b4cfae0",
+      "title": "مگس عاشقشه!",
+      "stage": "runflare_download",
+      "percent": 99,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3221,18 +3221,18 @@
       "job_id": "effefd642bcb556990945b908b4cfae0",
       "title": "مگس عاشقشه!",
       "stage": "runflare_download",
-      "percent": 93,
-      "message": "دریافت فایل آماده از GitHub: 93%",
+      "percent": 99,
+      "message": "دریافت فایل آماده از GitHub: 99%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 93,
-          "message": "دریافت فایل آماده از GitHub: 93%",
-          "updated_at": "2026-12-17T16:40:20+00:00"
+          "percent": 99,
+          "message": "دریافت فایل آماده از GitHub: 99%",
+          "updated_at": "2026-12-17T16:40:26+00:00"
         }
       },
-      "updated_at": "2026-12-17T16:40:20+00:00"
+      "updated_at": "2026-12-17T16:40:26+00:00"
     }
   }
 }
