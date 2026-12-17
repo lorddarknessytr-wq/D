@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T09:00:31+00:00",
+  "updated_at": "2026-12-17T09:00:36+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797482608",
-      "time": "2026-12-17T04:43:42+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-17 05:43 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797486208,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "c0613e04fb2d4e79a66604aef62a1bad",
       "time": "2026-12-17T04:44:15+00:00",
@@ -1830,6 +1819,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "2c856b5624d2539f8ee866a01fea6bec",
+      "time": "2026-12-17T09:00:36+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b23a482544a892edf6b7e5c قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "مگس دیگه مثل قبل نمیشه 😭",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/w1CnEWfiIk0.mp4",
+      "rubino_url": "https://rubika.ir/post/kFIipoRiHB",
+      "date": "2026-12-17T09:00:22+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=w1CnEWfiIk0",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b23a482544a892edf6b7e5c",
+      "youtube_id": "w1CnEWfiIk0",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797501626,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b23a482544a892edf6b7e5c",
+      "verification_method": "profile_feed",
+      "job_id": "4bf2524921e85dd0800bf25276e2c371"
     }
   ],
   "progress": {
