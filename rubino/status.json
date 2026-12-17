@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T14:31:29+00:00",
+  "updated_at": "2026-12-17T14:31:34+00:00",
   "events": [
-    {
-      "id": "progress:977dc55372aa5ecc8eff4e8947f65f99:1:runflare_download:79",
-      "time": "2026-12-17T05:45:35+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 79%",
-      "job_id": "977dc55372aa5ecc8eff4e8947f65f99",
-      "title": "وریتی نباید میفهمید!",
-      "stage": "runflare_download",
-      "percent": 79,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:977dc55372aa5ecc8eff4e8947f65f99:1:runflare_download:83",
       "time": "2026-12-17T05:45:41+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 64,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2a7be9bf11315a0f8edc2710e68c6427:1:runflare_download:68",
+      "time": "2026-12-17T14:31:34+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 68%",
+      "job_id": "2a7be9bf11315a0f8edc2710e68c6427",
+      "title": "کی بهتر آبشو پر میکنه؟!",
+      "stage": "runflare_download",
+      "percent": 68,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3147,18 +3147,18 @@
       "job_id": "2a7be9bf11315a0f8edc2710e68c6427",
       "title": "کی بهتر آبشو پر میکنه؟!",
       "stage": "runflare_download",
-      "percent": 64,
-      "message": "دریافت فایل آماده از GitHub: 64%",
+      "percent": 68,
+      "message": "دریافت فایل آماده از GitHub: 68%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 64,
-          "message": "دریافت فایل آماده از GitHub: 64%",
-          "updated_at": "2026-12-17T14:31:29+00:00"
+          "percent": 68,
+          "message": "دریافت فایل آماده از GitHub: 68%",
+          "updated_at": "2026-12-17T14:31:34+00:00"
         }
       },
-      "updated_at": "2026-12-17T14:31:29+00:00"
+      "updated_at": "2026-12-17T14:31:34+00:00"
     }
   }
 }
