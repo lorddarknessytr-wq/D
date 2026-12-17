@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T06:51:29+00:00",
+  "updated_at": "2026-12-17T06:51:42+00:00",
   "events": [
-    {
-      "id": "progress:b737e8a0d25d560a847e539ab1c1a4c8:1:runflare_download:75",
-      "time": "2026-12-17T03:31:27+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 75%",
-      "job_id": "b737e8a0d25d560a847e539ab1c1a4c8",
-      "title": "هی نه صبر کن این نباید!!! نه!!!",
-      "stage": "runflare_download",
-      "percent": 75,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:b737e8a0d25d560a847e539ab1c1a4c8:1:runflare_download:81",
       "time": "2026-12-17T03:31:32+00:00",
@@ -1826,6 +1814,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e568f1ae934253798f151e980bcc0ba9:1:rubino_preflight:40",
+      "time": "2026-12-17T06:51:42+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "e568f1ae934253798f151e980bcc0ba9",
+      "title": "بدردنخور ترین اطلاعات جهان!",
+      "stage": "rubino_preflight",
+      "percent": 40,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3017,8 +3017,8 @@
       "job_id": "e568f1ae934253798f151e980bcc0ba9",
       "title": "بدردنخور ترین اطلاعات جهان!",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3028,12 +3028,12 @@
           "updated_at": "2026-12-17T06:51:21+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-17T06:51:29+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-17T06:51:42+00:00"
         }
       },
-      "updated_at": "2026-12-17T06:51:29+00:00"
+      "updated_at": "2026-12-17T06:51:42+00:00"
     }
   }
 }
