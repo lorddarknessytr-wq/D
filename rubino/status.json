@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T04:38:59+00:00",
+  "updated_at": "2026-12-17T04:39:04+00:00",
   "events": [
-    {
-      "id": "5158f74ea673525ab1ded2e14d30b6f9",
-      "time": "2026-12-17T00:21:33+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b232ac645fc5c59f26b7d7a قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "وریتی vs دارک",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/CGOb40cNvEQ.mp4",
-      "rubino_url": "https://rubika.ir/post/MQPlDilOVQ",
-      "date": "2026-12-17T00:21:20+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=CGOb40cNvEQ",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b232ac645fc5c59f26b7d7a",
-      "youtube_id": "CGOb40cNvEQ",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797470483,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b232ac645fc5c59f26b7d7a",
-      "verification_method": "profile_feed",
-      "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797466883",
       "time": "2026-12-17T00:21:38+00:00",
@@ -1841,6 +1814,18 @@
       "percent": 82,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9b0d6c7ff6865067b13cb3caf58afc82:1:runflare_download:85",
+      "time": "2026-12-17T04:39:03+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 85%",
+      "job_id": "9b0d6c7ff6865067b13cb3caf58afc82",
+      "title": "آیا مگس مغز دارد؟! 3 نمره",
+      "stage": "runflare_download",
+      "percent": 85,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2958,18 +2943,18 @@
       "job_id": "9b0d6c7ff6865067b13cb3caf58afc82",
       "title": "آیا مگس مغز دارد؟! 3 نمره",
       "stage": "runflare_download",
-      "percent": 82,
-      "message": "دریافت فایل آماده از GitHub: 82%",
+      "percent": 85,
+      "message": "دریافت فایل آماده از GitHub: 85%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 82,
-          "message": "دریافت فایل آماده از GitHub: 82%",
-          "updated_at": "2026-12-17T04:38:58+00:00"
+          "percent": 85,
+          "message": "دریافت فایل آماده از GitHub: 85%",
+          "updated_at": "2026-12-17T04:39:03+00:00"
         }
       },
-      "updated_at": "2026-12-17T04:38:58+00:00"
+      "updated_at": "2026-12-17T04:39:03+00:00"
     }
   }
 }
