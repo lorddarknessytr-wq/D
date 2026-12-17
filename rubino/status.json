@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T19:53:31+00:00",
+  "updated_at": "2026-12-17T19:53:36+00:00",
   "events": [
-    {
-      "id": "progress:479c82b06ae555d8bbf669287d13efe7:1:runflare_download:65",
-      "time": "2026-12-17T15:35:56+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 65%",
-      "job_id": "479c82b06ae555d8bbf669287d13efe7",
-      "title": "دارک ترین ویدیو تاریخ!",
-      "stage": "runflare_download",
-      "percent": 65,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:479c82b06ae555d8bbf669287d13efe7:1:runflare_download:69",
       "time": "2026-12-17T15:36:02+00:00",
@@ -1860,6 +1848,17 @@
       "verified_item_id": "6b243d84544a892edf6b7e8d",
       "verification_method": "profile_feed",
       "job_id": "1d1de71801f45fc3b8561665f4633e45"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797537200",
+      "time": "2026-12-17T19:53:36+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-17 20:53 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797540800,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
