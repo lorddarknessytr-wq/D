@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T03:32:20+00:00",
+  "updated_at": "2026-12-17T03:32:29+00:00",
   "events": [
-    {
-      "id": "progress:a10b318a57ec5d7c8bf503ca5dc12dab:1:runflare_download:5",
-      "time": "2026-12-17T00:15:45+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 5%",
-      "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab",
-      "title": "وریتی vs دارک",
-      "stage": "runflare_download",
-      "percent": 5,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a10b318a57ec5d7c8bf503ca5dc12dab:1:runflare_download:7",
       "time": "2026-12-17T00:15:50+00:00",
@@ -1834,6 +1822,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b737e8a0d25d560a847e539ab1c1a4c8:1:rubino_upload:0",
+      "time": "2026-12-17T03:32:29+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "b737e8a0d25d560a847e539ab1c1a4c8",
+      "title": "هی نه صبر کن این نباید!!! نه!!!",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2913,9 +2913,9 @@
     "b737e8a0d25d560a847e539ab1c1a4c8": {
       "job_id": "b737e8a0d25d560a847e539ab1c1a4c8",
       "title": "هی نه صبر کن این نباید!!! نه!!!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -2928,9 +2928,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-17T03:32:20+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-17T03:32:29+00:00"
         }
       },
-      "updated_at": "2026-12-17T03:32:20+00:00"
+      "updated_at": "2026-12-17T03:32:29+00:00"
     }
   }
 }
