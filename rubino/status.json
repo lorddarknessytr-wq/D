@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T02:29:52+00:00",
+  "updated_at": "2026-12-17T02:29:57+00:00",
   "events": [
-    {
-      "id": "progress:09ff9edb92c75849bc82971b9aafba09:1:runflare_download:69",
-      "time": "2026-12-16T23:12:51+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 69%",
-      "job_id": "09ff9edb92c75849bc82971b9aafba09",
-      "title": "مگس نباید این کارو میکرد!",
-      "stage": "runflare_download",
-      "percent": 69,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:09ff9edb92c75849bc82971b9aafba09:1:runflare_download:73",
       "time": "2026-12-16T23:12:56+00:00",
@@ -1834,6 +1822,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "f3facedf41d75c59a554e9e285dd97cc",
+      "time": "2026-12-17T02:29:57+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2348f3e4aa8a2a9d6b7e6a قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "تو ماینکرفت میتونیم بشینیم!!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/qE6pRqfCv7k.mp4",
+      "rubino_url": "https://rubika.ir/post/BlDzCipStu",
+      "date": "2026-12-17T02:29:43+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=qE6pRqfCv7k",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b2348f3e4aa8a2a9d6b7e6a",
+      "youtube_id": "qE6pRqfCv7k",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797478187,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b2348f3e4aa8a2a9d6b7e6a",
+      "verification_method": "profile_feed",
+      "job_id": "ce824264272c52399d7b09dfc86955b7"
     }
   ],
   "progress": {
