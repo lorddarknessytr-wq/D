@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T02:29:57+00:00",
+  "updated_at": "2026-12-17T02:30:02+00:00",
   "events": [
-    {
-      "id": "progress:09ff9edb92c75849bc82971b9aafba09:1:runflare_download:73",
-      "time": "2026-12-16T23:12:56+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 73%",
-      "job_id": "09ff9edb92c75849bc82971b9aafba09",
-      "title": "مگس نباید این کارو میکرد!",
-      "stage": "runflare_download",
-      "percent": 73,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:09ff9edb92c75849bc82971b9aafba09:1:runflare_download:77",
       "time": "2026-12-16T23:13:01+00:00",
@@ -1849,6 +1837,17 @@
       "verified_item_id": "6b2348f3e4aa8a2a9d6b7e6a",
       "verification_method": "profile_feed",
       "job_id": "ce824264272c52399d7b09dfc86955b7"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797474587",
+      "time": "2026-12-17T02:30:02+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-17 03:29 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797478187,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
