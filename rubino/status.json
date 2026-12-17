@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T19:50:22+00:00",
+  "updated_at": "2026-12-17T19:50:27+00:00",
   "events": [
-    {
-      "id": "0c82feb8da605dd4bb1a41cda3c1049e",
-      "time": "2026-12-17T14:33:48+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b23f29e544a892edf6b7e6f قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "کی بهتر آبشو پر میکنه؟!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/e9ho0zz_WqQ.mp4",
-      "rubino_url": "https://rubika.ir/post/VjSTPtMAWu",
-      "date": "2026-12-17T14:33:35+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=e9ho0zz_WqQ",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b23f29e544a892edf6b7e6f",
-      "youtube_id": "e9ho0zz_WqQ",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797521618,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b23f29e544a892edf6b7e6f",
-      "verification_method": "profile_feed",
-      "job_id": "2a7be9bf11315a0f8edc2710e68c6427"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797518018",
       "time": "2026-12-17T14:33:53+00:00",
@@ -1856,6 +1829,18 @@
       "percent": 54,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:1d1de71801f45fc3b8561665f4633e45:1:runflare_download:58",
+      "time": "2026-12-17T19:50:27+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 58%",
+      "job_id": "1d1de71801f45fc3b8561665f4633e45",
+      "title": "مگس دیگه اون مگس قبلی نمیشه!",
+      "stage": "runflare_download",
+      "percent": 58,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3343,18 +3328,18 @@
       "job_id": "1d1de71801f45fc3b8561665f4633e45",
       "title": "مگس دیگه اون مگس قبلی نمیشه!",
       "stage": "runflare_download",
-      "percent": 54,
-      "message": "دریافت فایل آماده از GitHub: 54%",
+      "percent": 58,
+      "message": "دریافت فایل آماده از GitHub: 58%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 54,
-          "message": "دریافت فایل آماده از GitHub: 54%",
-          "updated_at": "2026-12-17T19:50:22+00:00"
+          "percent": 58,
+          "message": "دریافت فایل آماده از GitHub: 58%",
+          "updated_at": "2026-12-17T19:50:27+00:00"
         }
       },
-      "updated_at": "2026-12-17T19:50:22+00:00"
+      "updated_at": "2026-12-17T19:50:27+00:00"
     }
   }
 }
