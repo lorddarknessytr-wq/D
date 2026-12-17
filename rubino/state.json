@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T04:36:26+00:00",
+  "updated_at": "2026-12-17T04:39:34+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1878,7 +1878,14 @@
       "final_caption": "آیا مگس مغز دارد؟! 3 نمره\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-17T04:36:26+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/FRcr17cehHc.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/FRcr17cehHc.mp4",
+      "sha256": "50e32c0a26654097e710301537eda62113916cc2692251fa0e296795eca12034",
+      "size_bytes": 36874350,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
