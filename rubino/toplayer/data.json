@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-17T05:50:37+00:00",
+  "updated_at": "2026-12-17T06:57:23+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -834,6 +834,32 @@
       "size_bytes": 26972444,
       "sha256": "b627e8c2f164cf8e60bef6349af5c3b60eb9d9dfaca4c0884c0ddc906833bed1",
       "job_id": "e568f1ae934253798f151e980bcc0ba9"
+    },
+    {
+      "youtube_id": "ADpyyhL7UII",
+      "file": "downloads/rubino/toplayer/ADpyyhL7UII.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/ADpyyhL7UII.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/ADpyyhL7UII.mp4",
+      "title": "شغل جدید مگس!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "شغل جدید مگس!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-17T06:57:23+00:00",
+      "upload_date": "20260723",
+      "upload_timestamp": 1784806215,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=ADpyyhL7UII",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 32,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 21255180,
+      "sha256": "6424133ffa699e62a4d6294e83e5b7a6f63cf386cbc35d9e483d0bdd7a180077",
+      "job_id": "9dc847e768ef5548bc59929976744831"
     }
   ]
 }
