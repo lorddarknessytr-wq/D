@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T17:42:21+00:00",
+  "updated_at": "2026-12-17T17:43:49+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2451,7 +2451,14 @@
       "final_caption": "چرا روباه من اینطوری شده؟! 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-17T17:42:21+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/SiR7d0c-pmc.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/SiR7d0c-pmc.mp4",
+      "sha256": "b38471fb33427d0b5aa9ba396463b0295e450d77d79e3d6973dd90bcf73c6d50",
+      "size_bytes": 12881775,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
