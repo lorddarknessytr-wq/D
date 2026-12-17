@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T00:21:03+00:00",
+  "updated_at": "2026-12-17T00:21:11+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1579,7 +1579,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "a10b318a57ec5d7c8bf503ca5dc12dab": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-17T00:15:20+00:00",
       "event_key": "a10b318a57ec5d7c8bf503ca5dc12dab",
       "account_id": "de74cf61db",
@@ -1588,7 +1588,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=CGOb40cNvEQ",
       "final_caption": "وریتی vs دارک\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-17T00:19:37+00:00",
+      "updated_at": "2026-12-17T00:21:11+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/CGOb40cNvEQ.mp4",
@@ -1637,7 +1637,13 @@
       "reservation_key": "topplayer_asli:CGOb40cNvEQ",
       "publish_response_at": "2026-12-17T00:20:26+00:00",
       "verification_last_check_epoch": 1797466863.537193,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b232ac645fc5c59f26b7d7a",
+      "rubino_url": "https://rubika.ir/post/MQPlDilOVQ",
+      "verified_after_response": true,
+      "verified_at": "2026-12-17T00:21:11+00:00",
+      "verified_item_id": "6b232ac645fc5c59f26b7d7a",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -2030,6 +2036,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/RzSRkHwYnA",
       "verified_at": "2026-12-16T23:14:56+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:CGOb40cNvEQ": {
+      "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab",
+      "verified_item_id": "6b232ac645fc5c59f26b7d7a",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/MQPlDilOVQ",
+      "verified_at": "2026-12-17T00:21:11+00:00"
+    },
+    "topplayer_asli:CGOb40cNvEQ": {
+      "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab",
+      "verified_item_id": "6b232ac645fc5c59f26b7d7a",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/MQPlDilOVQ",
+      "verified_at": "2026-12-17T00:21:11+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -2433,8 +2454,12 @@
       "title": "وریتی vs دارک",
       "caption_hash": "cc386d877af81d689e24362afcb89068785846a220347b9c99e1ba3c9ad98f69",
       "sha256": "6491788881e8243500650bbddb2ec42e5b7d9c21995060432f8e43d5af13c89e",
-      "status": "publishing",
-      "updated_at": "2026-12-17T00:19:37+00:00"
+      "status": "published",
+      "updated_at": "2026-12-17T00:21:11+00:00",
+      "verified_item_id": "6b232ac645fc5c59f26b7d7a",
+      "rubino_url": "https://rubika.ir/post/MQPlDilOVQ",
+      "publish_mode": "post",
+      "verified_at": "2026-12-17T00:21:11+00:00"
     }
   },
   "applied_recovery_actions": [
