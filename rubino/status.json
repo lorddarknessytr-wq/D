@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T22:57:25+00:00",
+  "updated_at": "2026-12-17T22:57:38+00:00",
   "events": [
-    {
-      "id": "8905ad1d67e74c5a8941b8a311165cd3",
-      "time": "2026-12-17T17:46:06+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-17 18:45 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797533117,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797533141",
       "time": "2026-12-17T18:45:42+00:00",
@@ -1788,6 +1775,18 @@
       "percent": 100,
       "attempt": 9,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:30c213e65267538d83a4a71a77fb211d:9:complete:100",
+      "time": "2026-12-17T22:57:38+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
+      "stage": "complete",
+      "percent": 100,
+      "attempt": 9,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3311,11 +3310,11 @@
     "30c213e65267538d83a4a71a77fb211d": {
       "job_id": "30c213e65267538d83a4a71a77fb211d",
       "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 9,
-      "retry_from": "rubino_preflight",
+      "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
           "percent": 100,
@@ -3336,9 +3335,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-17T22:57:25+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-17T22:57:38+00:00"
         }
       },
-      "updated_at": "2026-12-17T22:57:25+00:00"
+      "updated_at": "2026-12-17T22:57:38+00:00"
     }
   }
 }
