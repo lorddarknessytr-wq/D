@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T04:40:52+00:00",
+  "updated_at": "2026-12-17T04:42:07+00:00",
   "events": [
-    {
-      "id": "progress:2b9bbed808ac5e97be46914d4f2aa0c9:1:runflare_download:38",
-      "time": "2026-12-17T01:22:35+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 38%",
-      "job_id": "2b9bbed808ac5e97be46914d4f2aa0c9",
-      "title": "این ویدیو دارای شخصیتی کلفت است!",
-      "stage": "runflare_download",
-      "percent": 38,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2b9bbed808ac5e97be46914d4f2aa0c9:1:runflare_download:42",
       "time": "2026-12-17T01:22:40+00:00",
@@ -1826,6 +1814,18 @@
       "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 60 ثانیه دیگر انجام می‌شود.",
       "job_id": "9b0d6c7ff6865067b13cb3caf58afc82",
       "title": "آیا مگس مغز دارد؟! 3 نمره"
+    },
+    {
+      "id": "progress:9b0d6c7ff6865067b13cb3caf58afc82:2:runflare_download:100",
+      "time": "2026-12-17T04:42:07+00:00",
+      "type": "progress",
+      "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
+      "job_id": "9b0d6c7ff6865067b13cb3caf58afc82",
+      "title": "آیا مگس مغز دارد؟! 3 نمره",
+      "stage": "runflare_download",
+      "percent": 100,
+      "attempt": 2,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -2942,29 +2942,19 @@
     "9b0d6c7ff6865067b13cb3caf58afc82": {
       "job_id": "9b0d6c7ff6865067b13cb3caf58afc82",
       "title": "آیا مگس مغز دارد؟! 3 نمره",
-      "stage": "retry",
-      "percent": 0,
-      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 60 ثانیه.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
+      "stage": "runflare_download",
+      "percent": 100,
+      "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
+      "attempt": 2,
+      "retry_from": "rubino_preflight",
       "stages": {
         "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-17T04:39:29+00:00"
-        },
-        "rubino_preflight": {
           "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-17T04:39:56+00:00"
-        },
-        "rubino_upload": {
-          "percent": 0,
-          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-          "updated_at": "2026-12-17T04:40:05+00:00"
+          "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
+          "updated_at": "2026-12-17T04:42:07+00:00"
         }
       },
-      "updated_at": "2026-12-17T04:40:47+00:00"
+      "updated_at": "2026-12-17T04:42:07+00:00"
     }
   }
 }
