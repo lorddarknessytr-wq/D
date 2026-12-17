@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T09:00:05+00:00",
+  "updated_at": "2026-12-17T09:00:14+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2157,7 +2157,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "4bf2524921e85dd0800bf25276e2c371": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-17T08:57:05+00:00",
       "event_key": "4bf2524921e85dd0800bf25276e2c371",
       "account_id": "de74cf61db",
@@ -2166,7 +2166,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=w1CnEWfiIk0",
       "final_caption": "مگس دیگه مثل قبل نمیشه 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-17T08:59:32+00:00",
+      "updated_at": "2026-12-17T09:00:14+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/w1CnEWfiIk0.mp4",
@@ -2215,7 +2215,13 @@
       "reservation_key": "topplayer_asli:w1CnEWfiIk0",
       "publish_response_at": "2026-12-17T08:59:47+00:00",
       "verification_last_check_epoch": 1797498005.031067,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b23a482544a892edf6b7e5c",
+      "rubino_url": "https://rubika.ir/post/kFIipoRiHB",
+      "verified_after_response": true,
+      "verified_at": "2026-12-17T09:00:14+00:00",
+      "verified_item_id": "6b23a482544a892edf6b7e5c",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -2728,6 +2734,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/yDvPUoDnCL",
       "verified_at": "2026-12-17T07:56:35+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:w1CnEWfiIk0": {
+      "job_id": "4bf2524921e85dd0800bf25276e2c371",
+      "verified_item_id": "6b23a482544a892edf6b7e5c",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/kFIipoRiHB",
+      "verified_at": "2026-12-17T09:00:14+00:00"
+    },
+    "topplayer_asli:w1CnEWfiIk0": {
+      "job_id": "4bf2524921e85dd0800bf25276e2c371",
+      "verified_item_id": "6b23a482544a892edf6b7e5c",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/kFIipoRiHB",
+      "verified_at": "2026-12-17T09:00:14+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -3251,8 +3272,12 @@
       "title": "مگس دیگه مثل قبل نمیشه 😭",
       "caption_hash": "d02fb3314ac76e47b73e2975e7bc3083ef58c4979f909667baa24129e96752af",
       "sha256": "ba2727f0edfcad9961e099fdbe8172e01a952b245419e35079cd1d0dc5c8e217",
-      "status": "publishing",
-      "updated_at": "2026-12-17T08:59:32+00:00"
+      "status": "published",
+      "updated_at": "2026-12-17T09:00:14+00:00",
+      "verified_item_id": "6b23a482544a892edf6b7e5c",
+      "rubino_url": "https://rubika.ir/post/kFIipoRiHB",
+      "publish_mode": "post",
+      "verified_at": "2026-12-17T09:00:14+00:00"
     }
   },
   "applied_recovery_actions": [
