@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T16:38:41+00:00",
+  "updated_at": "2026-12-17T16:38:55+00:00",
   "events": [
-    {
-      "id": "progress:9dc847e768ef5548bc59929976744831:1:runflare_download:24",
-      "time": "2026-12-17T07:53:48+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 24%",
-      "job_id": "9dc847e768ef5548bc59929976744831",
-      "title": "شغل جدید مگس!",
-      "stage": "runflare_download",
-      "percent": 24,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9dc847e768ef5548bc59929976744831:1:runflare_download:29",
       "time": "2026-12-17T07:53:53+00:00",
@@ -1845,6 +1833,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:effefd642bcb556990945b908b4cfae0:1:runflare_download:0",
+      "time": "2026-12-17T16:38:55+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "effefd642bcb556990945b908b4cfae0",
+      "title": "مگس عاشقشه!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3216,6 +3216,23 @@
         }
       },
       "updated_at": "2026-12-17T15:38:31+00:00"
+    },
+    "effefd642bcb556990945b908b4cfae0": {
+      "job_id": "effefd642bcb556990945b908b4cfae0",
+      "title": "مگس عاشقشه!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-17T16:38:55+00:00"
+        }
+      },
+      "updated_at": "2026-12-17T16:38:55+00:00"
     }
   }
 }
