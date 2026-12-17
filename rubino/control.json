@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T14:29:07+00:00",
+  "updated_at": "2026-12-17T14:29:13+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -1494,7 +1494,7 @@
       "attempt": 1,
       "type": "upload_video",
       "source": "youtube_channel",
-      "status": "queued",
+      "status": "failed",
       "account_id": "de74cf61db",
       "youtube_url": "https://www.youtube.com/watch?v=UsmeyfjrvFk",
       "youtube_id": "UsmeyfjrvFk",
@@ -1506,7 +1506,9 @@
       "post_format": "Reels",
       "publish_mode": "post",
       "upload_date": "",
-      "created_at": "2026-12-15T22:16:45+00:00"
+      "created_at": "2026-12-15T22:16:45+00:00",
+      "prepare_attempts": 1,
+      "prepare_error": "ValueError: حجم ویدیو 483.4 مگابایت است؛ برای ثبت مستقیم در GitHub باید کمتر از ۹۵ مگابایت باشد."
     },
     {
       "id": "2a7be9bf11315a0f8edc2710e68c6427",
