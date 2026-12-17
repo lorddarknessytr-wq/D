@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T15:38:04+00:00",
+  "updated_at": "2026-12-17T15:38:13+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2299,7 +2299,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "479c82b06ae555d8bbf669287d13efe7": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-17T15:34:07+00:00",
       "event_key": "479c82b06ae555d8bbf669287d13efe7",
       "account_id": "de74cf61db",
@@ -2308,7 +2308,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=YteFM_KWtSM",
       "final_caption": "دارک ترین ویدیو تاریخ!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-17T15:37:24+00:00",
+      "updated_at": "2026-12-17T15:38:13+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/YteFM_KWtSM.mp4",
@@ -2357,7 +2357,13 @@
       "reservation_key": "topplayer_asli:YteFM_KWtSM",
       "publish_response_at": "2026-12-17T15:37:47+00:00",
       "verification_last_check_epoch": 1797521884.452762,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b2401cbe4aa8a2a9d6b7e9f",
+      "rubino_url": "https://rubika.ir/post/DaVMfVtpLa",
+      "verified_after_response": true,
+      "verified_at": "2026-12-17T15:38:13+00:00",
+      "verified_item_id": "6b2401cbe4aa8a2a9d6b7e9f",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -2900,6 +2906,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/VjSTPtMAWu",
       "verified_at": "2026-12-17T14:33:26+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:YteFM_KWtSM": {
+      "job_id": "479c82b06ae555d8bbf669287d13efe7",
+      "verified_item_id": "6b2401cbe4aa8a2a9d6b7e9f",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/DaVMfVtpLa",
+      "verified_at": "2026-12-17T15:38:13+00:00"
+    },
+    "topplayer_asli:YteFM_KWtSM": {
+      "job_id": "479c82b06ae555d8bbf669287d13efe7",
+      "verified_item_id": "6b2401cbe4aa8a2a9d6b7e9f",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/DaVMfVtpLa",
+      "verified_at": "2026-12-17T15:38:13+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -3453,8 +3474,12 @@
       "title": "دارک ترین ویدیو تاریخ!",
       "caption_hash": "a4d5cc5a230aa3ba158f795c9a881938d0ae86f4a2a2d382e84fb5a19f0ba842",
       "sha256": "4be0f638b8fb59bfa1055a2b4871ee6c21027569436494c69bb29f90f5ffe95a",
-      "status": "publishing",
-      "updated_at": "2026-12-17T15:37:24+00:00"
+      "status": "published",
+      "updated_at": "2026-12-17T15:38:13+00:00",
+      "verified_item_id": "6b2401cbe4aa8a2a9d6b7e9f",
+      "rubino_url": "https://rubika.ir/post/DaVMfVtpLa",
+      "publish_mode": "post",
+      "verified_at": "2026-12-17T15:38:13+00:00"
     }
   },
   "applied_recovery_actions": [
