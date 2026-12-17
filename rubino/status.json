@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T18:45:42+00:00",
+  "updated_at": "2026-12-17T18:45:56+00:00",
   "events": [
-    {
-      "id": "progress:4bf2524921e85dd0800bf25276e2c371:1:rubino_verify:22",
-      "time": "2026-12-17T09:00:10+00:00",
-      "type": "progress",
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-      "job_id": "4bf2524921e85dd0800bf25276e2c371",
-      "title": "مگس دیگه مثل قبل نمیشه 😭",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:4bf2524921e85dd0800bf25276e2c371:1:rubino_verify:100",
       "time": "2026-12-17T09:00:18+00:00",
@@ -1856,6 +1844,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:a4889a9761bf549e8731da5b50b971b3:1:runflare_download:0",
+      "time": "2026-12-17T18:45:56+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "a4889a9761bf549e8731da5b50b971b3",
+      "title": "سم ترین ویدیو تاریخ ماینکرفت😭",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3301,6 +3301,23 @@
         }
       },
       "updated_at": "2026-12-17T17:45:22+00:00"
+    },
+    "a4889a9761bf549e8731da5b50b971b3": {
+      "job_id": "a4889a9761bf549e8731da5b50b971b3",
+      "title": "سم ترین ویدیو تاریخ ماینکرفت😭",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-17T18:45:56+00:00"
+        }
+      },
+      "updated_at": "2026-12-17T18:45:56+00:00"
     }
   }
 }
