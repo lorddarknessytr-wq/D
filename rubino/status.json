@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T21:16:44+00:00",
+  "updated_at": "2026-12-17T21:20:11+00:00",
   "events": [
-    {
-      "id": "progress:effefd642bcb556990945b908b4cfae0:1:rubino_verify:100",
-      "time": "2026-12-17T16:41:49+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "effefd642bcb556990945b908b4cfae0",
-      "title": "مگس عاشقشه!",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:effefd642bcb556990945b908b4cfae0:1:complete:100",
       "time": "2026-12-17T16:42:02+00:00",
@@ -1829,6 +1817,18 @@
       "percent": 0,
       "attempt": 5,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:30c213e65267538d83a4a71a77fb211d:5:retry:0",
+      "time": "2026-12-17T21:20:11+00:00",
+      "type": "progress",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 900 ثانیه.",
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
+      "stage": "retry",
+      "percent": 0,
+      "attempt": 5,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -3352,9 +3352,9 @@
     "30c213e65267538d83a4a71a77fb211d": {
       "job_id": "30c213e65267538d83a4a71a77fb211d",
       "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "rubino_upload",
+      "stage": "retry",
       "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 900 ثانیه.",
       "attempt": 5,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -3374,7 +3374,7 @@
           "updated_at": "2026-12-17T21:16:44+00:00"
         }
       },
-      "updated_at": "2026-12-17T21:16:44+00:00"
+      "updated_at": "2026-12-17T21:20:11+00:00"
     }
   }
 }
