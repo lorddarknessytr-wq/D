@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T03:31:37+00:00",
+  "updated_at": "2026-12-17T03:31:42+00:00",
   "events": [
-    {
-      "id": "f4657e144d3e5f7bb41ef3b27b083035",
-      "time": "2026-12-16T23:15:44+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b231b55544a892edf6b7e39 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "مگس نباید این کارو میکرد!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/HajOcq2MSmI.mp4",
-      "rubino_url": "https://rubika.ir/post/RzSRkHwYnA",
-      "date": "2026-12-16T23:15:04+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=HajOcq2MSmI",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b231b55544a892edf6b7e39",
-      "youtube_id": "HajOcq2MSmI",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797466508,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b231b55544a892edf6b7e39",
-      "verification_method": "profile_feed",
-      "job_id": "09ff9edb92c75849bc82971b9aafba09"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797462908",
       "time": "2026-12-16T23:15:49+00:00",
@@ -1845,6 +1818,18 @@
       "percent": 87,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b737e8a0d25d560a847e539ab1c1a4c8:1:runflare_download:93",
+      "time": "2026-12-17T03:31:42+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 93%",
+      "job_id": "b737e8a0d25d560a847e539ab1c1a4c8",
+      "title": "هی نه صبر کن این نباید!!! نه!!!",
+      "stage": "runflare_download",
+      "percent": 93,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2925,18 +2910,18 @@
       "job_id": "b737e8a0d25d560a847e539ab1c1a4c8",
       "title": "هی نه صبر کن این نباید!!! نه!!!",
       "stage": "runflare_download",
-      "percent": 87,
-      "message": "دریافت فایل آماده از GitHub: 87%",
+      "percent": 93,
+      "message": "دریافت فایل آماده از GitHub: 93%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 87,
-          "message": "دریافت فایل آماده از GitHub: 87%",
-          "updated_at": "2026-12-17T03:31:37+00:00"
+          "percent": 93,
+          "message": "دریافت فایل آماده از GitHub: 93%",
+          "updated_at": "2026-12-17T03:31:42+00:00"
         }
       },
-      "updated_at": "2026-12-17T03:31:37+00:00"
+      "updated_at": "2026-12-17T03:31:42+00:00"
     }
   }
 }
