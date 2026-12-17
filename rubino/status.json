@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T02:27:26+00:00",
+  "updated_at": "2026-12-17T02:27:31+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797462661",
-      "time": "2026-12-16T23:11:02+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:09ff9edb92c75849bc82971b9aafba09:1:runflare_download:0",
       "time": "2026-12-16T23:11:18+00:00",
@@ -1830,6 +1822,18 @@
       "percent": 68,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:ce824264272c52399d7b09dfc86955b7:1:runflare_download:71",
+      "time": "2026-12-17T02:27:31+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 71%",
+      "job_id": "ce824264272c52399d7b09dfc86955b7",
+      "title": "تو ماینکرفت میتونیم بشینیم!!",
+      "stage": "runflare_download",
+      "percent": 71,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2873,18 +2877,18 @@
       "job_id": "ce824264272c52399d7b09dfc86955b7",
       "title": "تو ماینکرفت میتونیم بشینیم!!",
       "stage": "runflare_download",
-      "percent": 68,
-      "message": "دریافت فایل آماده از GitHub: 68%",
+      "percent": 71,
+      "message": "دریافت فایل آماده از GitHub: 71%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 68,
-          "message": "دریافت فایل آماده از GitHub: 68%",
-          "updated_at": "2026-12-17T02:27:26+00:00"
+          "percent": 71,
+          "message": "دریافت فایل آماده از GitHub: 71%",
+          "updated_at": "2026-12-17T02:27:31+00:00"
         }
       },
-      "updated_at": "2026-12-17T02:27:26+00:00"
+      "updated_at": "2026-12-17T02:27:31+00:00"
     }
   }
 }
