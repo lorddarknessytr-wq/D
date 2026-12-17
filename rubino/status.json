@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T05:48:33+00:00",
+  "updated_at": "2026-12-17T05:48:38+00:00",
   "events": [
-    {
-      "id": "progress:ce824264272c52399d7b09dfc86955b7:1:runflare_download:82",
-      "time": "2026-12-17T02:27:46+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 82%",
-      "job_id": "ce824264272c52399d7b09dfc86955b7",
-      "title": "تو ماینکرفت میتونیم بشینیم!!",
-      "stage": "runflare_download",
-      "percent": 82,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:ce824264272c52399d7b09dfc86955b7:1:runflare_download:86",
       "time": "2026-12-17T02:27:51+00:00",
@@ -1841,6 +1829,17 @@
       "verified_item_id": "6b237780facb5c78ec6b7d66",
       "verification_method": "profile_feed",
       "job_id": "977dc55372aa5ecc8eff4e8947f65f99"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797486503",
+      "time": "2026-12-17T05:48:38+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-17 06:48 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797490103,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
