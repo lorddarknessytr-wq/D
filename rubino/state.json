@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T00:21:11+00:00",
+  "updated_at": "2026-12-17T00:21:20+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1596,7 +1596,6 @@
       "sha256": "6491788881e8243500650bbddb2ec42e5b7d9c21995060432f8e43d5af13c89e",
       "size_bytes": 39800964,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "وریتی vs دارک\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -1643,7 +1642,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-17T00:21:11+00:00",
       "verified_item_id": "6b232ac645fc5c59f26b7d7a",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "5158f74ea673525ab1ded2e14d30b6f9",
+      "completion_notified": false
     }
   },
   "channels": {},
