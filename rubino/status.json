@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T03:32:29+00:00",
+  "updated_at": "2026-12-17T03:33:11+00:00",
   "events": [
-    {
-      "id": "progress:a10b318a57ec5d7c8bf503ca5dc12dab:1:runflare_download:7",
-      "time": "2026-12-17T00:15:50+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 7%",
-      "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab",
-      "title": "وریتی vs دارک",
-      "stage": "runflare_download",
-      "percent": 7,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a10b318a57ec5d7c8bf503ca5dc12dab:1:runflare_download:10",
       "time": "2026-12-17T00:15:55+00:00",
@@ -1834,6 +1822,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b737e8a0d25d560a847e539ab1c1a4c8:1:retry:0",
+      "time": "2026-12-17T03:33:11+00:00",
+      "type": "progress",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 60 ثانیه.",
+      "job_id": "b737e8a0d25d560a847e539ab1c1a4c8",
+      "title": "هی نه صبر کن این نباید!!! نه!!!",
+      "stage": "retry",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2913,9 +2913,9 @@
     "b737e8a0d25d560a847e539ab1c1a4c8": {
       "job_id": "b737e8a0d25d560a847e539ab1c1a4c8",
       "title": "هی نه صبر کن این نباید!!! نه!!!",
-      "stage": "rubino_upload",
+      "stage": "retry",
       "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 60 ثانیه.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -2935,7 +2935,7 @@
           "updated_at": "2026-12-17T03:32:29+00:00"
         }
       },
-      "updated_at": "2026-12-17T03:32:29+00:00"
+      "updated_at": "2026-12-17T03:33:11+00:00"
     }
   }
 }
