@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T14:33:53+00:00",
+  "updated_at": "2026-12-17T14:34:27+00:00",
   "events": [
-    {
-      "id": "progress:e568f1ae934253798f151e980bcc0ba9:1:runflare_download:0",
-      "time": "2026-12-17T06:49:02+00:00",
-      "type": "progress",
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-      "job_id": "e568f1ae934253798f151e980bcc0ba9",
-      "title": "بدردنخور ترین اطلاعات جهان!",
-      "stage": "runflare_download",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e568f1ae934253798f151e980bcc0ba9:1:runflare_download:3",
       "time": "2026-12-17T06:49:11+00:00",
@@ -1848,6 +1836,19 @@
       "pause_until": 1797521618,
       "window_seconds": 3600,
       "window_limit": 1
+    },
+    {
+      "id": "70509ede9c1f4460afc8fe939787820b",
+      "time": "2026-12-17T14:34:27+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-17 15:33 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797521618,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 3600
     }
   ],
   "progress": {
