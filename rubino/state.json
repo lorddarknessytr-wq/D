@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T17:45:03+00:00",
+  "updated_at": "2026-12-17T17:45:12+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2458,7 +2458,6 @@
       "sha256": "b38471fb33427d0b5aa9ba396463b0295e450d77d79e3d6973dd90bcf73c6d50",
       "size_bytes": 12881775,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "چرا روباه من اینطوری شده؟! 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -2505,7 +2504,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-17T17:45:03+00:00",
       "verified_item_id": "6b241f7fe4aa8a2a9d6b7eab",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "668e4f4e10f25f4c83e3f17c5dc5b382",
+      "completion_notified": false
     }
   },
   "channels": {},
