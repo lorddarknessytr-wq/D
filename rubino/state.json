@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T17:44:53+00:00",
+  "updated_at": "2026-12-17T17:45:03+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2441,7 +2441,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "684cd909233050bcb49e14d1b5d00022": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-17T17:42:18+00:00",
       "event_key": "684cd909233050bcb49e14d1b5d00022",
       "account_id": "de74cf61db",
@@ -2450,7 +2450,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=SiR7d0c-pmc",
       "final_caption": "چرا روباه من اینطوری شده؟! 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-17T17:44:17+00:00",
+      "updated_at": "2026-12-17T17:45:03+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/SiR7d0c-pmc.mp4",
@@ -2499,7 +2499,13 @@
       "reservation_key": "topplayer_asli:SiR7d0c-pmc",
       "publish_response_at": "2026-12-17T17:44:32+00:00",
       "verification_last_check_epoch": 1797529493.6779385,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b241f7fe4aa8a2a9d6b7eab",
+      "rubino_url": "https://rubika.ir/post/Gdhfibjnrj",
+      "verified_after_response": true,
+      "verified_at": "2026-12-17T17:45:03+00:00",
+      "verified_item_id": "6b241f7fe4aa8a2a9d6b7eab",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -3072,6 +3078,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/wHDWFnpygH",
       "verified_at": "2026-12-17T16:41:43+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:SiR7d0c-pmc": {
+      "job_id": "684cd909233050bcb49e14d1b5d00022",
+      "verified_item_id": "6b241f7fe4aa8a2a9d6b7eab",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/Gdhfibjnrj",
+      "verified_at": "2026-12-17T17:45:03+00:00"
+    },
+    "topplayer_asli:SiR7d0c-pmc": {
+      "job_id": "684cd909233050bcb49e14d1b5d00022",
+      "verified_item_id": "6b241f7fe4aa8a2a9d6b7eab",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/Gdhfibjnrj",
+      "verified_at": "2026-12-17T17:45:03+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -3655,8 +3676,12 @@
       "title": "چرا روباه من اینطوری شده؟! 😭",
       "caption_hash": "d2351dc815525a6dbd2dbbaf481e4aff930ed71efe7f41d8474907dcbbb3dbc9",
       "sha256": "b38471fb33427d0b5aa9ba396463b0295e450d77d79e3d6973dd90bcf73c6d50",
-      "status": "publishing",
-      "updated_at": "2026-12-17T17:44:17+00:00"
+      "status": "published",
+      "updated_at": "2026-12-17T17:45:03+00:00",
+      "verified_item_id": "6b241f7fe4aa8a2a9d6b7eab",
+      "rubino_url": "https://rubika.ir/post/Gdhfibjnrj",
+      "publish_mode": "post",
+      "verified_at": "2026-12-17T17:45:03+00:00"
     }
   },
   "applied_recovery_actions": [
