@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T20:54:05+00:00",
+  "updated_at": "2026-12-17T20:54:11+00:00",
   "events": [
-    {
-      "id": "progress:479c82b06ae555d8bbf669287d13efe7:1:runflare_download:93",
-      "time": "2026-12-17T15:36:36+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 93%",
-      "job_id": "479c82b06ae555d8bbf669287d13efe7",
-      "title": "دارک ترین ویدیو تاریخ!",
-      "stage": "runflare_download",
-      "percent": 93,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:479c82b06ae555d8bbf669287d13efe7:1:runflare_download:96",
       "time": "2026-12-17T15:36:42+00:00",
@@ -1856,6 +1844,18 @@
       "percent": 30,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:30c213e65267538d83a4a71a77fb211d:1:runflare_download:38",
+      "time": "2026-12-17T20:54:11+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 38%",
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
+      "stage": "runflare_download",
+      "percent": 38,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3380,18 +3380,18 @@
       "job_id": "30c213e65267538d83a4a71a77fb211d",
       "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
       "stage": "runflare_download",
-      "percent": 30,
-      "message": "دریافت فایل آماده از GitHub: 30%",
+      "percent": 38,
+      "message": "دریافت فایل آماده از GitHub: 38%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 30,
-          "message": "دریافت فایل آماده از GitHub: 30%",
-          "updated_at": "2026-12-17T20:54:05+00:00"
+          "percent": 38,
+          "message": "دریافت فایل آماده از GitHub: 38%",
+          "updated_at": "2026-12-17T20:54:11+00:00"
         }
       },
-      "updated_at": "2026-12-17T20:54:05+00:00"
+      "updated_at": "2026-12-17T20:54:11+00:00"
     }
   }
 }
