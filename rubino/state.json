@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T04:43:16+00:00",
+  "updated_at": "2026-12-17T04:43:24+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1885,7 +1885,6 @@
       "sha256": "50e32c0a26654097e710301537eda62113916cc2692251fa0e296795eca12034",
       "size_bytes": 36874350,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "آیا مگس مغز دارد؟! 3 نمره\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -1937,7 +1936,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-17T04:43:16+00:00",
       "verified_item_id": "6b236849e4aa8a2a9d6b7e7b",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "797cfa1519975b4ca7ecf480451c73f9",
+      "completion_notified": false
     }
   },
   "channels": {},
