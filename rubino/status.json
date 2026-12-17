@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T03:35:57+00:00",
+  "updated_at": "2026-12-17T03:36:02+00:00",
   "events": [
-    {
-      "id": "progress:a10b318a57ec5d7c8bf503ca5dc12dab:1:runflare_download:39",
-      "time": "2026-12-17T00:16:52+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 39%",
-      "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab",
-      "title": "وریتی vs دارک",
-      "stage": "runflare_download",
-      "percent": 39,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a10b318a57ec5d7c8bf503ca5dc12dab:1:runflare_download:42",
       "time": "2026-12-17T00:16:57+00:00",
@@ -1830,6 +1818,33 @@
       "percent": 100,
       "attempt": 2,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "88ef89bf4eee5d6c8b91627e59f6b612",
+      "time": "2026-12-17T03:36:02+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b235872facb5c78ec6b7d5a قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "هی نه صبر کن این نباید!!! نه!!!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/EgFzjdlbrpo.mp4",
+      "rubino_url": "https://rubika.ir/post/wxFLSOqsIF",
+      "date": "2026-12-17T03:35:48+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=EgFzjdlbrpo",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b235872facb5c78ec6b7d5a",
+      "youtube_id": "EgFzjdlbrpo",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797482153,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b235872facb5c78ec6b7d5a",
+      "verification_method": "profile_feed",
+      "job_id": "b737e8a0d25d560a847e539ab1c1a4c8"
     }
   ],
   "progress": {
