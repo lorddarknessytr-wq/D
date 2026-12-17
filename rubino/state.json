@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T05:48:10+00:00",
+  "updated_at": "2026-12-17T05:48:19+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1961,7 +1961,6 @@
       "sha256": "1e165add3211a797f4bb1493f6af7f478b51921755cdc2216c52b0d325f77596",
       "size_bytes": 25158282,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "وریتی نباید میفهمید!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -2008,7 +2007,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-17T05:48:10+00:00",
       "verified_item_id": "6b237780facb5c78ec6b7d66",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "303dea685e9d59ebba1e64e09ab507cc",
+      "completion_notified": false
     }
   },
   "channels": {},
