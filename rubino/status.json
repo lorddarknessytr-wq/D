@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T20:55:44+00:00",
+  "updated_at": "2026-12-17T20:56:22+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797521906",
-      "time": "2026-12-17T15:38:42+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-17 16:38 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797525506,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "2a4d23add7aa4a7fa46fee169360463b",
       "time": "2026-12-17T15:39:16+00:00",
@@ -1841,6 +1830,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:30c213e65267538d83a4a71a77fb211d:1:retry:0",
+      "time": "2026-12-17T20:56:22+00:00",
+      "type": "progress",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 60 ثانیه.",
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
+      "stage": "retry",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3364,9 +3365,9 @@
     "30c213e65267538d83a4a71a77fb211d": {
       "job_id": "30c213e65267538d83a4a71a77fb211d",
       "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "rubino_upload",
+      "stage": "retry",
       "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 60 ثانیه.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3386,7 +3387,7 @@
           "updated_at": "2026-12-17T20:55:44+00:00"
         }
       },
-      "updated_at": "2026-12-17T20:55:44+00:00"
+      "updated_at": "2026-12-17T20:56:22+00:00"
     }
   }
 }
