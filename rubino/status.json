@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T16:40:10+00:00",
+  "updated_at": "2026-12-17T16:40:15+00:00",
   "events": [
-    {
-      "id": "progress:9dc847e768ef5548bc59929976744831:1:runflare_download:98",
-      "time": "2026-12-17T07:55:13+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 98%",
-      "job_id": "9dc847e768ef5548bc59929976744831",
-      "title": "شغل جدید مگس!",
-      "stage": "runflare_download",
-      "percent": 98,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9dc847e768ef5548bc59929976744831:1:runflare_download:99",
       "time": "2026-12-17T07:55:19+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 81,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:effefd642bcb556990945b908b4cfae0:1:runflare_download:87",
+      "time": "2026-12-17T16:40:15+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 87%",
+      "job_id": "effefd642bcb556990945b908b4cfae0",
+      "title": "مگس عاشقشه!",
+      "stage": "runflare_download",
+      "percent": 87,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3221,18 +3221,18 @@
       "job_id": "effefd642bcb556990945b908b4cfae0",
       "title": "مگس عاشقشه!",
       "stage": "runflare_download",
-      "percent": 81,
-      "message": "دریافت فایل آماده از GitHub: 81%",
+      "percent": 87,
+      "message": "دریافت فایل آماده از GitHub: 87%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 81,
-          "message": "دریافت فایل آماده از GitHub: 81%",
-          "updated_at": "2026-12-17T16:40:10+00:00"
+          "percent": 87,
+          "message": "دریافت فایل آماده از GitHub: 87%",
+          "updated_at": "2026-12-17T16:40:15+00:00"
         }
       },
-      "updated_at": "2026-12-17T16:40:10+00:00"
+      "updated_at": "2026-12-17T16:40:15+00:00"
     }
   }
 }
