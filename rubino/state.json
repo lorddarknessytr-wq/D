@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T18:48:11+00:00",
+  "updated_at": "2026-12-17T18:48:20+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2512,7 +2512,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "a4889a9761bf549e8731da5b50b971b3": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-17T18:45:50+00:00",
       "event_key": "a4889a9761bf549e8731da5b50b971b3",
       "account_id": "de74cf61db",
@@ -2521,7 +2521,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=PjJRTsmTpbQ",
       "final_caption": "سم ترین ویدیو تاریخ ماینکرفت😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-17T18:47:35+00:00",
+      "updated_at": "2026-12-17T18:48:20+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/PjJRTsmTpbQ.mp4",
@@ -2570,7 +2570,13 @@
       "reservation_key": "topplayer_asli:PjJRTsmTpbQ",
       "publish_response_at": "2026-12-17T18:47:52+00:00",
       "verification_last_check_epoch": 1797533291.3483024,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b242e57e4aa8a2a9d6b7eba",
+      "rubino_url": "https://rubika.ir/post/yHImaSYsxr",
+      "verified_after_response": true,
+      "verified_at": "2026-12-17T18:48:20+00:00",
+      "verified_item_id": "6b242e57e4aa8a2a9d6b7eba",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -3158,6 +3164,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/Gdhfibjnrj",
       "verified_at": "2026-12-17T17:45:03+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:PjJRTsmTpbQ": {
+      "job_id": "a4889a9761bf549e8731da5b50b971b3",
+      "verified_item_id": "6b242e57e4aa8a2a9d6b7eba",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/yHImaSYsxr",
+      "verified_at": "2026-12-17T18:48:20+00:00"
+    },
+    "topplayer_asli:PjJRTsmTpbQ": {
+      "job_id": "a4889a9761bf549e8731da5b50b971b3",
+      "verified_item_id": "6b242e57e4aa8a2a9d6b7eba",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/yHImaSYsxr",
+      "verified_at": "2026-12-17T18:48:20+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -3756,8 +3777,12 @@
       "title": "سم ترین ویدیو تاریخ ماینکرفت😭",
       "caption_hash": "b7067a3cde4b49cb3056e191b0ce3a31ad301e69ff473e79eedb47ab5c3a2730",
       "sha256": "eb1ad66560b3845b4df0851c1e68839e92d88e823ca33324191eea357ae9b330",
-      "status": "publishing",
-      "updated_at": "2026-12-17T18:47:35+00:00"
+      "status": "published",
+      "updated_at": "2026-12-17T18:48:20+00:00",
+      "verified_item_id": "6b242e57e4aa8a2a9d6b7eba",
+      "rubino_url": "https://rubika.ir/post/yHImaSYsxr",
+      "publish_mode": "post",
+      "verified_at": "2026-12-17T18:48:20+00:00"
     }
   },
   "applied_recovery_actions": [
