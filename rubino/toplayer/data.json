@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-17T03:40:26+00:00",
+  "updated_at": "2026-12-17T04:47:50+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -782,6 +782,32 @@
       "size_bytes": 36874350,
       "sha256": "50e32c0a26654097e710301537eda62113916cc2692251fa0e296795eca12034",
       "job_id": "9b0d6c7ff6865067b13cb3caf58afc82"
+    },
+    {
+      "youtube_id": "Ek6_HkWauEs",
+      "file": "downloads/rubino/toplayer/Ek6_HkWauEs.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/Ek6_HkWauEs.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Ek6_HkWauEs.mp4",
+      "title": "وریتی نباید میفهمید!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "وریتی نباید میفهمید!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-17T04:47:50+00:00",
+      "upload_date": "20260717",
+      "upload_timestamp": 1784286934,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=Ek6_HkWauEs",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 41,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 25158282,
+      "sha256": "1e165add3211a797f4bb1493f6af7f478b51921755cdc2216c52b0d325f77596",
+      "job_id": "977dc55372aa5ecc8eff4e8947f65f99"
     }
   ]
 }
