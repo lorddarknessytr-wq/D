@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T06:51:24+00:00",
+  "updated_at": "2026-12-17T06:51:51+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2015,7 +2015,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "e568f1ae934253798f151e980bcc0ba9": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-17T06:48:56+00:00",
       "event_key": "e568f1ae934253798f151e980bcc0ba9",
       "account_id": "de74cf61db",
@@ -2024,7 +2024,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=gIaafURlPRY",
       "final_caption": "بدردنخور ترین اطلاعات جهان!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-17T06:48:57+00:00",
+      "updated_at": "2026-12-17T06:51:51+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/gIaafURlPRY.mp4",
@@ -2032,7 +2032,45 @@
       "sha256": "b627e8c2f164cf8e60bef6349af5c3b60eb9d9dfaca4c0884c0ddc906833bed1",
       "size_bytes": 26972444,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "بدردنخور ترین اطلاعات جهان!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b21dbb44345fe59f70352fe",
+        "6b21dce7767d591b2307fb0b",
+        "6b21debc0da71157f20102e5",
+        "6b21e1623deb322faefa7c08",
+        "6b21e3caf5f29f10a2fc6ee0",
+        "6b21f30af1605d4226c5f309",
+        "6b22705d544a892edf6b7d58",
+        "6b227fdb544a892edf6b7d85",
+        "6b228f05544a892edf6b7dc9",
+        "6b229e26544a892edf6b7dd7",
+        "6b22ad40e4aa8a2a9d6b7e0e",
+        "6b22bc56544a892edf6b7df9",
+        "6b22cba01f9d36818b6b7d77",
+        "6b22dd9c544a892edf6b7e06",
+        "6b22ed07544a892edf6b7e14",
+        "6b22fc6e544a892edf6b7e1f",
+        "6b230c49544a892edf6b7e2c",
+        "6b231b55544a892edf6b7e39",
+        "6b232ac645fc5c59f26b7d7a",
+        "6b2339ce45fc5c59f26b7d85",
+        "6b2348f3e4aa8a2a9d6b7e6a",
+        "6b235872facb5c78ec6b7d5a",
+        "6b236849e4aa8a2a9d6b7e7b",
+        "6b237780facb5c78ec6b7d66"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-17T06:51:51+00:00",
+      "publish_started_epoch": 1797490311.0823002,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-17T06:51:51+00:00",
+      "reservation_key": "topplayer_asli:gIaafURlPRY"
     }
   },
   "channels": {},
@@ -2999,6 +3037,17 @@
       "rubino_url": "https://rubika.ir/post/hJExWwfYGP",
       "publish_mode": "post",
       "verified_at": "2026-12-17T05:48:10+00:00"
+    },
+    "topplayer_asli:gIaafURlPRY": {
+      "job_id": "e568f1ae934253798f151e980bcc0ba9",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "gIaafURlPRY",
+      "title": "بدردنخور ترین اطلاعات جهان!",
+      "caption_hash": "4f657a29c9da8e261abdb03aedea2de395ee34c1f299b60b4bfd17e172abc73a",
+      "sha256": "b627e8c2f164cf8e60bef6349af5c3b60eb9d9dfaca4c0884c0ddc906833bed1",
+      "status": "publishing",
+      "updated_at": "2026-12-17T06:51:51+00:00"
     }
   },
   "applied_recovery_actions": [
