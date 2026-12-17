@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-17T18:48:35+00:00",
+  "updated_at": "2026-12-17T19:54:08+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -1042,6 +1042,32 @@
       "size_bytes": 30599104,
       "sha256": "6220d54b717c2d959cebaa1f0002bbe55a6dfb3fe03d6242af8fd77075367a12",
       "job_id": "1d1de71801f45fc3b8561665f4633e45"
+    },
+    {
+      "youtube_id": "KuiVqKYDxr8",
+      "file": "downloads/rubino/toplayer/KuiVqKYDxr8.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/KuiVqKYDxr8.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/KuiVqKYDxr8.mp4",
+      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-17T19:54:08+00:00",
+      "upload_date": "20260828",
+      "upload_timestamp": 1787914804,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=KuiVqKYDxr8",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 22,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 13541730,
+      "sha256": "2ed346ae19e33124a0c4ddef37fd75baca1dc5807a6b74a1840e30d2d90d2582",
+      "job_id": "30c213e65267538d83a4a71a77fb211d"
     }
   ]
 }
