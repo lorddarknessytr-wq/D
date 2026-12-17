@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-17T02:33:56+00:00",
+  "updated_at": "2026-12-17T03:40:26+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -756,6 +756,32 @@
       "size_bytes": 16772797,
       "sha256": "5feee54c735ab43f4b90b43045c0eaa2d292705aa3a3b85e4d3ffc0a684f8f45",
       "job_id": "b737e8a0d25d560a847e539ab1c1a4c8"
+    },
+    {
+      "youtube_id": "FRcr17cehHc",
+      "file": "downloads/rubino/toplayer/FRcr17cehHc.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/FRcr17cehHc.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/FRcr17cehHc.mp4",
+      "title": "آیا مگس مغز دارد؟! 3 نمره",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "آیا مگس مغز دارد؟! 3 نمره\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-17T03:40:26+00:00",
+      "upload_date": "20260716",
+      "upload_timestamp": 1784199621,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=FRcr17cehHc",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 53,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 36874350,
+      "sha256": "50e32c0a26654097e710301537eda62113916cc2692251fa0e296795eca12034",
+      "job_id": "9b0d6c7ff6865067b13cb3caf58afc82"
     }
   ]
 }
