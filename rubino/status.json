@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T22:57:48+00:00",
+  "updated_at": "2026-12-17T22:58:21+00:00",
   "events": [
-    {
-      "id": "progress:a4889a9761bf549e8731da5b50b971b3:1:runflare_download:9",
-      "time": "2026-12-17T18:46:03+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 9%",
-      "job_id": "a4889a9761bf549e8731da5b50b971b3",
-      "title": "سم ترین ویدیو تاریخ ماینکرفت😭",
-      "stage": "runflare_download",
-      "percent": 9,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a4889a9761bf549e8731da5b50b971b3:1:runflare_download:18",
       "time": "2026-12-17T18:46:09+00:00",
@@ -1805,6 +1793,19 @@
       "pause_until": 1797551853,
       "window_seconds": 3600,
       "window_limit": 1
+    },
+    {
+      "id": "05d738bb9d06439b81abc1c83a64622b",
+      "time": "2026-12-17T22:58:21+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-17 23:57 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797551853,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 3600
     }
   ],
   "progress": {
