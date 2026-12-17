@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T19:49:39+00:00",
+  "updated_at": "2026-12-17T19:49:44+00:00",
   "events": [
-    {
-      "id": "progress:2a7be9bf11315a0f8edc2710e68c6427:1:rubino_preflight:40",
-      "time": "2026-12-17T14:32:36+00:00",
-      "type": "progress",
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-      "job_id": "2a7be9bf11315a0f8edc2710e68c6427",
-      "title": "کی بهتر آبشو پر میکنه؟!",
-      "stage": "rubino_preflight",
-      "percent": 40,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2a7be9bf11315a0f8edc2710e68c6427:1:rubino_preflight:100",
       "time": "2026-12-17T14:32:42+00:00",
@@ -1856,6 +1844,18 @@
       "percent": 27,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:1d1de71801f45fc3b8561665f4633e45:1:runflare_download:30",
+      "time": "2026-12-17T19:49:44+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 30%",
+      "job_id": "1d1de71801f45fc3b8561665f4633e45",
+      "title": "مگس دیگه اون مگس قبلی نمیشه!",
+      "stage": "runflare_download",
+      "percent": 30,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3343,18 +3343,18 @@
       "job_id": "1d1de71801f45fc3b8561665f4633e45",
       "title": "مگس دیگه اون مگس قبلی نمیشه!",
       "stage": "runflare_download",
-      "percent": 27,
-      "message": "دریافت فایل آماده از GitHub: 27%",
+      "percent": 30,
+      "message": "دریافت فایل آماده از GitHub: 30%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 27,
-          "message": "دریافت فایل آماده از GitHub: 27%",
-          "updated_at": "2026-12-17T19:49:39+00:00"
+          "percent": 30,
+          "message": "دریافت فایل آماده از GitHub: 30%",
+          "updated_at": "2026-12-17T19:49:44+00:00"
         }
       },
-      "updated_at": "2026-12-17T19:49:39+00:00"
+      "updated_at": "2026-12-17T19:49:44+00:00"
     }
   }
 }
