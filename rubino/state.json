@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T03:30:16+00:00",
+  "updated_at": "2026-12-17T03:31:56+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1802,7 +1802,14 @@
       "final_caption": "هی نه صبر کن این نباید!!! نه!!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-17T03:30:16+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/EgFzjdlbrpo.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/EgFzjdlbrpo.mp4",
+      "sha256": "5feee54c735ab43f4b90b43045c0eaa2d292705aa3a3b85e4d3ffc0a684f8f45",
+      "size_bytes": 16772797,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
