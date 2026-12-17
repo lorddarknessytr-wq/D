@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T07:57:38+00:00",
+  "updated_at": "2026-12-17T08:56:57+00:00",
   "events": [
-    {
-      "id": "progress:9b0d6c7ff6865067b13cb3caf58afc82:1:runflare_download:59",
-      "time": "2026-12-17T04:38:19+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 59%",
-      "job_id": "9b0d6c7ff6865067b13cb3caf58afc82",
-      "title": "آیا مگس مغز دارد؟! 3 نمره",
-      "stage": "runflare_download",
-      "percent": 59,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9b0d6c7ff6865067b13cb3caf58afc82:1:runflare_download:62",
       "time": "2026-12-17T04:38:24+00:00",
@@ -1845,6 +1833,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797497815",
+      "time": "2026-12-17T08:56:57+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
