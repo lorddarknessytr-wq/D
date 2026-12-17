@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T20:58:11+00:00",
+  "updated_at": "2026-12-17T20:58:45+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3951,17 +3951,6 @@
       "rubino_url": "https://rubika.ir/post/kFByfkcPtS",
       "publish_mode": "post",
       "verified_at": "2026-12-17T19:53:06+00:00"
-    },
-    "topplayer_asli:KuiVqKYDxr8": {
-      "job_id": "30c213e65267538d83a4a71a77fb211d",
-      "account_id": "de74cf61db",
-      "profile_username": "@topplayer_asli",
-      "youtube_id": "KuiVqKYDxr8",
-      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "caption_hash": "e6ca0e79b46ad582da39b78ece1b023d1191a7c69c7e875f151e5242c09eeeb4",
-      "sha256": "2ed346ae19e33124a0c4ddef37fd75baca1dc5807a6b74a1840e30d2d90d2582",
-      "status": "publishing",
-      "updated_at": "2026-12-17T20:58:11+00:00"
     }
   },
   "applied_recovery_actions": [
