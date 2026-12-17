@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T03:31:48+00:00",
+  "updated_at": "2026-12-17T03:31:52+00:00",
   "events": [
-    {
-      "id": "97217a18234f40b7a04af6614e7125b6",
-      "time": "2026-12-16T23:16:24+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-17 00:15 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797466508,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797466511",
       "time": "2026-12-17T00:15:13+00:00",
@@ -1831,6 +1818,18 @@
       "percent": 99,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b737e8a0d25d560a847e539ab1c1a4c8:1:runflare_download:100",
+      "time": "2026-12-17T03:31:52+00:00",
+      "type": "progress",
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "job_id": "b737e8a0d25d560a847e539ab1c1a4c8",
+      "title": "هی نه صبر کن این نباید!!! نه!!!",
+      "stage": "runflare_download",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2911,18 +2910,18 @@
       "job_id": "b737e8a0d25d560a847e539ab1c1a4c8",
       "title": "هی نه صبر کن این نباید!!! نه!!!",
       "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "percent": 100,
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-17T03:31:48+00:00"
+          "percent": 100,
+          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+          "updated_at": "2026-12-17T03:31:52+00:00"
         }
       },
-      "updated_at": "2026-12-17T03:31:48+00:00"
+      "updated_at": "2026-12-17T03:31:52+00:00"
     }
   }
 }
