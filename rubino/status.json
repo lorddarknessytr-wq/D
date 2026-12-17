@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T22:19:33+00:00",
+  "updated_at": "2026-12-17T22:32:48+00:00",
   "events": [
-    {
-      "id": "progress:684cd909233050bcb49e14d1b5d00022:1:rubino_preflight:0",
-      "time": "2026-12-17T17:43:54+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "684cd909233050bcb49e14d1b5d00022",
-      "title": "چرا روباه من اینطوری شده؟! 😭",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:684cd909233050bcb49e14d1b5d00022:1:rubino_preflight:40",
       "time": "2026-12-17T17:44:08+00:00",
@@ -1806,6 +1794,18 @@
       "percent": 0,
       "attempt": 8,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:30c213e65267538d83a4a71a77fb211d:8:retry:0",
+      "time": "2026-12-17T22:32:48+00:00",
+      "type": "progress",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 900 ثانیه.",
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
+      "stage": "retry",
+      "percent": 0,
+      "attempt": 8,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -3329,9 +3329,9 @@
     "30c213e65267538d83a4a71a77fb211d": {
       "job_id": "30c213e65267538d83a4a71a77fb211d",
       "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "rubino_upload",
+      "stage": "retry",
       "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 900 ثانیه.",
       "attempt": 8,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -3351,7 +3351,7 @@
           "updated_at": "2026-12-17T22:19:33+00:00"
         }
       },
-      "updated_at": "2026-12-17T22:19:33+00:00"
+      "updated_at": "2026-12-17T22:32:48+00:00"
     }
   }
 }
