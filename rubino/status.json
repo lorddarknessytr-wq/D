@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T00:15:55+00:00",
+  "updated_at": "2026-12-17T00:16:01+00:00",
   "events": [
-    {
-      "id": "progress:ef7150eb38ad5b07a802facad62f7c6a:1:rubino_verify:22",
-      "time": "2026-12-16T19:57:27+00:00",
-      "type": "progress",
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-      "job_id": "ef7150eb38ad5b07a802facad62f7c6a",
-      "title": "کار همه موجودات تمومه!",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:ef7150eb38ad5b07a802facad62f7c6a:1:rubino_verify:100",
       "time": "2026-12-16T19:57:36+00:00",
@@ -1841,6 +1829,18 @@
       "percent": 10,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a10b318a57ec5d7c8bf503ca5dc12dab:1:runflare_download:13",
+      "time": "2026-12-17T00:16:01+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 13%",
+      "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab",
+      "title": "وریتی vs دارک",
+      "stage": "runflare_download",
+      "percent": 13,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2810,18 +2810,18 @@
       "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab",
       "title": "وریتی vs دارک",
       "stage": "runflare_download",
-      "percent": 10,
-      "message": "دریافت فایل آماده از GitHub: 10%",
+      "percent": 13,
+      "message": "دریافت فایل آماده از GitHub: 13%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 10,
-          "message": "دریافت فایل آماده از GitHub: 10%",
-          "updated_at": "2026-12-17T00:15:55+00:00"
+          "percent": 13,
+          "message": "دریافت فایل آماده از GitHub: 13%",
+          "updated_at": "2026-12-17T00:16:01+00:00"
         }
       },
-      "updated_at": "2026-12-17T00:15:55+00:00"
+      "updated_at": "2026-12-17T00:16:01+00:00"
     }
   }
 }
