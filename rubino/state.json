@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T14:33:18+00:00",
+  "updated_at": "2026-12-17T14:33:26+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2228,7 +2228,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "2a7be9bf11315a0f8edc2710e68c6427": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-17T14:29:55+00:00",
       "event_key": "2a7be9bf11315a0f8edc2710e68c6427",
       "account_id": "de74cf61db",
@@ -2237,7 +2237,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=e9ho0zz_WqQ",
       "final_caption": "کی بهتر آبشو پر میکنه؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-17T14:32:45+00:00",
+      "updated_at": "2026-12-17T14:33:26+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/e9ho0zz_WqQ.mp4",
@@ -2286,7 +2286,13 @@
       "reservation_key": "topplayer_asli:e9ho0zz_WqQ",
       "publish_response_at": "2026-12-17T14:33:03+00:00",
       "verification_last_check_epoch": 1797517998.036487,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b23f29e544a892edf6b7e6f",
+      "rubino_url": "https://rubika.ir/post/VjSTPtMAWu",
+      "verified_after_response": true,
+      "verified_at": "2026-12-17T14:33:26+00:00",
+      "verified_item_id": "6b23f29e544a892edf6b7e6f",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -2814,6 +2820,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/kFIipoRiHB",
       "verified_at": "2026-12-17T09:00:14+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:e9ho0zz_WqQ": {
+      "job_id": "2a7be9bf11315a0f8edc2710e68c6427",
+      "verified_item_id": "6b23f29e544a892edf6b7e6f",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/VjSTPtMAWu",
+      "verified_at": "2026-12-17T14:33:26+00:00"
+    },
+    "topplayer_asli:e9ho0zz_WqQ": {
+      "job_id": "2a7be9bf11315a0f8edc2710e68c6427",
+      "verified_item_id": "6b23f29e544a892edf6b7e6f",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/VjSTPtMAWu",
+      "verified_at": "2026-12-17T14:33:26+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -3352,8 +3373,12 @@
       "title": "کی بهتر آبشو پر میکنه؟!",
       "caption_hash": "837197ed378ce65af6decb093cd3771c407149d5740330c889d0850601bdf2bc",
       "sha256": "639e71a7fe94e7e87b5a506cabfe12d8aa59eeee0caf0e0433c59701112f311c",
-      "status": "publishing",
-      "updated_at": "2026-12-17T14:32:45+00:00"
+      "status": "published",
+      "updated_at": "2026-12-17T14:33:26+00:00",
+      "verified_item_id": "6b23f29e544a892edf6b7e6f",
+      "rubino_url": "https://rubika.ir/post/VjSTPtMAWu",
+      "publish_mode": "post",
+      "verified_at": "2026-12-17T14:33:26+00:00"
     }
   },
   "applied_recovery_actions": [
