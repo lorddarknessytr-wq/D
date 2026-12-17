@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T21:51:58+00:00",
+  "updated_at": "2026-12-17T21:52:04+00:00",
   "events": [
-    {
-      "id": "progress:684cd909233050bcb49e14d1b5d00022:1:runflare_download:40",
-      "time": "2026-12-17T17:42:55+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 40%",
-      "job_id": "684cd909233050bcb49e14d1b5d00022",
-      "title": "چرا روباه من اینطوری شده؟! 😭",
-      "stage": "runflare_download",
-      "percent": 40,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:684cd909233050bcb49e14d1b5d00022:1:runflare_download:48",
       "time": "2026-12-17T17:43:01+00:00",
@@ -1810,6 +1798,18 @@
       "percent": 0,
       "attempt": 7,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:30c213e65267538d83a4a71a77fb211d:7:rubino_preflight:40",
+      "time": "2026-12-17T21:52:04+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
+      "stage": "rubino_preflight",
+      "percent": 40,
+      "attempt": 7,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -3334,8 +3334,8 @@
       "job_id": "30c213e65267538d83a4a71a77fb211d",
       "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 7,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -3345,12 +3345,12 @@
           "updated_at": "2026-12-17T21:51:49+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-17T21:51:58+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-17T21:52:04+00:00"
         }
       },
-      "updated_at": "2026-12-17T21:51:58+00:00"
+      "updated_at": "2026-12-17T21:52:04+00:00"
     }
   }
 }
