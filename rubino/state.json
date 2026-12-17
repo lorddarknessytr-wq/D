@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T16:41:34+00:00",
+  "updated_at": "2026-12-17T16:41:43+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2370,7 +2370,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "effefd642bcb556990945b908b4cfae0": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-17T16:38:49+00:00",
       "event_key": "effefd642bcb556990945b908b4cfae0",
       "account_id": "de74cf61db",
@@ -2379,7 +2379,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=JVTZ7p53Ybo",
       "final_caption": "مگس عاشقشه!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-17T16:41:00+00:00",
+      "updated_at": "2026-12-17T16:41:43+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/JVTZ7p53Ybo.mp4",
@@ -2428,7 +2428,13 @@
       "reservation_key": "topplayer_asli:JVTZ7p53Ybo",
       "publish_response_at": "2026-12-17T16:41:17+00:00",
       "verification_last_check_epoch": 1797525694.294603,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b2410ac45fc5c59f26b7d96",
+      "rubino_url": "https://rubika.ir/post/wHDWFnpygH",
+      "verified_after_response": true,
+      "verified_at": "2026-12-17T16:41:43+00:00",
+      "verified_item_id": "6b2410ac45fc5c59f26b7d96",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -2986,6 +2992,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/DaVMfVtpLa",
       "verified_at": "2026-12-17T15:38:13+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:JVTZ7p53Ybo": {
+      "job_id": "effefd642bcb556990945b908b4cfae0",
+      "verified_item_id": "6b2410ac45fc5c59f26b7d96",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/wHDWFnpygH",
+      "verified_at": "2026-12-17T16:41:43+00:00"
+    },
+    "topplayer_asli:JVTZ7p53Ybo": {
+      "job_id": "effefd642bcb556990945b908b4cfae0",
+      "verified_item_id": "6b2410ac45fc5c59f26b7d96",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/wHDWFnpygH",
+      "verified_at": "2026-12-17T16:41:43+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -3554,8 +3575,12 @@
       "title": "مگس عاشقشه!",
       "caption_hash": "46b129f3e7e0ea63e319918e6b61fb1ce42b2fcb25989559ff94f9dd5f9b2a28",
       "sha256": "403f2bb157fdc09160e84ee1579dbe5604a30d1a646d393ff2ffa0872c076bdf",
-      "status": "publishing",
-      "updated_at": "2026-12-17T16:41:00+00:00"
+      "status": "published",
+      "updated_at": "2026-12-17T16:41:43+00:00",
+      "verified_item_id": "6b2410ac45fc5c59f26b7d96",
+      "rubino_url": "https://rubika.ir/post/wHDWFnpygH",
+      "publish_mode": "post",
+      "verified_at": "2026-12-17T16:41:43+00:00"
     }
   },
   "applied_recovery_actions": [
