@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T21:07:28+00:00",
+  "updated_at": "2026-12-17T21:08:05+00:00",
   "events": [
-    {
-      "id": "progress:effefd642bcb556990945b908b4cfae0:1:rubino_preflight:0",
-      "time": "2026-12-17T16:40:36+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "effefd642bcb556990945b908b4cfae0",
-      "title": "مگس عاشقشه!",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:effefd642bcb556990945b908b4cfae0:1:rubino_preflight:40",
       "time": "2026-12-17T16:40:49+00:00",
@@ -1833,6 +1821,18 @@
       "percent": 0,
       "attempt": 4,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:30c213e65267538d83a4a71a77fb211d:4:retry:0",
+      "time": "2026-12-17T21:08:05+00:00",
+      "type": "progress",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 480 ثانیه.",
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
+      "stage": "retry",
+      "percent": 0,
+      "attempt": 4,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -3356,9 +3356,9 @@
     "30c213e65267538d83a4a71a77fb211d": {
       "job_id": "30c213e65267538d83a4a71a77fb211d",
       "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "rubino_upload",
+      "stage": "retry",
       "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 480 ثانیه.",
       "attempt": 4,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -3378,7 +3378,7 @@
           "updated_at": "2026-12-17T21:07:28+00:00"
         }
       },
-      "updated_at": "2026-12-17T21:07:28+00:00"
+      "updated_at": "2026-12-17T21:08:05+00:00"
     }
   }
 }
