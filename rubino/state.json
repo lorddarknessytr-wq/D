@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T22:57:11+00:00",
+  "updated_at": "2026-12-17T22:57:19+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2654,7 +2654,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "30c213e65267538d83a4a71a77fb211d": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-17T20:53:35+00:00",
       "event_key": "30c213e65267538d83a4a71a77fb211d",
       "account_id": "de74cf61db",
@@ -2663,7 +2663,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=KuiVqKYDxr8",
       "final_caption": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-17T22:48:21+00:00",
+      "updated_at": "2026-12-17T22:57:19+00:00",
       "runflare_attempts": 9,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/KuiVqKYDxr8.mp4",
@@ -2717,7 +2717,13 @@
       "error": "آپلود فایل/کاور در روبینو ناموفق بود؛ پستی ساخته نشده و دوباره تلاش می‌شود: Rubino upload part 1/1 failed (Picture); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}",
       "publish_response_at": "2026-12-17T22:56:55+00:00",
       "verification_last_check_epoch": 1797548231.5464537,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b2468b7544a892edf6b7ea2",
+      "rubino_url": "https://rubika.ir/post/fQafgPBWMW",
+      "verified_after_response": true,
+      "verified_at": "2026-12-17T22:57:19+00:00",
+      "verified_item_id": "6b2468b7544a892edf6b7ea2",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -3335,6 +3341,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/kFByfkcPtS",
       "verified_at": "2026-12-17T19:53:06+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:KuiVqKYDxr8": {
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "verified_item_id": "6b2468b7544a892edf6b7ea2",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/fQafgPBWMW",
+      "verified_at": "2026-12-17T22:57:19+00:00"
+    },
+    "topplayer_asli:KuiVqKYDxr8": {
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "verified_item_id": "6b2468b7544a892edf6b7ea2",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/fQafgPBWMW",
+      "verified_at": "2026-12-17T22:57:19+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -3963,8 +3984,12 @@
       "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
       "caption_hash": "e6ca0e79b46ad582da39b78ece1b023d1191a7c69c7e875f151e5242c09eeeb4",
       "sha256": "2ed346ae19e33124a0c4ddef37fd75baca1dc5807a6b74a1840e30d2d90d2582",
-      "status": "publishing",
-      "updated_at": "2026-12-17T22:48:21+00:00"
+      "status": "published",
+      "updated_at": "2026-12-17T22:57:19+00:00",
+      "verified_item_id": "6b2468b7544a892edf6b7ea2",
+      "rubino_url": "https://rubika.ir/post/fQafgPBWMW",
+      "publish_mode": "post",
+      "verified_at": "2026-12-17T22:57:19+00:00"
     }
   },
   "applied_recovery_actions": [
