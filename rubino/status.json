@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T04:44:15+00:00",
+  "updated_at": "2026-12-17T05:43:42+00:00",
   "events": [
-    {
-      "id": "progress:2b9bbed808ac5e97be46914d4f2aa0c9:1:runflare_download:99",
-      "time": "2026-12-17T01:23:39+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 99%",
-      "job_id": "2b9bbed808ac5e97be46914d4f2aa0c9",
-      "title": "این ویدیو دارای شخصیتی کلفت است!",
-      "stage": "runflare_download",
-      "percent": 99,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2b9bbed808ac5e97be46914d4f2aa0c9:1:rubino_preflight:0",
       "time": "2026-12-17T01:23:50+00:00",
@@ -1841,6 +1829,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797486221",
+      "time": "2026-12-17T05:43:42+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
