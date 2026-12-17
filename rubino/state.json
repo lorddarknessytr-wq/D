@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T22:32:38+00:00",
+  "updated_at": "2026-12-17T22:32:42+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2654,7 +2654,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "30c213e65267538d83a4a71a77fb211d": {
-      "status": "publishing",
+      "status": "queued",
       "created_at": "2026-12-17T20:53:35+00:00",
       "event_key": "30c213e65267538d83a4a71a77fb211d",
       "account_id": "de74cf61db",
@@ -2663,7 +2663,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=KuiVqKYDxr8",
       "final_caption": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-17T22:19:28+00:00",
+      "updated_at": "2026-12-17T22:32:42+00:00",
       "runflare_attempts": 8,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/KuiVqKYDxr8.mp4",
@@ -2712,8 +2712,8 @@
       "reservation_key": "topplayer_asli:KuiVqKYDxr8",
       "publish_error": "UploadFailed: Rubino upload part 1/1 failed (Picture); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}",
       "publish_traceback": "Traceback (most recent call last):\n  File \"/app/rubino_bridge.py\", line 1227, in _publish\n    result = self.rubino.add_post(\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 212, in wrapper\n    return _run_sync(coro)\n           ^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 150, in _run_sync\n    return _sync_loop.run(coro)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 67, in run\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 456, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/app/maxrubika/rubino/add_post.py\", line 171, in add_post\n    thumb_cover_upload = await self.upload_file(thumbnail_file, 'Picture', my_profile=my_profile)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/rubino/upload_file.py\", line 129, in upload_file\n    raise UploadFailed(\nmaxrubika.rubino.upload_file.UploadFailed: Rubino upload part 1/1 failed (Picture); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}\n",
-      "preflight_attempts": 7,
-      "retry_after": 1797545927,
+      "preflight_attempts": 8,
+      "retry_after": 1797547662,
       "error": "آپلود فایل/کاور در روبینو ناموفق بود؛ پستی ساخته نشده و دوباره تلاش می‌شود: Rubino upload part 1/1 failed (Picture); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}"
     }
   },
