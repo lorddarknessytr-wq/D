@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-17T01:27:51+00:00",
+  "updated_at": "2026-12-17T02:33:56+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -730,6 +730,32 @@
       "size_bytes": 29194596,
       "sha256": "74602f17897180cb713039628f2098cbf79797c2c9af4ea1d8d9e672e718c7fe",
       "job_id": "ce824264272c52399d7b09dfc86955b7"
+    },
+    {
+      "youtube_id": "EgFzjdlbrpo",
+      "file": "downloads/rubino/toplayer/EgFzjdlbrpo.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/EgFzjdlbrpo.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/EgFzjdlbrpo.mp4",
+      "title": "هی نه صبر کن این نباید!!! نه!!!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "هی نه صبر کن این نباید!!! نه!!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-17T02:33:56+00:00",
+      "upload_date": "20260711",
+      "upload_timestamp": 1783769403,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=EgFzjdlbrpo",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 24,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 16772797,
+      "sha256": "5feee54c735ab43f4b90b43045c0eaa2d292705aa3a3b85e4d3ffc0a684f8f45",
+      "job_id": "b737e8a0d25d560a847e539ab1c1a4c8"
     }
   ]
 }
