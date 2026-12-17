@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T09:00:14+00:00",
+  "updated_at": "2026-12-17T09:00:22+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2174,7 +2174,6 @@
       "sha256": "ba2727f0edfcad9961e099fdbe8172e01a952b245419e35079cd1d0dc5c8e217",
       "size_bytes": 20549623,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "مگس دیگه مثل قبل نمیشه 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -2221,7 +2220,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-17T09:00:14+00:00",
       "verified_item_id": "6b23a482544a892edf6b7e5c",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "2c856b5624d2539f8ee866a01fea6bec",
+      "completion_notified": false
     }
   },
   "channels": {},
