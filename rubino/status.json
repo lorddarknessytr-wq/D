@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T18:48:38+00:00",
+  "updated_at": "2026-12-17T18:48:43+00:00",
   "events": [
-    {
-      "id": "progress:2a7be9bf11315a0f8edc2710e68c6427:1:runflare_download:57",
-      "time": "2026-12-17T14:31:18+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 57%",
-      "job_id": "2a7be9bf11315a0f8edc2710e68c6427",
-      "title": "کی بهتر آبشو پر میکنه؟!",
-      "stage": "runflare_download",
-      "percent": 57,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2a7be9bf11315a0f8edc2710e68c6427:1:runflare_download:61",
       "time": "2026-12-17T14:31:24+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "c8e9ded539be5ea9ade9b3f8ffb8b73a",
+      "time": "2026-12-17T18:48:43+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b242e57e4aa8a2a9d6b7eba قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "سم ترین ویدیو تاریخ ماینکرفت😭",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/PjJRTsmTpbQ.mp4",
+      "rubino_url": "https://rubika.ir/post/yHImaSYsxr",
+      "date": "2026-12-17T18:48:29+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=PjJRTsmTpbQ",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b242e57e4aa8a2a9d6b7eba",
+      "youtube_id": "PjJRTsmTpbQ",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797536913,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b242e57e4aa8a2a9d6b7eba",
+      "verification_method": "profile_feed",
+      "job_id": "a4889a9761bf549e8731da5b50b971b3"
     }
   ],
   "progress": {
