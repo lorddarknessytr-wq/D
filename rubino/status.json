@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T07:54:03+00:00",
+  "updated_at": "2026-12-17T07:54:08+00:00",
   "events": [
-    {
-      "id": "progress:b737e8a0d25d560a847e539ab1c1a4c8:2:complete:100",
-      "time": "2026-12-17T03:35:57+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "b737e8a0d25d560a847e539ab1c1a4c8",
-      "title": "هی نه صبر کن این نباید!!! نه!!!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 2,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "88ef89bf4eee5d6c8b91627e59f6b612",
       "time": "2026-12-17T03:36:02+00:00",
@@ -1841,6 +1829,18 @@
       "percent": 39,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9dc847e768ef5548bc59929976744831:1:runflare_download:44",
+      "time": "2026-12-17T07:54:08+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 44%",
+      "job_id": "9dc847e768ef5548bc59929976744831",
+      "title": "شغل جدید مگس!",
+      "stage": "runflare_download",
+      "percent": 44,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3069,18 +3069,18 @@
       "job_id": "9dc847e768ef5548bc59929976744831",
       "title": "شغل جدید مگس!",
       "stage": "runflare_download",
-      "percent": 39,
-      "message": "دریافت فایل آماده از GitHub: 39%",
+      "percent": 44,
+      "message": "دریافت فایل آماده از GitHub: 44%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 39,
-          "message": "دریافت فایل آماده از GitHub: 39%",
-          "updated_at": "2026-12-17T07:54:03+00:00"
+          "percent": 44,
+          "message": "دریافت فایل آماده از GitHub: 44%",
+          "updated_at": "2026-12-17T07:54:08+00:00"
         }
       },
-      "updated_at": "2026-12-17T07:54:03+00:00"
+      "updated_at": "2026-12-17T07:54:08+00:00"
     }
   }
 }
