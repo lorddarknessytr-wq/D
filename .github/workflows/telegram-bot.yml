@@ -5,7 +5,7 @@ on:
   repository_dispatch:
     types: [start-bot]
   schedule:
-    - cron: '0 */6000 * * *'
+    - cron: '0 */6 * * *'
 
 permissions:
   contents: write
@@ -16,9 +16,9 @@ concurrency:
 
 jobs:
   run-bot:
-    name: Run TLP_Downloaderbot
+    name: Run Telegram bot and GitHub Rubino preparation
     runs-on: ubuntu-24.04
-    timeout-minutes: 358.7
+    timeout-minutes: 358
     env:
       TOKEN: ${{ secrets.TOKEN }}
       ADMIN: ${{ secrets.ADMIN }}
@@ -325,7 +325,7 @@ jobs:
           test -n "$OWNER_USERNAME" || (echo 'OWNER_USERNAME تنظیم نشده است.' && exit 1)
           echo 'ربات تلگرام و آماده‌سازی ویدیوهای روبینو در GitHub فعال هستند؛ انتشار نهایی را self-bot رانفلر انجام می‌دهد.'
 
-      - name: Run Bot
+      - name: اجرای ربات تلگرام و آماده‌سازی ویدیوهای روبینو با Python داخل library
         run: '"$GITHUB_WORKSPACE/library/venv-bot/bin/python" main.py'
 
       - name: ذخیره checkpoint دانلودهای روبینو برای اجرای بعدی
