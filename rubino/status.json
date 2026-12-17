@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T21:01:21+00:00",
+  "updated_at": "2026-12-17T21:01:31+00:00",
   "events": [
-    {
-      "id": "progress:effefd642bcb556990945b908b4cfae0:1:runflare_download:58",
-      "time": "2026-12-17T16:39:50+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 58%",
-      "job_id": "effefd642bcb556990945b908b4cfae0",
-      "title": "مگس عاشقشه!",
-      "stage": "runflare_download",
-      "percent": 58,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:effefd642bcb556990945b908b4cfae0:1:runflare_download:64",
       "time": "2026-12-17T16:39:55+00:00",
@@ -1837,6 +1825,18 @@
       "percent": 100,
       "attempt": 3,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:30c213e65267538d83a4a71a77fb211d:3:rubino_upload:0",
+      "time": "2026-12-17T21:01:31+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "attempt": 3,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -3360,9 +3360,9 @@
     "30c213e65267538d83a4a71a77fb211d": {
       "job_id": "30c213e65267538d83a4a71a77fb211d",
       "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 3,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -3375,9 +3375,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-17T21:01:21+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-17T21:01:31+00:00"
         }
       },
-      "updated_at": "2026-12-17T21:01:21+00:00"
+      "updated_at": "2026-12-17T21:01:31+00:00"
     }
   }
 }
