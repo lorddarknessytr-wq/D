@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T06:48:48+00:00",
+  "updated_at": "2026-12-17T06:49:02+00:00",
   "events": [
-    {
-      "id": "progress:ce824264272c52399d7b09dfc86955b7:1:runflare_download:93",
-      "time": "2026-12-17T02:28:01+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 93%",
-      "job_id": "ce824264272c52399d7b09dfc86955b7",
-      "title": "تو ماینکرفت میتونیم بشینیم!!",
-      "stage": "runflare_download",
-      "percent": 93,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:ce824264272c52399d7b09dfc86955b7:1:runflare_download:96",
       "time": "2026-12-17T02:28:06+00:00",
@@ -1837,6 +1825,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:e568f1ae934253798f151e980bcc0ba9:1:runflare_download:0",
+      "time": "2026-12-17T06:49:02+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "e568f1ae934253798f151e980bcc0ba9",
+      "title": "بدردنخور ترین اطلاعات جهان!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3023,6 +3023,23 @@
         }
       },
       "updated_at": "2026-12-17T05:48:28+00:00"
+    },
+    "e568f1ae934253798f151e980bcc0ba9": {
+      "job_id": "e568f1ae934253798f151e980bcc0ba9",
+      "title": "بدردنخور ترین اطلاعات جهان!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-17T06:49:02+00:00"
+        }
+      },
+      "updated_at": "2026-12-17T06:49:02+00:00"
     }
   }
 }
