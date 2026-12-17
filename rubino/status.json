@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T07:54:19+00:00",
+  "updated_at": "2026-12-17T07:54:27+00:00",
   "events": [
-    {
-      "id": "4f085a3825cd4cd2b86a4e9e3a620477",
-      "time": "2026-12-17T03:36:42+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-17 04:35 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797482153,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797482177",
       "time": "2026-12-17T04:36:18+00:00",
@@ -1827,6 +1814,18 @@
       "percent": 54,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9dc847e768ef5548bc59929976744831:1:runflare_download:59",
+      "time": "2026-12-17T07:54:27+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 59%",
+      "job_id": "9dc847e768ef5548bc59929976744831",
+      "title": "شغل جدید مگس!",
+      "stage": "runflare_download",
+      "percent": 59,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3055,18 +3054,18 @@
       "job_id": "9dc847e768ef5548bc59929976744831",
       "title": "شغل جدید مگس!",
       "stage": "runflare_download",
-      "percent": 54,
-      "message": "دریافت فایل آماده از GitHub: 54%",
+      "percent": 59,
+      "message": "دریافت فایل آماده از GitHub: 59%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 54,
-          "message": "دریافت فایل آماده از GitHub: 54%",
-          "updated_at": "2026-12-17T07:54:19+00:00"
+          "percent": 59,
+          "message": "دریافت فایل آماده از GitHub: 59%",
+          "updated_at": "2026-12-17T07:54:27+00:00"
         }
       },
-      "updated_at": "2026-12-17T07:54:19+00:00"
+      "updated_at": "2026-12-17T07:54:27+00:00"
     }
   }
 }
