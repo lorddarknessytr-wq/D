@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T03:36:08+00:00",
+  "updated_at": "2026-12-17T03:36:42+00:00",
   "events": [
-    {
-      "id": "progress:a10b318a57ec5d7c8bf503ca5dc12dab:1:runflare_download:44",
-      "time": "2026-12-17T00:17:02+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 44%",
-      "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab",
-      "title": "وریتی vs دارک",
-      "stage": "runflare_download",
-      "percent": 44,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a10b318a57ec5d7c8bf503ca5dc12dab:1:runflare_download:47",
       "time": "2026-12-17T00:17:07+00:00",
@@ -1844,6 +1832,19 @@
       "pause_until": 1797482153,
       "window_seconds": 3600,
       "window_limit": 1
+    },
+    {
+      "id": "4f085a3825cd4cd2b86a4e9e3a620477",
+      "time": "2026-12-17T03:36:42+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-17 04:35 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797482153,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 3600
     }
   ],
   "progress": {
