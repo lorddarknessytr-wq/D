@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T18:47:13+00:00",
+  "updated_at": "2026-12-17T18:47:25+00:00",
   "events": [
-    {
-      "id": "progress:2a7be9bf11315a0f8edc2710e68c6427:1:runflare_download:26",
-      "time": "2026-12-17T14:30:38+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 26%",
-      "job_id": "2a7be9bf11315a0f8edc2710e68c6427",
-      "title": "کی بهتر آبشو پر میکنه؟!",
-      "stage": "runflare_download",
-      "percent": 26,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2a7be9bf11315a0f8edc2710e68c6427:1:runflare_download:30",
       "time": "2026-12-17T14:30:43+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a4889a9761bf549e8731da5b50b971b3:1:rubino_preflight:40",
+      "time": "2026-12-17T18:47:25+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "a4889a9761bf549e8731da5b50b971b3",
+      "title": "سم ترین ویدیو تاریخ ماینکرفت😭",
+      "stage": "rubino_preflight",
+      "percent": 40,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3295,8 +3295,8 @@
       "job_id": "a4889a9761bf549e8731da5b50b971b3",
       "title": "سم ترین ویدیو تاریخ ماینکرفت😭",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3306,12 +3306,12 @@
           "updated_at": "2026-12-17T18:47:04+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-17T18:47:13+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-17T18:47:25+00:00"
         }
       },
-      "updated_at": "2026-12-17T18:47:13+00:00"
+      "updated_at": "2026-12-17T18:47:25+00:00"
     }
   }
 }
