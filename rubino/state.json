@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T01:23:45+00:00",
+  "updated_at": "2026-12-17T01:24:13+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1650,7 +1650,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "2b9bbed808ac5e97be46914d4f2aa0c9": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-17T01:21:45+00:00",
       "event_key": "2b9bbed808ac5e97be46914d4f2aa0c9",
       "account_id": "de74cf61db",
@@ -1659,7 +1659,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=Y8UsmNBEKw8",
       "final_caption": "این ویدیو دارای شخصیتی کلفت است!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-17T01:21:46+00:00",
+      "updated_at": "2026-12-17T01:24:13+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/Y8UsmNBEKw8.mp4",
@@ -1667,7 +1667,45 @@
       "sha256": "30cfe5a6e7a882433b69f0c8b0cf88bffb1364dc52d3de1db05ed01cf41e9281",
       "size_bytes": 22067789,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "این ویدیو دارای شخصیتی کلفت است!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b21c7b2c4bd8cd37ef7ea2f",
+        "6b21cfd812795893d75a6afb",
+        "6b21d5f6767d591b2307d222",
+        "6b21d7a7767d591b2307db62",
+        "6b21d981767d591b2307e2f0",
+        "6b21dbb44345fe59f70352fe",
+        "6b21dce7767d591b2307fb0b",
+        "6b21debc0da71157f20102e5",
+        "6b21e1623deb322faefa7c08",
+        "6b21e3caf5f29f10a2fc6ee0",
+        "6b21f30af1605d4226c5f309",
+        "6b22705d544a892edf6b7d58",
+        "6b227fdb544a892edf6b7d85",
+        "6b228f05544a892edf6b7dc9",
+        "6b229e26544a892edf6b7dd7",
+        "6b22ad40e4aa8a2a9d6b7e0e",
+        "6b22bc56544a892edf6b7df9",
+        "6b22cba01f9d36818b6b7d77",
+        "6b22dd9c544a892edf6b7e06",
+        "6b22ed07544a892edf6b7e14",
+        "6b22fc6e544a892edf6b7e1f",
+        "6b230c49544a892edf6b7e2c",
+        "6b231b55544a892edf6b7e39",
+        "6b232ac645fc5c59f26b7d7a"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-17T01:24:13+00:00",
+      "publish_started_epoch": 1797470653.4804199,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-17T01:24:13+00:00",
+      "reservation_key": "topplayer_asli:Y8UsmNBEKw8"
     }
   },
   "channels": {},
@@ -2484,6 +2522,17 @@
       "rubino_url": "https://rubika.ir/post/MQPlDilOVQ",
       "publish_mode": "post",
       "verified_at": "2026-12-17T00:21:11+00:00"
+    },
+    "topplayer_asli:Y8UsmNBEKw8": {
+      "job_id": "2b9bbed808ac5e97be46914d4f2aa0c9",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "Y8UsmNBEKw8",
+      "title": "این ویدیو دارای شخصیتی کلفت است!",
+      "caption_hash": "29699a39e62b736b61ca407b6e81d98277fad45bfa9261944649846cca32a4cd",
+      "sha256": "30cfe5a6e7a882433b69f0c8b0cf88bffb1364dc52d3de1db05ed01cf41e9281",
+      "status": "publishing",
+      "updated_at": "2026-12-17T01:24:13+00:00"
     }
   },
   "applied_recovery_actions": [
