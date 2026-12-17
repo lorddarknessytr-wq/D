@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T04:43:32+00:00",
+  "updated_at": "2026-12-17T04:43:37+00:00",
   "events": [
-    {
-      "id": "progress:2b9bbed808ac5e97be46914d4f2aa0c9:1:runflare_download:85",
-      "time": "2026-12-17T01:23:25+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 85%",
-      "job_id": "2b9bbed808ac5e97be46914d4f2aa0c9",
-      "title": "این ویدیو دارای شخصیتی کلفت است!",
-      "stage": "runflare_download",
-      "percent": 85,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2b9bbed808ac5e97be46914d4f2aa0c9:1:runflare_download:90",
       "time": "2026-12-17T01:23:30+00:00",
@@ -1826,6 +1814,33 @@
       "percent": 100,
       "attempt": 2,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "797cfa1519975b4ca7ecf480451c73f9",
+      "time": "2026-12-17T04:43:37+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b236849e4aa8a2a9d6b7e7b قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "آیا مگس مغز دارد؟! 3 نمره",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/FRcr17cehHc.mp4",
+      "rubino_url": "https://rubika.ir/post/RDrPxdfAoe",
+      "date": "2026-12-17T04:43:24+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=FRcr17cehHc",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b236849e4aa8a2a9d6b7e7b",
+      "youtube_id": "FRcr17cehHc",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797486208,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b236849e4aa8a2a9d6b7e7b",
+      "verification_method": "profile_feed",
+      "job_id": "9b0d6c7ff6865067b13cb3caf58afc82"
     }
   ],
   "progress": {
