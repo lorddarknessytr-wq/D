@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T18:47:04+00:00",
+  "updated_at": "2026-12-17T18:47:13+00:00",
   "events": [
-    {
-      "id": "progress:2a7be9bf11315a0f8edc2710e68c6427:1:runflare_download:22",
-      "time": "2026-12-17T14:30:33+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 22%",
-      "job_id": "2a7be9bf11315a0f8edc2710e68c6427",
-      "title": "کی بهتر آبشو پر میکنه؟!",
-      "stage": "runflare_download",
-      "percent": 22,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2a7be9bf11315a0f8edc2710e68c6427:1:runflare_download:26",
       "time": "2026-12-17T14:30:38+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a4889a9761bf549e8731da5b50b971b3:1:rubino_preflight:0",
+      "time": "2026-12-17T18:47:13+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "a4889a9761bf549e8731da5b50b971b3",
+      "title": "سم ترین ویدیو تاریخ ماینکرفت😭",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3294,9 +3294,9 @@
     "a4889a9761bf549e8731da5b50b971b3": {
       "job_id": "a4889a9761bf549e8731da5b50b971b3",
       "title": "سم ترین ویدیو تاریخ ماینکرفت😭",
-      "stage": "runflare_download",
-      "percent": 100,
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3304,9 +3304,14 @@
           "percent": 100,
           "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
           "updated_at": "2026-12-17T18:47:04+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-17T18:47:13+00:00"
         }
       },
-      "updated_at": "2026-12-17T18:47:04+00:00"
+      "updated_at": "2026-12-17T18:47:13+00:00"
     }
   }
 }
