@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T00:16:11+00:00",
+  "updated_at": "2026-12-17T00:16:16+00:00",
   "events": [
-    {
-      "id": "559252bde9b55c549ff0bf9721f9e91d",
-      "time": "2026-12-16T19:58:02+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b22ed07544a892edf6b7e14 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "کار همه موجودات تمومه!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/IDDCRJDFvZQ.mp4",
-      "rubino_url": "https://rubika.ir/post/hYUtqpizew",
-      "date": "2026-12-16T19:57:40+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=IDDCRJDFvZQ",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b22ed07544a892edf6b7e14",
-      "youtube_id": "IDDCRJDFvZQ",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797454664,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b22ed07544a892edf6b7e14",
-      "verification_method": "profile_feed",
-      "job_id": "ef7150eb38ad5b07a802facad62f7c6a"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797451064",
       "time": "2026-12-16T19:58:09+00:00",
@@ -1841,6 +1814,18 @@
       "percent": 18,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a10b318a57ec5d7c8bf503ca5dc12dab:1:runflare_download:21",
+      "time": "2026-12-17T00:16:16+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 21%",
+      "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab",
+      "title": "وریتی vs دارک",
+      "stage": "runflare_download",
+      "percent": 21,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -2810,18 +2795,18 @@
       "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab",
       "title": "وریتی vs دارک",
       "stage": "runflare_download",
-      "percent": 18,
-      "message": "دریافت فایل آماده از GitHub: 18%",
+      "percent": 21,
+      "message": "دریافت فایل آماده از GitHub: 21%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 18,
-          "message": "دریافت فایل آماده از GitHub: 18%",
-          "updated_at": "2026-12-17T00:16:11+00:00"
+          "percent": 21,
+          "message": "دریافت فایل آماده از GitHub: 21%",
+          "updated_at": "2026-12-17T00:16:16+00:00"
         }
       },
-      "updated_at": "2026-12-17T00:16:11+00:00"
+      "updated_at": "2026-12-17T00:16:16+00:00"
     }
   }
 }
