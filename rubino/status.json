@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T05:48:28+00:00",
+  "updated_at": "2026-12-17T05:48:33+00:00",
   "events": [
-    {
-      "id": "progress:ce824264272c52399d7b09dfc86955b7:1:runflare_download:79",
-      "time": "2026-12-17T02:27:41+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 79%",
-      "job_id": "ce824264272c52399d7b09dfc86955b7",
-      "title": "تو ماینکرفت میتونیم بشینیم!!",
-      "stage": "runflare_download",
-      "percent": 79,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:ce824264272c52399d7b09dfc86955b7:1:runflare_download:82",
       "time": "2026-12-17T02:27:46+00:00",
@@ -1826,6 +1814,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "303dea685e9d59ebba1e64e09ab507cc",
+      "time": "2026-12-17T05:48:33+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b237780facb5c78ec6b7d66 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "وریتی نباید میفهمید!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Ek6_HkWauEs.mp4",
+      "rubino_url": "https://rubika.ir/post/hJExWwfYGP",
+      "date": "2026-12-17T05:48:19+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=Ek6_HkWauEs",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b237780facb5c78ec6b7d66",
+      "youtube_id": "Ek6_HkWauEs",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797490103,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b237780facb5c78ec6b7d66",
+      "verification_method": "profile_feed",
+      "job_id": "977dc55372aa5ecc8eff4e8947f65f99"
     }
   ],
   "progress": {
