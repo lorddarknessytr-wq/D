@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T21:20:17+00:00",
+  "updated_at": "2026-12-17T21:35:29+00:00",
   "events": [
-    {
-      "id": "41fd8777dcb550558587287bab438d07",
-      "time": "2026-12-17T16:42:07+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2410ac45fc5c59f26b7d96 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "مگس عاشقشه!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/JVTZ7p53Ybo.mp4",
-      "rubino_url": "https://rubika.ir/post/wHDWFnpygH",
-      "date": "2026-12-17T16:41:53+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=JVTZ7p53Ybo",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b2410ac45fc5c59f26b7d96",
-      "youtube_id": "JVTZ7p53Ybo",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797529317,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b2410ac45fc5c59f26b7d96",
-      "verification_method": "profile_feed",
-      "job_id": "effefd642bcb556990945b908b4cfae0"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797525717",
       "time": "2026-12-17T16:42:13+00:00",
@@ -1825,6 +1798,18 @@
       "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
       "job_id": "30c213e65267538d83a4a71a77fb211d",
       "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!"
+    },
+    {
+      "id": "progress:30c213e65267538d83a4a71a77fb211d:6:runflare_download:100",
+      "time": "2026-12-17T21:35:29+00:00",
+      "type": "progress",
+      "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
+      "job_id": "30c213e65267538d83a4a71a77fb211d",
+      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
+      "stage": "runflare_download",
+      "percent": 100,
+      "attempt": 6,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -3348,29 +3333,19 @@
     "30c213e65267538d83a4a71a77fb211d": {
       "job_id": "30c213e65267538d83a4a71a77fb211d",
       "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "retry",
-      "percent": 0,
-      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 900 ثانیه.",
-      "attempt": 5,
+      "stage": "runflare_download",
+      "percent": 100,
+      "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
+      "attempt": 6,
       "retry_from": "rubino_preflight",
       "stages": {
         "runflare_download": {
           "percent": 100,
           "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
-          "updated_at": "2026-12-17T21:16:13+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-17T21:16:34+00:00"
-        },
-        "rubino_upload": {
-          "percent": 0,
-          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-          "updated_at": "2026-12-17T21:16:44+00:00"
+          "updated_at": "2026-12-17T21:35:29+00:00"
         }
       },
-      "updated_at": "2026-12-17T21:20:11+00:00"
+      "updated_at": "2026-12-17T21:35:29+00:00"
     }
   }
 }
