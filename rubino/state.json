@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T00:19:04+00:00",
+  "updated_at": "2026-12-17T00:19:37+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -1579,7 +1579,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "a10b318a57ec5d7c8bf503ca5dc12dab": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-17T00:15:20+00:00",
       "event_key": "a10b318a57ec5d7c8bf503ca5dc12dab",
       "account_id": "de74cf61db",
@@ -1588,7 +1588,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=CGOb40cNvEQ",
       "final_caption": "وریتی vs دارک\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-17T00:15:27+00:00",
+      "updated_at": "2026-12-17T00:19:37+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/CGOb40cNvEQ.mp4",
@@ -1596,7 +1596,45 @@
       "sha256": "6491788881e8243500650bbddb2ec42e5b7d9c21995060432f8e43d5af13c89e",
       "size_bytes": 39800964,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "وریتی vs دارک\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b21c13766e3cea599a83484",
+        "6b21c7b2c4bd8cd37ef7ea2f",
+        "6b21cfd812795893d75a6afb",
+        "6b21d5f6767d591b2307d222",
+        "6b21d7a7767d591b2307db62",
+        "6b21d981767d591b2307e2f0",
+        "6b21dbb44345fe59f70352fe",
+        "6b21dce7767d591b2307fb0b",
+        "6b21debc0da71157f20102e5",
+        "6b21e1623deb322faefa7c08",
+        "6b21e3caf5f29f10a2fc6ee0",
+        "6b21f30af1605d4226c5f309",
+        "6b22705d544a892edf6b7d58",
+        "6b227fdb544a892edf6b7d85",
+        "6b228f05544a892edf6b7dc9",
+        "6b229e26544a892edf6b7dd7",
+        "6b22ad40e4aa8a2a9d6b7e0e",
+        "6b22bc56544a892edf6b7df9",
+        "6b22cba01f9d36818b6b7d77",
+        "6b22dd9c544a892edf6b7e06",
+        "6b22ed07544a892edf6b7e14",
+        "6b22fc6e544a892edf6b7e1f",
+        "6b230c49544a892edf6b7e2c",
+        "6b231b55544a892edf6b7e39"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-17T00:19:37+00:00",
+      "publish_started_epoch": 1797466777.7223396,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-17T00:19:37+00:00",
+      "reservation_key": "topplayer_asli:CGOb40cNvEQ"
     }
   },
   "channels": {},
@@ -2383,6 +2421,17 @@
       "rubino_url": "https://rubika.ir/post/RzSRkHwYnA",
       "publish_mode": "post",
       "verified_at": "2026-12-16T23:14:56+00:00"
+    },
+    "topplayer_asli:CGOb40cNvEQ": {
+      "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "CGOb40cNvEQ",
+      "title": "وریتی vs دارک",
+      "caption_hash": "cc386d877af81d689e24362afcb89068785846a220347b9c99e1ba3c9ad98f69",
+      "sha256": "6491788881e8243500650bbddb2ec42e5b7d9c21995060432f8e43d5af13c89e",
+      "status": "publishing",
+      "updated_at": "2026-12-17T00:19:37+00:00"
     }
   },
   "applied_recovery_actions": [
