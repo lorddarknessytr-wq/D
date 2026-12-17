@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T15:34:52+00:00",
+  "updated_at": "2026-12-17T15:34:58+00:00",
   "events": [
-    {
-      "id": "progress:e568f1ae934253798f151e980bcc0ba9:1:runflare_download:38",
-      "time": "2026-12-17T06:49:57+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 38%",
-      "job_id": "e568f1ae934253798f151e980bcc0ba9",
-      "title": "بدردنخور ترین اطلاعات جهان!",
-      "stage": "runflare_download",
-      "percent": 38,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e568f1ae934253798f151e980bcc0ba9:1:runflare_download:42",
       "time": "2026-12-17T06:50:01+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 24,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:479c82b06ae555d8bbf669287d13efe7:1:runflare_download:27",
+      "time": "2026-12-17T15:34:58+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 27%",
+      "job_id": "479c82b06ae555d8bbf669287d13efe7",
+      "title": "دارک ترین ویدیو تاریخ!",
+      "stage": "runflare_download",
+      "percent": 27,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3184,18 +3184,18 @@
       "job_id": "479c82b06ae555d8bbf669287d13efe7",
       "title": "دارک ترین ویدیو تاریخ!",
       "stage": "runflare_download",
-      "percent": 24,
-      "message": "دریافت فایل آماده از GitHub: 24%",
+      "percent": 27,
+      "message": "دریافت فایل آماده از GitHub: 27%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 24,
-          "message": "دریافت فایل آماده از GitHub: 24%",
-          "updated_at": "2026-12-17T15:34:52+00:00"
+          "percent": 27,
+          "message": "دریافت فایل آماده از GitHub: 27%",
+          "updated_at": "2026-12-17T15:34:58+00:00"
         }
       },
-      "updated_at": "2026-12-17T15:34:52+00:00"
+      "updated_at": "2026-12-17T15:34:58+00:00"
     }
   }
 }
