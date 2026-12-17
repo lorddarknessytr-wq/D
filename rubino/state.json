@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T06:52:47+00:00",
+  "updated_at": "2026-12-17T06:53:00+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2032,7 +2032,6 @@
       "sha256": "b627e8c2f164cf8e60bef6349af5c3b60eb9d9dfaca4c0884c0ddc906833bed1",
       "size_bytes": 26972444,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "بدردنخور ترین اطلاعات جهان!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -2079,7 +2078,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-17T06:52:47+00:00",
       "verified_item_id": "6b2386a793e00ec9af6b7d4a",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "83455232d19354918356282fe9f42b26",
+      "completion_notified": false
     }
   },
   "channels": {},
