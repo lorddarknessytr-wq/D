@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T08:59:04+00:00",
+  "updated_at": "2026-12-17T08:59:32+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2157,7 +2157,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "4bf2524921e85dd0800bf25276e2c371": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-17T08:57:05+00:00",
       "event_key": "4bf2524921e85dd0800bf25276e2c371",
       "account_id": "de74cf61db",
@@ -2166,7 +2166,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=w1CnEWfiIk0",
       "final_caption": "مگس دیگه مثل قبل نمیشه 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-17T08:57:06+00:00",
+      "updated_at": "2026-12-17T08:59:32+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/w1CnEWfiIk0.mp4",
@@ -2174,7 +2174,45 @@
       "sha256": "ba2727f0edfcad9961e099fdbe8172e01a952b245419e35079cd1d0dc5c8e217",
       "size_bytes": 20549623,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "مگس دیگه مثل قبل نمیشه 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b21debc0da71157f20102e5",
+        "6b21e1623deb322faefa7c08",
+        "6b21e3caf5f29f10a2fc6ee0",
+        "6b21f30af1605d4226c5f309",
+        "6b22705d544a892edf6b7d58",
+        "6b227fdb544a892edf6b7d85",
+        "6b228f05544a892edf6b7dc9",
+        "6b229e26544a892edf6b7dd7",
+        "6b22ad40e4aa8a2a9d6b7e0e",
+        "6b22bc56544a892edf6b7df9",
+        "6b22cba01f9d36818b6b7d77",
+        "6b22dd9c544a892edf6b7e06",
+        "6b22ed07544a892edf6b7e14",
+        "6b22fc6e544a892edf6b7e1f",
+        "6b230c49544a892edf6b7e2c",
+        "6b231b55544a892edf6b7e39",
+        "6b232ac645fc5c59f26b7d7a",
+        "6b2339ce45fc5c59f26b7d85",
+        "6b2348f3e4aa8a2a9d6b7e6a",
+        "6b235872facb5c78ec6b7d5a",
+        "6b236849e4aa8a2a9d6b7e7b",
+        "6b237780facb5c78ec6b7d66",
+        "6b2386a793e00ec9af6b7d4a",
+        "6b2395991f9d36818b6b7d90"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-17T08:59:32+00:00",
+      "publish_started_epoch": 1797497972.1826131,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-17T08:59:32+00:00",
+      "reservation_key": "topplayer_asli:w1CnEWfiIk0"
     }
   },
   "channels": {},
@@ -3201,6 +3239,17 @@
       "rubino_url": "https://rubika.ir/post/yDvPUoDnCL",
       "publish_mode": "post",
       "verified_at": "2026-12-17T07:56:35+00:00"
+    },
+    "topplayer_asli:w1CnEWfiIk0": {
+      "job_id": "4bf2524921e85dd0800bf25276e2c371",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "w1CnEWfiIk0",
+      "title": "مگس دیگه مثل قبل نمیشه 😭",
+      "caption_hash": "d02fb3314ac76e47b73e2975e7bc3083ef58c4979f909667baa24129e96752af",
+      "sha256": "ba2727f0edfcad9961e099fdbe8172e01a952b245419e35079cd1d0dc5c8e217",
+      "status": "publishing",
+      "updated_at": "2026-12-17T08:59:32+00:00"
     }
   },
   "applied_recovery_actions": [
