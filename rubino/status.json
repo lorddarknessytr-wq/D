@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T19:50:43+00:00",
+  "updated_at": "2026-12-17T19:50:48+00:00",
   "events": [
-    {
-      "id": "progress:479c82b06ae555d8bbf669287d13efe7:1:runflare_download:0",
-      "time": "2026-12-17T15:34:13+00:00",
-      "type": "progress",
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-      "job_id": "479c82b06ae555d8bbf669287d13efe7",
-      "title": "دارک ترین ویدیو تاریخ!",
-      "stage": "runflare_download",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:479c82b06ae555d8bbf669287d13efe7:1:runflare_download:3",
       "time": "2026-12-17T15:34:21+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 68,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:1d1de71801f45fc3b8561665f4633e45:1:runflare_download:71",
+      "time": "2026-12-17T19:50:48+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 71%",
+      "job_id": "1d1de71801f45fc3b8561665f4633e45",
+      "title": "مگس دیگه اون مگس قبلی نمیشه!",
+      "stage": "runflare_download",
+      "percent": 71,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3332,18 +3332,18 @@
       "job_id": "1d1de71801f45fc3b8561665f4633e45",
       "title": "مگس دیگه اون مگس قبلی نمیشه!",
       "stage": "runflare_download",
-      "percent": 68,
-      "message": "دریافت فایل آماده از GitHub: 68%",
+      "percent": 71,
+      "message": "دریافت فایل آماده از GitHub: 71%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 68,
-          "message": "دریافت فایل آماده از GitHub: 68%",
-          "updated_at": "2026-12-17T19:50:43+00:00"
+          "percent": 71,
+          "message": "دریافت فایل آماده از GitHub: 71%",
+          "updated_at": "2026-12-17T19:50:48+00:00"
         }
       },
-      "updated_at": "2026-12-17T19:50:43+00:00"
+      "updated_at": "2026-12-17T19:50:48+00:00"
     }
   }
 }
