@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T04:42:07+00:00",
+  "updated_at": "2026-12-17T04:42:16+00:00",
   "events": [
-    {
-      "id": "progress:2b9bbed808ac5e97be46914d4f2aa0c9:1:runflare_download:42",
-      "time": "2026-12-17T01:22:40+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 42%",
-      "job_id": "2b9bbed808ac5e97be46914d4f2aa0c9",
-      "title": "این ویدیو دارای شخصیتی کلفت است!",
-      "stage": "runflare_download",
-      "percent": 42,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2b9bbed808ac5e97be46914d4f2aa0c9:1:runflare_download:47",
       "time": "2026-12-17T01:22:45+00:00",
@@ -1826,6 +1814,18 @@
       "percent": 100,
       "attempt": 2,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:9b0d6c7ff6865067b13cb3caf58afc82:2:rubino_preflight:0",
+      "time": "2026-12-17T04:42:16+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "9b0d6c7ff6865067b13cb3caf58afc82",
+      "title": "آیا مگس مغز دارد؟! 3 نمره",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "attempt": 2,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -2942,9 +2942,9 @@
     "9b0d6c7ff6865067b13cb3caf58afc82": {
       "job_id": "9b0d6c7ff6865067b13cb3caf58afc82",
       "title": "آیا مگس مغز دارد؟! 3 نمره",
-      "stage": "runflare_download",
-      "percent": 100,
-      "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 2,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -2952,9 +2952,14 @@
           "percent": 100,
           "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
           "updated_at": "2026-12-17T04:42:07+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-17T04:42:16+00:00"
         }
       },
-      "updated_at": "2026-12-17T04:42:07+00:00"
+      "updated_at": "2026-12-17T04:42:16+00:00"
     }
   }
 }
