@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T15:37:20+00:00",
+  "updated_at": "2026-12-17T15:37:30+00:00",
   "events": [
-    {
-      "id": "progress:e568f1ae934253798f151e980bcc0ba9:1:complete:100",
-      "time": "2026-12-17T06:53:09+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "e568f1ae934253798f151e980bcc0ba9",
-      "title": "بدردنخور ترین اطلاعات جهان!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "83455232d19354918356282fe9f42b26",
       "time": "2026-12-17T06:53:14+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:479c82b06ae555d8bbf669287d13efe7:1:rubino_upload:0",
+      "time": "2026-12-17T15:37:30+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "479c82b06ae555d8bbf669287d13efe7",
+      "title": "دارک ترین ویدیو تاریخ!",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3183,9 +3183,9 @@
     "479c82b06ae555d8bbf669287d13efe7": {
       "job_id": "479c82b06ae555d8bbf669287d13efe7",
       "title": "دارک ترین ویدیو تاریخ!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3198,9 +3198,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-17T15:37:20+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-17T15:37:30+00:00"
         }
       },
-      "updated_at": "2026-12-17T15:37:20+00:00"
+      "updated_at": "2026-12-17T15:37:30+00:00"
     }
   }
 }
