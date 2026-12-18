@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T15:37:13+00:00",
+  "updated_at": "2026-12-18T15:37:18+00:00",
   "events": [
-    {
-      "id": "progress:115ff91610645b73ad4e1f3ba9acf4c6:1:runflare_download:28",
-      "time": "2026-12-18T06:40:03+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 28%",
-      "job_id": "115ff91610645b73ad4e1f3ba9acf4c6",
-      "title": "دارک عصبانی نشد☺️( واقعی! )",
-      "stage": "runflare_download",
-      "percent": 28,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:115ff91610645b73ad4e1f3ba9acf4c6:1:runflare_download:43",
       "time": "2026-12-18T06:40:08+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:60246067833a5d64af2c8ad47e33b9a7:1:rubino_verify:0",
+      "time": "2026-12-18T15:37:18+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "60246067833a5d64af2c8ad47e33b9a7",
+      "title": "بلاکای ماینکرفت فقط مال دارکن!",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3627,9 +3627,9 @@
     "60246067833a5d64af2c8ad47e33b9a7": {
       "job_id": "60246067833a5d64af2c8ad47e33b9a7",
       "title": "بلاکای ماینکرفت فقط مال دارکن!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3647,9 +3647,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-18T15:37:13+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-18T15:37:18+00:00"
         }
       },
-      "updated_at": "2026-12-18T15:37:13+00:00"
+      "updated_at": "2026-12-18T15:37:18+00:00"
     }
   }
 }
