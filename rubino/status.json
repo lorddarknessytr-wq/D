@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T14:34:17+00:00",
+  "updated_at": "2026-12-18T14:34:22+00:00",
   "events": [
-    {
-      "id": "progress:85dc958bf6985e62b11eddad63601abe:1:runflare_download:36",
-      "time": "2026-12-18T05:37:16+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 36%",
-      "job_id": "85dc958bf6985e62b11eddad63601abe",
-      "title": "هیچوقت با دارک شوخی نکن!",
-      "stage": "runflare_download",
-      "percent": 36,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:85dc958bf6985e62b11eddad63601abe:1:runflare_download:43",
       "time": "2026-12-18T05:37:22+00:00",
@@ -1860,6 +1848,17 @@
       "verified_item_id": "6b254430e4aa8a2a9d6b7f40",
       "verification_method": "profile_feed",
       "job_id": "f96896611e315931b59cb5c905c1685b"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797604447",
+      "time": "2026-12-18T14:34:22+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-18 15:34 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797608047,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
