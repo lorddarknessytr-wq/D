@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T17:41:54+00:00",
+  "updated_at": "2026-12-18T17:42:12+00:00",
   "events": [
-    {
-      "id": "progress:28e2711140bd51b59ab9dc6b3a94beb4:1:runflare_download:99",
-      "time": "2026-12-18T07:43:49+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 99%",
-      "job_id": "28e2711140bd51b59ab9dc6b3a94beb4",
-      "title": "دارک یکم عصبیه",
-      "stage": "runflare_download",
-      "percent": 99,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:28e2711140bd51b59ab9dc6b3a94beb4:1:runflare_download:100",
       "time": "2026-12-18T07:43:54+00:00",
@@ -1856,6 +1844,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:5f66c9f93a6258058bdbbe5d0ded5f0d:1:runflare_download:0",
+      "time": "2026-12-18T17:42:12+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "5f66c9f93a6258058bdbbe5d0ded5f0d",
+      "title": "خفن ترین ویدیو تاریخ 👍",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3708,6 +3708,23 @@
         }
       },
       "updated_at": "2026-12-18T16:41:41+00:00"
+    },
+    "5f66c9f93a6258058bdbbe5d0ded5f0d": {
+      "job_id": "5f66c9f93a6258058bdbbe5d0ded5f0d",
+      "title": "خفن ترین ویدیو تاریخ 👍",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-18T17:42:12+00:00"
+        }
+      },
+      "updated_at": "2026-12-18T17:42:12+00:00"
     }
   }
 }
