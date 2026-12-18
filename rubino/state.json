@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T15:37:31+00:00",
+  "updated_at": "2026-12-18T15:37:40+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3161,7 +3161,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "60246067833a5d64af2c8ad47e33b9a7": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-18T15:34:27+00:00",
       "event_key": "60246067833a5d64af2c8ad47e33b9a7",
       "account_id": "de74cf61db",
@@ -3170,7 +3170,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=MDO8mOimqZw",
       "final_caption": "بلاکای ماینکرفت فقط مال دارکن!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-18T15:36:46+00:00",
+      "updated_at": "2026-12-18T15:37:40+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/MDO8mOimqZw.mp4",
@@ -3219,7 +3219,13 @@
       "reservation_key": "topplayer_asli:MDO8mOimqZw",
       "publish_response_at": "2026-12-18T15:37:08+00:00",
       "verification_last_check_epoch": 1797608251.1437025,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b255321544a892edf6b7ee1",
+      "rubino_url": "https://rubika.ir/post/kCoTQDfTkQ",
+      "verified_after_response": true,
+      "verified_at": "2026-12-18T15:37:40+00:00",
+      "verified_item_id": "6b255321544a892edf6b7ee1",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -3942,6 +3948,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/rTmjSXFqyh",
       "verified_at": "2026-12-18T14:33:54+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:MDO8mOimqZw": {
+      "job_id": "60246067833a5d64af2c8ad47e33b9a7",
+      "verified_item_id": "6b255321544a892edf6b7ee1",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/kCoTQDfTkQ",
+      "verified_at": "2026-12-18T15:37:40+00:00"
+    },
+    "topplayer_asli:MDO8mOimqZw": {
+      "job_id": "60246067833a5d64af2c8ad47e33b9a7",
+      "verified_item_id": "6b255321544a892edf6b7ee1",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/kCoTQDfTkQ",
+      "verified_at": "2026-12-18T15:37:40+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -4675,8 +4696,12 @@
       "title": "بلاکای ماینکرفت فقط مال دارکن!",
       "caption_hash": "5e6a3a528b0636a643f867ec43a0c914d20506080f62be917b26c1125ec3c938",
       "sha256": "109af07370dab72fe7b936a2495cb35cdb080ed61f439e2ee7a4cae5987f5189",
-      "status": "publishing",
-      "updated_at": "2026-12-18T15:36:46+00:00"
+      "status": "published",
+      "updated_at": "2026-12-18T15:37:40+00:00",
+      "verified_item_id": "6b255321544a892edf6b7ee1",
+      "rubino_url": "https://rubika.ir/post/kCoTQDfTkQ",
+      "publish_mode": "post",
+      "verified_at": "2026-12-18T15:37:40+00:00"
     }
   },
   "applied_recovery_actions": [
