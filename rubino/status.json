@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T20:54:25+00:00",
+  "updated_at": "2026-12-18T20:54:31+00:00",
   "events": [
-    {
-      "id": "progress:60246067833a5d64af2c8ad47e33b9a7:1:runflare_download:11",
-      "time": "2026-12-18T15:34:49+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 11%",
-      "job_id": "60246067833a5d64af2c8ad47e33b9a7",
-      "title": "بلاکای ماینکرفت فقط مال دارکن!",
-      "stage": "runflare_download",
-      "percent": 11,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:60246067833a5d64af2c8ad47e33b9a7:1:runflare_download:17",
       "time": "2026-12-18T15:34:54+00:00",
@@ -1854,6 +1842,18 @@
       "title": "POV: When the Builder Forgets to Build in Time",
       "stage": "runflare_download",
       "percent": 58,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:119751b0fbed5d7a801d4bb0176d1e2a:1:runflare_download:69",
+      "time": "2026-12-18T20:54:31+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 69%",
+      "job_id": "119751b0fbed5d7a801d4bb0176d1e2a",
+      "title": "POV: When the Builder Forgets to Build in Time",
+      "stage": "runflare_download",
+      "percent": 69,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3824,18 +3824,18 @@
       "job_id": "119751b0fbed5d7a801d4bb0176d1e2a",
       "title": "POV: When the Builder Forgets to Build in Time",
       "stage": "runflare_download",
-      "percent": 58,
-      "message": "دریافت فایل آماده از GitHub: 58%",
+      "percent": 69,
+      "message": "دریافت فایل آماده از GitHub: 69%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 58,
-          "message": "دریافت فایل آماده از GitHub: 58%",
-          "updated_at": "2026-12-18T20:54:25+00:00"
+          "percent": 69,
+          "message": "دریافت فایل آماده از GitHub: 69%",
+          "updated_at": "2026-12-18T20:54:31+00:00"
         }
       },
-      "updated_at": "2026-12-18T20:54:25+00:00"
+      "updated_at": "2026-12-18T20:54:31+00:00"
     }
   }
 }
