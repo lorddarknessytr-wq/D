@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T18:47:43+00:00",
+  "updated_at": "2026-12-18T18:47:48+00:00",
   "events": [
-    {
-      "id": "709859e77f8e54f5b7a7353f60efe833",
-      "time": "2026-12-18T08:49:23+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b24f361e4aa8a2a9d6b7f1a قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "مگس باهوش شد!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/7ugoJ3pzFyA.mp4",
-      "rubino_url": "https://rubika.ir/post/UTdTdzmUMv",
-      "date": "2026-12-18T08:49:08+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=7ugoJ3pzFyA",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b24f361e4aa8a2a9d6b7f1a",
-      "youtube_id": "7ugoJ3pzFyA",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797587352,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b24f361e4aa8a2a9d6b7f1a",
-      "verification_method": "profile_feed",
-      "job_id": "73b563857f62591db4796c6e7d9252cb"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797583752",
       "time": "2026-12-18T08:49:28+00:00",
@@ -1854,6 +1827,18 @@
       "title": "دتس لپیس!!",
       "stage": "runflare_download",
       "percent": 98,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:db8759a7478e52a29bd3b5646628daad:1:runflare_download:99",
+      "time": "2026-12-18T18:47:48+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 99%",
+      "job_id": "db8759a7478e52a29bd3b5646628daad",
+      "title": "دتس لپیس!!",
+      "stage": "runflare_download",
+      "percent": 99,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3750,18 +3735,18 @@
       "job_id": "db8759a7478e52a29bd3b5646628daad",
       "title": "دتس لپیس!!",
       "stage": "runflare_download",
-      "percent": 98,
-      "message": "دریافت فایل آماده از GitHub: 98%",
+      "percent": 99,
+      "message": "دریافت فایل آماده از GitHub: 99%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 98,
-          "message": "دریافت فایل آماده از GitHub: 98%",
-          "updated_at": "2026-12-18T18:47:43+00:00"
+          "percent": 99,
+          "message": "دریافت فایل آماده از GitHub: 99%",
+          "updated_at": "2026-12-18T18:47:48+00:00"
         }
       },
-      "updated_at": "2026-12-18T18:47:43+00:00"
+      "updated_at": "2026-12-18T18:47:48+00:00"
     }
   }
 }
