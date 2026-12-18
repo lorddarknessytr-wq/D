@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-18T15:41:24+00:00",
+  "updated_at": "2026-12-18T16:42:50+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -1276,6 +1276,32 @@
       "size_bytes": 13982381,
       "sha256": "e1aa8a14314b99acd956624b8bd93a3a69c3c9ffe508ad1c3b49b07a92e6eb8d",
       "job_id": "39ac33972757542388e41220b2afb829"
+    },
+    {
+      "youtube_id": "6O72A7OdrG8",
+      "file": "downloads/rubino/toplayer/6O72A7OdrG8.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/6O72A7OdrG8.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/6O72A7OdrG8.mp4",
+      "title": "خفن ترین ویدیو تاریخ 👍",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "خفن ترین ویدیو تاریخ 👍\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-18T16:42:50+00:00",
+      "upload_date": "20260906",
+      "upload_timestamp": 1788690635,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=6O72A7OdrG8",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 28,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 13299123,
+      "sha256": "5f3cb013ff8ba51cdde77b48d7d3f44feaf1060df5474df982b9960346d70395",
+      "job_id": "5f66c9f93a6258058bdbbe5d0ded5f0d"
     }
   ]
 }
