@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T15:35:37+00:00",
+  "updated_at": "2026-12-18T15:35:42+00:00",
   "events": [
-    {
-      "id": "progress:85dc958bf6985e62b11eddad63601abe:1:rubino_upload:100",
-      "time": "2026-12-18T05:38:55+00:00",
-      "type": "progress",
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-      "job_id": "85dc958bf6985e62b11eddad63601abe",
-      "title": "هیچوقت با دارک شوخی نکن!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:85dc958bf6985e62b11eddad63601abe:1:rubino_verify:0",
       "time": "2026-12-18T05:39:00+00:00",
@@ -1856,6 +1844,18 @@
       "percent": 64,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:60246067833a5d64af2c8ad47e33b9a7:1:runflare_download:69",
+      "time": "2026-12-18T15:35:42+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 69%",
+      "job_id": "60246067833a5d64af2c8ad47e33b9a7",
+      "title": "بلاکای ماینکرفت فقط مال دارکن!",
+      "stage": "runflare_download",
+      "percent": 69,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3639,18 +3639,18 @@
       "job_id": "60246067833a5d64af2c8ad47e33b9a7",
       "title": "بلاکای ماینکرفت فقط مال دارکن!",
       "stage": "runflare_download",
-      "percent": 64,
-      "message": "دریافت فایل آماده از GitHub: 64%",
+      "percent": 69,
+      "message": "دریافت فایل آماده از GitHub: 69%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 64,
-          "message": "دریافت فایل آماده از GitHub: 64%",
-          "updated_at": "2026-12-18T15:35:37+00:00"
+          "percent": 69,
+          "message": "دریافت فایل آماده از GitHub: 69%",
+          "updated_at": "2026-12-18T15:35:42+00:00"
         }
       },
-      "updated_at": "2026-12-18T15:35:37+00:00"
+      "updated_at": "2026-12-18T15:35:42+00:00"
     }
   }
 }
