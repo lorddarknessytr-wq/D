@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T14:33:54+00:00",
+  "updated_at": "2026-12-18T14:34:03+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3107,7 +3107,6 @@
       "sha256": "025a3b16812f4eaf0d6c04aa7de9b3d93f1fae88a417d5c99174efe09a85b400",
       "size_bytes": 26421958,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "دارک و مگس و تاپ زندانی شدن!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -3154,7 +3153,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-18T14:33:54+00:00",
       "verified_item_id": "6b254430e4aa8a2a9d6b7f40",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "fc0cc30a23f05134b9752de34b8a693b",
+      "completion_notified": false
     }
   },
   "channels": {},
