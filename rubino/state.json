@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T06:41:34+00:00",
+  "updated_at": "2026-12-18T06:41:42+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2877,7 +2877,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "115ff91610645b73ad4e1f3ba9acf4c6": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-18T06:39:46+00:00",
       "event_key": "115ff91610645b73ad4e1f3ba9acf4c6",
       "account_id": "de74cf61db",
@@ -2886,7 +2886,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=oGbVTpjeSNE",
       "final_caption": "دارک عصبانی نشد☺️( واقعی! )\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-18T06:41:04+00:00",
+      "updated_at": "2026-12-18T06:41:42+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/oGbVTpjeSNE.mp4",
@@ -2935,7 +2935,13 @@
       "reservation_key": "topplayer_asli:oGbVTpjeSNE",
       "publish_response_at": "2026-12-18T06:41:17+00:00",
       "verification_last_check_epoch": 1797576094.0781906,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b24d58de4aa8a2a9d6b7ef7",
+      "rubino_url": "https://rubika.ir/post/oiaOnWzEMt",
+      "verified_after_response": true,
+      "verified_at": "2026-12-18T06:41:42+00:00",
+      "verified_item_id": "6b24d58de4aa8a2a9d6b7ef7",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -3598,6 +3604,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/lhYvpGksOX",
       "verified_at": "2026-12-18T05:39:14+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:oGbVTpjeSNE": {
+      "job_id": "115ff91610645b73ad4e1f3ba9acf4c6",
+      "verified_item_id": "6b24d58de4aa8a2a9d6b7ef7",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/oiaOnWzEMt",
+      "verified_at": "2026-12-18T06:41:42+00:00"
+    },
+    "topplayer_asli:oGbVTpjeSNE": {
+      "job_id": "115ff91610645b73ad4e1f3ba9acf4c6",
+      "verified_item_id": "6b24d58de4aa8a2a9d6b7ef7",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/oiaOnWzEMt",
+      "verified_at": "2026-12-18T06:41:42+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -4271,8 +4292,12 @@
       "title": "دارک عصبانی نشد☺️( واقعی! )",
       "caption_hash": "f815adfd2766ab36fb2eee8adff2822b9205390e79f2515014a5a85a8bdef46f",
       "sha256": "42c9b2168db1f17ad5b50a136fc6000b6b2b638c5735927d4389a63807b2752c",
-      "status": "publishing",
-      "updated_at": "2026-12-18T06:41:04+00:00"
+      "status": "published",
+      "updated_at": "2026-12-18T06:41:42+00:00",
+      "verified_item_id": "6b24d58de4aa8a2a9d6b7ef7",
+      "rubino_url": "https://rubika.ir/post/oiaOnWzEMt",
+      "publish_mode": "post",
+      "verified_at": "2026-12-18T06:41:42+00:00"
     }
   },
   "applied_recovery_actions": [
