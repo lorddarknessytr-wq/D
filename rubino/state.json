@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T04:36:06+00:00",
+  "updated_at": "2026-12-18T04:36:15+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2730,7 +2730,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "f6269021510f53b99fec8840b753ca2a": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-18T02:33:08+00:00",
       "event_key": "f6269021510f53b99fec8840b753ca2a",
       "account_id": "de74cf61db",
@@ -2739,7 +2739,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=8aXudP5jIoQ",
       "final_caption": "هیچوقت برای سگت در نساز!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-18T04:35:26+00:00",
+      "updated_at": "2026-12-18T04:36:15+00:00",
       "runflare_attempts": 11,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/8aXudP5jIoQ.mp4",
@@ -2793,7 +2793,13 @@
       "error": "آپلود فایل/کاور در روبینو ناموفق بود؛ پستی ساخته نشده و دوباره تلاش می‌شود: Rubino upload part 1/1 failed (Picture); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}",
       "publish_response_at": "2026-12-18T04:35:50+00:00",
       "verification_last_check_epoch": 1797568566.291711,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b24b826facb5c78ec6b7d7c",
+      "rubino_url": "https://rubika.ir/post/CaNxnDLZiP",
+      "verified_after_response": true,
+      "verified_at": "2026-12-18T04:36:15+00:00",
+      "verified_item_id": "6b24b826facb5c78ec6b7d7c",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -3426,6 +3432,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/fQafgPBWMW",
       "verified_at": "2026-12-17T22:57:19+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:8aXudP5jIoQ": {
+      "job_id": "f6269021510f53b99fec8840b753ca2a",
+      "verified_item_id": "6b24b826facb5c78ec6b7d7c",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/CaNxnDLZiP",
+      "verified_at": "2026-12-18T04:36:15+00:00"
+    },
+    "topplayer_asli:8aXudP5jIoQ": {
+      "job_id": "f6269021510f53b99fec8840b753ca2a",
+      "verified_item_id": "6b24b826facb5c78ec6b7d7c",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/CaNxnDLZiP",
+      "verified_at": "2026-12-18T04:36:15+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -4069,8 +4090,12 @@
       "title": "هیچوقت برای سگت در نساز!",
       "caption_hash": "64a9485b0ff5c901fb982d07eed1c3867abd394ebf938d47404a144677907110",
       "sha256": "3ebf2b782790a6c3ad9e9c329097931f7301f064c0b5d5cb936a6ce6ad231eaa",
-      "status": "publishing",
-      "updated_at": "2026-12-18T04:35:26+00:00"
+      "status": "published",
+      "updated_at": "2026-12-18T04:36:15+00:00",
+      "verified_item_id": "6b24b826facb5c78ec6b7d7c",
+      "rubino_url": "https://rubika.ir/post/CaNxnDLZiP",
+      "publish_mode": "post",
+      "verified_at": "2026-12-18T04:36:15+00:00"
     }
   },
   "applied_recovery_actions": [
