@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T06:41:42+00:00",
+  "updated_at": "2026-12-18T06:41:52+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2894,7 +2894,6 @@
       "sha256": "42c9b2168db1f17ad5b50a136fc6000b6b2b638c5735927d4389a63807b2752c",
       "size_bytes": 7277066,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "دارک عصبانی نشد☺️( واقعی! )\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -2941,7 +2940,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-18T06:41:42+00:00",
       "verified_item_id": "6b24d58de4aa8a2a9d6b7ef7",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "3d44a5c736dc5c228ec0abf98e864d11",
+      "completion_notified": false
     }
   },
   "channels": {},
