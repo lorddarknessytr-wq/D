@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T16:39:16+00:00",
+  "updated_at": "2026-12-18T16:39:21+00:00",
   "events": [
-    {
-      "id": "062b03bb4ffd4a148704ae6ebeec1004",
-      "time": "2026-12-18T06:42:45+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-18 07:41 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797579716,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797579723",
       "time": "2026-12-18T07:42:05+00:00",
@@ -1842,6 +1829,18 @@
       "percent": 67,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:39ac33972757542388e41220b2afb829:1:runflare_download:74",
+      "time": "2026-12-18T16:39:21+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 74%",
+      "job_id": "39ac33972757542388e41220b2afb829",
+      "title": "دارک غار نشین شد!",
+      "stage": "runflare_download",
+      "percent": 74,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3662,18 +3661,18 @@
       "job_id": "39ac33972757542388e41220b2afb829",
       "title": "دارک غار نشین شد!",
       "stage": "runflare_download",
-      "percent": 67,
-      "message": "دریافت فایل آماده از GitHub: 67%",
+      "percent": 74,
+      "message": "دریافت فایل آماده از GitHub: 74%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 67,
-          "message": "دریافت فایل آماده از GitHub: 67%",
-          "updated_at": "2026-12-18T16:39:16+00:00"
+          "percent": 74,
+          "message": "دریافت فایل آماده از GitHub: 74%",
+          "updated_at": "2026-12-18T16:39:21+00:00"
         }
       },
-      "updated_at": "2026-12-18T16:39:16+00:00"
+      "updated_at": "2026-12-18T16:39:21+00:00"
     }
   }
 }
