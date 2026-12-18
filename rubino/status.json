@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T06:40:14+00:00",
+  "updated_at": "2026-12-18T06:40:18+00:00",
   "events": [
-    {
-      "id": "progress:30c213e65267538d83a4a71a77fb211d:9:complete:100",
-      "time": "2026-12-17T22:57:38+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "30c213e65267538d83a4a71a77fb211d",
-      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 9,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "98b48e1ac67c5d92992429fe4d567631",
       "time": "2026-12-17T22:57:42+00:00",
@@ -1794,6 +1782,18 @@
       "percent": 57,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:115ff91610645b73ad4e1f3ba9acf4c6:1:runflare_download:72",
+      "time": "2026-12-18T06:40:18+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 72%",
+      "job_id": "115ff91610645b73ad4e1f3ba9acf4c6",
+      "title": "دارک عصبانی نشد☺️( واقعی! )",
+      "stage": "runflare_download",
+      "percent": 72,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3429,18 +3429,18 @@
       "job_id": "115ff91610645b73ad4e1f3ba9acf4c6",
       "title": "دارک عصبانی نشد☺️( واقعی! )",
       "stage": "runflare_download",
-      "percent": 57,
-      "message": "دریافت فایل آماده از GitHub: 57%",
+      "percent": 72,
+      "message": "دریافت فایل آماده از GitHub: 72%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 57,
-          "message": "دریافت فایل آماده از GitHub: 57%",
-          "updated_at": "2026-12-18T06:40:13+00:00"
+          "percent": 72,
+          "message": "دریافت فایل آماده از GitHub: 72%",
+          "updated_at": "2026-12-18T06:40:18+00:00"
         }
       },
-      "updated_at": "2026-12-18T06:40:13+00:00"
+      "updated_at": "2026-12-18T06:40:18+00:00"
     }
   }
 }
