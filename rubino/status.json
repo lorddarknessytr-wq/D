@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T07:42:05+00:00",
+  "updated_at": "2026-12-18T07:42:19+00:00",
   "events": [
-    {
-      "id": "progress:f6269021510f53b99fec8840b753ca2a:1:runflare_download:46",
-      "time": "2026-12-18T02:34:20+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 46%",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!",
-      "stage": "runflare_download",
-      "percent": 46,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:f6269021510f53b99fec8840b753ca2a:1:runflare_download:50",
       "time": "2026-12-18T02:34:25+00:00",
@@ -1794,6 +1782,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:28e2711140bd51b59ab9dc6b3a94beb4:1:runflare_download:0",
+      "time": "2026-12-18T07:42:19+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "28e2711140bd51b59ab9dc6b3a94beb4",
+      "title": "دارک یکم عصبیه",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3461,6 +3461,23 @@
         }
       },
       "updated_at": "2026-12-18T06:42:01+00:00"
+    },
+    "28e2711140bd51b59ab9dc6b3a94beb4": {
+      "job_id": "28e2711140bd51b59ab9dc6b3a94beb4",
+      "title": "دارک یکم عصبیه",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-18T07:42:19+00:00"
+        }
+      },
+      "updated_at": "2026-12-18T07:42:19+00:00"
     }
   }
 }
