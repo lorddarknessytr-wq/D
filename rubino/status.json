@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T19:53:19+00:00",
+  "updated_at": "2026-12-18T19:53:29+00:00",
   "events": [
-    {
-      "id": "progress:f96896611e315931b59cb5c905c1685b:1:rubino_verify:0",
-      "time": "2026-12-18T14:33:33+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "f96896611e315931b59cb5c905c1685b",
-      "title": "دارک و مگس و تاپ زندانی شدن!",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:f96896611e315931b59cb5c905c1685b:1:rubino_verify:22",
       "time": "2026-12-18T14:33:50+00:00",
@@ -1856,6 +1844,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "cb447962a2fc5fdd9c0bec2539e747fa",
+      "time": "2026-12-18T19:53:29+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b258ef5544a892edf6b7f0c قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "Find 50 living blocks",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/NF1VD7skqYo.mp4",
+      "rubino_url": "https://rubika.ir/post/OVVsfldAlL",
+      "date": "2026-12-18T19:53:08+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=NF1VD7skqYo",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b258ef5544a892edf6b7f0c",
+      "youtube_id": "NF1VD7skqYo",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797627193,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b258ef5544a892edf6b7f0c",
+      "verification_method": "profile_feed",
+      "job_id": "34e13b0ccc145f1fa07a14d5b61bf855"
     }
   ],
   "progress": {
