@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T15:35:11+00:00",
+  "updated_at": "2026-12-18T15:35:16+00:00",
   "events": [
-    {
-      "id": "progress:85dc958bf6985e62b11eddad63601abe:1:runflare_download:100",
-      "time": "2026-12-18T05:38:06+00:00",
-      "type": "progress",
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-      "job_id": "85dc958bf6985e62b11eddad63601abe",
-      "title": "هیچوقت با دارک شوخی نکن!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:85dc958bf6985e62b11eddad63601abe:1:rubino_preflight:0",
       "time": "2026-12-18T05:38:16+00:00",
@@ -1856,6 +1844,18 @@
       "percent": 34,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:60246067833a5d64af2c8ad47e33b9a7:1:runflare_download:40",
+      "time": "2026-12-18T15:35:16+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 40%",
+      "job_id": "60246067833a5d64af2c8ad47e33b9a7",
+      "title": "بلاکای ماینکرفت فقط مال دارکن!",
+      "stage": "runflare_download",
+      "percent": 40,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3639,18 +3639,18 @@
       "job_id": "60246067833a5d64af2c8ad47e33b9a7",
       "title": "بلاکای ماینکرفت فقط مال دارکن!",
       "stage": "runflare_download",
-      "percent": 34,
-      "message": "دریافت فایل آماده از GitHub: 34%",
+      "percent": 40,
+      "message": "دریافت فایل آماده از GitHub: 40%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 34,
-          "message": "دریافت فایل آماده از GitHub: 34%",
-          "updated_at": "2026-12-18T15:35:11+00:00"
+          "percent": 40,
+          "message": "دریافت فایل آماده از GitHub: 40%",
+          "updated_at": "2026-12-18T15:35:16+00:00"
         }
       },
-      "updated_at": "2026-12-18T15:35:11+00:00"
+      "updated_at": "2026-12-18T15:35:16+00:00"
     }
   }
 }
