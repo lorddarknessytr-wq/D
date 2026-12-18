@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T15:37:49+00:00",
+  "updated_at": "2026-12-18T15:37:53+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -52,13 +52,16 @@
     1797576116.072204,
     1797579920.9157133,
     1797583752.75902,
-    1797604447.2451258
+    1797604447.2451258,
+    1797608273.97174
   ],
   "window_limit": 12,
   "window_seconds": 43200,
   "upload_windows": {
     "page:barbariio_yt": [],
-    "page:topplayer_asli": []
+    "page:topplayer_asli": [
+      1797608273.97174
+    ]
   },
   "paused_accounts": {},
   "pause_until": null,
@@ -3226,7 +3229,9 @@
       "verified_item_id": "6b255321544a892edf6b7ee1",
       "verification_error": null,
       "completion_event_id": "fe142697bc2f50fb88856a3f7e818eed",
-      "completion_notified": false
+      "completion_notified": false,
+      "counted_in_upload_window": true,
+      "counted_upload_page_key": "page:topplayer_asli"
     }
   },
   "channels": {},
