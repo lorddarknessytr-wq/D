@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T17:44:56+00:00",
+  "updated_at": "2026-12-18T17:45:10+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3303,7 +3303,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "5f66c9f93a6258058bdbbe5d0ded5f0d": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-18T17:42:02+00:00",
       "event_key": "5f66c9f93a6258058bdbbe5d0ded5f0d",
       "account_id": "de74cf61db",
@@ -3312,7 +3312,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=6O72A7OdrG8",
       "final_caption": "خفن ترین ویدیو تاریخ 👍\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-18T17:44:10+00:00",
+      "updated_at": "2026-12-18T17:45:10+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/6O72A7OdrG8.mp4",
@@ -3361,7 +3361,13 @@
       "reservation_key": "topplayer_asli:6O72A7OdrG8",
       "publish_response_at": "2026-12-18T17:44:32+00:00",
       "verification_last_check_epoch": 1797615896.4503381,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b2570fd544a892edf6b7eef",
+      "rubino_url": "https://rubika.ir/post/PqdbTZUTdF",
+      "verified_after_response": true,
+      "verified_at": "2026-12-18T17:45:10+00:00",
+      "verified_item_id": "6b2570fd544a892edf6b7eef",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -4114,6 +4120,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/EoZgDhgsCB",
       "verified_at": "2026-12-18T16:41:23+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:6O72A7OdrG8": {
+      "job_id": "5f66c9f93a6258058bdbbe5d0ded5f0d",
+      "verified_item_id": "6b2570fd544a892edf6b7eef",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/PqdbTZUTdF",
+      "verified_at": "2026-12-18T17:45:10+00:00"
+    },
+    "topplayer_asli:6O72A7OdrG8": {
+      "job_id": "5f66c9f93a6258058bdbbe5d0ded5f0d",
+      "verified_item_id": "6b2570fd544a892edf6b7eef",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/PqdbTZUTdF",
+      "verified_at": "2026-12-18T17:45:10+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -4877,8 +4898,12 @@
       "title": "خفن ترین ویدیو تاریخ 👍",
       "caption_hash": "874053d938992042bda1b6e1306150f1046e08d6b6546c637431ba354931671c",
       "sha256": "5f3cb013ff8ba51cdde77b48d7d3f44feaf1060df5474df982b9960346d70395",
-      "status": "publishing",
-      "updated_at": "2026-12-18T17:44:10+00:00"
+      "status": "published",
+      "updated_at": "2026-12-18T17:45:10+00:00",
+      "verified_item_id": "6b2570fd544a892edf6b7eef",
+      "rubino_url": "https://rubika.ir/post/PqdbTZUTdF",
+      "publish_mode": "post",
+      "verified_at": "2026-12-18T17:45:10+00:00"
     }
   },
   "applied_recovery_actions": [
