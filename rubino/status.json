@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T03:46:53+00:00",
+  "updated_at": "2026-12-18T03:46:58+00:00",
   "events": [
-    {
-      "id": "progress:30c213e65267538d83a4a71a77fb211d:1:rubino_preflight:40",
-      "time": "2026-12-17T20:55:28+00:00",
-      "type": "progress",
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-      "job_id": "30c213e65267538d83a4a71a77fb211d",
-      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "rubino_preflight",
-      "percent": 40,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:30c213e65267538d83a4a71a77fb211d:1:rubino_preflight:100",
       "time": "2026-12-17T20:55:34+00:00",
@@ -1752,6 +1740,14 @@
       "percent": 0,
       "attempt": 8,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "e2d877325fe54c1b896c10334c9e9ef7",
+      "time": "2026-12-18T03:46:58+00:00",
+      "type": "warning",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
+      "job_id": "f6269021510f53b99fec8840b753ca2a",
+      "title": "هیچوقت برای سگت در نساز!"
     }
   ],
   "progress": {
