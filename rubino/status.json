@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T07:45:26+00:00",
+  "updated_at": "2026-12-18T07:45:31+00:00",
   "events": [
-    {
-      "id": "e6cf463a8a18420695368e65b4b4139a",
-      "time": "2026-12-18T02:39:36+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 120 ثانیه دیگر انجام می‌شود.",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!"
-    },
     {
       "id": "progress:f6269021510f53b99fec8840b753ca2a:3:runflare_download:100",
       "time": "2026-12-18T02:41:33+00:00",
@@ -1798,6 +1790,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "f6e4a6a6c9405c32b4866b164d82120d",
+      "time": "2026-12-18T07:45:30+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b24e469e4aa8a2a9d6b7f03 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "دارک یکم عصبیه",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/bopelBNd9BM.mp4",
+      "rubino_url": "https://rubika.ir/post/zhbupvgmsv",
+      "date": "2026-12-18T07:45:16+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=bopelBNd9BM",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b24e469e4aa8a2a9d6b7f03",
+      "youtube_id": "bopelBNd9BM",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797583520,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b24e469e4aa8a2a9d6b7f03",
+      "verification_method": "profile_feed",
+      "job_id": "28e2711140bd51b59ab9dc6b3a94beb4"
     }
   ],
   "progress": {
