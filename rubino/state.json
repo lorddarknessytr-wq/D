@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T18:45:49+00:00",
+  "updated_at": "2026-12-18T18:45:57+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3372,6 +3372,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "db8759a7478e52a29bd3b5646628daad": {
+      "status": "downloading",
+      "created_at": "2026-12-18T18:45:53+00:00",
+      "event_key": "db8759a7478e52a29bd3b5646628daad",
+      "account_id": "de74cf61db",
+      "youtube_id": "W446zrRUT0M",
+      "title": "دتس لپیس!!",
+      "youtube_url": "https://www.youtube.com/watch?v=W446zrRUT0M",
+      "final_caption": "دتس لپیس!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-18T18:45:57+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
