@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T18:49:29+00:00",
+  "updated_at": "2026-12-18T18:49:39+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3391,7 +3391,6 @@
       "sha256": "3025b8031c967a7a4e842bfa0e0a50e78364a9a70336cfc783129a836a165e94",
       "size_bytes": 19210181,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "دتس لپیس!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -3438,7 +3437,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-18T18:49:29+00:00",
       "verified_item_id": "6b258013544a892edf6b7efd",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "0e2ce5d5f5bb5def80fe51e7fda69a0c",
+      "completion_notified": false
     }
   },
   "channels": {},
