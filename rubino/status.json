@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T19:52:54+00:00",
+  "updated_at": "2026-12-18T19:53:04+00:00",
   "events": [
-    {
-      "id": "progress:f96896611e315931b59cb5c905c1685b:1:rubino_upload:0",
-      "time": "2026-12-18T14:33:05+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "f96896611e315931b59cb5c905c1685b",
-      "title": "دارک و مگس و تاپ زندانی شدن!",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:f96896611e315931b59cb5c905c1685b:1:rubino_upload:100",
       "time": "2026-12-18T14:33:27+00:00",
@@ -1854,6 +1842,18 @@
       "title": "Find 50 living blocks",
       "stage": "rubino_verify",
       "percent": 22,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:34e13b0ccc145f1fa07a14d5b61bf855:1:rubino_verify:100",
+      "time": "2026-12-18T19:53:04+00:00",
+      "type": "progress",
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "job_id": "34e13b0ccc145f1fa07a14d5b61bf855",
+      "title": "Find 50 living blocks",
+      "stage": "rubino_verify",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3787,8 +3787,8 @@
       "job_id": "34e13b0ccc145f1fa07a14d5b61bf855",
       "title": "Find 50 living blocks",
       "stage": "rubino_verify",
-      "percent": 22,
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+      "percent": 100,
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3808,12 +3808,12 @@
           "updated_at": "2026-12-18T19:52:29+00:00"
         },
         "rubino_verify": {
-          "percent": 22,
-          "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-          "updated_at": "2026-12-18T19:52:54+00:00"
+          "percent": 100,
+          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+          "updated_at": "2026-12-18T19:53:04+00:00"
         }
       },
-      "updated_at": "2026-12-18T19:52:54+00:00"
+      "updated_at": "2026-12-18T19:53:04+00:00"
     }
   }
 }
