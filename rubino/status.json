@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T20:56:17+00:00",
+  "updated_at": "2026-12-18T20:56:29+00:00",
   "events": [
-    {
-      "id": "progress:60246067833a5d64af2c8ad47e33b9a7:1:runflare_download:81",
-      "time": "2026-12-18T15:35:54+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 81%",
-      "job_id": "60246067833a5d64af2c8ad47e33b9a7",
-      "title": "بلاکای ماینکرفت فقط مال دارکن!",
-      "stage": "runflare_download",
-      "percent": 81,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:60246067833a5d64af2c8ad47e33b9a7:1:runflare_download:87",
       "time": "2026-12-18T15:35:59+00:00",
@@ -1856,6 +1844,22 @@
       "percent": 22,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "edc67d3302304042aede44d66555f4fc",
+      "time": "2026-12-18T20:56:29+00:00",
+      "type": "error",
+      "message": "❌ روبینو درخواست انتشار «POV: When the Builder Forgets to Build in Time» را صریحاً رد کرد (InvalidInput). هیچ انتشار تأییدشده‌ای پیدا نشد؛ برای اصلاح مشخصات، مورد را بررسی کن.",
+      "title": "POV: When the Builder Forgets to Build in Time",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/UInB1MCEktE.mp4",
+      "youtube_url": "https://www.youtube.com/watch?v=UInB1MCEktE",
+      "rubino": "@topplayer_asli",
+      "publish_mode": "post",
+      "job_id": "119751b0fbed5d7a801d4bb0176d1e2a",
+      "youtube_id": "UInB1MCEktE",
+      "verification_status": "rejected",
+      "returned_id_is_verified": false,
+      "retry_blocked": false
     }
   ],
   "progress": {
