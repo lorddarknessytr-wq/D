@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T06:41:39+00:00",
+  "updated_at": "2026-12-18T06:41:48+00:00",
   "events": [
-    {
-      "id": "progress:f6269021510f53b99fec8840b753ca2a:1:runflare_download:23",
-      "time": "2026-12-18T02:33:48+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 23%",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!",
-      "stage": "runflare_download",
-      "percent": 23,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:f6269021510f53b99fec8840b753ca2a:1:runflare_download:27",
       "time": "2026-12-18T02:33:53+00:00",
@@ -1783,6 +1771,18 @@
       "percent": 22,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:115ff91610645b73ad4e1f3ba9acf4c6:1:rubino_verify:100",
+      "time": "2026-12-18T06:41:48+00:00",
+      "type": "progress",
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "job_id": "115ff91610645b73ad4e1f3ba9acf4c6",
+      "title": "دارک عصبانی نشد☺️( واقعی! )",
+      "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3418,8 +3418,8 @@
       "job_id": "115ff91610645b73ad4e1f3ba9acf4c6",
       "title": "دارک عصبانی نشد☺️( واقعی! )",
       "stage": "rubino_verify",
-      "percent": 22,
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+      "percent": 100,
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3439,12 +3439,12 @@
           "updated_at": "2026-12-18T06:41:23+00:00"
         },
         "rubino_verify": {
-          "percent": 22,
-          "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-          "updated_at": "2026-12-18T06:41:39+00:00"
+          "percent": 100,
+          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+          "updated_at": "2026-12-18T06:41:48+00:00"
         }
       },
-      "updated_at": "2026-12-18T06:41:39+00:00"
+      "updated_at": "2026-12-18T06:41:48+00:00"
     }
   }
 }
