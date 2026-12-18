@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T18:49:51+00:00",
+  "updated_at": "2026-12-18T18:49:56+00:00",
   "events": [
-    {
-      "id": "progress:f96896611e315931b59cb5c905c1685b:1:runflare_download:27",
-      "time": "2026-12-18T14:30:52+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 27%",
-      "job_id": "f96896611e315931b59cb5c905c1685b",
-      "title": "دارک و مگس و تاپ زندانی شدن!",
-      "stage": "runflare_download",
-      "percent": 27,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:f96896611e315931b59cb5c905c1685b:1:runflare_download:31",
       "time": "2026-12-18T14:30:57+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "0e2ce5d5f5bb5def80fe51e7fda69a0c",
+      "time": "2026-12-18T18:49:56+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b258013544a892edf6b7efd قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "دتس لپیس!!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/W446zrRUT0M.mp4",
+      "rubino_url": "https://rubika.ir/post/OkTJkdLZdb",
+      "date": "2026-12-18T18:49:39+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=W446zrRUT0M",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b258013544a892edf6b7efd",
+      "youtube_id": "W446zrRUT0M",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797623384,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b258013544a892edf6b7efd",
+      "verification_method": "profile_feed",
+      "job_id": "db8759a7478e52a29bd3b5646628daad"
     }
   ],
   "progress": {
