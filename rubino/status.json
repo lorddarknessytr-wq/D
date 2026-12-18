@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T19:49:51+00:00",
+  "updated_at": "2026-12-18T19:50:11+00:00",
   "events": [
-    {
-      "id": "progress:f96896611e315931b59cb5c905c1685b:1:runflare_download:43",
-      "time": "2026-12-18T14:31:12+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 43%",
-      "job_id": "f96896611e315931b59cb5c905c1685b",
-      "title": "دارک و مگس و تاپ زندانی شدن!",
-      "stage": "runflare_download",
-      "percent": 43,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:f96896611e315931b59cb5c905c1685b:1:runflare_download:47",
       "time": "2026-12-18T14:31:17+00:00",
@@ -1856,6 +1844,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:34e13b0ccc145f1fa07a14d5b61bf855:1:runflare_download:0",
+      "time": "2026-12-18T19:50:11+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "34e13b0ccc145f1fa07a14d5b61bf855",
+      "title": "Find 50 living blocks",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3782,6 +3782,23 @@
         }
       },
       "updated_at": "2026-12-18T18:49:51+00:00"
+    },
+    "34e13b0ccc145f1fa07a14d5b61bf855": {
+      "job_id": "34e13b0ccc145f1fa07a14d5b61bf855",
+      "title": "Find 50 living blocks",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-18T19:50:11+00:00"
+        }
+      },
+      "updated_at": "2026-12-18T19:50:11+00:00"
     }
   }
 }
