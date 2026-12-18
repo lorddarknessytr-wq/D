@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T04:35:17+00:00",
+  "updated_at": "2026-12-18T04:35:22+00:00",
   "events": [
-    {
-      "id": "207a202b8e59466d9ab212432748767d",
-      "time": "2026-12-17T21:02:47+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 240 ثانیه دیگر انجام می‌شود.",
-      "job_id": "30c213e65267538d83a4a71a77fb211d",
-      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!"
-    },
     {
       "id": "progress:30c213e65267538d83a4a71a77fb211d:4:runflare_download:100",
       "time": "2026-12-17T21:06:55+00:00",
@@ -1748,6 +1740,18 @@
       "percent": 40,
       "attempt": 11,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:f6269021510f53b99fec8840b753ca2a:11:rubino_preflight:100",
+      "time": "2026-12-18T04:35:22+00:00",
+      "type": "progress",
+      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "job_id": "f6269021510f53b99fec8840b753ca2a",
+      "title": "هیچوقت برای سگت در نساز!",
+      "stage": "rubino_preflight",
+      "percent": 100,
+      "attempt": 11,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -3309,8 +3313,8 @@
       "job_id": "f6269021510f53b99fec8840b753ca2a",
       "title": "هیچوقت برای سگت در نساز!",
       "stage": "rubino_preflight",
-      "percent": 40,
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "percent": 100,
+      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
       "attempt": 11,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -3320,12 +3324,12 @@
           "updated_at": "2026-12-18T04:35:03+00:00"
         },
         "rubino_preflight": {
-          "percent": 40,
-          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-          "updated_at": "2026-12-18T04:35:17+00:00"
+          "percent": 100,
+          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+          "updated_at": "2026-12-18T04:35:22+00:00"
         }
       },
-      "updated_at": "2026-12-18T04:35:17+00:00"
+      "updated_at": "2026-12-18T04:35:22+00:00"
     }
   }
 }
