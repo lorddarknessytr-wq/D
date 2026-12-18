@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T02:34:20+00:00",
+  "updated_at": "2026-12-18T02:34:25+00:00",
   "events": [
-    {
-      "id": "progress:a4889a9761bf549e8731da5b50b971b3:1:rubino_upload:0",
-      "time": "2026-12-17T18:47:40+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "a4889a9761bf549e8731da5b50b971b3",
-      "title": "سم ترین ویدیو تاریخ ماینکرفت😭",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a4889a9761bf549e8731da5b50b971b3:1:rubino_upload:100",
       "time": "2026-12-17T18:47:57+00:00",
@@ -1802,6 +1790,18 @@
       "percent": 46,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:f6269021510f53b99fec8840b753ca2a:1:runflare_download:50",
+      "time": "2026-12-18T02:34:25+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 50%",
+      "job_id": "f6269021510f53b99fec8840b753ca2a",
+      "title": "هیچوقت برای سگت در نساز!",
+      "stage": "runflare_download",
+      "percent": 50,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3363,18 +3363,18 @@
       "job_id": "f6269021510f53b99fec8840b753ca2a",
       "title": "هیچوقت برای سگت در نساز!",
       "stage": "runflare_download",
-      "percent": 46,
-      "message": "دریافت فایل آماده از GitHub: 46%",
+      "percent": 50,
+      "message": "دریافت فایل آماده از GitHub: 50%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 46,
-          "message": "دریافت فایل آماده از GitHub: 46%",
-          "updated_at": "2026-12-18T02:34:20+00:00"
+          "percent": 50,
+          "message": "دریافت فایل آماده از GitHub: 50%",
+          "updated_at": "2026-12-18T02:34:25+00:00"
         }
       },
-      "updated_at": "2026-12-18T02:34:20+00:00"
+      "updated_at": "2026-12-18T02:34:25+00:00"
     }
   }
 }
