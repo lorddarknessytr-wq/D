@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T19:51:23+00:00",
+  "updated_at": "2026-12-18T19:51:58+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3445,7 +3445,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "34e13b0ccc145f1fa07a14d5b61bf855": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-18T19:49:59+00:00",
       "event_key": "34e13b0ccc145f1fa07a14d5b61bf855",
       "account_id": "de74cf61db",
@@ -3454,7 +3454,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=NF1VD7skqYo",
       "final_caption": "Find 50 living blocks\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-18T19:50:04+00:00",
+      "updated_at": "2026-12-18T19:51:58+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/NF1VD7skqYo.mp4",
@@ -3462,7 +3462,45 @@
       "sha256": "b6b86c3ef90259c33bf6d960db7db18073204ad069d73a9e96eeb859ec8434f4",
       "size_bytes": 8638451,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "Find 50 living blocks\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b2348f3e4aa8a2a9d6b7e6a",
+        "6b235872facb5c78ec6b7d5a",
+        "6b236849e4aa8a2a9d6b7e7b",
+        "6b237780facb5c78ec6b7d66",
+        "6b2386a793e00ec9af6b7d4a",
+        "6b2395991f9d36818b6b7d90",
+        "6b23a482544a892edf6b7e5c",
+        "6b23f29e544a892edf6b7e6f",
+        "6b2401cbe4aa8a2a9d6b7e9f",
+        "6b2410ac45fc5c59f26b7d96",
+        "6b241f7fe4aa8a2a9d6b7eab",
+        "6b242e57e4aa8a2a9d6b7eba",
+        "6b243d84544a892edf6b7e8d",
+        "6b2468b7544a892edf6b7ea2",
+        "6b24b826facb5c78ec6b7d7c",
+        "6b24c6eae4aa8a2a9d6b7ee8",
+        "6b24d58de4aa8a2a9d6b7ef7",
+        "6b24e469e4aa8a2a9d6b7f03",
+        "6b24f361e4aa8a2a9d6b7f1a",
+        "6b254430e4aa8a2a9d6b7f40",
+        "6b255321544a892edf6b7ee1",
+        "6b25620de4aa8a2a9d6b7f4c",
+        "6b2570fd544a892edf6b7eef",
+        "6b258013544a892edf6b7efd"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-18T19:51:58+00:00",
+      "publish_started_epoch": 1797623518.2988768,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-18T19:51:58+00:00",
+      "reservation_key": "topplayer_asli:NF1VD7skqYo"
     }
   },
   "channels": {},
@@ -5029,6 +5067,17 @@
       "rubino_url": "https://rubika.ir/post/OkTJkdLZdb",
       "publish_mode": "post",
       "verified_at": "2026-12-18T18:49:29+00:00"
+    },
+    "topplayer_asli:NF1VD7skqYo": {
+      "job_id": "34e13b0ccc145f1fa07a14d5b61bf855",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "NF1VD7skqYo",
+      "title": "Find 50 living blocks",
+      "caption_hash": "c5e0728c3ec130d4b91bafaf59d25f4b6a0795b17a54a589ab113c897f49c5da",
+      "sha256": "b6b86c3ef90259c33bf6d960db7db18073204ad069d73a9e96eeb859ec8434f4",
+      "status": "publishing",
+      "updated_at": "2026-12-18T19:51:58+00:00"
     }
   },
   "applied_recovery_actions": [
