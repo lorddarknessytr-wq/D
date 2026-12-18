@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T14:30:57+00:00",
+  "updated_at": "2026-12-18T14:31:02+00:00",
   "events": [
-    {
-      "id": "8a62469814d74b248de1591d235963e0",
-      "time": "2026-12-18T04:03:25+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!"
-    },
     {
       "id": "progress:f6269021510f53b99fec8840b753ca2a:10:runflare_download:100",
       "time": "2026-12-18T04:18:31+00:00",
@@ -1848,6 +1840,18 @@
       "percent": 31,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:f96896611e315931b59cb5c905c1685b:1:runflare_download:35",
+      "time": "2026-12-18T14:31:02+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 35%",
+      "job_id": "f96896611e315931b59cb5c905c1685b",
+      "title": "دارک و مگس و تاپ زندانی شدن!",
+      "stage": "runflare_download",
+      "percent": 35,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3594,18 +3598,18 @@
       "job_id": "f96896611e315931b59cb5c905c1685b",
       "title": "دارک و مگس و تاپ زندانی شدن!",
       "stage": "runflare_download",
-      "percent": 31,
-      "message": "دریافت فایل آماده از GitHub: 31%",
+      "percent": 35,
+      "message": "دریافت فایل آماده از GitHub: 35%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 31,
-          "message": "دریافت فایل آماده از GitHub: 31%",
-          "updated_at": "2026-12-18T14:30:57+00:00"
+          "percent": 35,
+          "message": "دریافت فایل آماده از GitHub: 35%",
+          "updated_at": "2026-12-18T14:31:02+00:00"
         }
       },
-      "updated_at": "2026-12-18T14:30:57+00:00"
+      "updated_at": "2026-12-18T14:31:02+00:00"
     }
   }
 }
