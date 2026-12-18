@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T04:35:50+00:00",
+  "updated_at": "2026-12-18T04:36:06+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2782,8 +2782,8 @@
       "preflight_story_ids": [],
       "publish_started_at": "2026-12-18T04:35:26+00:00",
       "publish_started_epoch": 1797568526.493094,
-      "verification_checks": 0,
-      "verification_last_check": null,
+      "verification_checks": 1,
+      "verification_last_check": "2026-12-18T04:36:06+00:00",
       "preflight_completed_at": "2026-12-18T04:35:26+00:00",
       "reservation_key": "topplayer_asli:8aXudP5jIoQ",
       "publish_error": "UploadFailed: Rubino upload part 1/1 failed (Picture); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}",
@@ -2791,7 +2791,9 @@
       "preflight_attempts": 10,
       "retry_after": 1797568486,
       "error": "آپلود فایل/کاور در روبینو ناموفق بود؛ پستی ساخته نشده و دوباره تلاش می‌شود: Rubino upload part 1/1 failed (Picture); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}",
-      "publish_response_at": "2026-12-18T04:35:50+00:00"
+      "publish_response_at": "2026-12-18T04:35:50+00:00",
+      "verification_last_check_epoch": 1797568566.291711,
+      "verification_found_by": "profile_feed"
     }
   },
   "channels": {},
