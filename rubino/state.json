@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T02:42:39+00:00",
+  "updated_at": "2026-12-18T02:46:48+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2730,7 +2730,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "f6269021510f53b99fec8840b753ca2a": {
-      "status": "queued",
+      "status": "downloading",
       "created_at": "2026-12-18T02:33:08+00:00",
       "event_key": "f6269021510f53b99fec8840b753ca2a",
       "account_id": "de74cf61db",
@@ -2739,8 +2739,8 @@
       "youtube_url": "https://www.youtube.com/watch?v=8aXudP5jIoQ",
       "final_caption": "هیچوقت برای سگت در نساز!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-18T02:42:39+00:00",
-      "runflare_attempts": 3,
+      "updated_at": "2026-12-18T02:46:48+00:00",
+      "runflare_attempts": 4,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/8aXudP5jIoQ.mp4",
       "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/8aXudP5jIoQ.mp4",
