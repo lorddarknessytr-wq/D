@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T05:38:06+00:00",
+  "updated_at": "2026-12-18T05:38:16+00:00",
   "events": [
-    {
-      "id": "progress:30c213e65267538d83a4a71a77fb211d:7:retry:0",
-      "time": "2026-12-17T22:03:53+00:00",
-      "type": "progress",
-      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 900 ثانیه.",
-      "job_id": "30c213e65267538d83a4a71a77fb211d",
-      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "retry",
-      "percent": 0,
-      "attempt": 7,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "57ae9ab462254df4a0fc2cb2897869d2",
       "time": "2026-12-17T22:03:58+00:00",
@@ -1775,6 +1763,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:85dc958bf6985e62b11eddad63601abe:1:rubino_preflight:0",
+      "time": "2026-12-18T05:38:16+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "85dc958bf6985e62b11eddad63601abe",
+      "title": "هیچوقت با دارک شوخی نکن!",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3372,9 +3372,9 @@
     "85dc958bf6985e62b11eddad63601abe": {
       "job_id": "85dc958bf6985e62b11eddad63601abe",
       "title": "هیچوقت با دارک شوخی نکن!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3382,9 +3382,14 @@
           "percent": 100,
           "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
           "updated_at": "2026-12-18T05:38:06+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-18T05:38:16+00:00"
         }
       },
-      "updated_at": "2026-12-18T05:38:06+00:00"
+      "updated_at": "2026-12-18T05:38:16+00:00"
     }
   }
 }
