@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T17:45:29+00:00",
+  "updated_at": "2026-12-18T17:45:35+00:00",
   "events": [
-    {
-      "id": "progress:73b563857f62591db4796c6e7d9252cb:1:runflare_download:44",
-      "time": "2026-12-18T08:46:41+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 44%",
-      "job_id": "73b563857f62591db4796c6e7d9252cb",
-      "title": "مگس باهوش شد!",
-      "stage": "runflare_download",
-      "percent": 44,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:73b563857f62591db4796c6e7d9252cb:1:runflare_download:49",
       "time": "2026-12-18T08:46:46+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "ee5da9af0c7f53949565f5a1a5ffd8b2",
+      "time": "2026-12-18T17:45:35+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2570fd544a892edf6b7eef قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "خفن ترین ویدیو تاریخ 👍",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/6O72A7OdrG8.mp4",
+      "rubino_url": "https://rubika.ir/post/PqdbTZUTdF",
+      "date": "2026-12-18T17:45:19+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=6O72A7OdrG8",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b2570fd544a892edf6b7eef",
+      "youtube_id": "6O72A7OdrG8",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797619524,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b2570fd544a892edf6b7eef",
+      "verification_method": "profile_feed",
+      "job_id": "5f66c9f93a6258058bdbbe5d0ded5f0d"
     }
   ],
   "progress": {
