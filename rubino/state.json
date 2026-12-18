@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T04:36:15+00:00",
+  "updated_at": "2026-12-18T04:36:24+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2747,7 +2747,6 @@
       "sha256": "3ebf2b782790a6c3ad9e9c329097931f7301f064c0b5d5cb936a6ce6ad231eaa",
       "size_bytes": 26913233,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "هیچوقت برای سگت در نساز!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -2799,7 +2798,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-18T04:36:15+00:00",
       "verified_item_id": "6b24b826facb5c78ec6b7d7c",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "3e1f24bdf1855005b1324519728352b0",
+      "completion_notified": false
     }
   },
   "channels": {},
