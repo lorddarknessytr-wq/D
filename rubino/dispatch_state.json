@@ -1132,18 +1132,25 @@
       "last_video_timestamp": 1797379200
     },
     "cc200492f7:UC5Mh7pyEugsGMEXvtz2cMCw": {
-      "last_video_id": "GX77Pgq3YPI",
+      "last_video_id": "r5rw_q3NLuU",
       "seed_video_id": "GX77Pgq3YPI",
-      "last_scan": 1797582367,
+      "last_scan": 1797604163,
       "warned_seed_missing": false,
-      "pending_videos": [],
+      "pending_videos": [
+        {
+          "id": "r5rw_q3NLuU",
+          "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌#shorts",
+          "upload_date": "",
+          "timestamp": null
+        }
+      ],
       "seed_upload_timestamp": 1797335101,
       "seed_upload_timestamp_video_id": "GX77Pgq3YPI",
       "last_video_timestamp": 1797335101,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797582373,
-      "startup_scan_boot_id": "59f40b764ef54cd3b99bc95ffff78c4b",
+      "last_successful_scan": 1797604163,
+      "startup_scan_boot_id": "30f9b6d6fc004db2912e0b9d56a3c203",
       "seed_recovery_version": 3,
       "recent_videos": [
         {
@@ -1158,5 +1165,5 @@
       "monitor_version": 1
     }
   },
-  "updated_at": "2026-12-18T08:26:53+00:00"
+  "updated_at": "2026-12-18T14:29:28+00:00"
 }
