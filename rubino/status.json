@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T07:43:29+00:00",
+  "updated_at": "2026-12-18T07:43:34+00:00",
   "events": [
-    {
-      "id": "progress:f6269021510f53b99fec8840b753ca2a:1:runflare_download:99",
-      "time": "2026-12-18T02:35:31+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 99%",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!",
-      "stage": "runflare_download",
-      "percent": 99,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:f6269021510f53b99fec8840b753ca2a:1:runflare_download:100",
       "time": "2026-12-18T02:35:36+00:00",
@@ -1794,6 +1782,18 @@
       "percent": 79,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:28e2711140bd51b59ab9dc6b3a94beb4:1:runflare_download:85",
+      "time": "2026-12-18T07:43:34+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 85%",
+      "job_id": "28e2711140bd51b59ab9dc6b3a94beb4",
+      "title": "دارک یکم عصبیه",
+      "stage": "runflare_download",
+      "percent": 85,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3466,18 +3466,18 @@
       "job_id": "28e2711140bd51b59ab9dc6b3a94beb4",
       "title": "دارک یکم عصبیه",
       "stage": "runflare_download",
-      "percent": 79,
-      "message": "دریافت فایل آماده از GitHub: 79%",
+      "percent": 85,
+      "message": "دریافت فایل آماده از GitHub: 85%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 79,
-          "message": "دریافت فایل آماده از GitHub: 79%",
-          "updated_at": "2026-12-18T07:43:29+00:00"
+          "percent": 85,
+          "message": "دریافت فایل آماده از GitHub: 85%",
+          "updated_at": "2026-12-18T07:43:34+00:00"
         }
       },
-      "updated_at": "2026-12-18T07:43:29+00:00"
+      "updated_at": "2026-12-18T07:43:34+00:00"
     }
   }
 }
