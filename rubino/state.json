@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T08:49:32+00:00",
+  "updated_at": "2026-12-18T08:49:35+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 1,
@@ -3093,7 +3093,7 @@
       "verified_item_id": "6b24f361e4aa8a2a9d6b7f1a",
       "verification_error": null,
       "completion_event_id": "709859e77f8e54f5b7a7353f60efe833",
-      "completion_notified": false,
+      "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
     }
