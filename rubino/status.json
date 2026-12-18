@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T06:42:10+00:00",
+  "updated_at": "2026-12-18T06:42:45+00:00",
   "events": [
-    {
-      "id": "progress:f6269021510f53b99fec8840b753ca2a:1:runflare_download:38",
-      "time": "2026-12-18T02:34:09+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 38%",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!",
-      "stage": "runflare_download",
-      "percent": 38,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:f6269021510f53b99fec8840b753ca2a:1:runflare_download:42",
       "time": "2026-12-18T02:34:14+00:00",
@@ -1797,6 +1785,19 @@
       "pause_until": 1797579716,
       "window_seconds": 3600,
       "window_limit": 1
+    },
+    {
+      "id": "062b03bb4ffd4a148704ae6ebeec1004",
+      "time": "2026-12-18T06:42:45+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-18 07:41 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797579716,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 3600
     }
   ],
   "progress": {
