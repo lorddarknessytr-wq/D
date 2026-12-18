@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T02:35:01+00:00",
+  "updated_at": "2026-12-18T02:35:07+00:00",
   "events": [
-    {
-      "id": "90acc8bb7cb844eda89cfd94be1df2bc",
-      "time": "2026-12-17T18:49:23+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-17 19:48 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797536913,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797536918",
       "time": "2026-12-17T19:48:39+00:00",
@@ -1788,6 +1775,18 @@
       "percent": 77,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:f6269021510f53b99fec8840b753ca2a:1:runflare_download:81",
+      "time": "2026-12-18T02:35:07+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 81%",
+      "job_id": "f6269021510f53b99fec8840b753ca2a",
+      "title": "هیچوقت برای سگت در نساز!",
+      "stage": "runflare_download",
+      "percent": 81,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3349,18 +3348,18 @@
       "job_id": "f6269021510f53b99fec8840b753ca2a",
       "title": "هیچوقت برای سگت در نساز!",
       "stage": "runflare_download",
-      "percent": 77,
-      "message": "دریافت فایل آماده از GitHub: 77%",
+      "percent": 81,
+      "message": "دریافت فایل آماده از GitHub: 81%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 77,
-          "message": "دریافت فایل آماده از GitHub: 77%",
-          "updated_at": "2026-12-18T02:35:01+00:00"
+          "percent": 81,
+          "message": "دریافت فایل آماده از GitHub: 81%",
+          "updated_at": "2026-12-18T02:35:07+00:00"
         }
       },
-      "updated_at": "2026-12-18T02:35:01+00:00"
+      "updated_at": "2026-12-18T02:35:07+00:00"
     }
   }
 }
