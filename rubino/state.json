@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T03:46:05+00:00",
+  "updated_at": "2026-12-18T03:46:43+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4057,17 +4057,6 @@
       "rubino_url": "https://rubika.ir/post/fQafgPBWMW",
       "publish_mode": "post",
       "verified_at": "2026-12-17T22:57:19+00:00"
-    },
-    "topplayer_asli:8aXudP5jIoQ": {
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "account_id": "de74cf61db",
-      "profile_username": "@topplayer_asli",
-      "youtube_id": "8aXudP5jIoQ",
-      "title": "هیچوقت برای سگت در نساز!",
-      "caption_hash": "64a9485b0ff5c901fb982d07eed1c3867abd394ebf938d47404a144677907110",
-      "sha256": "3ebf2b782790a6c3ad9e9c329097931f7301f064c0b5d5cb936a6ce6ad231eaa",
-      "status": "publishing",
-      "updated_at": "2026-12-18T03:46:05+00:00"
     }
   },
   "applied_recovery_actions": [
