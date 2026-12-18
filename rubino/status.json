@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T15:36:09+00:00",
+  "updated_at": "2026-12-18T15:36:21+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797572368",
-      "time": "2026-12-18T05:40:09+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-18 06:39 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797575968,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "4b94de2b7bb34ff9a08bd395f9b90de9",
       "time": "2026-12-18T05:40:43+00:00",
@@ -1841,6 +1830,18 @@
       "percent": 99,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:60246067833a5d64af2c8ad47e33b9a7:1:rubino_preflight:0",
+      "time": "2026-12-18T15:36:21+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "60246067833a5d64af2c8ad47e33b9a7",
+      "title": "بلاکای ماینکرفت فقط مال دارکن!",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3623,9 +3624,9 @@
     "60246067833a5d64af2c8ad47e33b9a7": {
       "job_id": "60246067833a5d64af2c8ad47e33b9a7",
       "title": "بلاکای ماینکرفت فقط مال دارکن!",
-      "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3633,9 +3634,14 @@
           "percent": 99,
           "message": "دریافت فایل آماده از GitHub: 99%",
           "updated_at": "2026-12-18T15:36:09+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-18T15:36:21+00:00"
         }
       },
-      "updated_at": "2026-12-18T15:36:09+00:00"
+      "updated_at": "2026-12-18T15:36:21+00:00"
     }
   }
 }
