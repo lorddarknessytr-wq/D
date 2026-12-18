@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T16:41:46+00:00",
+  "updated_at": "2026-12-18T16:41:52+00:00",
   "events": [
-    {
-      "id": "progress:28e2711140bd51b59ab9dc6b3a94beb4:1:runflare_download:85",
-      "time": "2026-12-18T07:43:34+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 85%",
-      "job_id": "28e2711140bd51b59ab9dc6b3a94beb4",
-      "title": "دارک یکم عصبیه",
-      "stage": "runflare_download",
-      "percent": 85,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:28e2711140bd51b59ab9dc6b3a94beb4:1:runflare_download:91",
       "time": "2026-12-18T07:43:39+00:00",
@@ -1860,6 +1848,17 @@
       "verified_item_id": "6b25620de4aa8a2a9d6b7f4c",
       "verification_method": "profile_feed",
       "job_id": "39ac33972757542388e41220b2afb829"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797612096",
+      "time": "2026-12-18T16:41:52+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-18 17:41 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797615696,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
