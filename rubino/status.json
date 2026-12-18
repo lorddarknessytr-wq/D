@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T18:49:34+00:00",
+  "updated_at": "2026-12-18T18:49:51+00:00",
   "events": [
-    {
-      "id": "progress:f96896611e315931b59cb5c905c1685b:1:runflare_download:23",
-      "time": "2026-12-18T14:30:46+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 23%",
-      "job_id": "f96896611e315931b59cb5c905c1685b",
-      "title": "دارک و مگس و تاپ زندانی شدن!",
-      "stage": "runflare_download",
-      "percent": 23,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:f96896611e315931b59cb5c905c1685b:1:runflare_download:27",
       "time": "2026-12-18T14:30:52+00:00",
@@ -1842,6 +1830,18 @@
       "job_id": "db8759a7478e52a29bd3b5646628daad",
       "title": "دتس لپیس!!",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:db8759a7478e52a29bd3b5646628daad:1:complete:100",
+      "time": "2026-12-18T18:49:51+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "db8759a7478e52a29bd3b5646628daad",
+      "title": "دتس لپیس!!",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -3738,9 +3738,9 @@
     "db8759a7478e52a29bd3b5646628daad": {
       "job_id": "db8759a7478e52a29bd3b5646628daad",
       "title": "دتس لپیس!!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3763,9 +3763,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-18T18:49:34+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-18T18:49:51+00:00"
         }
       },
-      "updated_at": "2026-12-18T18:49:34+00:00"
+      "updated_at": "2026-12-18T18:49:51+00:00"
     }
   }
 }
