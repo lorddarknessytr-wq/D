@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T07:45:31+00:00",
+  "updated_at": "2026-12-18T07:45:36+00:00",
   "events": [
-    {
-      "id": "progress:f6269021510f53b99fec8840b753ca2a:3:runflare_download:100",
-      "time": "2026-12-18T02:41:33+00:00",
-      "type": "progress",
-      "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "attempt": 3,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:f6269021510f53b99fec8840b753ca2a:3:rubino_preflight:0",
       "time": "2026-12-18T02:41:42+00:00",
@@ -1817,6 +1805,17 @@
       "verified_item_id": "6b24e469e4aa8a2a9d6b7f03",
       "verification_method": "profile_feed",
       "job_id": "28e2711140bd51b59ab9dc6b3a94beb4"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797579920",
+      "time": "2026-12-18T07:45:36+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-18 08:45 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797583520,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
