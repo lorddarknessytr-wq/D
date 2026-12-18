@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T02:35:07+00:00",
+  "updated_at": "2026-12-18T02:35:12+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797536918",
-      "time": "2026-12-17T19:48:39+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:1d1de71801f45fc3b8561665f4633e45:1:runflare_download:0",
       "time": "2026-12-17T19:48:54+00:00",
@@ -1787,6 +1779,18 @@
       "percent": 81,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:f6269021510f53b99fec8840b753ca2a:1:runflare_download:85",
+      "time": "2026-12-18T02:35:12+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 85%",
+      "job_id": "f6269021510f53b99fec8840b753ca2a",
+      "title": "هیچوقت برای سگت در نساز!",
+      "stage": "runflare_download",
+      "percent": 85,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3348,18 +3352,18 @@
       "job_id": "f6269021510f53b99fec8840b753ca2a",
       "title": "هیچوقت برای سگت در نساز!",
       "stage": "runflare_download",
-      "percent": 81,
-      "message": "دریافت فایل آماده از GitHub: 81%",
+      "percent": 85,
+      "message": "دریافت فایل آماده از GitHub: 85%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 81,
-          "message": "دریافت فایل آماده از GitHub: 81%",
-          "updated_at": "2026-12-18T02:35:07+00:00"
+          "percent": 85,
+          "message": "دریافت فایل آماده از GitHub: 85%",
+          "updated_at": "2026-12-18T02:35:12+00:00"
         }
       },
-      "updated_at": "2026-12-18T02:35:07+00:00"
+      "updated_at": "2026-12-18T02:35:12+00:00"
     }
   }
 }
