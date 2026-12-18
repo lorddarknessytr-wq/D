@@ -4,14 +4,14 @@
     "de74cf61db:UCkRv4SHQcv5O5pAxiN8s0hw": {
       "last_video_id": "X-lq--vpzaQ",
       "seed_video_id": "HI5sw_MYh1o",
-      "last_scan": 1797623601,
+      "last_scan": 1797623916,
       "warned_seed_missing": false,
       "pending_videos": [],
       "seed_upload_timestamp": 1779974705,
       "seed_upload_timestamp_video_id": "HI5sw_MYh1o",
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797623603,
+      "last_successful_scan": 1797623916,
       "startup_scan_boot_id": "30f9b6d6fc004db2912e0b9d56a3c203",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1166,5 +1166,5 @@
       "monitor_version": 1
     }
   },
-  "updated_at": "2026-12-18T19:58:34+00:00"
+  "updated_at": "2026-12-18T19:58:56+00:00"
 }
