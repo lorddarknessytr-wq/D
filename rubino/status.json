@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T17:43:15+00:00",
+  "updated_at": "2026-12-18T17:43:20+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797579920",
-      "time": "2026-12-18T07:45:36+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-18 08:45 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797583520,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "a1f4ee981dfb44368cb12841a04fbbe3",
       "time": "2026-12-18T07:46:11+00:00",
@@ -1839,6 +1828,18 @@
       "title": "خفن ترین ویدیو تاریخ 👍",
       "stage": "runflare_download",
       "percent": 86,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:5f66c9f93a6258058bdbbe5d0ded5f0d:1:runflare_download:94",
+      "time": "2026-12-18T17:43:20+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 94%",
+      "job_id": "5f66c9f93a6258058bdbbe5d0ded5f0d",
+      "title": "خفن ترین ویدیو تاریخ 👍",
+      "stage": "runflare_download",
+      "percent": 94,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3698,18 +3699,18 @@
       "job_id": "5f66c9f93a6258058bdbbe5d0ded5f0d",
       "title": "خفن ترین ویدیو تاریخ 👍",
       "stage": "runflare_download",
-      "percent": 86,
-      "message": "دریافت فایل آماده از GitHub: 86%",
+      "percent": 94,
+      "message": "دریافت فایل آماده از GitHub: 94%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 86,
-          "message": "دریافت فایل آماده از GitHub: 86%",
-          "updated_at": "2026-12-18T17:43:15+00:00"
+          "percent": 94,
+          "message": "دریافت فایل آماده از GitHub: 94%",
+          "updated_at": "2026-12-18T17:43:20+00:00"
         }
       },
-      "updated_at": "2026-12-18T17:43:15+00:00"
+      "updated_at": "2026-12-18T17:43:20+00:00"
     }
   }
 }
