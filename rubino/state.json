@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T08:48:51+00:00",
+  "updated_at": "2026-12-18T08:49:00+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3019,7 +3019,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "73b563857f62591db4796c6e7d9252cb": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-18T08:45:45+00:00",
       "event_key": "73b563857f62591db4796c6e7d9252cb",
       "account_id": "de74cf61db",
@@ -3028,7 +3028,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=7ugoJ3pzFyA",
       "final_caption": "مگس باهوش شد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-18T08:48:18+00:00",
+      "updated_at": "2026-12-18T08:49:00+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/7ugoJ3pzFyA.mp4",
@@ -3077,7 +3077,13 @@
       "reservation_key": "topplayer_asli:7ugoJ3pzFyA",
       "publish_response_at": "2026-12-18T08:48:34+00:00",
       "verification_last_check_epoch": 1797583731.19909,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b24f361e4aa8a2a9d6b7f1a",
+      "rubino_url": "https://rubika.ir/post/UTdTdzmUMv",
+      "verified_after_response": true,
+      "verified_at": "2026-12-18T08:49:00+00:00",
+      "verified_item_id": "6b24f361e4aa8a2a9d6b7f1a",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -3770,6 +3776,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/zhbupvgmsv",
       "verified_at": "2026-12-18T07:45:06+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:7ugoJ3pzFyA": {
+      "job_id": "73b563857f62591db4796c6e7d9252cb",
+      "verified_item_id": "6b24f361e4aa8a2a9d6b7f1a",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/UTdTdzmUMv",
+      "verified_at": "2026-12-18T08:49:00+00:00"
+    },
+    "topplayer_asli:7ugoJ3pzFyA": {
+      "job_id": "73b563857f62591db4796c6e7d9252cb",
+      "verified_item_id": "6b24f361e4aa8a2a9d6b7f1a",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/UTdTdzmUMv",
+      "verified_at": "2026-12-18T08:49:00+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -4473,8 +4494,12 @@
       "title": "مگس باهوش شد!",
       "caption_hash": "c17387bfa8a7d4791baa25ddb286373a40d934827266309d1e24db0edd273bfc",
       "sha256": "fa29198bd60eb8d1462c48185ab4e27bc48f8dbedcb1934fa62263c246b646f3",
-      "status": "publishing",
-      "updated_at": "2026-12-18T08:48:18+00:00"
+      "status": "published",
+      "updated_at": "2026-12-18T08:49:00+00:00",
+      "verified_item_id": "6b24f361e4aa8a2a9d6b7f1a",
+      "rubino_url": "https://rubika.ir/post/UTdTdzmUMv",
+      "publish_mode": "post",
+      "verified_at": "2026-12-18T08:49:00+00:00"
     }
   },
   "applied_recovery_actions": [
