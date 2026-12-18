@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T16:39:21+00:00",
+  "updated_at": "2026-12-18T16:39:27+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797579723",
-      "time": "2026-12-18T07:42:05+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:28e2711140bd51b59ab9dc6b3a94beb4:1:runflare_download:0",
       "time": "2026-12-18T07:42:19+00:00",
@@ -1841,6 +1833,18 @@
       "percent": 74,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:39ac33972757542388e41220b2afb829:1:runflare_download:82",
+      "time": "2026-12-18T16:39:27+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 82%",
+      "job_id": "39ac33972757542388e41220b2afb829",
+      "title": "دارک غار نشین شد!",
+      "stage": "runflare_download",
+      "percent": 82,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3661,18 +3665,18 @@
       "job_id": "39ac33972757542388e41220b2afb829",
       "title": "دارک غار نشین شد!",
       "stage": "runflare_download",
-      "percent": 74,
-      "message": "دریافت فایل آماده از GitHub: 74%",
+      "percent": 82,
+      "message": "دریافت فایل آماده از GitHub: 82%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 74,
-          "message": "دریافت فایل آماده از GitHub: 74%",
-          "updated_at": "2026-12-18T16:39:21+00:00"
+          "percent": 82,
+          "message": "دریافت فایل آماده از GitHub: 82%",
+          "updated_at": "2026-12-18T16:39:27+00:00"
         }
       },
-      "updated_at": "2026-12-18T16:39:21+00:00"
+      "updated_at": "2026-12-18T16:39:27+00:00"
     }
   }
 }
