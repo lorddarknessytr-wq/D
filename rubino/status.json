@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T08:47:57+00:00",
+  "updated_at": "2026-12-18T08:48:09+00:00",
   "events": [
-    {
-      "id": "262c63c6cdf840a283b141963a674656",
-      "time": "2026-12-18T03:14:09+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!"
-    },
     {
       "id": "progress:f6269021510f53b99fec8840b753ca2a:7:runflare_download:100",
       "time": "2026-12-18T03:29:13+00:00",
@@ -1825,6 +1817,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:73b563857f62591db4796c6e7d9252cb:1:rubino_preflight:40",
+      "time": "2026-12-18T08:48:09+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "73b563857f62591db4796c6e7d9252cb",
+      "title": "مگس باهوش شد!",
+      "stage": "rubino_preflight",
+      "percent": 40,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3534,8 +3538,8 @@
       "job_id": "73b563857f62591db4796c6e7d9252cb",
       "title": "مگس باهوش شد!",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3545,12 +3549,12 @@
           "updated_at": "2026-12-18T08:47:47+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-18T08:47:57+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-18T08:48:09+00:00"
         }
       },
-      "updated_at": "2026-12-18T08:47:57+00:00"
+      "updated_at": "2026-12-18T08:48:09+00:00"
     }
   }
 }
