@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T19:53:29+00:00",
+  "updated_at": "2026-12-18T19:53:34+00:00",
   "events": [
-    {
-      "id": "progress:f96896611e315931b59cb5c905c1685b:1:rubino_verify:22",
-      "time": "2026-12-18T14:33:50+00:00",
-      "type": "progress",
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-      "job_id": "f96896611e315931b59cb5c905c1685b",
-      "title": "دارک و مگس و تاپ زندانی شدن!",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:f96896611e315931b59cb5c905c1685b:1:rubino_verify:100",
       "time": "2026-12-18T14:34:00+00:00",
@@ -1871,6 +1859,17 @@
       "verified_item_id": "6b258ef5544a892edf6b7f0c",
       "verification_method": "profile_feed",
       "job_id": "34e13b0ccc145f1fa07a14d5b61bf855"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797623593",
+      "time": "2026-12-18T19:53:34+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-18 20:53 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797627193,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
