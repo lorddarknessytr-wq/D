@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T17:44:05+00:00",
+  "updated_at": "2026-12-18T17:44:15+00:00",
   "events": [
-    {
-      "id": "progress:73b563857f62591db4796c6e7d9252cb:1:runflare_download:14",
-      "time": "2026-12-18T08:46:09+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 14%",
-      "job_id": "73b563857f62591db4796c6e7d9252cb",
-      "title": "مگس باهوش شد!",
-      "stage": "runflare_download",
-      "percent": 14,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:73b563857f62591db4796c6e7d9252cb:1:runflare_download:19",
       "time": "2026-12-18T08:46:14+00:00",
@@ -1843,6 +1831,18 @@
       "title": "خفن ترین ویدیو تاریخ 👍",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:5f66c9f93a6258058bdbbe5d0ded5f0d:1:rubino_upload:0",
+      "time": "2026-12-18T17:44:15+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "5f66c9f93a6258058bdbbe5d0ded5f0d",
+      "title": "خفن ترین ویدیو تاریخ 👍",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3701,9 +3701,9 @@
     "5f66c9f93a6258058bdbbe5d0ded5f0d": {
       "job_id": "5f66c9f93a6258058bdbbe5d0ded5f0d",
       "title": "خفن ترین ویدیو تاریخ 👍",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3716,9 +3716,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-18T17:44:05+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-18T17:44:15+00:00"
         }
       },
-      "updated_at": "2026-12-18T17:44:05+00:00"
+      "updated_at": "2026-12-18T17:44:15+00:00"
     }
   }
 }
