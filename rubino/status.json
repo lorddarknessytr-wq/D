@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T18:49:25+00:00",
+  "updated_at": "2026-12-18T18:49:34+00:00",
   "events": [
-    {
-      "id": "progress:f96896611e315931b59cb5c905c1685b:1:runflare_download:19",
-      "time": "2026-12-18T14:30:41+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 19%",
-      "job_id": "f96896611e315931b59cb5c905c1685b",
-      "title": "دارک و مگس و تاپ زندانی شدن!",
-      "stage": "runflare_download",
-      "percent": 19,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:f96896611e315931b59cb5c905c1685b:1:runflare_download:23",
       "time": "2026-12-18T14:30:46+00:00",
@@ -1843,6 +1831,18 @@
       "title": "دتس لپیس!!",
       "stage": "rubino_verify",
       "percent": 22,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:db8759a7478e52a29bd3b5646628daad:1:rubino_verify:100",
+      "time": "2026-12-18T18:49:34+00:00",
+      "type": "progress",
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "job_id": "db8759a7478e52a29bd3b5646628daad",
+      "title": "دتس لپیس!!",
+      "stage": "rubino_verify",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3739,8 +3739,8 @@
       "job_id": "db8759a7478e52a29bd3b5646628daad",
       "title": "دتس لپیس!!",
       "stage": "rubino_verify",
-      "percent": 22,
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+      "percent": 100,
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3760,12 +3760,12 @@
           "updated_at": "2026-12-18T18:49:00+00:00"
         },
         "rubino_verify": {
-          "percent": 22,
-          "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-          "updated_at": "2026-12-18T18:49:25+00:00"
+          "percent": 100,
+          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+          "updated_at": "2026-12-18T18:49:34+00:00"
         }
       },
-      "updated_at": "2026-12-18T18:49:25+00:00"
+      "updated_at": "2026-12-18T18:49:34+00:00"
     }
   }
 }
