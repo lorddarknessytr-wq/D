@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T20:56:06+00:00",
+  "updated_at": "2026-12-18T20:56:23+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3516,7 +3516,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "119751b0fbed5d7a801d4bb0176d1e2a": {
-      "status": "publishing",
+      "status": "failed",
       "created_at": "2026-12-18T20:53:45+00:00",
       "event_key": "119751b0fbed5d7a801d4bb0176d1e2a",
       "account_id": "de74cf61db",
@@ -3525,7 +3525,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=UInB1MCEktE",
       "final_caption": "POV: When the Builder Forgets to Build in Time\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-18T20:55:29+00:00",
+      "updated_at": "2026-12-18T20:56:23+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/UInB1MCEktE.mp4",
@@ -3575,7 +3575,9 @@
       "publish_error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
       "publish_traceback": "Traceback (most recent call last):\n  File \"/app/rubino_bridge.py\", line 1227, in _publish\n    result = self.rubino.add_post(\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 212, in wrapper\n    return _run_sync(coro)\n           ^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 150, in _run_sync\n    return _sync_loop.run(coro)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 67, in run\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 456, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/app/maxrubika/rubino/add_post.py\", line 228, in add_post\n    return await self.request(\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/rubino/request.py\", line 130, in request\n    raise_exception(result.get('status_det'), result)\n  File \"/app/maxrubika/rubino/exceptions.py\", line 124, in raise_exception\n    raise exc_class(result)\nmaxrubika.rubino.exceptions.InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}\n",
       "publish_response_at": "2026-12-18T20:55:49+00:00",
-      "verification_last_check_epoch": 1797627366.1543841
+      "verification_last_check_epoch": 1797627366.1543841,
+      "error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
+      "publish_rejected": true
     }
   },
   "channels": {},
@@ -5181,8 +5183,10 @@
       "title": "POV: When the Builder Forgets to Build in Time",
       "caption_hash": "0b6a39285f98adce41cd83c711ea6f2085127637cc7d8a0da2fa179d5aad05f7",
       "sha256": "575a0692871e09dd70aec63c1bae52e152034690ac51017649d949b80c3ee308",
-      "status": "publishing",
-      "updated_at": "2026-12-18T20:55:29+00:00"
+      "status": "rejected",
+      "updated_at": "2026-12-18T20:56:23+00:00",
+      "rejected_at": "2026-12-18T20:56:23+00:00",
+      "error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}"
     }
   },
   "applied_recovery_actions": [
