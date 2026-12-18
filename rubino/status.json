@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T02:47:24+00:00",
+  "updated_at": "2026-12-18T02:48:24+00:00",
   "events": [
-    {
-      "id": "progress:1d1de71801f45fc3b8561665f4633e45:1:rubino_preflight:0",
-      "time": "2026-12-17T19:51:42+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "1d1de71801f45fc3b8561665f4633e45",
-      "title": "مگس دیگه اون مگس قبلی نمیشه!",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:1d1de71801f45fc3b8561665f4633e45:1:rubino_preflight:40",
       "time": "2026-12-17T19:51:55+00:00",
@@ -1779,6 +1767,18 @@
       "percent": 0,
       "attempt": 4,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:f6269021510f53b99fec8840b753ca2a:4:retry:0",
+      "time": "2026-12-18T02:48:24+00:00",
+      "type": "progress",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 480 ثانیه.",
+      "job_id": "f6269021510f53b99fec8840b753ca2a",
+      "title": "هیچوقت برای سگت در نساز!",
+      "stage": "retry",
+      "percent": 0,
+      "attempt": 4,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -3339,9 +3339,9 @@
     "f6269021510f53b99fec8840b753ca2a": {
       "job_id": "f6269021510f53b99fec8840b753ca2a",
       "title": "هیچوقت برای سگت در نساز!",
-      "stage": "rubino_upload",
+      "stage": "retry",
       "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 480 ثانیه.",
       "attempt": 4,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -3361,7 +3361,7 @@
           "updated_at": "2026-12-18T02:47:24+00:00"
         }
       },
-      "updated_at": "2026-12-18T02:47:24+00:00"
+      "updated_at": "2026-12-18T02:48:24+00:00"
     }
   }
 }
