@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T08:50:02+00:00",
+  "updated_at": "2026-12-18T09:49:31+00:00",
   "events": [
-    {
-      "id": "progress:f6269021510f53b99fec8840b753ca2a:8:rubino_preflight:100",
-      "time": "2026-12-18T03:46:02+00:00",
-      "type": "progress",
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "attempt": 8,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:f6269021510f53b99fec8840b753ca2a:8:rubino_upload:0",
       "time": "2026-12-18T03:46:11+00:00",
@@ -1848,6 +1836,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797587370",
+      "time": "2026-12-18T09:49:31+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
