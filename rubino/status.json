@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T14:30:20+00:00",
+  "updated_at": "2026-12-18T14:30:25+00:00",
   "events": [
-    {
-      "id": "e2d877325fe54c1b896c10334c9e9ef7",
-      "time": "2026-12-18T03:46:58+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!"
-    },
     {
       "id": "progress:f6269021510f53b99fec8840b753ca2a:9:runflare_download:100",
       "time": "2026-12-18T04:02:07+00:00",
@@ -1844,6 +1836,18 @@
       "percent": 3,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:f96896611e315931b59cb5c905c1685b:1:runflare_download:7",
+      "time": "2026-12-18T14:30:25+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 7%",
+      "job_id": "f96896611e315931b59cb5c905c1685b",
+      "title": "دارک و مگس و تاپ زندانی شدن!",
+      "stage": "runflare_download",
+      "percent": 7,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3590,18 +3594,18 @@
       "job_id": "f96896611e315931b59cb5c905c1685b",
       "title": "دارک و مگس و تاپ زندانی شدن!",
       "stage": "runflare_download",
-      "percent": 3,
-      "message": "دریافت فایل آماده از GitHub: 3%",
+      "percent": 7,
+      "message": "دریافت فایل آماده از GitHub: 7%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 3,
-          "message": "دریافت فایل آماده از GitHub: 3%",
-          "updated_at": "2026-12-18T14:30:20+00:00"
+          "percent": 7,
+          "message": "دریافت فایل آماده از GitHub: 7%",
+          "updated_at": "2026-12-18T14:30:25+00:00"
         }
       },
-      "updated_at": "2026-12-18T14:30:20+00:00"
+      "updated_at": "2026-12-18T14:30:25+00:00"
     }
   }
 }
