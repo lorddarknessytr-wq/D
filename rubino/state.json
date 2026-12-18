@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T20:55:29+00:00",
+  "updated_at": "2026-12-18T20:55:42+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3571,7 +3571,9 @@
       "verification_checks": 0,
       "verification_last_check": null,
       "preflight_completed_at": "2026-12-18T20:55:29+00:00",
-      "reservation_key": "topplayer_asli:UInB1MCEktE"
+      "reservation_key": "topplayer_asli:UInB1MCEktE",
+      "publish_error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
+      "publish_traceback": "Traceback (most recent call last):\n  File \"/app/rubino_bridge.py\", line 1227, in _publish\n    result = self.rubino.add_post(\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 212, in wrapper\n    return _run_sync(coro)\n           ^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 150, in _run_sync\n    return _sync_loop.run(coro)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 67, in run\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 456, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/app/maxrubika/rubino/add_post.py\", line 228, in add_post\n    return await self.request(\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/rubino/request.py\", line 130, in request\n    raise_exception(result.get('status_det'), result)\n  File \"/app/maxrubika/rubino/exceptions.py\", line 124, in raise_exception\n    raise exc_class(result)\nmaxrubika.rubino.exceptions.InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}\n"
     }
   },
   "channels": {},
