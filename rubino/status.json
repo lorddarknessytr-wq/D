@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T15:38:04+00:00",
+  "updated_at": "2026-12-18T15:38:09+00:00",
   "events": [
-    {
-      "id": "progress:115ff91610645b73ad4e1f3ba9acf4c6:1:runflare_download:99",
-      "time": "2026-12-18T06:40:28+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 99%",
-      "job_id": "115ff91610645b73ad4e1f3ba9acf4c6",
-      "title": "دارک عصبانی نشد☺️( واقعی! )",
-      "stage": "runflare_download",
-      "percent": 99,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:115ff91610645b73ad4e1f3ba9acf4c6:1:runflare_download:100",
       "time": "2026-12-18T06:40:33+00:00",
@@ -1860,6 +1848,17 @@
       "verified_item_id": "6b255321544a892edf6b7ee1",
       "verification_method": "profile_feed",
       "job_id": "60246067833a5d64af2c8ad47e33b9a7"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797608273",
+      "time": "2026-12-18T15:38:09+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-18 16:37 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797611873,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
