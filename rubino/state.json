@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T07:44:58+00:00",
+  "updated_at": "2026-12-18T07:45:06+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2948,7 +2948,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "28e2711140bd51b59ab9dc6b3a94beb4": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-18T07:42:13+00:00",
       "event_key": "28e2711140bd51b59ab9dc6b3a94beb4",
       "account_id": "de74cf61db",
@@ -2957,7 +2957,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=bopelBNd9BM",
       "final_caption": "دارک یکم عصبیه\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-18T07:44:25+00:00",
+      "updated_at": "2026-12-18T07:45:06+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/bopelBNd9BM.mp4",
@@ -3006,7 +3006,13 @@
       "reservation_key": "topplayer_asli:bopelBNd9BM",
       "publish_response_at": "2026-12-18T07:44:42+00:00",
       "verification_last_check_epoch": 1797579898.180946,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b24e469e4aa8a2a9d6b7f03",
+      "rubino_url": "https://rubika.ir/post/zhbupvgmsv",
+      "verified_after_response": true,
+      "verified_at": "2026-12-18T07:45:06+00:00",
+      "verified_item_id": "6b24e469e4aa8a2a9d6b7f03",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -3684,6 +3690,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/oiaOnWzEMt",
       "verified_at": "2026-12-18T06:41:42+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:bopelBNd9BM": {
+      "job_id": "28e2711140bd51b59ab9dc6b3a94beb4",
+      "verified_item_id": "6b24e469e4aa8a2a9d6b7f03",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/zhbupvgmsv",
+      "verified_at": "2026-12-18T07:45:06+00:00"
+    },
+    "topplayer_asli:bopelBNd9BM": {
+      "job_id": "28e2711140bd51b59ab9dc6b3a94beb4",
+      "verified_item_id": "6b24e469e4aa8a2a9d6b7f03",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/zhbupvgmsv",
+      "verified_at": "2026-12-18T07:45:06+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -4372,8 +4393,12 @@
       "title": "دارک یکم عصبیه",
       "caption_hash": "833fb43a80aa3281babfa55cb5d5712d7f6051bb522f1a27804ed3f81b7727df",
       "sha256": "9c22bbf62736006655a01b041666c49b52e8d4806984240922c63ac7e876e504",
-      "status": "publishing",
-      "updated_at": "2026-12-18T07:44:25+00:00"
+      "status": "published",
+      "updated_at": "2026-12-18T07:45:06+00:00",
+      "verified_item_id": "6b24e469e4aa8a2a9d6b7f03",
+      "rubino_url": "https://rubika.ir/post/zhbupvgmsv",
+      "publish_mode": "post",
+      "verified_at": "2026-12-18T07:45:06+00:00"
     }
   },
   "applied_recovery_actions": [
