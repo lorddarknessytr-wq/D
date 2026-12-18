@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T14:32:24+00:00",
+  "updated_at": "2026-12-18T14:32:36+00:00",
   "events": [
-    {
-      "id": "progress:f6269021510f53b99fec8840b753ca2a:11:complete:100",
-      "time": "2026-12-18T04:36:33+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 11,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "3e1f24bdf1855005b1324519728352b0",
       "time": "2026-12-18T04:36:38+00:00",
@@ -1856,6 +1844,18 @@
       "percent": 99,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:f96896611e315931b59cb5c905c1685b:1:rubino_preflight:0",
+      "time": "2026-12-18T14:32:36+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "f96896611e315931b59cb5c905c1685b",
+      "title": "دارک و مگس و تاپ زندانی شدن!",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3601,9 +3601,9 @@
     "f96896611e315931b59cb5c905c1685b": {
       "job_id": "f96896611e315931b59cb5c905c1685b",
       "title": "دارک و مگس و تاپ زندانی شدن!",
-      "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3611,9 +3611,14 @@
           "percent": 99,
           "message": "دریافت فایل آماده از GitHub: 99%",
           "updated_at": "2026-12-18T14:32:24+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-18T14:32:36+00:00"
         }
       },
-      "updated_at": "2026-12-18T14:32:24+00:00"
+      "updated_at": "2026-12-18T14:32:36+00:00"
     }
   }
 }
