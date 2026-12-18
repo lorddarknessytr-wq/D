@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T05:39:00+00:00",
+  "updated_at": "2026-12-18T05:39:11+00:00",
   "events": [
-    {
-      "id": "progress:30c213e65267538d83a4a71a77fb211d:8:rubino_upload:0",
-      "time": "2026-12-17T22:19:33+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "30c213e65267538d83a4a71a77fb211d",
-      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 8,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:30c213e65267538d83a4a71a77fb211d:8:retry:0",
       "time": "2026-12-17T22:32:48+00:00",
@@ -1779,6 +1767,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:85dc958bf6985e62b11eddad63601abe:1:rubino_verify:22",
+      "time": "2026-12-18T05:39:11+00:00",
+      "type": "progress",
+      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+      "job_id": "85dc958bf6985e62b11eddad63601abe",
+      "title": "هیچوقت با دارک شوخی نکن!",
+      "stage": "rubino_verify",
+      "percent": 22,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3377,8 +3377,8 @@
       "job_id": "85dc958bf6985e62b11eddad63601abe",
       "title": "هیچوقت با دارک شوخی نکن!",
       "stage": "rubino_verify",
-      "percent": 0,
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "percent": 22,
+      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3398,12 +3398,12 @@
           "updated_at": "2026-12-18T05:38:55+00:00"
         },
         "rubino_verify": {
-          "percent": 0,
-          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-          "updated_at": "2026-12-18T05:39:00+00:00"
+          "percent": 22,
+          "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+          "updated_at": "2026-12-18T05:39:11+00:00"
         }
       },
-      "updated_at": "2026-12-18T05:39:00+00:00"
+      "updated_at": "2026-12-18T05:39:11+00:00"
     }
   }
 }
