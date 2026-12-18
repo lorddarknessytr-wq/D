@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T15:34:18+00:00",
+  "updated_at": "2026-12-18T15:34:37+00:00",
   "events": [
-    {
-      "id": "progress:85dc958bf6985e62b11eddad63601abe:1:runflare_download:57",
-      "time": "2026-12-18T05:37:32+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 57%",
-      "job_id": "85dc958bf6985e62b11eddad63601abe",
-      "title": "هیچوقت با دارک شوخی نکن!",
-      "stage": "runflare_download",
-      "percent": 57,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:85dc958bf6985e62b11eddad63601abe:1:runflare_download:65",
       "time": "2026-12-18T05:37:37+00:00",
@@ -1856,6 +1844,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:60246067833a5d64af2c8ad47e33b9a7:1:runflare_download:0",
+      "time": "2026-12-18T15:34:37+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "60246067833a5d64af2c8ad47e33b9a7",
+      "title": "بلاکای ماینکرفت فقط مال دارکن!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3634,6 +3634,23 @@
         }
       },
       "updated_at": "2026-12-18T14:34:12+00:00"
+    },
+    "60246067833a5d64af2c8ad47e33b9a7": {
+      "job_id": "60246067833a5d64af2c8ad47e33b9a7",
+      "title": "بلاکای ماینکرفت فقط مال دارکن!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-18T15:34:37+00:00"
+        }
+      },
+      "updated_at": "2026-12-18T15:34:37+00:00"
     }
   }
 }
