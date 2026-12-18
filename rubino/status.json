@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T15:37:59+00:00",
+  "updated_at": "2026-12-18T15:38:04+00:00",
   "events": [
-    {
-      "id": "progress:115ff91610645b73ad4e1f3ba9acf4c6:1:runflare_download:86",
-      "time": "2026-12-18T06:40:23+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 86%",
-      "job_id": "115ff91610645b73ad4e1f3ba9acf4c6",
-      "title": "دارک عصبانی نشد☺️( واقعی! )",
-      "stage": "runflare_download",
-      "percent": 86,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:115ff91610645b73ad4e1f3ba9acf4c6:1:runflare_download:99",
       "time": "2026-12-18T06:40:28+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "fe142697bc2f50fb88856a3f7e818eed",
+      "time": "2026-12-18T15:38:04+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b255321544a892edf6b7ee1 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "بلاکای ماینکرفت فقط مال دارکن!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/MDO8mOimqZw.mp4",
+      "rubino_url": "https://rubika.ir/post/kCoTQDfTkQ",
+      "date": "2026-12-18T15:37:49+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=MDO8mOimqZw",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b255321544a892edf6b7ee1",
+      "youtube_id": "MDO8mOimqZw",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797611873,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b255321544a892edf6b7ee1",
+      "verification_method": "profile_feed",
+      "job_id": "60246067833a5d64af2c8ad47e33b9a7"
     }
   ],
   "progress": {
