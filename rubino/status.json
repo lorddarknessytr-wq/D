@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T15:36:21+00:00",
+  "updated_at": "2026-12-18T15:36:33+00:00",
   "events": [
-    {
-      "id": "4b94de2b7bb34ff9a08bd395f9b90de9",
-      "time": "2026-12-18T05:40:43+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-18 06:39 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797575968,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797575977",
       "time": "2026-12-18T06:39:38+00:00",
@@ -1842,6 +1829,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:60246067833a5d64af2c8ad47e33b9a7:1:rubino_preflight:40",
+      "time": "2026-12-18T15:36:33+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "60246067833a5d64af2c8ad47e33b9a7",
+      "title": "بلاکای ماینکرفت فقط مال دارکن!",
+      "stage": "rubino_preflight",
+      "percent": 40,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3625,8 +3624,8 @@
       "job_id": "60246067833a5d64af2c8ad47e33b9a7",
       "title": "بلاکای ماینکرفت فقط مال دارکن!",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3636,12 +3635,12 @@
           "updated_at": "2026-12-18T15:36:09+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-18T15:36:21+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-18T15:36:33+00:00"
         }
       },
-      "updated_at": "2026-12-18T15:36:21+00:00"
+      "updated_at": "2026-12-18T15:36:33+00:00"
     }
   }
 }
