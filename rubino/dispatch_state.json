@@ -1142,10 +1142,18 @@
       "last_video_timestamp": 1797335101,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797604163,
+      "last_successful_scan": 1797604174,
       "startup_scan_boot_id": "30f9b6d6fc004db2912e0b9d56a3c203",
       "seed_recovery_version": 3,
       "recent_videos": [
+        {
+          "id": "r5rw_q3NLuU",
+          "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌#shorts",
+          "upload_date": "",
+          "timestamp": null,
+          "url": "https://www.youtube.com/watch?v=r5rw_q3NLuU",
+          "job_id": "c1692c17ce425514befa3adf2aacc2ab"
+        },
         {
           "id": "GX77Pgq3YPI",
           "title": "درس زندگی ماینکرفت💔#shorts",
@@ -1158,5 +1166,5 @@
       "monitor_version": 1
     }
   },
-  "updated_at": "2026-12-18T14:29:32+00:00"
+  "updated_at": "2026-12-18T14:29:34+00:00"
 }
