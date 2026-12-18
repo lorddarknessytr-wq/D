@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T02:56:57+00:00",
+  "updated_at": "2026-12-18T02:57:39+00:00",
   "events": [
-    {
-      "id": "progress:1d1de71801f45fc3b8561665f4633e45:1:rubino_verify:100",
-      "time": "2026-12-17T19:53:12+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "1d1de71801f45fc3b8561665f4633e45",
-      "title": "مگس دیگه اون مگس قبلی نمیشه!",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:1d1de71801f45fc3b8561665f4633e45:1:complete:100",
       "time": "2026-12-17T19:53:25+00:00",
@@ -1775,6 +1763,18 @@
       "percent": 0,
       "attempt": 5,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:f6269021510f53b99fec8840b753ca2a:5:retry:0",
+      "time": "2026-12-18T02:57:39+00:00",
+      "type": "progress",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 900 ثانیه.",
+      "job_id": "f6269021510f53b99fec8840b753ca2a",
+      "title": "هیچوقت برای سگت در نساز!",
+      "stage": "retry",
+      "percent": 0,
+      "attempt": 5,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -3335,9 +3335,9 @@
     "f6269021510f53b99fec8840b753ca2a": {
       "job_id": "f6269021510f53b99fec8840b753ca2a",
       "title": "هیچوقت برای سگت در نساز!",
-      "stage": "rubino_upload",
+      "stage": "retry",
       "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 900 ثانیه.",
       "attempt": 5,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -3357,7 +3357,7 @@
           "updated_at": "2026-12-18T02:56:57+00:00"
         }
       },
-      "updated_at": "2026-12-18T02:56:57+00:00"
+      "updated_at": "2026-12-18T02:57:39+00:00"
     }
   }
 }
