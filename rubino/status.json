@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T06:42:01+00:00",
+  "updated_at": "2026-12-18T06:42:06+00:00",
   "events": [
-    {
-      "id": "progress:f6269021510f53b99fec8840b753ca2a:1:runflare_download:31",
-      "time": "2026-12-18T02:33:58+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 31%",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!",
-      "stage": "runflare_download",
-      "percent": 31,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:f6269021510f53b99fec8840b753ca2a:1:runflare_download:35",
       "time": "2026-12-18T02:34:04+00:00",
@@ -1783,6 +1771,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "3d44a5c736dc5c228ec0abf98e864d11",
+      "time": "2026-12-18T06:42:06+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b24d58de4aa8a2a9d6b7ef7 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "دارک عصبانی نشد☺️( واقعی! )",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/oGbVTpjeSNE.mp4",
+      "rubino_url": "https://rubika.ir/post/oiaOnWzEMt",
+      "date": "2026-12-18T06:41:52+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=oGbVTpjeSNE",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b24d58de4aa8a2a9d6b7ef7",
+      "youtube_id": "oGbVTpjeSNE",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797579716,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b24d58de4aa8a2a9d6b7ef7",
+      "verification_method": "profile_feed",
+      "job_id": "115ff91610645b73ad4e1f3ba9acf4c6"
     }
   ],
   "progress": {
