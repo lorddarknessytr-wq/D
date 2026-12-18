@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T18:45:45+00:00",
+  "updated_at": "2026-12-18T18:46:02+00:00",
   "events": [
-    {
-      "id": "progress:73b563857f62591db4796c6e7d9252cb:1:runflare_download:64",
-      "time": "2026-12-18T08:47:01+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 64%",
-      "job_id": "73b563857f62591db4796c6e7d9252cb",
-      "title": "مگس باهوش شد!",
-      "stage": "runflare_download",
-      "percent": 64,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:73b563857f62591db4796c6e7d9252cb:1:runflare_download:69",
       "time": "2026-12-18T08:47:06+00:00",
@@ -1856,6 +1844,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:db8759a7478e52a29bd3b5646628daad:1:runflare_download:0",
+      "time": "2026-12-18T18:46:02+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "db8759a7478e52a29bd3b5646628daad",
+      "title": "دتس لپیس!!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3745,6 +3745,23 @@
         }
       },
       "updated_at": "2026-12-18T17:45:29+00:00"
+    },
+    "db8759a7478e52a29bd3b5646628daad": {
+      "job_id": "db8759a7478e52a29bd3b5646628daad",
+      "title": "دتس لپیس!!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-18T18:46:02+00:00"
+        }
+      },
+      "updated_at": "2026-12-18T18:46:02+00:00"
     }
   }
 }
