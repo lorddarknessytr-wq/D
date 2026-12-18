@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T17:43:04+00:00",
+  "updated_at": "2026-12-18T17:43:10+00:00",
   "events": [
-    {
-      "id": "progress:28e2711140bd51b59ab9dc6b3a94beb4:1:complete:100",
-      "time": "2026-12-18T07:45:25+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "28e2711140bd51b59ab9dc6b3a94beb4",
-      "title": "دارک یکم عصبیه",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "f6e4a6a6c9405c32b4866b164d82120d",
       "time": "2026-12-18T07:45:30+00:00",
@@ -1854,6 +1842,18 @@
       "title": "خفن ترین ویدیو تاریخ 👍",
       "stage": "runflare_download",
       "percent": 70,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:5f66c9f93a6258058bdbbe5d0ded5f0d:1:runflare_download:78",
+      "time": "2026-12-18T17:43:10+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 78%",
+      "job_id": "5f66c9f93a6258058bdbbe5d0ded5f0d",
+      "title": "خفن ترین ویدیو تاریخ 👍",
+      "stage": "runflare_download",
+      "percent": 78,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3713,18 +3713,18 @@
       "job_id": "5f66c9f93a6258058bdbbe5d0ded5f0d",
       "title": "خفن ترین ویدیو تاریخ 👍",
       "stage": "runflare_download",
-      "percent": 70,
-      "message": "دریافت فایل آماده از GitHub: 70%",
+      "percent": 78,
+      "message": "دریافت فایل آماده از GitHub: 78%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 70,
-          "message": "دریافت فایل آماده از GitHub: 70%",
-          "updated_at": "2026-12-18T17:43:04+00:00"
+          "percent": 78,
+          "message": "دریافت فایل آماده از GitHub: 78%",
+          "updated_at": "2026-12-18T17:43:10+00:00"
         }
       },
-      "updated_at": "2026-12-18T17:43:04+00:00"
+      "updated_at": "2026-12-18T17:43:10+00:00"
     }
   }
 }
