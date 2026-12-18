@@ -4,7 +4,7 @@
     "de74cf61db:UCkRv4SHQcv5O5pAxiN8s0hw": {
       "last_video_id": "X-lq--vpzaQ",
       "seed_video_id": "HI5sw_MYh1o",
-      "last_scan": 1797574073,
+      "last_scan": 1797574382,
       "warned_seed_missing": true,
       "pending_videos": [],
       "seed_upload_timestamp": 1779974705,
@@ -1158,5 +1158,5 @@
       "monitor_version": 1
     }
   },
-  "updated_at": "2026-12-18T06:12:20+00:00"
+  "updated_at": "2026-12-18T06:13:22+00:00"
 }
