@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T08:49:18+00:00",
+  "updated_at": "2026-12-18T08:49:23+00:00",
   "events": [
-    {
-      "id": "progress:f6269021510f53b99fec8840b753ca2a:8:runflare_download:100",
-      "time": "2026-12-18T03:45:38+00:00",
-      "type": "progress",
-      "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "attempt": 8,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:f6269021510f53b99fec8840b753ca2a:8:rubino_preflight:0",
       "time": "2026-12-18T03:45:51+00:00",
@@ -1833,6 +1821,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "709859e77f8e54f5b7a7353f60efe833",
+      "time": "2026-12-18T08:49:23+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b24f361e4aa8a2a9d6b7f1a قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "مگس باهوش شد!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/7ugoJ3pzFyA.mp4",
+      "rubino_url": "https://rubika.ir/post/UTdTdzmUMv",
+      "date": "2026-12-18T08:49:08+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=7ugoJ3pzFyA",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b24f361e4aa8a2a9d6b7f1a",
+      "youtube_id": "7ugoJ3pzFyA",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797587352,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b24f361e4aa8a2a9d6b7f1a",
+      "verification_method": "profile_feed",
+      "job_id": "73b563857f62591db4796c6e7d9252cb"
     }
   ],
   "progress": {
