@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T20:53:55+00:00",
+  "updated_at": "2026-12-18T20:54:03+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797604447",
-      "time": "2026-12-18T14:34:22+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-18 15:34 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797608047,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "bb56db81f2c94257960e3df6d881227d",
       "time": "2026-12-18T14:34:56+00:00",
@@ -1850,6 +1839,18 @@
       "title": "POV: When the Builder Forgets to Build in Time",
       "stage": "runflare_download",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:119751b0fbed5d7a801d4bb0176d1e2a:1:runflare_download:11",
+      "time": "2026-12-18T20:54:03+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 11%",
+      "job_id": "119751b0fbed5d7a801d4bb0176d1e2a",
+      "title": "POV: When the Builder Forgets to Build in Time",
+      "stage": "runflare_download",
+      "percent": 11,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3820,18 +3821,18 @@
       "job_id": "119751b0fbed5d7a801d4bb0176d1e2a",
       "title": "POV: When the Builder Forgets to Build in Time",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 11,
+      "message": "دریافت فایل آماده از GitHub: 11%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-18T20:53:55+00:00"
+          "percent": 11,
+          "message": "دریافت فایل آماده از GitHub: 11%",
+          "updated_at": "2026-12-18T20:54:03+00:00"
         }
       },
-      "updated_at": "2026-12-18T20:53:55+00:00"
+      "updated_at": "2026-12-18T20:54:03+00:00"
     }
   }
 }
