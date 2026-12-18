@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T02:57:44+00:00",
+  "updated_at": "2026-12-18T03:12:49+00:00",
   "events": [
-    {
-      "id": "1f5339676f2e5360a6e15bc8fc06aae2",
-      "time": "2026-12-17T19:53:31+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b243d84544a892edf6b7e8d قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "مگس دیگه اون مگس قبلی نمیشه!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/cZD9jIbUHPw.mp4",
-      "rubino_url": "https://rubika.ir/post/kFByfkcPtS",
-      "date": "2026-12-17T19:53:16+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=cZD9jIbUHPw",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b243d84544a892edf6b7e8d",
-      "youtube_id": "cZD9jIbUHPw",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797540800,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b243d84544a892edf6b7e8d",
-      "verification_method": "profile_feed",
-      "job_id": "1d1de71801f45fc3b8561665f4633e45"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797537200",
       "time": "2026-12-17T19:53:36+00:00",
@@ -1771,6 +1744,18 @@
       "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
       "job_id": "f6269021510f53b99fec8840b753ca2a",
       "title": "هیچوقت برای سگت در نساز!"
+    },
+    {
+      "id": "progress:f6269021510f53b99fec8840b753ca2a:6:runflare_download:100",
+      "time": "2026-12-18T03:12:48+00:00",
+      "type": "progress",
+      "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
+      "job_id": "f6269021510f53b99fec8840b753ca2a",
+      "title": "هیچوقت برای سگت در نساز!",
+      "stage": "runflare_download",
+      "percent": 100,
+      "attempt": 6,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -3331,29 +3316,19 @@
     "f6269021510f53b99fec8840b753ca2a": {
       "job_id": "f6269021510f53b99fec8840b753ca2a",
       "title": "هیچوقت برای سگت در نساز!",
-      "stage": "retry",
-      "percent": 0,
-      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 900 ثانیه.",
-      "attempt": 5,
+      "stage": "runflare_download",
+      "percent": 100,
+      "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
+      "attempt": 6,
       "retry_from": "rubino_preflight",
       "stages": {
         "runflare_download": {
           "percent": 100,
           "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
-          "updated_at": "2026-12-18T02:56:28+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-18T02:56:48+00:00"
-        },
-        "rubino_upload": {
-          "percent": 0,
-          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-          "updated_at": "2026-12-18T02:56:57+00:00"
+          "updated_at": "2026-12-18T03:12:48+00:00"
         }
       },
-      "updated_at": "2026-12-18T02:57:39+00:00"
+      "updated_at": "2026-12-18T03:12:48+00:00"
     }
   }
 }
