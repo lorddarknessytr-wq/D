@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T04:36:33+00:00",
+  "updated_at": "2026-12-18T04:36:38+00:00",
   "events": [
-    {
-      "id": "7936a3324c394b30810b5e382e45b5d1",
-      "time": "2026-12-17T21:08:10+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 480 ثانیه دیگر انجام می‌شود.",
-      "job_id": "30c213e65267538d83a4a71a77fb211d",
-      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!"
-    },
     {
       "id": "progress:30c213e65267538d83a4a71a77fb211d:5:runflare_download:100",
       "time": "2026-12-17T21:16:13+00:00",
@@ -1752,6 +1744,33 @@
       "percent": 100,
       "attempt": 11,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "3e1f24bdf1855005b1324519728352b0",
+      "time": "2026-12-18T04:36:38+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b24b826facb5c78ec6b7d7c قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "هیچوقت برای سگت در نساز!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/8aXudP5jIoQ.mp4",
+      "rubino_url": "https://rubika.ir/post/CaNxnDLZiP",
+      "date": "2026-12-18T04:36:24+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=8aXudP5jIoQ",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b24b826facb5c78ec6b7d7c",
+      "youtube_id": "8aXudP5jIoQ",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797572188,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b24b826facb5c78ec6b7d7c",
+      "verification_method": "profile_feed",
+      "job_id": "f6269021510f53b99fec8840b753ca2a"
     }
   ],
   "progress": {
