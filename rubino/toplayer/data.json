@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-18T06:42:03+00:00",
+  "updated_at": "2026-12-18T07:48:30+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -1172,6 +1172,32 @@
       "size_bytes": 17156545,
       "sha256": "9c22bbf62736006655a01b041666c49b52e8d4806984240922c63ac7e876e504",
       "job_id": "28e2711140bd51b59ab9dc6b3a94beb4"
+    },
+    {
+      "youtube_id": "7ugoJ3pzFyA",
+      "file": "downloads/rubino/toplayer/7ugoJ3pzFyA.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/7ugoJ3pzFyA.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/7ugoJ3pzFyA.mp4",
+      "title": "مگس باهوش شد!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "مگس باهوش شد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-18T07:48:30+00:00",
+      "upload_date": "20260902",
+      "upload_timestamp": 1788345934,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=7ugoJ3pzFyA",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 37,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 21237840,
+      "sha256": "fa29198bd60eb8d1462c48185ab4e27bc48f8dbedcb1934fa62263c246b646f3",
+      "job_id": "73b563857f62591db4796c6e7d9252cb"
     }
   ]
 }
