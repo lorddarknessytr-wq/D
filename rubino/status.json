@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T15:36:04+00:00",
+  "updated_at": "2026-12-18T15:36:09+00:00",
   "events": [
-    {
-      "id": "f72164cfd65a527b80e5d674fd027555",
-      "time": "2026-12-18T05:40:04+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b24c6eae4aa8a2a9d6b7ee8 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "هیچوقت با دارک شوخی نکن!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/qC803Kkkw9c.mp4",
-      "rubino_url": "https://rubika.ir/post/lhYvpGksOX",
-      "date": "2026-12-18T05:39:24+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=qC803Kkkw9c",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b24c6eae4aa8a2a9d6b7ee8",
-      "youtube_id": "qC803Kkkw9c",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797575968,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b24c6eae4aa8a2a9d6b7ee8",
-      "verification_method": "profile_feed",
-      "job_id": "85dc958bf6985e62b11eddad63601abe"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797572368",
       "time": "2026-12-18T05:40:09+00:00",
@@ -1856,6 +1829,18 @@
       "percent": 93,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:60246067833a5d64af2c8ad47e33b9a7:1:runflare_download:99",
+      "time": "2026-12-18T15:36:09+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 99%",
+      "job_id": "60246067833a5d64af2c8ad47e33b9a7",
+      "title": "بلاکای ماینکرفت فقط مال دارکن!",
+      "stage": "runflare_download",
+      "percent": 99,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3639,18 +3624,18 @@
       "job_id": "60246067833a5d64af2c8ad47e33b9a7",
       "title": "بلاکای ماینکرفت فقط مال دارکن!",
       "stage": "runflare_download",
-      "percent": 93,
-      "message": "دریافت فایل آماده از GitHub: 93%",
+      "percent": 99,
+      "message": "دریافت فایل آماده از GitHub: 99%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 93,
-          "message": "دریافت فایل آماده از GitHub: 93%",
-          "updated_at": "2026-12-18T15:36:04+00:00"
+          "percent": 99,
+          "message": "دریافت فایل آماده از GitHub: 99%",
+          "updated_at": "2026-12-18T15:36:09+00:00"
         }
       },
-      "updated_at": "2026-12-18T15:36:04+00:00"
+      "updated_at": "2026-12-18T15:36:09+00:00"
     }
   }
 }
