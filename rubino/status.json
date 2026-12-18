@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T07:45:12+00:00",
+  "updated_at": "2026-12-18T07:45:26+00:00",
   "events": [
-    {
-      "id": "progress:f6269021510f53b99fec8840b753ca2a:2:retry:0",
-      "time": "2026-12-18T02:39:31+00:00",
-      "type": "progress",
-      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 120 ثانیه.",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!",
-      "stage": "retry",
-      "percent": 0,
-      "attempt": 2,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "e6cf463a8a18420695368e65b4b4139a",
       "time": "2026-12-18T02:39:36+00:00",
@@ -1798,6 +1786,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:28e2711140bd51b59ab9dc6b3a94beb4:1:complete:100",
+      "time": "2026-12-18T07:45:25+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "28e2711140bd51b59ab9dc6b3a94beb4",
+      "title": "دارک یکم عصبیه",
+      "stage": "complete",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3469,9 +3469,9 @@
     "28e2711140bd51b59ab9dc6b3a94beb4": {
       "job_id": "28e2711140bd51b59ab9dc6b3a94beb4",
       "title": "دارک یکم عصبیه",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3494,9 +3494,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-18T07:45:12+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-18T07:45:25+00:00"
         }
       },
-      "updated_at": "2026-12-18T07:45:12+00:00"
+      "updated_at": "2026-12-18T07:45:25+00:00"
     }
   }
 }
