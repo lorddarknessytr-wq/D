@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T15:34:49+00:00",
+  "updated_at": "2026-12-18T15:34:54+00:00",
   "events": [
-    {
-      "id": "progress:85dc958bf6985e62b11eddad63601abe:1:runflare_download:79",
-      "time": "2026-12-18T05:37:47+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 79%",
-      "job_id": "85dc958bf6985e62b11eddad63601abe",
-      "title": "هیچوقت با دارک شوخی نکن!",
-      "stage": "runflare_download",
-      "percent": 79,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:85dc958bf6985e62b11eddad63601abe:1:runflare_download:86",
       "time": "2026-12-18T05:37:52+00:00",
@@ -1856,6 +1844,18 @@
       "percent": 11,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:60246067833a5d64af2c8ad47e33b9a7:1:runflare_download:17",
+      "time": "2026-12-18T15:34:54+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 17%",
+      "job_id": "60246067833a5d64af2c8ad47e33b9a7",
+      "title": "بلاکای ماینکرفت فقط مال دارکن!",
+      "stage": "runflare_download",
+      "percent": 17,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3639,18 +3639,18 @@
       "job_id": "60246067833a5d64af2c8ad47e33b9a7",
       "title": "بلاکای ماینکرفت فقط مال دارکن!",
       "stage": "runflare_download",
-      "percent": 11,
-      "message": "دریافت فایل آماده از GitHub: 11%",
+      "percent": 17,
+      "message": "دریافت فایل آماده از GitHub: 17%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 11,
-          "message": "دریافت فایل آماده از GitHub: 11%",
-          "updated_at": "2026-12-18T15:34:49+00:00"
+          "percent": 17,
+          "message": "دریافت فایل آماده از GitHub: 17%",
+          "updated_at": "2026-12-18T15:34:54+00:00"
         }
       },
-      "updated_at": "2026-12-18T15:34:49+00:00"
+      "updated_at": "2026-12-18T15:34:54+00:00"
     }
   }
 }
