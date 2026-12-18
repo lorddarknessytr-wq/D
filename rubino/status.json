@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T03:14:09+00:00",
+  "updated_at": "2026-12-18T03:29:13+00:00",
   "events": [
-    {
-      "id": "progress:30c213e65267538d83a4a71a77fb211d:1:runflare_download:23",
-      "time": "2026-12-17T20:54:00+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 23%",
-      "job_id": "30c213e65267538d83a4a71a77fb211d",
-      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "runflare_download",
-      "percent": 23,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:30c213e65267538d83a4a71a77fb211d:1:runflare_download:30",
       "time": "2026-12-17T20:54:05+00:00",
@@ -1756,6 +1744,18 @@
       "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
       "job_id": "f6269021510f53b99fec8840b753ca2a",
       "title": "هیچوقت برای سگت در نساز!"
+    },
+    {
+      "id": "progress:f6269021510f53b99fec8840b753ca2a:7:runflare_download:100",
+      "time": "2026-12-18T03:29:13+00:00",
+      "type": "progress",
+      "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
+      "job_id": "f6269021510f53b99fec8840b753ca2a",
+      "title": "هیچوقت برای سگت در نساز!",
+      "stage": "runflare_download",
+      "percent": 100,
+      "attempt": 7,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -3316,29 +3316,19 @@
     "f6269021510f53b99fec8840b753ca2a": {
       "job_id": "f6269021510f53b99fec8840b753ca2a",
       "title": "هیچوقت برای سگت در نساز!",
-      "stage": "retry",
-      "percent": 0,
-      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 900 ثانیه.",
-      "attempt": 6,
+      "stage": "runflare_download",
+      "percent": 100,
+      "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
+      "attempt": 7,
       "retry_from": "rubino_preflight",
       "stages": {
         "runflare_download": {
           "percent": 100,
           "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
-          "updated_at": "2026-12-18T03:12:48+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-18T03:13:09+00:00"
-        },
-        "rubino_upload": {
-          "percent": 0,
-          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-          "updated_at": "2026-12-18T03:13:17+00:00"
+          "updated_at": "2026-12-18T03:29:13+00:00"
         }
       },
-      "updated_at": "2026-12-18T03:14:04+00:00"
+      "updated_at": "2026-12-18T03:29:13+00:00"
     }
   }
 }
