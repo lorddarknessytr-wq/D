@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T03:46:11+00:00",
+  "updated_at": "2026-12-18T03:46:53+00:00",
   "events": [
-    {
-      "id": "progress:30c213e65267538d83a4a71a77fb211d:1:rubino_preflight:0",
-      "time": "2026-12-17T20:55:14+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "30c213e65267538d83a4a71a77fb211d",
-      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:30c213e65267538d83a4a71a77fb211d:1:rubino_preflight:40",
       "time": "2026-12-17T20:55:28+00:00",
@@ -1752,6 +1740,18 @@
       "percent": 0,
       "attempt": 8,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "progress:f6269021510f53b99fec8840b753ca2a:8:retry:0",
+      "time": "2026-12-18T03:46:53+00:00",
+      "type": "progress",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 900 ثانیه.",
+      "job_id": "f6269021510f53b99fec8840b753ca2a",
+      "title": "هیچوقت برای سگت در نساز!",
+      "stage": "retry",
+      "percent": 0,
+      "attempt": 8,
+      "retry_from": "rubino_preflight"
     }
   ],
   "progress": {
@@ -3312,9 +3312,9 @@
     "f6269021510f53b99fec8840b753ca2a": {
       "job_id": "f6269021510f53b99fec8840b753ca2a",
       "title": "هیچوقت برای سگت در نساز!",
-      "stage": "rubino_upload",
+      "stage": "retry",
       "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 900 ثانیه.",
       "attempt": 8,
       "retry_from": "rubino_preflight",
       "stages": {
@@ -3334,7 +3334,7 @@
           "updated_at": "2026-12-18T03:46:11+00:00"
         }
       },
-      "updated_at": "2026-12-18T03:46:11+00:00"
+      "updated_at": "2026-12-18T03:46:53+00:00"
     }
   }
 }
