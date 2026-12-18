@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T14:30:35+00:00",
+  "updated_at": "2026-12-18T14:30:41+00:00",
   "events": [
-    {
-      "id": "progress:f6269021510f53b99fec8840b753ca2a:9:rubino_preflight:40",
-      "time": "2026-12-18T04:02:21+00:00",
-      "type": "progress",
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!",
-      "stage": "rubino_preflight",
-      "percent": 40,
-      "attempt": 9,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:f6269021510f53b99fec8840b753ca2a:9:rubino_preflight:100",
       "time": "2026-12-18T04:02:28+00:00",
@@ -1848,6 +1836,18 @@
       "percent": 15,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:f96896611e315931b59cb5c905c1685b:1:runflare_download:19",
+      "time": "2026-12-18T14:30:41+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 19%",
+      "job_id": "f96896611e315931b59cb5c905c1685b",
+      "title": "دارک و مگس و تاپ زندانی شدن!",
+      "stage": "runflare_download",
+      "percent": 19,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3594,18 +3594,18 @@
       "job_id": "f96896611e315931b59cb5c905c1685b",
       "title": "دارک و مگس و تاپ زندانی شدن!",
       "stage": "runflare_download",
-      "percent": 15,
-      "message": "دریافت فایل آماده از GitHub: 15%",
+      "percent": 19,
+      "message": "دریافت فایل آماده از GitHub: 19%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 15,
-          "message": "دریافت فایل آماده از GitHub: 15%",
-          "updated_at": "2026-12-18T14:30:35+00:00"
+          "percent": 19,
+          "message": "دریافت فایل آماده از GitHub: 19%",
+          "updated_at": "2026-12-18T14:30:41+00:00"
         }
       },
-      "updated_at": "2026-12-18T14:30:35+00:00"
+      "updated_at": "2026-12-18T14:30:41+00:00"
     }
   }
 }
