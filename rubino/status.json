@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T05:37:27+00:00",
+  "updated_at": "2026-12-18T05:37:32+00:00",
   "events": [
-    {
-      "id": "progress:30c213e65267538d83a4a71a77fb211d:6:rubino_upload:0",
-      "time": "2026-12-17T21:35:59+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "30c213e65267538d83a4a71a77fb211d",
-      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 6,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:30c213e65267538d83a4a71a77fb211d:6:retry:0",
       "time": "2026-12-17T21:36:37+00:00",
@@ -1771,6 +1759,18 @@
       "percent": 50,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:85dc958bf6985e62b11eddad63601abe:1:runflare_download:57",
+      "time": "2026-12-18T05:37:32+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 57%",
+      "job_id": "85dc958bf6985e62b11eddad63601abe",
+      "title": "هیچوقت با دارک شوخی نکن!",
+      "stage": "runflare_download",
+      "percent": 57,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3369,18 +3369,18 @@
       "job_id": "85dc958bf6985e62b11eddad63601abe",
       "title": "هیچوقت با دارک شوخی نکن!",
       "stage": "runflare_download",
-      "percent": 50,
-      "message": "دریافت فایل آماده از GitHub: 50%",
+      "percent": 57,
+      "message": "دریافت فایل آماده از GitHub: 57%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 50,
-          "message": "دریافت فایل آماده از GitHub: 50%",
-          "updated_at": "2026-12-18T05:37:27+00:00"
+          "percent": 57,
+          "message": "دریافت فایل آماده از GitHub: 57%",
+          "updated_at": "2026-12-18T05:37:32+00:00"
         }
       },
-      "updated_at": "2026-12-18T05:37:27+00:00"
+      "updated_at": "2026-12-18T05:37:32+00:00"
     }
   }
 }
