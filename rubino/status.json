@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T20:53:36+00:00",
+  "updated_at": "2026-12-18T20:53:55+00:00",
   "events": [
-    {
-      "id": "fc0cc30a23f05134b9752de34b8a693b",
-      "time": "2026-12-18T14:34:17+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b254430e4aa8a2a9d6b7f40 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "دارک و مگس و تاپ زندانی شدن!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/F93ydVU6-AE.mp4",
-      "rubino_url": "https://rubika.ir/post/rTmjSXFqyh",
-      "date": "2026-12-18T14:34:03+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=F93ydVU6-AE",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b254430e4aa8a2a9d6b7f40",
-      "youtube_id": "F93ydVU6-AE",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797608047,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b254430e4aa8a2a9d6b7f40",
-      "verification_method": "profile_feed",
-      "job_id": "f96896611e315931b59cb5c905c1685b"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797604447",
       "time": "2026-12-18T14:34:22+00:00",
@@ -1867,6 +1840,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:119751b0fbed5d7a801d4bb0176d1e2a:1:runflare_download:0",
+      "time": "2026-12-18T20:53:55+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "119751b0fbed5d7a801d4bb0176d1e2a",
+      "title": "POV: When the Builder Forgets to Build in Time",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3830,6 +3815,23 @@
         }
       },
       "updated_at": "2026-12-18T19:53:19+00:00"
+    },
+    "119751b0fbed5d7a801d4bb0176d1e2a": {
+      "job_id": "119751b0fbed5d7a801d4bb0176d1e2a",
+      "title": "POV: When the Builder Forgets to Build in Time",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-18T20:53:55+00:00"
+        }
+      },
+      "updated_at": "2026-12-18T20:53:55+00:00"
     }
   }
 }
