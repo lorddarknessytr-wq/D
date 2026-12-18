@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T09:49:31+00:00",
+  "updated_at": "2026-12-18T14:30:12+00:00",
   "events": [
-    {
-      "id": "progress:f6269021510f53b99fec8840b753ca2a:8:rubino_upload:0",
-      "time": "2026-12-18T03:46:11+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 8,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:f6269021510f53b99fec8840b753ca2a:8:retry:0",
       "time": "2026-12-18T03:46:53+00:00",
@@ -1844,6 +1832,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:f96896611e315931b59cb5c905c1685b:1:runflare_download:0",
+      "time": "2026-12-18T14:30:12+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "f96896611e315931b59cb5c905c1685b",
+      "title": "دارک و مگس و تاپ زندانی شدن!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3585,6 +3585,23 @@
         }
       },
       "updated_at": "2026-12-18T08:49:18+00:00"
+    },
+    "f96896611e315931b59cb5c905c1685b": {
+      "job_id": "f96896611e315931b59cb5c905c1685b",
+      "title": "دارک و مگس و تاپ زندانی شدن!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-18T14:30:12+00:00"
+        }
+      },
+      "updated_at": "2026-12-18T14:30:12+00:00"
     }
   }
 }
