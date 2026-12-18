@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T14:30:52+00:00",
+  "updated_at": "2026-12-18T14:30:57+00:00",
   "events": [
-    {
-      "id": "progress:f6269021510f53b99fec8840b753ca2a:9:retry:0",
-      "time": "2026-12-18T04:03:21+00:00",
-      "type": "progress",
-      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز انتشار شروع نشده است. تلاش دوباره در 900 ثانیه.",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!",
-      "stage": "retry",
-      "percent": 0,
-      "attempt": 9,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "8a62469814d74b248de1591d235963e0",
       "time": "2026-12-18T04:03:25+00:00",
@@ -1848,6 +1836,18 @@
       "percent": 27,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:f96896611e315931b59cb5c905c1685b:1:runflare_download:31",
+      "time": "2026-12-18T14:30:57+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 31%",
+      "job_id": "f96896611e315931b59cb5c905c1685b",
+      "title": "دارک و مگس و تاپ زندانی شدن!",
+      "stage": "runflare_download",
+      "percent": 31,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3594,18 +3594,18 @@
       "job_id": "f96896611e315931b59cb5c905c1685b",
       "title": "دارک و مگس و تاپ زندانی شدن!",
       "stage": "runflare_download",
-      "percent": 27,
-      "message": "دریافت فایل آماده از GitHub: 27%",
+      "percent": 31,
+      "message": "دریافت فایل آماده از GitHub: 31%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 27,
-          "message": "دریافت فایل آماده از GitHub: 27%",
-          "updated_at": "2026-12-18T14:30:52+00:00"
+          "percent": 31,
+          "message": "دریافت فایل آماده از GitHub: 31%",
+          "updated_at": "2026-12-18T14:30:57+00:00"
         }
       },
-      "updated_at": "2026-12-18T14:30:52+00:00"
+      "updated_at": "2026-12-18T14:30:57+00:00"
     }
   }
 }
