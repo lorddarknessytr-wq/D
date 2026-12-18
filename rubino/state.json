@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T02:56:32+00:00",
+  "updated_at": "2026-12-18T02:56:52+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2730,7 +2730,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "f6269021510f53b99fec8840b753ca2a": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-18T02:33:08+00:00",
       "event_key": "f6269021510f53b99fec8840b753ca2a",
       "account_id": "de74cf61db",
@@ -2739,7 +2739,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=8aXudP5jIoQ",
       "final_caption": "هیچوقت برای سگت در نساز!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-18T02:56:22+00:00",
+      "updated_at": "2026-12-18T02:56:52+00:00",
       "runflare_attempts": 5,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/8aXudP5jIoQ.mp4",
@@ -2780,11 +2780,11 @@
         "6b2468b7544a892edf6b7ea2"
       ],
       "preflight_story_ids": [],
-      "publish_started_at": "2026-12-18T02:47:19+00:00",
-      "publish_started_epoch": 1797562039.5605192,
+      "publish_started_at": "2026-12-18T02:56:52+00:00",
+      "publish_started_epoch": 1797562612.156663,
       "verification_checks": 0,
       "verification_last_check": null,
-      "preflight_completed_at": "2026-12-18T02:47:19+00:00",
+      "preflight_completed_at": "2026-12-18T02:56:52+00:00",
       "reservation_key": "topplayer_asli:8aXudP5jIoQ",
       "publish_error": "UploadFailed: Rubino upload part 1/1 failed (Picture); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}",
       "publish_traceback": "Traceback (most recent call last):\n  File \"/app/rubino_bridge.py\", line 1227, in _publish\n    result = self.rubino.add_post(\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 212, in wrapper\n    return _run_sync(coro)\n           ^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 150, in _run_sync\n    return _sync_loop.run(coro)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 67, in run\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 456, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/app/maxrubika/rubino/add_post.py\", line 169, in add_post\n    cover_upload = await self.upload_file(thumbnail_file, 'Picture', my_profile=my_profile)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/rubino/upload_file.py\", line 129, in upload_file\n    raise UploadFailed(\nmaxrubika.rubino.upload_file.UploadFailed: Rubino upload part 1/1 failed (Picture); last server reply: {'status': 'ERROR_TRY_AGAIN', 'status_det': 'SERVER_ERROR', 'dev_message': '1: The media is write protected.\\r\\n', 'user_messsage': '', 'data': None, 'data_enc': None}\n",
@@ -4057,6 +4057,17 @@
       "rubino_url": "https://rubika.ir/post/fQafgPBWMW",
       "publish_mode": "post",
       "verified_at": "2026-12-17T22:57:19+00:00"
+    },
+    "topplayer_asli:8aXudP5jIoQ": {
+      "job_id": "f6269021510f53b99fec8840b753ca2a",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "8aXudP5jIoQ",
+      "title": "هیچوقت برای سگت در نساز!",
+      "caption_hash": "64a9485b0ff5c901fb982d07eed1c3867abd394ebf938d47404a144677907110",
+      "sha256": "3ebf2b782790a6c3ad9e9c329097931f7301f064c0b5d5cb936a6ce6ad231eaa",
+      "status": "publishing",
+      "updated_at": "2026-12-18T02:56:52+00:00"
     }
   },
   "applied_recovery_actions": [
