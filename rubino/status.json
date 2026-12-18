@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T16:39:00+00:00",
+  "updated_at": "2026-12-18T16:39:05+00:00",
   "events": [
-    {
-      "id": "progress:115ff91610645b73ad4e1f3ba9acf4c6:1:complete:100",
-      "time": "2026-12-18T06:42:01+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "115ff91610645b73ad4e1f3ba9acf4c6",
-      "title": "دارک عصبانی نشد☺️( واقعی! )",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "3d44a5c736dc5c228ec0abf98e864d11",
       "time": "2026-12-18T06:42:06+00:00",
@@ -1856,6 +1844,18 @@
       "percent": 44,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:39ac33972757542388e41220b2afb829:1:runflare_download:52",
+      "time": "2026-12-18T16:39:05+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 52%",
+      "job_id": "39ac33972757542388e41220b2afb829",
+      "title": "دارک غار نشین شد!",
+      "stage": "runflare_download",
+      "percent": 52,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3676,18 +3676,18 @@
       "job_id": "39ac33972757542388e41220b2afb829",
       "title": "دارک غار نشین شد!",
       "stage": "runflare_download",
-      "percent": 44,
-      "message": "دریافت فایل آماده از GitHub: 44%",
+      "percent": 52,
+      "message": "دریافت فایل آماده از GitHub: 52%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 44,
-          "message": "دریافت فایل آماده از GitHub: 44%",
-          "updated_at": "2026-12-18T16:38:59+00:00"
+          "percent": 52,
+          "message": "دریافت فایل آماده از GitHub: 52%",
+          "updated_at": "2026-12-18T16:39:05+00:00"
         }
       },
-      "updated_at": "2026-12-18T16:38:59+00:00"
+      "updated_at": "2026-12-18T16:39:05+00:00"
     }
   }
 }
