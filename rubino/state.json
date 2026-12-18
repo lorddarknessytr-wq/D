@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T19:49:55+00:00",
+  "updated_at": "2026-12-18T19:50:04+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3443,6 +3443,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "34e13b0ccc145f1fa07a14d5b61bf855": {
+      "status": "downloading",
+      "created_at": "2026-12-18T19:49:59+00:00",
+      "event_key": "34e13b0ccc145f1fa07a14d5b61bf855",
+      "account_id": "de74cf61db",
+      "youtube_id": "NF1VD7skqYo",
+      "title": "Find 50 living blocks",
+      "youtube_url": "https://www.youtube.com/watch?v=NF1VD7skqYo",
+      "final_caption": "Find 50 living blocks\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-18T19:50:04+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
