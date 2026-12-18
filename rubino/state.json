@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T08:45:41+00:00",
+  "updated_at": "2026-12-18T08:45:46+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3017,6 +3017,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "73b563857f62591db4796c6e7d9252cb": {
+      "status": "downloading",
+      "created_at": "2026-12-18T08:45:45+00:00",
+      "event_key": "73b563857f62591db4796c6e7d9252cb",
+      "account_id": "de74cf61db",
+      "youtube_id": "7ugoJ3pzFyA",
+      "title": "مگس باهوش شد!",
+      "youtube_url": "https://www.youtube.com/watch?v=7ugoJ3pzFyA",
+      "final_caption": "مگس باهوش شد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-18T08:45:46+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
