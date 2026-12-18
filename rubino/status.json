@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T02:39:31+00:00",
+  "updated_at": "2026-12-18T02:39:36+00:00",
   "events": [
-    {
-      "id": "progress:1d1de71801f45fc3b8561665f4633e45:1:runflare_download:58",
-      "time": "2026-12-17T19:50:27+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 58%",
-      "job_id": "1d1de71801f45fc3b8561665f4633e45",
-      "title": "مگس دیگه اون مگس قبلی نمیشه!",
-      "stage": "runflare_download",
-      "percent": 58,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:1d1de71801f45fc3b8561665f4633e45:1:runflare_download:61",
       "time": "2026-12-17T19:50:33+00:00",
@@ -1787,6 +1775,14 @@
       "percent": 0,
       "attempt": 2,
       "retry_from": "rubino_preflight"
+    },
+    {
+      "id": "e6cf463a8a18420695368e65b4b4139a",
+      "time": "2026-12-18T02:39:36+00:00",
+      "type": "warning",
+      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 120 ثانیه دیگر انجام می‌شود.",
+      "job_id": "f6269021510f53b99fec8840b753ca2a",
+      "title": "هیچوقت برای سگت در نساز!"
     }
   ],
   "progress": {
