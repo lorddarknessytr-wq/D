@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T06:39:38+00:00",
+  "updated_at": "2026-12-18T06:39:52+00:00",
   "events": [
-    {
-      "id": "progress:30c213e65267538d83a4a71a77fb211d:9:rubino_upload:0",
-      "time": "2026-12-17T22:48:26+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "30c213e65267538d83a4a71a77fb211d",
-      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 9,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:30c213e65267538d83a4a71a77fb211d:9:rubino_upload:100",
       "time": "2026-12-17T22:57:00+00:00",
@@ -1794,6 +1782,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:115ff91610645b73ad4e1f3ba9acf4c6:1:runflare_download:0",
+      "time": "2026-12-18T06:39:52+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "115ff91610645b73ad4e1f3ba9acf4c6",
+      "title": "دارک عصبانی نشد☺️( واقعی! )",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3424,6 +3424,23 @@
         }
       },
       "updated_at": "2026-12-18T05:39:33+00:00"
+    },
+    "115ff91610645b73ad4e1f3ba9acf4c6": {
+      "job_id": "115ff91610645b73ad4e1f3ba9acf4c6",
+      "title": "دارک عصبانی نشد☺️( واقعی! )",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-18T06:39:52+00:00"
+        }
+      },
+      "updated_at": "2026-12-18T06:39:52+00:00"
     }
   }
 }
