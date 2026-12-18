@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T02:35:59+00:00",
+  "updated_at": "2026-12-18T02:36:05+00:00",
   "events": [
-    {
-      "id": "progress:1d1de71801f45fc3b8561665f4633e45:1:runflare_download:23",
-      "time": "2026-12-17T19:49:34+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 23%",
-      "job_id": "1d1de71801f45fc3b8561665f4633e45",
-      "title": "مگس دیگه اون مگس قبلی نمیشه!",
-      "stage": "runflare_download",
-      "percent": 23,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:1d1de71801f45fc3b8561665f4633e45:1:runflare_download:27",
       "time": "2026-12-17T19:49:39+00:00",
@@ -1791,6 +1779,18 @@
       "percent": 40,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:f6269021510f53b99fec8840b753ca2a:1:rubino_preflight:100",
+      "time": "2026-12-18T02:36:05+00:00",
+      "type": "progress",
+      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "job_id": "f6269021510f53b99fec8840b753ca2a",
+      "title": "هیچوقت برای سگت در نساز!",
+      "stage": "rubino_preflight",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3352,8 +3352,8 @@
       "job_id": "f6269021510f53b99fec8840b753ca2a",
       "title": "هیچوقت برای سگت در نساز!",
       "stage": "rubino_preflight",
-      "percent": 40,
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "percent": 100,
+      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3363,12 +3363,12 @@
           "updated_at": "2026-12-18T02:35:36+00:00"
         },
         "rubino_preflight": {
-          "percent": 40,
-          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-          "updated_at": "2026-12-18T02:35:59+00:00"
+          "percent": 100,
+          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+          "updated_at": "2026-12-18T02:36:05+00:00"
         }
       },
-      "updated_at": "2026-12-18T02:35:59+00:00"
+      "updated_at": "2026-12-18T02:36:05+00:00"
     }
   }
 }
