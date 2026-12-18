@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T08:45:46+00:00",
+  "updated_at": "2026-12-18T08:47:51+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3029,7 +3029,14 @@
       "final_caption": "مگس باهوش شد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-18T08:45:46+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/7ugoJ3pzFyA.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/7ugoJ3pzFyA.mp4",
+      "sha256": "fa29198bd60eb8d1462c48185ab4e27bc48f8dbedcb1934fa62263c246b646f3",
+      "size_bytes": 21237840,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
