@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T16:39:58+00:00",
+  "updated_at": "2026-12-18T16:40:10+00:00",
   "events": [
-    {
-      "id": "progress:28e2711140bd51b59ab9dc6b3a94beb4:1:runflare_download:30",
-      "time": "2026-12-18T07:42:47+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 30%",
-      "job_id": "28e2711140bd51b59ab9dc6b3a94beb4",
-      "title": "دارک یکم عصبیه",
-      "stage": "runflare_download",
-      "percent": 30,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:28e2711140bd51b59ab9dc6b3a94beb4:1:runflare_download:36",
       "time": "2026-12-18T07:42:52+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:39ac33972757542388e41220b2afb829:1:rubino_preflight:40",
+      "time": "2026-12-18T16:40:10+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "39ac33972757542388e41220b2afb829",
+      "title": "دارک غار نشین شد!",
+      "stage": "rubino_preflight",
+      "percent": 40,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3665,8 +3665,8 @@
       "job_id": "39ac33972757542388e41220b2afb829",
       "title": "دارک غار نشین شد!",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3676,12 +3676,12 @@
           "updated_at": "2026-12-18T16:39:47+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-18T16:39:58+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-18T16:40:10+00:00"
         }
       },
-      "updated_at": "2026-12-18T16:39:58+00:00"
+      "updated_at": "2026-12-18T16:40:10+00:00"
     }
   }
 }
