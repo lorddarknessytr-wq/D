@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T16:41:13+00:00",
+  "updated_at": "2026-12-18T16:41:23+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3232,7 +3232,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "39ac33972757542388e41220b2afb829": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-18T16:38:15+00:00",
       "event_key": "39ac33972757542388e41220b2afb829",
       "account_id": "de74cf61db",
@@ -3241,7 +3241,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=UEWDeHG8iX8",
       "final_caption": "دارک غار نشین شد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-18T16:40:23+00:00",
+      "updated_at": "2026-12-18T16:41:23+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/UEWDeHG8iX8.mp4",
@@ -3290,7 +3290,13 @@
       "reservation_key": "topplayer_asli:UEWDeHG8iX8",
       "publish_response_at": "2026-12-18T16:40:48+00:00",
       "verification_last_check_epoch": 1797612073.8780577,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b25620de4aa8a2a9d6b7f4c",
+      "rubino_url": "https://rubika.ir/post/EoZgDhgsCB",
+      "verified_after_response": true,
+      "verified_at": "2026-12-18T16:41:23+00:00",
+      "verified_item_id": "6b25620de4aa8a2a9d6b7f4c",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -4028,6 +4034,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/kCoTQDfTkQ",
       "verified_at": "2026-12-18T15:37:40+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:UEWDeHG8iX8": {
+      "job_id": "39ac33972757542388e41220b2afb829",
+      "verified_item_id": "6b25620de4aa8a2a9d6b7f4c",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/EoZgDhgsCB",
+      "verified_at": "2026-12-18T16:41:23+00:00"
+    },
+    "topplayer_asli:UEWDeHG8iX8": {
+      "job_id": "39ac33972757542388e41220b2afb829",
+      "verified_item_id": "6b25620de4aa8a2a9d6b7f4c",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/EoZgDhgsCB",
+      "verified_at": "2026-12-18T16:41:23+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -4776,8 +4797,12 @@
       "title": "دارک غار نشین شد!",
       "caption_hash": "1a55882385f33dafefe30870fc04a556665f09aea27a6b07a2b149172eb37694",
       "sha256": "e1aa8a14314b99acd956624b8bd93a3a69c3c9ffe508ad1c3b49b07a92e6eb8d",
-      "status": "publishing",
-      "updated_at": "2026-12-18T16:40:23+00:00"
+      "status": "published",
+      "updated_at": "2026-12-18T16:41:23+00:00",
+      "verified_item_id": "6b25620de4aa8a2a9d6b7f4c",
+      "rubino_url": "https://rubika.ir/post/EoZgDhgsCB",
+      "publish_mode": "post",
+      "verified_at": "2026-12-18T16:41:23+00:00"
     }
   },
   "applied_recovery_actions": [
