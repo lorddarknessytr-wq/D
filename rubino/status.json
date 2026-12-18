@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T16:40:53+00:00",
+  "updated_at": "2026-12-18T16:40:59+00:00",
   "events": [
-    {
-      "id": "progress:28e2711140bd51b59ab9dc6b3a94beb4:1:runflare_download:55",
-      "time": "2026-12-18T07:43:08+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 55%",
-      "job_id": "28e2711140bd51b59ab9dc6b3a94beb4",
-      "title": "دارک یکم عصبیه",
-      "stage": "runflare_download",
-      "percent": 55,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:28e2711140bd51b59ab9dc6b3a94beb4:1:runflare_download:61",
       "time": "2026-12-18T07:43:14+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:39ac33972757542388e41220b2afb829:1:rubino_verify:0",
+      "time": "2026-12-18T16:40:59+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "39ac33972757542388e41220b2afb829",
+      "title": "دارک غار نشین شد!",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3664,9 +3664,9 @@
     "39ac33972757542388e41220b2afb829": {
       "job_id": "39ac33972757542388e41220b2afb829",
       "title": "دارک غار نشین شد!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3684,9 +3684,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-18T16:40:53+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-18T16:40:59+00:00"
         }
       },
-      "updated_at": "2026-12-18T16:40:53+00:00"
+      "updated_at": "2026-12-18T16:40:59+00:00"
     }
   }
 }
