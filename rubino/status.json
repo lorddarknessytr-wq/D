@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T18:47:38+00:00",
+  "updated_at": "2026-12-18T18:47:43+00:00",
   "events": [
-    {
-      "id": "progress:73b563857f62591db4796c6e7d9252cb:1:complete:100",
-      "time": "2026-12-18T08:49:18+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "73b563857f62591db4796c6e7d9252cb",
-      "title": "مگس باهوش شد!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "709859e77f8e54f5b7a7353f60efe833",
       "time": "2026-12-18T08:49:23+00:00",
@@ -1854,6 +1842,18 @@
       "title": "دتس لپیس!!",
       "stage": "runflare_download",
       "percent": 92,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:db8759a7478e52a29bd3b5646628daad:1:runflare_download:98",
+      "time": "2026-12-18T18:47:43+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 98%",
+      "job_id": "db8759a7478e52a29bd3b5646628daad",
+      "title": "دتس لپیس!!",
+      "stage": "runflare_download",
+      "percent": 98,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3750,18 +3750,18 @@
       "job_id": "db8759a7478e52a29bd3b5646628daad",
       "title": "دتس لپیس!!",
       "stage": "runflare_download",
-      "percent": 92,
-      "message": "دریافت فایل آماده از GitHub: 92%",
+      "percent": 98,
+      "message": "دریافت فایل آماده از GitHub: 98%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 92,
-          "message": "دریافت فایل آماده از GitHub: 92%",
-          "updated_at": "2026-12-18T18:47:38+00:00"
+          "percent": 98,
+          "message": "دریافت فایل آماده از GitHub: 98%",
+          "updated_at": "2026-12-18T18:47:43+00:00"
         }
       },
-      "updated_at": "2026-12-18T18:47:38+00:00"
+      "updated_at": "2026-12-18T18:47:43+00:00"
     }
   }
 }
