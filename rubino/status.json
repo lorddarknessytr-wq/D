@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T16:41:41+00:00",
+  "updated_at": "2026-12-18T16:41:46+00:00",
   "events": [
-    {
-      "id": "progress:28e2711140bd51b59ab9dc6b3a94beb4:1:runflare_download:79",
-      "time": "2026-12-18T07:43:29+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 79%",
-      "job_id": "28e2711140bd51b59ab9dc6b3a94beb4",
-      "title": "دارک یکم عصبیه",
-      "stage": "runflare_download",
-      "percent": 79,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:28e2711140bd51b59ab9dc6b3a94beb4:1:runflare_download:85",
       "time": "2026-12-18T07:43:34+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "e42e740f37cf5b4b879e2d4de5dfd13a",
+      "time": "2026-12-18T16:41:46+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b25620de4aa8a2a9d6b7f4c قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "دارک غار نشین شد!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/UEWDeHG8iX8.mp4",
+      "rubino_url": "https://rubika.ir/post/EoZgDhgsCB",
+      "date": "2026-12-18T16:41:32+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=UEWDeHG8iX8",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b25620de4aa8a2a9d6b7f4c",
+      "youtube_id": "UEWDeHG8iX8",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797615696,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b25620de4aa8a2a9d6b7f4c",
+      "verification_method": "profile_feed",
+      "job_id": "39ac33972757542388e41220b2afb829"
     }
   ],
   "progress": {
