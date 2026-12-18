@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T05:39:33+00:00",
+  "updated_at": "2026-12-18T05:40:04+00:00",
   "events": [
-    {
-      "id": "progress:30c213e65267538d83a4a71a77fb211d:9:runflare_download:100",
-      "time": "2026-12-17T22:47:57+00:00",
-      "type": "progress",
-      "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
-      "job_id": "30c213e65267538d83a4a71a77fb211d",
-      "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "attempt": 9,
-      "retry_from": "rubino_preflight"
-    },
     {
       "id": "progress:30c213e65267538d83a4a71a77fb211d:9:rubino_preflight:0",
       "time": "2026-12-17T22:48:06+00:00",
@@ -1783,6 +1771,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "f72164cfd65a527b80e5d674fd027555",
+      "time": "2026-12-18T05:40:04+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b24c6eae4aa8a2a9d6b7ee8 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "هیچوقت با دارک شوخی نکن!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/qC803Kkkw9c.mp4",
+      "rubino_url": "https://rubika.ir/post/lhYvpGksOX",
+      "date": "2026-12-18T05:39:24+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=qC803Kkkw9c",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b24c6eae4aa8a2a9d6b7ee8",
+      "youtube_id": "qC803Kkkw9c",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797575968,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b24c6eae4aa8a2a9d6b7ee8",
+      "verification_method": "profile_feed",
+      "job_id": "85dc958bf6985e62b11eddad63601abe"
     }
   ],
   "progress": {
