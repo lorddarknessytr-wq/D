@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T18:49:19+00:00",
+  "updated_at": "2026-12-18T18:49:29+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3374,7 +3374,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "db8759a7478e52a29bd3b5646628daad": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-18T18:45:53+00:00",
       "event_key": "db8759a7478e52a29bd3b5646628daad",
       "account_id": "de74cf61db",
@@ -3383,7 +3383,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=W446zrRUT0M",
       "final_caption": "دتس لپیس!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-18T18:48:31+00:00",
+      "updated_at": "2026-12-18T18:49:29+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/W446zrRUT0M.mp4",
@@ -3432,7 +3432,13 @@
       "reservation_key": "topplayer_asli:W446zrRUT0M",
       "publish_response_at": "2026-12-18T18:48:54+00:00",
       "verification_last_check_epoch": 1797619759.284902,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b258013544a892edf6b7efd",
+      "rubino_url": "https://rubika.ir/post/OkTJkdLZdb",
+      "verified_after_response": true,
+      "verified_at": "2026-12-18T18:49:29+00:00",
+      "verified_item_id": "6b258013544a892edf6b7efd",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -4200,6 +4206,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/PqdbTZUTdF",
       "verified_at": "2026-12-18T17:45:10+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:W446zrRUT0M": {
+      "job_id": "db8759a7478e52a29bd3b5646628daad",
+      "verified_item_id": "6b258013544a892edf6b7efd",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/OkTJkdLZdb",
+      "verified_at": "2026-12-18T18:49:29+00:00"
+    },
+    "topplayer_asli:W446zrRUT0M": {
+      "job_id": "db8759a7478e52a29bd3b5646628daad",
+      "verified_item_id": "6b258013544a892edf6b7efd",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/OkTJkdLZdb",
+      "verified_at": "2026-12-18T18:49:29+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -4978,8 +4999,12 @@
       "title": "دتس لپیس!!",
       "caption_hash": "7836d93d6e2a5ec9f8f878b551ed720f7544ce46bec92fb2c3b9110b0dd59398",
       "sha256": "3025b8031c967a7a4e842bfa0e0a50e78364a9a70336cfc783129a836a165e94",
-      "status": "publishing",
-      "updated_at": "2026-12-18T18:48:31+00:00"
+      "status": "published",
+      "updated_at": "2026-12-18T18:49:29+00:00",
+      "verified_item_id": "6b258013544a892edf6b7efd",
+      "rubino_url": "https://rubika.ir/post/OkTJkdLZdb",
+      "publish_mode": "post",
+      "verified_at": "2026-12-18T18:49:29+00:00"
     }
   },
   "applied_recovery_actions": [
