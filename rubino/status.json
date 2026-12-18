@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T08:46:03+00:00",
+  "updated_at": "2026-12-18T08:46:09+00:00",
   "events": [
-    {
-      "id": "7b70746b998b412184d23fea7c3d8dfd",
-      "time": "2026-12-18T02:42:50+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی صفحه روبینو ناموفق بود؛ هنوز هیچ درخواست انتشاری ارسال نشده است. تلاش دوباره حدود 240 ثانیه دیگر انجام می‌شود.",
-      "job_id": "f6269021510f53b99fec8840b753ca2a",
-      "title": "هیچوقت برای سگت در نساز!"
-    },
     {
       "id": "progress:f6269021510f53b99fec8840b753ca2a:4:runflare_download:100",
       "time": "2026-12-18T02:46:55+00:00",
@@ -1813,6 +1805,18 @@
       "percent": 9,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:73b563857f62591db4796c6e7d9252cb:1:runflare_download:14",
+      "time": "2026-12-18T08:46:09+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 14%",
+      "job_id": "73b563857f62591db4796c6e7d9252cb",
+      "title": "مگس باهوش شد!",
+      "stage": "runflare_download",
+      "percent": 14,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3522,18 +3526,18 @@
       "job_id": "73b563857f62591db4796c6e7d9252cb",
       "title": "مگس باهوش شد!",
       "stage": "runflare_download",
-      "percent": 9,
-      "message": "دریافت فایل آماده از GitHub: 9%",
+      "percent": 14,
+      "message": "دریافت فایل آماده از GitHub: 14%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 9,
-          "message": "دریافت فایل آماده از GitHub: 9%",
-          "updated_at": "2026-12-18T08:46:03+00:00"
+          "percent": 14,
+          "message": "دریافت فایل آماده از GitHub: 14%",
+          "updated_at": "2026-12-18T08:46:09+00:00"
         }
       },
-      "updated_at": "2026-12-18T08:46:03+00:00"
+      "updated_at": "2026-12-18T08:46:09+00:00"
     }
   }
 }
