@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T18:46:59+00:00",
+  "updated_at": "2026-12-18T18:47:05+00:00",
   "events": [
-    {
-      "id": "progress:73b563857f62591db4796c6e7d9252cb:1:rubino_preflight:40",
-      "time": "2026-12-18T08:48:09+00:00",
-      "type": "progress",
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-      "job_id": "73b563857f62591db4796c6e7d9252cb",
-      "title": "مگس باهوش شد!",
-      "stage": "rubino_preflight",
-      "percent": 40,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:73b563857f62591db4796c6e7d9252cb:1:rubino_preflight:100",
       "time": "2026-12-18T08:48:14+00:00",
@@ -1854,6 +1842,18 @@
       "title": "دتس لپیس!!",
       "stage": "runflare_download",
       "percent": 54,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:db8759a7478e52a29bd3b5646628daad:1:runflare_download:60",
+      "time": "2026-12-18T18:47:05+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 60%",
+      "job_id": "db8759a7478e52a29bd3b5646628daad",
+      "title": "دتس لپیس!!",
+      "stage": "runflare_download",
+      "percent": 60,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3750,18 +3750,18 @@
       "job_id": "db8759a7478e52a29bd3b5646628daad",
       "title": "دتس لپیس!!",
       "stage": "runflare_download",
-      "percent": 54,
-      "message": "دریافت فایل آماده از GitHub: 54%",
+      "percent": 60,
+      "message": "دریافت فایل آماده از GitHub: 60%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 54,
-          "message": "دریافت فایل آماده از GitHub: 54%",
-          "updated_at": "2026-12-18T18:46:59+00:00"
+          "percent": 60,
+          "message": "دریافت فایل آماده از GitHub: 60%",
+          "updated_at": "2026-12-18T18:47:05+00:00"
         }
       },
-      "updated_at": "2026-12-18T18:46:59+00:00"
+      "updated_at": "2026-12-18T18:47:05+00:00"
     }
   }
 }
