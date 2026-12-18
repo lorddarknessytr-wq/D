@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T14:33:45+00:00",
+  "updated_at": "2026-12-18T14:33:54+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3090,7 +3090,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "f96896611e315931b59cb5c905c1685b": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-18T14:30:03+00:00",
       "event_key": "f96896611e315931b59cb5c905c1685b",
       "account_id": "de74cf61db",
@@ -3099,7 +3099,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=F93ydVU6-AE",
       "final_caption": "دارک و مگس و تاپ زندانی شدن!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-18T14:32:59+00:00",
+      "updated_at": "2026-12-18T14:33:54+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/F93ydVU6-AE.mp4",
@@ -3148,7 +3148,13 @@
       "reservation_key": "topplayer_asli:F93ydVU6-AE",
       "publish_response_at": "2026-12-18T14:33:22+00:00",
       "verification_last_check_epoch": 1797604425.105807,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b254430e4aa8a2a9d6b7f40",
+      "rubino_url": "https://rubika.ir/post/rTmjSXFqyh",
+      "verified_after_response": true,
+      "verified_at": "2026-12-18T14:33:54+00:00",
+      "verified_item_id": "6b254430e4aa8a2a9d6b7f40",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -3856,6 +3862,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/UTdTdzmUMv",
       "verified_at": "2026-12-18T08:49:00+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:F93ydVU6-AE": {
+      "job_id": "f96896611e315931b59cb5c905c1685b",
+      "verified_item_id": "6b254430e4aa8a2a9d6b7f40",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/rTmjSXFqyh",
+      "verified_at": "2026-12-18T14:33:54+00:00"
+    },
+    "topplayer_asli:F93ydVU6-AE": {
+      "job_id": "f96896611e315931b59cb5c905c1685b",
+      "verified_item_id": "6b254430e4aa8a2a9d6b7f40",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/rTmjSXFqyh",
+      "verified_at": "2026-12-18T14:33:54+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -4574,8 +4595,12 @@
       "title": "دارک و مگس و تاپ زندانی شدن!",
       "caption_hash": "f70ae0a213a0c2fe30ae381d2e7b4b37ee8bfc2befc3ea51d8d657ebd0efa6de",
       "sha256": "025a3b16812f4eaf0d6c04aa7de9b3d93f1fae88a417d5c99174efe09a85b400",
-      "status": "publishing",
-      "updated_at": "2026-12-18T14:32:59+00:00"
+      "status": "published",
+      "updated_at": "2026-12-18T14:33:54+00:00",
+      "verified_item_id": "6b254430e4aa8a2a9d6b7f40",
+      "rubino_url": "https://rubika.ir/post/rTmjSXFqyh",
+      "publish_mode": "post",
+      "verified_at": "2026-12-18T14:33:54+00:00"
     }
   },
   "applied_recovery_actions": [
