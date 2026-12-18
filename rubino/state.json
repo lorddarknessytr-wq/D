@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T07:42:09+00:00",
+  "updated_at": "2026-12-18T07:42:14+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -2946,6 +2946,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "28e2711140bd51b59ab9dc6b3a94beb4": {
+      "status": "downloading",
+      "created_at": "2026-12-18T07:42:13+00:00",
+      "event_key": "28e2711140bd51b59ab9dc6b3a94beb4",
+      "account_id": "de74cf61db",
+      "youtube_id": "bopelBNd9BM",
+      "title": "دارک یکم عصبیه",
+      "youtube_url": "https://www.youtube.com/watch?v=bopelBNd9BM",
+      "final_caption": "دارک یکم عصبیه\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-18T07:42:14+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
