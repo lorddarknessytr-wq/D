@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T15:37:46+00:00",
+  "updated_at": "2026-12-18T15:37:59+00:00",
   "events": [
-    {
-      "id": "progress:115ff91610645b73ad4e1f3ba9acf4c6:1:runflare_download:72",
-      "time": "2026-12-18T06:40:18+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 72%",
-      "job_id": "115ff91610645b73ad4e1f3ba9acf4c6",
-      "title": "دارک عصبانی نشد☺️( واقعی! )",
-      "stage": "runflare_download",
-      "percent": 72,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:115ff91610645b73ad4e1f3ba9acf4c6:1:runflare_download:86",
       "time": "2026-12-18T06:40:23+00:00",
@@ -1845,6 +1833,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:60246067833a5d64af2c8ad47e33b9a7:1:complete:100",
+      "time": "2026-12-18T15:37:59+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "60246067833a5d64af2c8ad47e33b9a7",
+      "title": "بلاکای ماینکرفت فقط مال دارکن!",
+      "stage": "complete",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3627,9 +3627,9 @@
     "60246067833a5d64af2c8ad47e33b9a7": {
       "job_id": "60246067833a5d64af2c8ad47e33b9a7",
       "title": "بلاکای ماینکرفت فقط مال دارکن!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3652,9 +3652,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-18T15:37:46+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-18T15:37:59+00:00"
         }
       },
-      "updated_at": "2026-12-18T15:37:46+00:00"
+      "updated_at": "2026-12-18T15:37:59+00:00"
     }
   }
 }
