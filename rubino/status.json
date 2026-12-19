@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T07:55:49+00:00",
+  "updated_at": "2026-12-19T07:55:55+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797651587",
-      "time": "2026-12-19T03:40:02+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-19 04:39 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797655187,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "4602e8810e8b467098bd813344744eb3",
       "time": "2026-12-19T03:40:37+00:00",
@@ -1828,6 +1817,18 @@
       "title": "معلم شدن دارک اشتباه بود!",
       "stage": "rubino_upload",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:d5dc1a790df157a29dd22057a7cafceb:1:rubino_verify:0",
+      "time": "2026-12-19T07:55:55+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "d5dc1a790df157a29dd22057a7cafceb",
+      "title": "معلم شدن دارک اشتباه بود!",
+      "stage": "rubino_verify",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4046,9 +4047,9 @@
     "d5dc1a790df157a29dd22057a7cafceb": {
       "job_id": "d5dc1a790df157a29dd22057a7cafceb",
       "title": "معلم شدن دارک اشتباه بود!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4066,9 +4067,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-19T07:55:49+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-19T07:55:55+00:00"
         }
       },
-      "updated_at": "2026-12-19T07:55:49+00:00"
+      "updated_at": "2026-12-19T07:55:55+00:00"
     }
   }
 }
