@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T17:42:28+00:00",
+  "updated_at": "2026-12-19T17:42:34+00:00",
   "events": [
-    {
-      "id": "progress:4fe15a7172ad59f08c13f5f99e8db7d3:1:runflare_download:52",
-      "time": "2026-12-19T14:25:01+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 52%",
-      "job_id": "4fe15a7172ad59f08c13f5f99e8db7d3",
-      "title": "دارک بدترین رکب زندگیشو خورد!",
-      "stage": "runflare_download",
-      "percent": 52,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:4fe15a7172ad59f08c13f5f99e8db7d3:1:runflare_download:55",
       "time": "2026-12-19T14:25:07+00:00",
@@ -1834,6 +1822,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "230ee039357155d0b290f0d5ffe6a2e5",
+      "time": "2026-12-19T17:42:33+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b26c1d2e4aa8a2a9d6b811c قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "هیچوقت به دارک دروغ نگو!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/CVqAUnyaiY0.mp4",
+      "rubino_url": "https://rubika.ir/post/NwEQOuMYUA",
+      "date": "2026-12-19T17:42:17+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=CVqAUnyaiY0",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b26c1d2e4aa8a2a9d6b811c",
+      "youtube_id": "CVqAUnyaiY0",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797705742,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b26c1d2e4aa8a2a9d6b811c",
+      "verification_method": "profile_feed",
+      "job_id": "a4002afad5b356d9847dedbe3076d730"
     }
   ],
   "progress": {
