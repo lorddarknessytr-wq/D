@@ -1,23 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T05:47:02+00:00",
+  "updated_at": "2026-12-19T05:47:07+00:00",
   "events": [
-    {
-      "id": "01085c3eead54384b0e4391daad60518",
-      "time": "2026-12-19T02:28:54+00:00",
-      "type": "error",
-      "message": "❌ روبینو درخواست انتشار «غیر قابل پیشبینی ترین ویدیو تاریخ!» را صریحاً رد کرد (InvalidInput). هیچ انتشار تأییدشده‌ای پیدا نشد؛ برای اصلاح مشخصات، مورد را بررسی کن.",
-      "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/oOct0Z76mTk.mp4",
-      "youtube_url": "https://www.youtube.com/watch?v=oOct0Z76mTk",
-      "rubino": "@topplayer_asli",
-      "publish_mode": "post",
-      "job_id": "665b93036eec584b9936ae1c1a08a73b",
-      "youtube_id": "oOct0Z76mTk",
-      "verification_status": "rejected",
-      "returned_id_is_verified": false,
-      "retry_blocked": false
-    },
     {
       "id": "progress:665b93036eec584b9936ae1c1a08a73b:1:failed:100",
       "time": "2026-12-19T02:29:04+00:00",
@@ -1836,6 +1820,18 @@
       "title": "مدرسه یک دروغ بزرگه!",
       "stage": "runflare_download",
       "percent": 61,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a093c747a7065583ae4cbb3977c67f4e:1:runflare_download:65",
+      "time": "2026-12-19T05:47:07+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 65%",
+      "job_id": "a093c747a7065583ae4cbb3977c67f4e",
+      "title": "مدرسه یک دروغ بزرگه!",
+      "stage": "runflare_download",
+      "percent": 65,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3981,18 +3977,18 @@
       "job_id": "a093c747a7065583ae4cbb3977c67f4e",
       "title": "مدرسه یک دروغ بزرگه!",
       "stage": "runflare_download",
-      "percent": 61,
-      "message": "دریافت فایل آماده از GitHub: 61%",
+      "percent": 65,
+      "message": "دریافت فایل آماده از GitHub: 65%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 61,
-          "message": "دریافت فایل آماده از GitHub: 61%",
-          "updated_at": "2026-12-19T05:47:02+00:00"
+          "percent": 65,
+          "message": "دریافت فایل آماده از GitHub: 65%",
+          "updated_at": "2026-12-19T05:47:07+00:00"
         }
       },
-      "updated_at": "2026-12-19T05:47:02+00:00"
+      "updated_at": "2026-12-19T05:47:07+00:00"
     }
   }
 }
