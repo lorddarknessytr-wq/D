@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T07:53:29+00:00",
+  "updated_at": "2026-12-19T07:55:00+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4009,7 +4009,14 @@
       "final_caption": "معلم شدن دارک اشتباه بود!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-19T07:53:29+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/Io1NsSU6Ejw.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Io1NsSU6Ejw.mp4",
+      "sha256": "5b260ae053deaef39d762f7062c0a6515de40f803980dd3186c6fffc579af8a9",
+      "size_bytes": 13928916,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
