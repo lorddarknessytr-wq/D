@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T03:36:22+00:00",
+  "updated_at": "2026-12-19T03:36:30+00:00",
   "events": [
-    {
-      "id": "progress:5f66c9f93a6258058bdbbe5d0ded5f0d:1:rubino_verify:0",
-      "time": "2026-12-18T17:44:42+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "5f66c9f93a6258058bdbbe5d0ded5f0d",
-      "title": "خفن ترین ویدیو تاریخ 👍",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:5f66c9f93a6258058bdbbe5d0ded5f0d:1:rubino_verify:22",
       "time": "2026-12-18T17:45:06+00:00",
@@ -1851,6 +1839,18 @@
       "title": "مگس = فردوسی جدید",
       "stage": "runflare_download",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9e19298529515f13b287253164ddfd04:1:runflare_download:4",
+      "time": "2026-12-19T03:36:30+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 4%",
+      "job_id": "9e19298529515f13b287253164ddfd04",
+      "title": "مگس = فردوسی جدید",
+      "stage": "runflare_download",
+      "percent": 4,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3922,18 +3922,18 @@
       "job_id": "9e19298529515f13b287253164ddfd04",
       "title": "مگس = فردوسی جدید",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 4,
+      "message": "دریافت فایل آماده از GitHub: 4%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-19T03:36:22+00:00"
+          "percent": 4,
+          "message": "دریافت فایل آماده از GitHub: 4%",
+          "updated_at": "2026-12-19T03:36:30+00:00"
         }
       },
-      "updated_at": "2026-12-19T03:36:22+00:00"
+      "updated_at": "2026-12-19T03:36:30+00:00"
     }
   }
 }
