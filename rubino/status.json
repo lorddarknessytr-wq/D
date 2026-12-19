@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T19:51:57+00:00",
+  "updated_at": "2026-12-19T19:52:16+00:00",
   "events": [
-    {
-      "id": "progress:2ca0a571132e5b6795b02ccfa3a761fd:1:rubino_upload:0",
-      "time": "2026-12-19T15:31:42+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "2ca0a571132e5b6795b02ccfa3a761fd",
-      "title": "مگس نباید بهش زنگ میزد 🤐",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2ca0a571132e5b6795b02ccfa3a761fd:1:rubino_upload:100",
       "time": "2026-12-19T15:32:00+00:00",
@@ -1842,6 +1830,18 @@
       "job_id": "8f99c3ec040e586ea856afeb4b691a77",
       "title": "هیچوقت به آرمور استند اعتماد نکن!",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:8f99c3ec040e586ea856afeb4b691a77:1:complete:100",
+      "time": "2026-12-19T19:52:16+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "8f99c3ec040e586ea856afeb4b691a77",
+      "title": "هیچوقت به آرمور استند اعتماد نکن!",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4320,9 +4320,9 @@
     "8f99c3ec040e586ea856afeb4b691a77": {
       "job_id": "8f99c3ec040e586ea856afeb4b691a77",
       "title": "هیچوقت به آرمور استند اعتماد نکن!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4345,9 +4345,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-19T19:51:57+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-19T19:52:16+00:00"
         }
       },
-      "updated_at": "2026-12-19T19:51:57+00:00"
+      "updated_at": "2026-12-19T19:52:16+00:00"
     }
   }
 }
