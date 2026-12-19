@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T07:56:39+00:00",
+  "updated_at": "2026-12-19T07:56:45+00:00",
   "events": [
-    {
-      "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:runflare_download:5",
-      "time": "2026-12-19T04:40:22+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 5%",
-      "job_id": "2a7398f12915509ea18d8a9e318d7b01",
-      "title": "بهترین در تو تاریخ ماینکرفت!",
-      "stage": "runflare_download",
-      "percent": 5,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:runflare_download:7",
       "time": "2026-12-19T04:40:27+00:00",
@@ -1849,6 +1837,17 @@
       "verified_item_id": "6b26387fe4aa8a2a9d6b7ff2",
       "verification_method": "profile_feed",
       "job_id": "d5dc1a790df157a29dd22057a7cafceb"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797666985",
+      "time": "2026-12-19T07:56:45+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-19 08:56 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797670585,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
