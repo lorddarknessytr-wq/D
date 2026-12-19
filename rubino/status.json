@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T02:27:43+00:00",
+  "updated_at": "2026-12-19T02:27:56+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797608273",
-      "time": "2026-12-18T15:38:09+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-18 16:37 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797611873,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "1e426e7799fc431693a2ea939e6d8427",
       "time": "2026-12-18T15:38:44+00:00",
@@ -1843,6 +1832,18 @@
       "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
       "stage": "rubino_preflight",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:665b93036eec584b9936ae1c1a08a73b:1:rubino_preflight:40",
+      "time": "2026-12-19T02:27:56+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "665b93036eec584b9936ae1c1a08a73b",
+      "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
+      "stage": "rubino_preflight",
+      "percent": 40,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3845,8 +3846,8 @@
       "job_id": "665b93036eec584b9936ae1c1a08a73b",
       "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3856,12 +3857,12 @@
           "updated_at": "2026-12-19T02:27:33+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-19T02:27:43+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-19T02:27:56+00:00"
         }
       },
-      "updated_at": "2026-12-19T02:27:43+00:00"
+      "updated_at": "2026-12-19T02:27:56+00:00"
     }
   }
 }
