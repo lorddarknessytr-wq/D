@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T17:38:14+00:00",
+  "updated_at": "2026-12-19T17:40:50+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4364,7 +4364,14 @@
       "final_caption": "هیچوقت به دارک دروغ نگو!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-19T17:38:14+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/CVqAUnyaiY0.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/CVqAUnyaiY0.mp4",
+      "sha256": "00a54323d871517cb3f01619b7136d6b0187a72c2bb571e2d0115cd57424b408",
+      "size_bytes": 26678875,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
