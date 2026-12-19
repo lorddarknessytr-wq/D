@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T02:28:55+00:00",
+  "updated_at": "2026-12-19T02:29:04+00:00",
   "events": [
-    {
-      "id": "progress:39ac33972757542388e41220b2afb829:1:runflare_download:29",
-      "time": "2026-12-18T16:38:48+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 29%",
-      "job_id": "39ac33972757542388e41220b2afb829",
-      "title": "دارک غار نشین شد!",
-      "stage": "runflare_download",
-      "percent": 29,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:39ac33972757542388e41220b2afb829:1:runflare_download:37",
       "time": "2026-12-18T16:38:54+00:00",
@@ -1853,6 +1841,18 @@
       "verification_status": "rejected",
       "returned_id_is_verified": false,
       "retry_blocked": false
+    },
+    {
+      "id": "progress:665b93036eec584b9936ae1c1a08a73b:1:failed:100",
+      "time": "2026-12-19T02:29:04+00:00",
+      "type": "progress",
+      "message": "❌ روبینو درخواست را رد کرد: روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
+      "job_id": "665b93036eec584b9936ae1c1a08a73b",
+      "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
+      "stage": "failed",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -3852,9 +3852,9 @@
     "665b93036eec584b9936ae1c1a08a73b": {
       "job_id": "665b93036eec584b9936ae1c1a08a73b",
       "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "message": "تأیید انتشار در روبینو: بررسی 1/1؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+      "stage": "failed",
+      "percent": 100,
+      "message": "❌ روبینو درخواست را رد کرد: روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3879,7 +3879,7 @@
           "updated_at": "2026-12-19T02:28:43+00:00"
         }
       },
-      "updated_at": "2026-12-19T02:28:43+00:00"
+      "updated_at": "2026-12-19T02:29:04+00:00"
     }
   }
 }
