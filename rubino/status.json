@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T06:51:25+00:00",
+  "updated_at": "2026-12-19T06:51:31+00:00",
   "events": [
-    {
-      "id": "c8be3c0add43551093a34362b5e6d7e9",
-      "time": "2026-12-19T02:36:09+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b25ed64e4aa8a2a9d6b7f5c قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "اگه تونستی بفهم چی گفت! 😭",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/sgGPKLwAKPk.mp4",
-      "rubino_url": "https://rubika.ir/post/tXfaNuZDys",
-      "date": "2026-12-19T02:35:52+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=sgGPKLwAKPk",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b25ed64e4aa8a2a9d6b7f5c",
-      "youtube_id": "sgGPKLwAKPk",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797651358,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b25ed64e4aa8a2a9d6b7f5c",
-      "verification_method": "profile_feed",
-      "job_id": "7b3b29126be659acaa4ea974f99db761"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797647758",
       "time": "2026-12-19T02:36:14+00:00",
@@ -1843,6 +1816,18 @@
       "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
       "stage": "runflare_download",
       "percent": 90,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2262bc67a67a5e1597a1ecec239b04d1:1:runflare_download:95",
+      "time": "2026-12-19T06:51:31+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 95%",
+      "job_id": "2262bc67a67a5e1597a1ecec239b04d1",
+      "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
+      "stage": "runflare_download",
+      "percent": 95,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4025,18 +4010,18 @@
       "job_id": "2262bc67a67a5e1597a1ecec239b04d1",
       "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
       "stage": "runflare_download",
-      "percent": 90,
-      "message": "دریافت فایل آماده از GitHub: 90%",
+      "percent": 95,
+      "message": "دریافت فایل آماده از GitHub: 95%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 90,
-          "message": "دریافت فایل آماده از GitHub: 90%",
-          "updated_at": "2026-12-19T06:51:25+00:00"
+          "percent": 95,
+          "message": "دریافت فایل آماده از GitHub: 95%",
+          "updated_at": "2026-12-19T06:51:31+00:00"
         }
       },
-      "updated_at": "2026-12-19T06:51:25+00:00"
+      "updated_at": "2026-12-19T06:51:31+00:00"
     }
   }
 }
