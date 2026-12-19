@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T16:34:36+00:00",
+  "updated_at": "2026-12-19T16:34:42+00:00",
   "events": [
-    {
-      "id": "progress:d5dc1a790df157a29dd22057a7cafceb:1:runflare_download:60",
-      "time": "2026-12-19T07:54:19+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 60%",
-      "job_id": "d5dc1a790df157a29dd22057a7cafceb",
-      "title": "معلم شدن دارک اشتباه بود!",
-      "stage": "runflare_download",
-      "percent": 60,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:d5dc1a790df157a29dd22057a7cafceb:1:runflare_download:67",
       "time": "2026-12-19T07:54:24+00:00",
@@ -1843,6 +1831,18 @@
       "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
       "stage": "runflare_download",
       "percent": 44,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:15725ad7bc235a93b2e7c178e859ab53:1:runflare_download:47",
+      "time": "2026-12-19T16:34:42+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 47%",
+      "job_id": "15725ad7bc235a93b2e7c178e859ab53",
+      "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
+      "stage": "runflare_download",
+      "percent": 47,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4210,18 +4210,18 @@
       "job_id": "15725ad7bc235a93b2e7c178e859ab53",
       "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
       "stage": "runflare_download",
-      "percent": 44,
-      "message": "دریافت فایل آماده از GitHub: 44%",
+      "percent": 47,
+      "message": "دریافت فایل آماده از GitHub: 47%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 44,
-          "message": "دریافت فایل آماده از GitHub: 44%",
-          "updated_at": "2026-12-19T16:34:36+00:00"
+          "percent": 47,
+          "message": "دریافت فایل آماده از GitHub: 47%",
+          "updated_at": "2026-12-19T16:34:42+00:00"
         }
       },
-      "updated_at": "2026-12-19T16:34:36+00:00"
+      "updated_at": "2026-12-19T16:34:42+00:00"
     }
   }
 }
