@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T18:47:36+00:00",
+  "updated_at": "2026-12-19T18:47:41+00:00",
   "events": [
-    {
-      "id": "progress:2ca0a571132e5b6795b02ccfa3a761fd:1:runflare_download:27",
-      "time": "2026-12-19T15:29:23+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 27%",
-      "job_id": "2ca0a571132e5b6795b02ccfa3a761fd",
-      "title": "مگس نباید بهش زنگ میزد 🤐",
-      "stage": "runflare_download",
-      "percent": 27,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2ca0a571132e5b6795b02ccfa3a761fd:1:runflare_download:31",
       "time": "2026-12-19T15:29:28+00:00",
@@ -1834,6 +1822,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "49f75ead2b195b4d8f81d28b30bceb24",
+      "time": "2026-12-19T18:47:41+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b26d10945fc5c59f26b7e0e قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "کی سریعتر ی خونه میسازه؟!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/mCk0dqJA_0k.mp4",
+      "rubino_url": "https://rubika.ir/post/GYltHKJtbO",
+      "date": "2026-12-19T18:47:22+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=mCk0dqJA_0k",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b26d10945fc5c59f26b7e0e",
+      "youtube_id": "mCk0dqJA_0k",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797709647,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b26d10945fc5c59f26b7e0e",
+      "verification_method": "profile_feed",
+      "job_id": "991adb7559f65aa4bfd60d0c879a81f9"
     }
   ],
   "progress": {
