@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T14:23:36+00:00",
+  "updated_at": "2026-12-19T14:23:41+00:00",
   "events": [
-    {
-      "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:runflare_download:90",
-      "time": "2026-12-19T04:43:21+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 90%",
-      "job_id": "2a7398f12915509ea18d8a9e318d7b01",
-      "title": "بهترین در تو تاریخ ماینکرفت!",
-      "stage": "runflare_download",
-      "percent": 90,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:runflare_download:93",
       "time": "2026-12-19T04:43:26+00:00",
@@ -1854,6 +1842,18 @@
       "title": "دارک بدترین رکب زندگیشو خورد!",
       "stage": "runflare_download",
       "percent": 3,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:4fe15a7172ad59f08c13f5f99e8db7d3:1:runflare_download:6",
+      "time": "2026-12-19T14:23:41+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 6%",
+      "job_id": "4fe15a7172ad59f08c13f5f99e8db7d3",
+      "title": "دارک بدترین رکب زندگیشو خورد!",
+      "stage": "runflare_download",
+      "percent": 6,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4147,18 +4147,18 @@
       "job_id": "4fe15a7172ad59f08c13f5f99e8db7d3",
       "title": "دارک بدترین رکب زندگیشو خورد!",
       "stage": "runflare_download",
-      "percent": 3,
-      "message": "دریافت فایل آماده از GitHub: 3%",
+      "percent": 6,
+      "message": "دریافت فایل آماده از GitHub: 6%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 3,
-          "message": "دریافت فایل آماده از GitHub: 3%",
-          "updated_at": "2026-12-19T14:23:36+00:00"
+          "percent": 6,
+          "message": "دریافت فایل آماده از GitHub: 6%",
+          "updated_at": "2026-12-19T14:23:41+00:00"
         }
       },
-      "updated_at": "2026-12-19T14:23:36+00:00"
+      "updated_at": "2026-12-19T14:23:41+00:00"
     }
   }
 }
