@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T04:45:23+00:00",
+  "updated_at": "2026-12-19T04:45:28+00:00",
   "events": [
-    {
-      "id": "progress:119751b0fbed5d7a801d4bb0176d1e2a:1:failed:100",
-      "time": "2026-12-18T20:56:38+00:00",
-      "type": "progress",
-      "message": "❌ روبینو درخواست را رد کرد: روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
-      "job_id": "119751b0fbed5d7a801d4bb0176d1e2a",
-      "title": "POV: When the Builder Forgets to Build in Time",
-      "stage": "failed",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:665b93036eec584b9936ae1c1a08a73b:1:runflare_download:0",
       "time": "2026-12-19T02:26:38+00:00",
@@ -1827,6 +1815,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "37e077fd0251526f849edf01b68682fc",
+      "time": "2026-12-19T04:45:28+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b260bb51f9d36818b6b7dd4 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "بهترین در تو تاریخ ماینکرفت!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Cw-QTbcfpkw.mp4",
+      "rubino_url": "https://rubika.ir/post/mospQOumjL",
+      "date": "2026-12-19T04:45:13+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=Cw-QTbcfpkw",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b260bb51f9d36818b6b7dd4",
+      "youtube_id": "Cw-QTbcfpkw",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797659117,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b260bb51f9d36818b6b7dd4",
+      "verification_method": "profile_feed",
+      "job_id": "2a7398f12915509ea18d8a9e318d7b01"
     }
   ],
   "progress": {
