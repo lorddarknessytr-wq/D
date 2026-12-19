@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T06:52:55+00:00",
+  "updated_at": "2026-12-19T06:53:04+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3945,7 +3945,6 @@
       "sha256": "ddd1432633644753822b114ffbb109c1feaea5ee5fa783a1ede84b40a4116047",
       "size_bytes": 19678387,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "روز اول مدرسه مگس! ( خوب پیش نرفت )\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -3992,7 +3991,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-19T06:52:55+00:00",
       "verified_item_id": "6b2629aee4aa8a2a9d6b7fac",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "b66911a36e0554c09fc2238e7d6e4459",
+      "completion_notified": false
     }
   },
   "channels": {},
