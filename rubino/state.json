@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T14:28:05+00:00",
+  "updated_at": "2026-12-19T14:28:14+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4158,7 +4158,6 @@
       "sha256": "7ee3fd338f2306e4fa5739d70b23ad4edcce00b031d26b92521a7d2bd7904044",
       "size_bytes": 34055437,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "دارک بدترین رکب زندگیشو خورد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -4205,7 +4204,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-19T14:28:05+00:00",
       "verified_item_id": "6b269451544a892edf6b7fb4",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "4e69d1682ebb5f808fb87212b6e9fdbd",
+      "completion_notified": false
     }
   },
   "channels": {},
