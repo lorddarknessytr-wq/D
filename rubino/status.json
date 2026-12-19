@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T02:35:22+00:00",
+  "updated_at": "2026-12-19T02:35:27+00:00",
   "events": [
-    {
-      "id": "progress:5f66c9f93a6258058bdbbe5d0ded5f0d:1:runflare_download:86",
-      "time": "2026-12-18T17:43:15+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 86%",
-      "job_id": "5f66c9f93a6258058bdbbe5d0ded5f0d",
-      "title": "خفن ترین ویدیو تاریخ 👍",
-      "stage": "runflare_download",
-      "percent": 86,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:5f66c9f93a6258058bdbbe5d0ded5f0d:1:runflare_download:94",
       "time": "2026-12-18T17:43:20+00:00",
@@ -1840,6 +1828,18 @@
       "title": "اگه تونستی بفهم چی گفت! 😭",
       "stage": "rubino_upload",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7b3b29126be659acaa4ea974f99db761:1:rubino_verify:0",
+      "time": "2026-12-19T02:35:27+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "7b3b29126be659acaa4ea974f99db761",
+      "title": "اگه تونستی بفهم چی گفت! 😭",
+      "stage": "rubino_verify",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3873,9 +3873,9 @@
     "7b3b29126be659acaa4ea974f99db761": {
       "job_id": "7b3b29126be659acaa4ea974f99db761",
       "title": "اگه تونستی بفهم چی گفت! 😭",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3893,9 +3893,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-19T02:35:22+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-19T02:35:27+00:00"
         }
       },
-      "updated_at": "2026-12-19T02:35:22+00:00"
+      "updated_at": "2026-12-19T02:35:27+00:00"
     }
   }
 }
