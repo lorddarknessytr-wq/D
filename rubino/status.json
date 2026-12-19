@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T04:42:33+00:00",
+  "updated_at": "2026-12-19T04:42:38+00:00",
   "events": [
-    {
-      "id": "cb447962a2fc5fdd9c0bec2539e747fa",
-      "time": "2026-12-18T19:53:29+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b258ef5544a892edf6b7f0c قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "Find 50 living blocks",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/NF1VD7skqYo.mp4",
-      "rubino_url": "https://rubika.ir/post/OVVsfldAlL",
-      "date": "2026-12-18T19:53:08+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=NF1VD7skqYo",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b258ef5544a892edf6b7f0c",
-      "youtube_id": "NF1VD7skqYo",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797627193,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b258ef5544a892edf6b7f0c",
-      "verification_method": "profile_feed",
-      "job_id": "34e13b0ccc145f1fa07a14d5b61bf855"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797623593",
       "time": "2026-12-18T19:53:34+00:00",
@@ -1840,6 +1813,18 @@
       "title": "بهترین در تو تاریخ ماینکرفت!",
       "stage": "runflare_download",
       "percent": 67,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:runflare_download:70",
+      "time": "2026-12-19T04:42:38+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 70%",
+      "job_id": "2a7398f12915509ea18d8a9e318d7b01",
+      "title": "بهترین در تو تاریخ ماینکرفت!",
+      "stage": "runflare_download",
+      "percent": 70,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3948,18 +3933,18 @@
       "job_id": "2a7398f12915509ea18d8a9e318d7b01",
       "title": "بهترین در تو تاریخ ماینکرفت!",
       "stage": "runflare_download",
-      "percent": 67,
-      "message": "دریافت فایل آماده از GitHub: 67%",
+      "percent": 70,
+      "message": "دریافت فایل آماده از GitHub: 70%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 67,
-          "message": "دریافت فایل آماده از GitHub: 67%",
-          "updated_at": "2026-12-19T04:42:33+00:00"
+          "percent": 70,
+          "message": "دریافت فایل آماده از GitHub: 70%",
+          "updated_at": "2026-12-19T04:42:38+00:00"
         }
       },
-      "updated_at": "2026-12-19T04:42:33+00:00"
+      "updated_at": "2026-12-19T04:42:38+00:00"
     }
   }
 }
