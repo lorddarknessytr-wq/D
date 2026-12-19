@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T02:33:32+00:00",
+  "updated_at": "2026-12-19T02:33:37+00:00",
   "events": [
-    {
-      "id": "e42e740f37cf5b4b879e2d4de5dfd13a",
-      "time": "2026-12-18T16:41:46+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b25620de4aa8a2a9d6b7f4c قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "دارک غار نشین شد!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/UEWDeHG8iX8.mp4",
-      "rubino_url": "https://rubika.ir/post/EoZgDhgsCB",
-      "date": "2026-12-18T16:41:32+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=UEWDeHG8iX8",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b25620de4aa8a2a9d6b7f4c",
-      "youtube_id": "UEWDeHG8iX8",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797615696,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b25620de4aa8a2a9d6b7f4c",
-      "verification_method": "profile_feed",
-      "job_id": "39ac33972757542388e41220b2afb829"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797612096",
       "time": "2026-12-18T16:41:52+00:00",
@@ -1851,6 +1824,18 @@
       "title": "اگه تونستی بفهم چی گفت! 😭",
       "stage": "runflare_download",
       "percent": 68,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7b3b29126be659acaa4ea974f99db761:1:runflare_download:71",
+      "time": "2026-12-19T02:33:37+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 71%",
+      "job_id": "7b3b29126be659acaa4ea974f99db761",
+      "title": "اگه تونستی بفهم چی گفت! 😭",
+      "stage": "runflare_download",
+      "percent": 71,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3885,18 +3870,18 @@
       "job_id": "7b3b29126be659acaa4ea974f99db761",
       "title": "اگه تونستی بفهم چی گفت! 😭",
       "stage": "runflare_download",
-      "percent": 68,
-      "message": "دریافت فایل آماده از GitHub: 68%",
+      "percent": 71,
+      "message": "دریافت فایل آماده از GitHub: 71%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 68,
-          "message": "دریافت فایل آماده از GitHub: 68%",
-          "updated_at": "2026-12-19T02:33:32+00:00"
+          "percent": 71,
+          "message": "دریافت فایل آماده از GitHub: 71%",
+          "updated_at": "2026-12-19T02:33:37+00:00"
         }
       },
-      "updated_at": "2026-12-19T02:33:32+00:00"
+      "updated_at": "2026-12-19T02:33:37+00:00"
     }
   }
 }
