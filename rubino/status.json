@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T17:41:10+00:00",
+  "updated_at": "2026-12-19T17:41:16+00:00",
   "events": [
-    {
-      "id": "progress:4fe15a7172ad59f08c13f5f99e8db7d3:1:runflare_download:30",
-      "time": "2026-12-19T14:24:25+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 30%",
-      "job_id": "4fe15a7172ad59f08c13f5f99e8db7d3",
-      "title": "دارک بدترین رکب زندگیشو خورد!",
-      "stage": "runflare_download",
-      "percent": 30,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:4fe15a7172ad59f08c13f5f99e8db7d3:1:runflare_download:33",
       "time": "2026-12-19T14:24:30+00:00",
@@ -1832,6 +1820,18 @@
       "title": "هیچوقت به دارک دروغ نگو!",
       "stage": "rubino_preflight",
       "percent": 40,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a4002afad5b356d9847dedbe3076d730:1:rubino_preflight:100",
+      "time": "2026-12-19T17:41:16+00:00",
+      "type": "progress",
+      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "job_id": "a4002afad5b356d9847dedbe3076d730",
+      "title": "هیچوقت به دارک دروغ نگو!",
+      "stage": "rubino_preflight",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4236,8 +4236,8 @@
       "job_id": "a4002afad5b356d9847dedbe3076d730",
       "title": "هیچوقت به دارک دروغ نگو!",
       "stage": "rubino_preflight",
-      "percent": 40,
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "percent": 100,
+      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4247,12 +4247,12 @@
           "updated_at": "2026-12-19T17:40:46+00:00"
         },
         "rubino_preflight": {
-          "percent": 40,
-          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-          "updated_at": "2026-12-19T17:41:09+00:00"
+          "percent": 100,
+          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+          "updated_at": "2026-12-19T17:41:16+00:00"
         }
       },
-      "updated_at": "2026-12-19T17:41:09+00:00"
+      "updated_at": "2026-12-19T17:41:16+00:00"
     }
   }
 }
