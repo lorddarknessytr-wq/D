@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T14:24:56+00:00",
+  "updated_at": "2026-12-19T14:25:01+00:00",
   "events": [
-    {
-      "id": "37e077fd0251526f849edf01b68682fc",
-      "time": "2026-12-19T04:45:28+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b260bb51f9d36818b6b7dd4 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "بهترین در تو تاریخ ماینکرفت!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Cw-QTbcfpkw.mp4",
-      "rubino_url": "https://rubika.ir/post/mospQOumjL",
-      "date": "2026-12-19T04:45:13+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=Cw-QTbcfpkw",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b260bb51f9d36818b6b7dd4",
-      "youtube_id": "Cw-QTbcfpkw",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797659117,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b260bb51f9d36818b6b7dd4",
-      "verification_method": "profile_feed",
-      "job_id": "2a7398f12915509ea18d8a9e318d7b01"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797655517",
       "time": "2026-12-19T04:45:34+00:00",
@@ -1854,6 +1827,18 @@
       "title": "دارک بدترین رکب زندگیشو خورد!",
       "stage": "runflare_download",
       "percent": 49,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:4fe15a7172ad59f08c13f5f99e8db7d3:1:runflare_download:52",
+      "time": "2026-12-19T14:25:01+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 52%",
+      "job_id": "4fe15a7172ad59f08c13f5f99e8db7d3",
+      "title": "دارک بدترین رکب زندگیشو خورد!",
+      "stage": "runflare_download",
+      "percent": 52,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4147,18 +4132,18 @@
       "job_id": "4fe15a7172ad59f08c13f5f99e8db7d3",
       "title": "دارک بدترین رکب زندگیشو خورد!",
       "stage": "runflare_download",
-      "percent": 49,
-      "message": "دریافت فایل آماده از GitHub: 49%",
+      "percent": 52,
+      "message": "دریافت فایل آماده از GitHub: 52%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 49,
-          "message": "دریافت فایل آماده از GitHub: 49%",
-          "updated_at": "2026-12-19T14:24:56+00:00"
+          "percent": 52,
+          "message": "دریافت فایل آماده از GitHub: 52%",
+          "updated_at": "2026-12-19T14:25:01+00:00"
         }
       },
-      "updated_at": "2026-12-19T14:24:56+00:00"
+      "updated_at": "2026-12-19T14:25:01+00:00"
     }
   }
 }
