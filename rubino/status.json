@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T15:32:44+00:00",
+  "updated_at": "2026-12-19T15:32:49+00:00",
   "events": [
-    {
-      "id": "progress:2262bc67a67a5e1597a1ecec239b04d1:1:rubino_upload:0",
-      "time": "2026-12-19T06:52:18+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "2262bc67a67a5e1597a1ecec239b04d1",
-      "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2262bc67a67a5e1597a1ecec239b04d1:1:rubino_upload:100",
       "time": "2026-12-19T06:52:36+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "f0e91e42d3c8584aa3290ddf1258947c",
+      "time": "2026-12-19T15:32:49+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b26a36a544a892edf6b7fbf قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "مگس نباید بهش زنگ میزد 🤐",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/bWyJaAFA9aw.mp4",
+      "rubino_url": "https://rubika.ir/post/cCaMTSHjOY",
+      "date": "2026-12-19T15:32:34+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=bWyJaAFA9aw",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b26a36a544a892edf6b7fbf",
+      "youtube_id": "bWyJaAFA9aw",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797697958,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b26a36a544a892edf6b7fbf",
+      "verification_method": "profile_feed",
+      "job_id": "2ca0a571132e5b6795b02ccfa3a761fd"
     }
   ],
   "progress": {
