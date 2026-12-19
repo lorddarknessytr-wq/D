@@ -1142,10 +1142,26 @@
       "last_video_timestamp": 1797335101,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797690165,
+      "last_successful_scan": 1797690175,
       "startup_scan_boot_id": "7c5c7f219b8f42b595f195848420d63a",
       "seed_recovery_version": 3,
       "recent_videos": [
+        {
+          "id": "g6H8nrYh2Q4",
+          "title": "از چه ارتفاعی زنده میمونی؟😂💀#shorts",
+          "upload_date": "",
+          "timestamp": null,
+          "url": "https://www.youtube.com/watch?v=g6H8nrYh2Q4",
+          "job_id": "cb372d960a7153c981b41343a5d5d3a5"
+        },
+        {
+          "id": "6DI2teG4qdQ",
+          "title": "جملات سنگین ماینکرفت💔#shorts",
+          "upload_date": "",
+          "timestamp": null,
+          "url": "https://www.youtube.com/watch?v=6DI2teG4qdQ",
+          "job_id": "b95a4993d2635e78848561a707a918e7"
+        },
         {
           "id": "r5rw_q3NLuU",
           "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌#shorts",
@@ -1166,5 +1182,5 @@
       "monitor_version": 1
     }
   },
-  "updated_at": "2026-12-19T14:22:53+00:00"
+  "updated_at": "2026-12-19T14:22:55+00:00"
 }
