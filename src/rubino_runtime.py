@@ -88,7 +88,14 @@ def _resilient_commit_current_repo_locked(paths: list[str], message: str) -> tup
                 # which made Telegram control commands fail to reach Runflare.
                 # --autostash preserves those unrelated local edits and restores
                 # them after synchronization; it never discards user data.
-                rebase = _git_run(repository, ["rebase", "--autostash", f"origin/{branch}"])
+                if ahead > 1:
+                    # Hundreds of tiny "state" commits made every rebase replay conflict again:
+                    # squash them into one commit first (the content is kept).
+                    base = _git_run(repository, ["merge-base", "HEAD", f"origin/{branch}"]).stdout.strip()
+                    if base:
+                        _git_run(repository, ["reset", "--soft", base])
+                        _git_run(repository, ["commit", "--allow-empty", "-m", "ذخیره فشردهٔ وضعیت روبینو"])
+                rebase = _git_run(repository, ["rebase", "--autostash", "-X", "theirs", f"origin/{branch}"])
                 rebase_detail = ((rebase.stderr or "") + "\n" + (rebase.stdout or "")).strip()
                 autostash_conflict = "applying autostash resulted in conflicts" in rebase_detail.casefold()
                 if rebase.returncode != 0:
@@ -622,7 +629,7 @@ async def _resilient_rubino_dispatch_loop(bot: Any) -> None:
                     if int(prepared.get("quality") or 0) != int(prepared.get("requested_quality") or 0):
                         await pipeline._notify_owner(
                             bot,
-                            "⚠️ کیفیت درخواستی در یوتیوب موجود نبود؛ کیفیت پایین‌تر انتخاب شد.\n"
+                            "ℹ️ کیفیت درخواستی در یوتیوب موجود نبود؛ کیفیت پایین‌تر انتخاب شد.\n"
                             f"عنوان: {prepared.get('title')}\n"
                             f"درخواستی: {prepared.get('requested_quality')}p | انتخاب‌شده: {prepared.get('quality')}p\n"
                             f"آرشیو: {prepared.get('github_url')}\nشناسه صف: {job_id}",

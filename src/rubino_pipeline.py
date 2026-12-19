@@ -294,8 +294,15 @@ def _ensure_archive_push(branch: str) -> None:
             raise RuntimeError("خروجی بررسی commitهای Git نامعتبر بود.") from exc
         if ahead_count <= 0:
             return
+        if ahead_count > 1:
+            base = subprocess.run(["git", "merge-base", "HEAD", f"origin/{branch}"], cwd=str(ROOT),
+                                  capture_output=True, text=True, timeout=60).stdout.strip()
+            if base:
+                subprocess.run(["git", "reset", "--soft", base], cwd=str(ROOT), capture_output=True, text=True, timeout=60)
+                subprocess.run(["git", "commit", "--allow-empty", "-m", "ذخیره فشردهٔ آرشیو و وضعیت روبینو"],
+                               cwd=str(ROOT), capture_output=True, text=True, timeout=120)
         rebase = subprocess.run(
-            ["git", "rebase", f"origin/{branch}"], cwd=str(ROOT),
+            ["git", "rebase", "--autostash", "-X", "theirs", f"origin/{branch}"], cwd=str(ROOT),
             capture_output=True, text=True, timeout=180,
         )
         if rebase.returncode != 0:

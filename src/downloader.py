@@ -144,7 +144,7 @@ def _extend_youtube_cooldown(seconds: float, reason: str) -> None:
     logger.warning("YouTube shared cooldown %.1fs (%s)", delay, reason)
 
 
-def _run_ytdlp(
+def _run_ytdlp_impl(
     url: str,
     *,
     download: bool,
@@ -331,6 +331,8 @@ def _run_ytdlp(
                         "failed to extract any player response",
                         "http error 403",
                         "http error 429",
+                        "sign in to confirm",
+                        "not a bot",
                     )
                 )
             ):
@@ -392,6 +394,27 @@ def _run_ytdlp(
                 ) from exc
 
             raise
+
+
+
+_ACTIVE_OPS = 0
+_ACTIVE_OPS_LOCK = threading.Lock()
+
+
+def active_operations() -> int:
+    """Number of yt-dlp extractions/downloads running right now."""
+    return _ACTIVE_OPS
+
+
+def _run_ytdlp(*args, **kwargs):
+    global _ACTIVE_OPS
+    with _ACTIVE_OPS_LOCK:
+        _ACTIVE_OPS += 1
+    try:
+        return _run_ytdlp_impl(*args, **kwargs)
+    finally:
+        with _ACTIVE_OPS_LOCK:
+            _ACTIVE_OPS -= 1
 
 
 def _youtube_cookie_file() -> str | None:
