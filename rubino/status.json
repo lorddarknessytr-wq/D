@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T20:56:38+00:00",
+  "updated_at": "2026-12-19T02:26:38+00:00",
   "events": [
-    {
-      "id": "progress:60246067833a5d64af2c8ad47e33b9a7:1:runflare_download:93",
-      "time": "2026-12-18T15:36:04+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 93%",
-      "job_id": "60246067833a5d64af2c8ad47e33b9a7",
-      "title": "بلاکای ماینکرفت فقط مال دارکن!",
-      "stage": "runflare_download",
-      "percent": 93,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:60246067833a5d64af2c8ad47e33b9a7:1:runflare_download:99",
       "time": "2026-12-18T15:36:09+00:00",
@@ -1858,6 +1846,18 @@
       "title": "POV: When the Builder Forgets to Build in Time",
       "stage": "failed",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:665b93036eec584b9936ae1c1a08a73b:1:runflare_download:0",
+      "time": "2026-12-19T02:26:38+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "665b93036eec584b9936ae1c1a08a73b",
+      "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
+      "stage": "runflare_download",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3855,6 +3855,23 @@
         }
       },
       "updated_at": "2026-12-18T20:56:38+00:00"
+    },
+    "665b93036eec584b9936ae1c1a08a73b": {
+      "job_id": "665b93036eec584b9936ae1c1a08a73b",
+      "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-19T02:26:38+00:00"
+        }
+      },
+      "updated_at": "2026-12-19T02:26:38+00:00"
     }
   }
 }
