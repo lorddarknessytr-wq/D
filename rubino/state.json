@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T02:26:33+00:00",
+  "updated_at": "2026-12-19T02:27:38+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3590,7 +3590,14 @@
       "final_caption": "غیر قابل پیشبینی ترین ویدیو تاریخ!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-19T02:26:33+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/oOct0Z76mTk.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/oOct0Z76mTk.mp4",
+      "sha256": "da18bc9264bcba908676c747f13bce8eb3f9f222a65472301ec5dba193ad4c5d",
+      "size_bytes": 8951453,
+      "quality": 1080,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
