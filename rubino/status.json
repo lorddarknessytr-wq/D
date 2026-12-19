@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T17:39:44+00:00",
+  "updated_at": "2026-12-19T17:39:50+00:00",
   "events": [
-    {
-      "id": "009df6bdcb5558ceb35d3fa885f68b39",
-      "time": "2026-12-19T08:59:37+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b26474645fc5c59f26b7de2 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "مدرسه ماینکرفت روز 2",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Qojrt95ba20.mp4",
-      "rubino_url": "https://rubika.ir/post/WaoLhVWUSc",
-      "date": "2026-12-19T08:59:22+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=Qojrt95ba20",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b26474645fc5c59f26b7de2",
-      "youtube_id": "Qojrt95ba20",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797674366,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b26474645fc5c59f26b7de2",
-      "verification_method": "profile_feed",
-      "job_id": "4f9f7fef6f64593d93ded87474822867"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797670766",
       "time": "2026-12-19T08:59:42+00:00",
@@ -1843,6 +1816,18 @@
       "title": "هیچوقت به دارک دروغ نگو!",
       "stage": "runflare_download",
       "percent": 58,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a4002afad5b356d9847dedbe3076d730:1:runflare_download:62",
+      "time": "2026-12-19T17:39:50+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 62%",
+      "job_id": "a4002afad5b356d9847dedbe3076d730",
+      "title": "هیچوقت به دارک دروغ نگو!",
+      "stage": "runflare_download",
+      "percent": 62,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4247,18 +4232,18 @@
       "job_id": "a4002afad5b356d9847dedbe3076d730",
       "title": "هیچوقت به دارک دروغ نگو!",
       "stage": "runflare_download",
-      "percent": 58,
-      "message": "دریافت فایل آماده از GitHub: 58%",
+      "percent": 62,
+      "message": "دریافت فایل آماده از GitHub: 62%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 58,
-          "message": "دریافت فایل آماده از GitHub: 58%",
-          "updated_at": "2026-12-19T17:39:44+00:00"
+          "percent": 62,
+          "message": "دریافت فایل آماده از GitHub: 62%",
+          "updated_at": "2026-12-19T17:39:50+00:00"
         }
       },
-      "updated_at": "2026-12-19T17:39:44+00:00"
+      "updated_at": "2026-12-19T17:39:50+00:00"
     }
   }
 }
