@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T16:37:01+00:00",
+  "updated_at": "2026-12-19T16:37:08+00:00",
   "events": [
-    {
-      "id": "progress:4f9f7fef6f64593d93ded87474822867:1:runflare_download:0",
-      "time": "2026-12-19T08:56:44+00:00",
-      "type": "progress",
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-      "job_id": "4f9f7fef6f64593d93ded87474822867",
-      "title": "مدرسه ماینکرفت روز 2",
-      "stage": "runflare_download",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:4f9f7fef6f64593d93ded87474822867:1:runflare_download:7",
       "time": "2026-12-19T08:56:52+00:00",
@@ -1832,6 +1820,18 @@
       "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
       "stage": "rubino_upload",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:15725ad7bc235a93b2e7c178e859ab53:1:rubino_verify:0",
+      "time": "2026-12-19T16:37:07+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "15725ad7bc235a93b2e7c178e859ab53",
+      "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
+      "stage": "rubino_verify",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4198,9 +4198,9 @@
     "15725ad7bc235a93b2e7c178e859ab53": {
       "job_id": "15725ad7bc235a93b2e7c178e859ab53",
       "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4218,9 +4218,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-19T16:37:01+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-19T16:37:07+00:00"
         }
       },
-      "updated_at": "2026-12-19T16:37:01+00:00"
+      "updated_at": "2026-12-19T16:37:07+00:00"
     }
   }
 }
