@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T22:00:55+00:00",
+  "updated_at": "2026-12-19T22:01:05+00:00",
   "events": [
-    {
-      "id": "progress:a4002afad5b356d9847dedbe3076d730:1:runflare_download:23",
-      "time": "2026-12-19T17:38:54+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 23%",
-      "job_id": "a4002afad5b356d9847dedbe3076d730",
-      "title": "هیچوقت به دارک دروغ نگو!",
-      "stage": "runflare_download",
-      "percent": 23,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a4002afad5b356d9847dedbe3076d730:1:runflare_download:27",
       "time": "2026-12-19T17:38:59+00:00",
@@ -1843,6 +1831,18 @@
       "title": "مگس = باهوش ترین موجود جهان",
       "stage": "runflare_download",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e2b8e1aa3ea95d28ba3397b32d22034e:1:rubino_preflight:0",
+      "time": "2026-12-19T22:01:05+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e",
+      "title": "مگس = باهوش ترین موجود جهان",
+      "stage": "rubino_preflight",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4394,9 +4394,9 @@
     "e2b8e1aa3ea95d28ba3397b32d22034e": {
       "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e",
       "title": "مگس = باهوش ترین موجود جهان",
-      "stage": "runflare_download",
-      "percent": 100,
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4404,9 +4404,14 @@
           "percent": 100,
           "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
           "updated_at": "2026-12-19T22:00:55+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-19T22:01:05+00:00"
         }
       },
-      "updated_at": "2026-12-19T22:00:55+00:00"
+      "updated_at": "2026-12-19T22:01:05+00:00"
     }
   }
 }
