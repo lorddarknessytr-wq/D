@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T02:28:58+00:00",
+  "updated_at": "2026-12-19T02:31:38+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3642,6 +3642,19 @@
       "verification_last_check_epoch": 1797647318.5369048,
       "error": "روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
       "publish_rejected": true
+    },
+    "7b3b29126be659acaa4ea974f99db761": {
+      "status": "downloading",
+      "created_at": "2026-12-19T02:31:37+00:00",
+      "event_key": "7b3b29126be659acaa4ea974f99db761",
+      "account_id": "de74cf61db",
+      "youtube_id": "sgGPKLwAKPk",
+      "title": "اگه تونستی بفهم چی گفت! 😭",
+      "youtube_url": "https://www.youtube.com/watch?v=sgGPKLwAKPk",
+      "final_caption": "اگه تونستی بفهم چی گفت! 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-19T02:31:38+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
