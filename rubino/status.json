@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T20:58:22+00:00",
+  "updated_at": "2026-12-19T20:58:40+00:00",
   "events": [
-    {
-      "id": "progress:15725ad7bc235a93b2e7c178e859ab53:1:runflare_download:78",
-      "time": "2026-12-19T16:35:31+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 78%",
-      "job_id": "15725ad7bc235a93b2e7c178e859ab53",
-      "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
-      "stage": "runflare_download",
-      "percent": 78,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:15725ad7bc235a93b2e7c178e859ab53:1:runflare_download:82",
       "time": "2026-12-19T16:35:36+00:00",
@@ -1842,6 +1830,18 @@
       "job_id": "e8102c5eddc852c380772252e0cc9216",
       "title": "قوی ترین سلاح ماینکرفت پیدا شد؟!!",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e8102c5eddc852c380772252e0cc9216:1:complete:100",
+      "time": "2026-12-19T20:58:40+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "e8102c5eddc852c380772252e0cc9216",
+      "title": "قوی ترین سلاح ماینکرفت پیدا شد؟!!",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4357,9 +4357,9 @@
     "e8102c5eddc852c380772252e0cc9216": {
       "job_id": "e8102c5eddc852c380772252e0cc9216",
       "title": "قوی ترین سلاح ماینکرفت پیدا شد؟!!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4382,9 +4382,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-19T20:58:22+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-19T20:58:40+00:00"
         }
       },
-      "updated_at": "2026-12-19T20:58:22+00:00"
+      "updated_at": "2026-12-19T20:58:40+00:00"
     }
   }
 }
