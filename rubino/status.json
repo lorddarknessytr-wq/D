@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T06:50:59+00:00",
+  "updated_at": "2026-12-19T06:51:04+00:00",
   "events": [
-    {
-      "id": "progress:7b3b29126be659acaa4ea974f99db761:1:rubino_upload:100",
-      "time": "2026-12-19T02:35:22+00:00",
-      "type": "progress",
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-      "job_id": "7b3b29126be659acaa4ea974f99db761",
-      "title": "اگه تونستی بفهم چی گفت! 😭",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7b3b29126be659acaa4ea974f99db761:1:rubino_verify:0",
       "time": "2026-12-19T02:35:27+00:00",
@@ -1843,6 +1831,18 @@
       "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
       "stage": "runflare_download",
       "percent": 63,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2262bc67a67a5e1597a1ecec239b04d1:1:runflare_download:69",
+      "time": "2026-12-19T06:51:04+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 69%",
+      "job_id": "2262bc67a67a5e1597a1ecec239b04d1",
+      "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
+      "stage": "runflare_download",
+      "percent": 69,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4025,18 +4025,18 @@
       "job_id": "2262bc67a67a5e1597a1ecec239b04d1",
       "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
       "stage": "runflare_download",
-      "percent": 63,
-      "message": "دریافت فایل آماده از GitHub: 63%",
+      "percent": 69,
+      "message": "دریافت فایل آماده از GitHub: 69%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 63,
-          "message": "دریافت فایل آماده از GitHub: 63%",
-          "updated_at": "2026-12-19T06:50:59+00:00"
+          "percent": 69,
+          "message": "دریافت فایل آماده از GitHub: 69%",
+          "updated_at": "2026-12-19T06:51:04+00:00"
         }
       },
-      "updated_at": "2026-12-19T06:50:59+00:00"
+      "updated_at": "2026-12-19T06:51:04+00:00"
     }
   }
 }
