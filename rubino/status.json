@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T07:56:31+00:00",
+  "updated_at": "2026-12-19T07:56:39+00:00",
   "events": [
-    {
-      "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:runflare_download:2",
-      "time": "2026-12-19T04:40:17+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 2%",
-      "job_id": "2a7398f12915509ea18d8a9e318d7b01",
-      "title": "بهترین در تو تاریخ ماینکرفت!",
-      "stage": "runflare_download",
-      "percent": 2,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:runflare_download:5",
       "time": "2026-12-19T04:40:22+00:00",
@@ -1834,6 +1822,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "4d65145d84a35cd7b7773bdaadcd9d31",
+      "time": "2026-12-19T07:56:39+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b26387fe4aa8a2a9d6b7ff2 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "معلم شدن دارک اشتباه بود!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Io1NsSU6Ejw.mp4",
+      "rubino_url": "https://rubika.ir/post/qCyVNXaZbI",
+      "date": "2026-12-19T07:56:21+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=Io1NsSU6Ejw",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b26387fe4aa8a2a9d6b7ff2",
+      "youtube_id": "Io1NsSU6Ejw",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797670585,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b26387fe4aa8a2a9d6b7ff2",
+      "verification_method": "profile_feed",
+      "job_id": "d5dc1a790df157a29dd22057a7cafceb"
     }
   ],
   "progress": {
