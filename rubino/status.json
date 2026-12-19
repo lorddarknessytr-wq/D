@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T22:00:00+00:00",
+  "updated_at": "2026-12-19T22:00:07+00:00",
   "events": [
-    {
-      "id": "51f03965028c5c6498fd53135db0f5c3",
-      "time": "2026-12-19T16:37:50+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b26b2a845fc5c59f26b7df6 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/RBZ7ibxdXrM.mp4",
-      "rubino_url": "https://rubika.ir/post/BwlwNvChCd",
-      "date": "2026-12-19T16:37:34+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=RBZ7ibxdXrM",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b26b2a845fc5c59f26b7df6",
-      "youtube_id": "RBZ7ibxdXrM",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797701859,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b26b2a845fc5c59f26b7df6",
-      "verification_method": "profile_feed",
-      "job_id": "15725ad7bc235a93b2e7c178e859ab53"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797698259",
       "time": "2026-12-19T16:37:55+00:00",
@@ -1854,6 +1827,18 @@
       "title": "مگس = باهوش ترین موجود جهان",
       "stage": "runflare_download",
       "percent": 54,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e2b8e1aa3ea95d28ba3397b32d22034e:1:runflare_download:60",
+      "time": "2026-12-19T22:00:07+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 60%",
+      "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e",
+      "title": "مگس = باهوش ترین موجود جهان",
+      "stage": "runflare_download",
+      "percent": 60,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4406,18 +4391,18 @@
       "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e",
       "title": "مگس = باهوش ترین موجود جهان",
       "stage": "runflare_download",
-      "percent": 54,
-      "message": "دریافت فایل آماده از GitHub: 54%",
+      "percent": 60,
+      "message": "دریافت فایل آماده از GitHub: 60%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 54,
-          "message": "دریافت فایل آماده از GitHub: 54%",
-          "updated_at": "2026-12-19T22:00:00+00:00"
+          "percent": 60,
+          "message": "دریافت فایل آماده از GitHub: 60%",
+          "updated_at": "2026-12-19T22:00:07+00:00"
         }
       },
-      "updated_at": "2026-12-19T22:00:00+00:00"
+      "updated_at": "2026-12-19T22:00:07+00:00"
     }
   }
 }
