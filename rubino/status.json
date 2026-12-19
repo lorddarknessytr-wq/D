@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T19:52:16+00:00",
+  "updated_at": "2026-12-19T19:52:22+00:00",
   "events": [
-    {
-      "id": "progress:2ca0a571132e5b6795b02ccfa3a761fd:1:rubino_upload:100",
-      "time": "2026-12-19T15:32:00+00:00",
-      "type": "progress",
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-      "job_id": "2ca0a571132e5b6795b02ccfa3a761fd",
-      "title": "مگس نباید بهش زنگ میزد 🤐",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2ca0a571132e5b6795b02ccfa3a761fd:1:rubino_verify:0",
       "time": "2026-12-19T15:32:07+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "18464b2face153ac9454c9125e944d6a",
+      "time": "2026-12-19T19:52:21+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b26e02e1f9d36818b6b7e2b قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "هیچوقت به آرمور استند اعتماد نکن!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/yMqIX0WpyX0.mp4",
+      "rubino_url": "https://rubika.ir/post/fjkDhiMvnN",
+      "date": "2026-12-19T19:52:01+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=yMqIX0WpyX0",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b26e02e1f9d36818b6b7e2b",
+      "youtube_id": "yMqIX0WpyX0",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797713525,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b26e02e1f9d36818b6b7e2b",
+      "verification_method": "profile_feed",
+      "job_id": "8f99c3ec040e586ea856afeb4b691a77"
     }
   ],
   "progress": {
