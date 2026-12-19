@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T03:39:52+00:00",
+  "updated_at": "2026-12-19T03:39:57+00:00",
   "events": [
-    {
-      "id": "progress:db8759a7478e52a29bd3b5646628daad:1:rubino_preflight:100",
-      "time": "2026-12-18T18:48:27+00:00",
-      "type": "progress",
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-      "job_id": "db8759a7478e52a29bd3b5646628daad",
-      "title": "دتس لپیس!!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:db8759a7478e52a29bd3b5646628daad:1:rubino_upload:0",
       "time": "2026-12-18T18:48:37+00:00",
@@ -1842,6 +1830,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "0c106b04defb50169519899b3cfd6a28",
+      "time": "2026-12-19T03:39:57+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b25fc5c1f9d36818b6b7dc7 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "مگس = فردوسی جدید",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/rmRbLNAPsc8.mp4",
+      "rubino_url": "https://rubika.ir/post/WvqklBiCyU",
+      "date": "2026-12-19T03:39:43+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=rmRbLNAPsc8",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b25fc5c1f9d36818b6b7dc7",
+      "youtube_id": "rmRbLNAPsc8",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797655187,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b25fc5c1f9d36818b6b7dc7",
+      "verification_method": "profile_feed",
+      "job_id": "9e19298529515f13b287253164ddfd04"
     }
   ],
   "progress": {
