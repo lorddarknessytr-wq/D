@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T06:52:08+00:00",
+  "updated_at": "2026-12-19T06:52:18+00:00",
   "events": [
-    {
-      "id": "progress:9e19298529515f13b287253164ddfd04:1:runflare_download:9",
-      "time": "2026-12-19T03:36:36+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 9%",
-      "job_id": "9e19298529515f13b287253164ddfd04",
-      "title": "مگس = فردوسی جدید",
-      "stage": "runflare_download",
-      "percent": 9,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9e19298529515f13b287253164ddfd04:1:runflare_download:13",
       "time": "2026-12-19T03:36:41+00:00",
@@ -1832,6 +1820,18 @@
       "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2262bc67a67a5e1597a1ecec239b04d1:1:rubino_upload:0",
+      "time": "2026-12-19T06:52:18+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "2262bc67a67a5e1597a1ecec239b04d1",
+      "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4013,9 +4013,9 @@
     "2262bc67a67a5e1597a1ecec239b04d1": {
       "job_id": "2262bc67a67a5e1597a1ecec239b04d1",
       "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4028,9 +4028,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-19T06:52:08+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-19T06:52:18+00:00"
         }
       },
-      "updated_at": "2026-12-19T06:52:08+00:00"
+      "updated_at": "2026-12-19T06:52:18+00:00"
     }
   }
 }
