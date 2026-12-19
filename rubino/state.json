@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T23:04:40+00:00",
+  "updated_at": "2026-12-19T23:04:49+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4709,7 +4709,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "de1efe06ed1850ec81e41f85439bc8aa": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-19T23:02:34+00:00",
       "event_key": "de1efe06ed1850ec81e41f85439bc8aa",
       "account_id": "de74cf61db",
@@ -4718,7 +4718,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=8aH2r2PHy9A",
       "final_caption": "مگس فکر میکرد خونه دارکو خراب کرده!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-19T23:04:09+00:00",
+      "updated_at": "2026-12-19T23:04:49+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/8aH2r2PHy9A.mp4",
@@ -4767,7 +4767,13 @@
       "reservation_key": "topplayer_asli:8aH2r2PHy9A",
       "publish_response_at": "2026-12-19T23:04:23+00:00",
       "verification_last_check_epoch": 1797721480.0622275,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b270d7745fc5c59f26b7e27",
+      "rubino_url": "https://rubika.ir/post/TDysHTBWUP",
+      "verified_after_response": true,
+      "verified_at": "2026-12-19T23:04:49+00:00",
+      "verified_item_id": "6b270d7745fc5c59f26b7e27",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -5790,6 +5796,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/vMDqPrKoyR",
       "verified_at": "2026-12-19T22:02:09+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:8aH2r2PHy9A": {
+      "job_id": "de1efe06ed1850ec81e41f85439bc8aa",
+      "verified_item_id": "6b270d7745fc5c59f26b7e27",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/TDysHTBWUP",
+      "verified_at": "2026-12-19T23:04:49+00:00"
+    },
+    "topplayer_asli:8aH2r2PHy9A": {
+      "job_id": "de1efe06ed1850ec81e41f85439bc8aa",
+      "verified_item_id": "6b270d7745fc5c59f26b7e27",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/TDysHTBWUP",
+      "verified_at": "2026-12-19T23:04:49+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -6849,8 +6870,12 @@
       "title": "مگس فکر میکرد خونه دارکو خراب کرده!",
       "caption_hash": "bf7d4fa4ff2e2005db3139c3f3fe823cc620be263eca16b802de98bf023e1e55",
       "sha256": "b6987a30abc2bcfdb4993bf67efaa0b993767053ffc8ff1baf37e1522b2ec828",
-      "status": "publishing",
-      "updated_at": "2026-12-19T23:04:09+00:00"
+      "status": "published",
+      "updated_at": "2026-12-19T23:04:49+00:00",
+      "verified_item_id": "6b270d7745fc5c59f26b7e27",
+      "rubino_url": "https://rubika.ir/post/TDysHTBWUP",
+      "publish_mode": "post",
+      "verified_at": "2026-12-19T23:04:49+00:00"
     }
   },
   "applied_recovery_actions": [
