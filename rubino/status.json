@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T22:00:18+00:00",
+  "updated_at": "2026-12-19T22:00:24+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797701883",
-      "time": "2026-12-19T17:38:04+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:a4002afad5b356d9847dedbe3076d730:1:runflare_download:0",
       "time": "2026-12-19T17:38:20+00:00",
@@ -1839,6 +1831,18 @@
       "title": "مگس = باهوش ترین موجود جهان",
       "stage": "runflare_download",
       "percent": 71,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e2b8e1aa3ea95d28ba3397b32d22034e:1:runflare_download:76",
+      "time": "2026-12-19T22:00:24+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 76%",
+      "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e",
+      "title": "مگس = باهوش ترین موجود جهان",
+      "stage": "runflare_download",
+      "percent": 76,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4391,18 +4395,18 @@
       "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e",
       "title": "مگس = باهوش ترین موجود جهان",
       "stage": "runflare_download",
-      "percent": 71,
-      "message": "دریافت فایل آماده از GitHub: 71%",
+      "percent": 76,
+      "message": "دریافت فایل آماده از GitHub: 76%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 71,
-          "message": "دریافت فایل آماده از GitHub: 71%",
-          "updated_at": "2026-12-19T22:00:18+00:00"
+          "percent": 76,
+          "message": "دریافت فایل آماده از GitHub: 76%",
+          "updated_at": "2026-12-19T22:00:24+00:00"
         }
       },
-      "updated_at": "2026-12-19T22:00:18+00:00"
+      "updated_at": "2026-12-19T22:00:24+00:00"
     }
   }
 }
