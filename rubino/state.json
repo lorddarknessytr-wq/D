@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T03:39:24+00:00",
+  "updated_at": "2026-12-19T03:39:34+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3715,7 +3715,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "9e19298529515f13b287253164ddfd04": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-19T03:36:16+00:00",
       "event_key": "9e19298529515f13b287253164ddfd04",
       "account_id": "de74cf61db",
@@ -3724,7 +3724,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=rmRbLNAPsc8",
       "final_caption": "مگس = فردوسی جدید\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-19T03:38:52+00:00",
+      "updated_at": "2026-12-19T03:39:34+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/rmRbLNAPsc8.mp4",
@@ -3773,7 +3773,13 @@
       "reservation_key": "topplayer_asli:rmRbLNAPsc8",
       "publish_response_at": "2026-12-19T03:39:08+00:00",
       "verification_last_check_epoch": 1797651564.5468843,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b25fc5c1f9d36818b6b7dc7",
+      "rubino_url": "https://rubika.ir/post/WvqklBiCyU",
+      "verified_after_response": true,
+      "verified_at": "2026-12-19T03:39:34+00:00",
+      "verified_item_id": "6b25fc5c1f9d36818b6b7dc7",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -4586,6 +4592,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/tXfaNuZDys",
       "verified_at": "2026-12-19T02:35:41+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:rmRbLNAPsc8": {
+      "job_id": "9e19298529515f13b287253164ddfd04",
+      "verified_item_id": "6b25fc5c1f9d36818b6b7dc7",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/WvqklBiCyU",
+      "verified_at": "2026-12-19T03:39:34+00:00"
+    },
+    "topplayer_asli:rmRbLNAPsc8": {
+      "job_id": "9e19298529515f13b287253164ddfd04",
+      "verified_item_id": "6b25fc5c1f9d36818b6b7dc7",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/WvqklBiCyU",
+      "verified_at": "2026-12-19T03:39:34+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -5435,8 +5456,12 @@
       "title": "مگس = فردوسی جدید",
       "caption_hash": "a9d5279715ec0b813714c36f3c8efe0ad0acf3472396822d25725da1932cbf10",
       "sha256": "d047a9c5f3a7c89c5098cb661307c11d1893ce66795bf9d7f36d423973a62de3",
-      "status": "publishing",
-      "updated_at": "2026-12-19T03:38:52+00:00"
+      "status": "published",
+      "updated_at": "2026-12-19T03:39:34+00:00",
+      "verified_item_id": "6b25fc5c1f9d36818b6b7dc7",
+      "rubino_url": "https://rubika.ir/post/WvqklBiCyU",
+      "publish_mode": "post",
+      "verified_at": "2026-12-19T03:39:34+00:00"
     }
   },
   "applied_recovery_actions": [
