@@ -1134,7 +1134,7 @@
     "cc200492f7:UC5Mh7pyEugsGMEXvtz2cMCw": {
       "last_video_id": "r5rw_q3NLuU",
       "seed_video_id": "GX77Pgq3YPI",
-      "last_scan": 1797663828,
+      "last_scan": 1797664136,
       "warned_seed_missing": true,
       "pending_videos": [],
       "seed_upload_timestamp": 1797335101,
@@ -1166,5 +1166,5 @@
       "monitor_version": 1
     }
   },
-  "updated_at": "2026-12-19T07:04:14+00:00"
+  "updated_at": "2026-12-19T07:09:00+00:00"
 }
