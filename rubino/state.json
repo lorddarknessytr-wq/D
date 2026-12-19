@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T04:44:54+00:00",
+  "updated_at": "2026-12-19T04:45:03+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3786,7 +3786,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "2a7398f12915509ea18d8a9e318d7b01": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-19T04:40:02+00:00",
       "event_key": "2a7398f12915509ea18d8a9e318d7b01",
       "account_id": "de74cf61db",
@@ -3795,7 +3795,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=Cw-QTbcfpkw",
       "final_caption": "بهترین در تو تاریخ ماینکرفت!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-19T04:44:18+00:00",
+      "updated_at": "2026-12-19T04:45:03+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/Cw-QTbcfpkw.mp4",
@@ -3844,7 +3844,13 @@
       "reservation_key": "topplayer_asli:Cw-QTbcfpkw",
       "publish_response_at": "2026-12-19T04:44:38+00:00",
       "verification_last_check_epoch": 1797655494.0576482,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b260bb51f9d36818b6b7dd4",
+      "rubino_url": "https://rubika.ir/post/mospQOumjL",
+      "verified_after_response": true,
+      "verified_at": "2026-12-19T04:45:03+00:00",
+      "verified_item_id": "6b260bb51f9d36818b6b7dd4",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -4672,6 +4678,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/WvqklBiCyU",
       "verified_at": "2026-12-19T03:39:34+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:Cw-QTbcfpkw": {
+      "job_id": "2a7398f12915509ea18d8a9e318d7b01",
+      "verified_item_id": "6b260bb51f9d36818b6b7dd4",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/mospQOumjL",
+      "verified_at": "2026-12-19T04:45:03+00:00"
+    },
+    "topplayer_asli:Cw-QTbcfpkw": {
+      "job_id": "2a7398f12915509ea18d8a9e318d7b01",
+      "verified_item_id": "6b260bb51f9d36818b6b7dd4",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/mospQOumjL",
+      "verified_at": "2026-12-19T04:45:03+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -5536,8 +5557,12 @@
       "title": "بهترین در تو تاریخ ماینکرفت!",
       "caption_hash": "a77b90de8b37bd020a4dcfa6c28acb247338364bb69b0db428c11e467d6b678a",
       "sha256": "1061d373cc2acf93e8b41c5c37707aef4222edd5c2ea011d4c796ccfcf91b4cb",
-      "status": "publishing",
-      "updated_at": "2026-12-19T04:44:18+00:00"
+      "status": "published",
+      "updated_at": "2026-12-19T04:45:03+00:00",
+      "verified_item_id": "6b260bb51f9d36818b6b7dd4",
+      "rubino_url": "https://rubika.ir/post/mospQOumjL",
+      "publish_mode": "post",
+      "verified_at": "2026-12-19T04:45:03+00:00"
     }
   },
   "applied_recovery_actions": [
