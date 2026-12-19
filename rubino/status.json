@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T08:56:30+00:00",
+  "updated_at": "2026-12-19T08:56:45+00:00",
   "events": [
-    {
-      "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:runflare_download:12",
-      "time": "2026-12-19T04:40:38+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 12%",
-      "job_id": "2a7398f12915509ea18d8a9e318d7b01",
-      "title": "بهترین در تو تاریخ ماینکرفت!",
-      "stage": "runflare_download",
-      "percent": 12,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:runflare_download:15",
       "time": "2026-12-19T04:40:43+00:00",
@@ -1845,6 +1833,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:4f9f7fef6f64593d93ded87474822867:1:runflare_download:0",
+      "time": "2026-12-19T08:56:44+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "4f9f7fef6f64593d93ded87474822867",
+      "title": "مدرسه ماینکرفت روز 2",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -4094,6 +4094,23 @@
         }
       },
       "updated_at": "2026-12-19T07:56:31+00:00"
+    },
+    "4f9f7fef6f64593d93ded87474822867": {
+      "job_id": "4f9f7fef6f64593d93ded87474822867",
+      "title": "مدرسه ماینکرفت روز 2",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-19T08:56:44+00:00"
+        }
+      },
+      "updated_at": "2026-12-19T08:56:44+00:00"
     }
   }
 }
