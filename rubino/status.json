@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T20:52:12+00:00",
+  "updated_at": "2026-12-19T20:52:35+00:00",
   "events": [
-    {
-      "id": "progress:2ca0a571132e5b6795b02ccfa3a761fd:1:complete:100",
-      "time": "2026-12-19T15:32:44+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "2ca0a571132e5b6795b02ccfa3a761fd",
-      "title": "مگس نباید بهش زنگ میزد 🤐",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "f0e91e42d3c8584aa3290ddf1258947c",
       "time": "2026-12-19T15:32:49+00:00",
@@ -1856,6 +1844,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:e8102c5eddc852c380772252e0cc9216:1:runflare_download:0",
+      "time": "2026-12-19T20:52:35+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "e8102c5eddc852c380772252e0cc9216",
+      "title": "قوی ترین سلاح ماینکرفت پیدا شد؟!!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -4364,6 +4364,23 @@
         }
       },
       "updated_at": "2026-12-19T19:52:16+00:00"
+    },
+    "e8102c5eddc852c380772252e0cc9216": {
+      "job_id": "e8102c5eddc852c380772252e0cc9216",
+      "title": "قوی ترین سلاح ماینکرفت پیدا شد؟!!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-19T20:52:35+00:00"
+        }
+      },
+      "updated_at": "2026-12-19T20:52:35+00:00"
     }
   }
 }
