@@ -11,7 +11,7 @@
       "seed_upload_timestamp_video_id": "HI5sw_MYh1o",
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797712344,
+      "last_successful_scan": 1797712369,
       "startup_scan_boot_id": "6c592a3ea3444958b301aed8abeea11b",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1025,7 +1025,7 @@
         },
         {
           "id": "VbV4WsXaYag",
-          "title": "The Most Useful Thing in Minecraft History!",
+          "title": "بدرد بخور ترین کار در تاریخ ماینکرفت!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=VbV4WsXaYag",
@@ -1033,7 +1033,7 @@
         },
         {
           "id": "K7E4VrgY9NU",
-          "title": "Magas made a secret base again!",
+          "title": "مگس بازم بیس مخفی ساخت!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=K7E4VrgY9NU",
@@ -1041,7 +1041,7 @@
         },
         {
           "id": "wO_VH6hQQ8U",
-          "title": "The fly was killed!",
+          "title": "مگس کوشته شد!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=wO_VH6hQQ8U",
@@ -1049,7 +1049,7 @@
         },
         {
           "id": "ssOOm3kPrZU",
-          "title": "YOU'RE DOING IT WRONG!!",
+          "title": "داری اشتباه میکنی!!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=ssOOm3kPrZU",
@@ -1057,7 +1057,7 @@
         },
         {
           "id": "MPLuAw7zvW4",
-          "title": "This mob should have never been added!!",
+          "title": "این ماب هیچوقت نباید اضافه میشد!!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=MPLuAw7zvW4",
@@ -1065,7 +1065,7 @@
         },
         {
           "id": "LBE9mwxFI1M",
-          "title": "Secret Fly Base!",
+          "title": "بیس مخفی مگس!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=LBE9mwxFI1M",
@@ -1081,7 +1081,7 @@
         },
         {
           "id": "O2qeurw8O4I",
-          "title": "Minecraft Without Walking?!",
+          "title": "ماینکرفت بدون راه رفتن؟!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=O2qeurw8O4I",
@@ -1089,7 +1089,7 @@
         },
         {
           "id": "el9aVQm1UA8",
-          "title": "It shouldn't have happened like this!",
+          "title": "نباید اینطوری میشد!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=el9aVQm1UA8",
@@ -1097,7 +1097,7 @@
         },
         {
           "id": "sPeZl78eh5c",
-          "title": "The Best Minecraft Enchantment!",
+          "title": "بهترین اینچنت ماینکرفت!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=sPeZl78eh5c",
@@ -1105,7 +1105,7 @@
         },
         {
           "id": "Aa2DLrYHJUQ",
-          "title": "What is the rarest drop in Minecraft?!",
+          "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=Aa2DLrYHJUQ",
@@ -1113,7 +1113,7 @@
         },
         {
           "id": "pqVE2bp6wkI",
-          "title": "What number did you get? 😂",
+          "title": "چه عددی بدست اوردی؟ 😂",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=pqVE2bp6wkI",
@@ -1121,7 +1121,7 @@
         },
         {
           "id": "HI5sw_MYh1o",
-          "title": "The top player is alive!",
+          "title": "تاپ پلیر زندست!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=HI5sw_MYh1o",
@@ -1134,7 +1134,7 @@
     "cc200492f7:UC5Mh7pyEugsGMEXvtz2cMCw": {
       "last_video_id": "g6H8nrYh2Q4",
       "seed_video_id": "GX77Pgq3YPI",
-      "last_scan": 1797712337,
+      "last_scan": 1797712655,
       "warned_seed_missing": false,
       "pending_videos": [],
       "seed_upload_timestamp": 1797335101,
@@ -1142,7 +1142,7 @@
       "last_video_timestamp": 1797335101,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797712337,
+      "last_successful_scan": 1797712655,
       "startup_scan_boot_id": "6c592a3ea3444958b301aed8abeea11b",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1182,5 +1182,5 @@
       "monitor_version": 1
     }
   },
-  "updated_at": "2026-12-19T20:32:47+00:00"
+  "updated_at": "2026-12-19T20:37:35+00:00"
 }
