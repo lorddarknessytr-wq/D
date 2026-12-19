@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T16:33:43+00:00",
+  "updated_at": "2026-12-19T16:33:48+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797666799",
-      "time": "2026-12-19T07:53:20+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:d5dc1a790df157a29dd22057a7cafceb:1:runflare_download:0",
       "time": "2026-12-19T07:53:34+00:00",
@@ -1839,6 +1831,18 @@
       "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
       "stage": "runflare_download",
       "percent": 13,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:15725ad7bc235a93b2e7c178e859ab53:1:runflare_download:17",
+      "time": "2026-12-19T16:33:48+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 17%",
+      "job_id": "15725ad7bc235a93b2e7c178e859ab53",
+      "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
+      "stage": "runflare_download",
+      "percent": 17,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4206,18 +4210,18 @@
       "job_id": "15725ad7bc235a93b2e7c178e859ab53",
       "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
       "stage": "runflare_download",
-      "percent": 13,
-      "message": "دریافت فایل آماده از GitHub: 13%",
+      "percent": 17,
+      "message": "دریافت فایل آماده از GitHub: 17%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 13,
-          "message": "دریافت فایل آماده از GitHub: 13%",
-          "updated_at": "2026-12-19T16:33:43+00:00"
+          "percent": 17,
+          "message": "دریافت فایل آماده از GitHub: 17%",
+          "updated_at": "2026-12-19T16:33:48+00:00"
         }
       },
-      "updated_at": "2026-12-19T16:33:43+00:00"
+      "updated_at": "2026-12-19T16:33:48+00:00"
     }
   }
 }
