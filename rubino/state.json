@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T21:58:52+00:00",
+  "updated_at": "2026-12-19T21:58:58+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4636,6 +4636,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "e2b8e1aa3ea95d28ba3397b32d22034e": {
+      "status": "downloading",
+      "created_at": "2026-12-19T21:58:57+00:00",
+      "event_key": "e2b8e1aa3ea95d28ba3397b32d22034e",
+      "account_id": "de74cf61db",
+      "youtube_id": "hX3YKZOqL6w",
+      "title": "مگس = باهوش ترین موجود جهان",
+      "youtube_url": "https://www.youtube.com/watch?v=hX3YKZOqL6w",
+      "final_caption": "مگس = باهوش ترین موجود جهان\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-19T21:58:58+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
