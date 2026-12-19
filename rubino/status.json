@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T22:02:28+00:00",
+  "updated_at": "2026-12-19T22:02:35+00:00",
   "events": [
-    {
-      "id": "progress:a4002afad5b356d9847dedbe3076d730:1:runflare_download:58",
-      "time": "2026-12-19T17:39:44+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 58%",
-      "job_id": "a4002afad5b356d9847dedbe3076d730",
-      "title": "هیچوقت به دارک دروغ نگو!",
-      "stage": "runflare_download",
-      "percent": 58,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a4002afad5b356d9847dedbe3076d730:1:runflare_download:62",
       "time": "2026-12-19T17:39:50+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "e2812657634854418514efd91d6570ca",
+      "time": "2026-12-19T22:02:35+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b26fec7e4aa8a2a9d6b813e قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "مگس = باهوش ترین موجود جهان",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/hX3YKZOqL6w.mp4",
+      "rubino_url": "https://rubika.ir/post/vMDqPrKoyR",
+      "date": "2026-12-19T22:02:18+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=hX3YKZOqL6w",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b26fec7e4aa8a2a9d6b813e",
+      "youtube_id": "hX3YKZOqL6w",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797721343,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b26fec7e4aa8a2a9d6b813e",
+      "verification_method": "profile_feed",
+      "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e"
     }
   ],
   "progress": {
