@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T06:49:39+00:00",
+  "updated_at": "2026-12-19T06:49:54+00:00",
   "events": [
-    {
-      "id": "progress:7b3b29126be659acaa4ea974f99db761:1:runflare_download:75",
-      "time": "2026-12-19T02:33:42+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 75%",
-      "job_id": "7b3b29126be659acaa4ea974f99db761",
-      "title": "اگه تونستی بفهم چی گفت! 😭",
-      "stage": "runflare_download",
-      "percent": 75,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7b3b29126be659acaa4ea974f99db761:1:runflare_download:78",
       "time": "2026-12-19T02:33:48+00:00",
@@ -1845,6 +1833,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:2262bc67a67a5e1597a1ecec239b04d1:1:runflare_download:0",
+      "time": "2026-12-19T06:49:53+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "2262bc67a67a5e1597a1ecec239b04d1",
+      "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -4020,6 +4020,23 @@
         }
       },
       "updated_at": "2026-12-19T05:49:31+00:00"
+    },
+    "2262bc67a67a5e1597a1ecec239b04d1": {
+      "job_id": "2262bc67a67a5e1597a1ecec239b04d1",
+      "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-19T06:49:53+00:00"
+        }
+      },
+      "updated_at": "2026-12-19T06:49:53+00:00"
     }
   }
 }
