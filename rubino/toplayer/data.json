@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-19T14:22:57+00:00",
+  "updated_at": "2026-12-19T14:33:12+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -1614,6 +1614,32 @@
       "size_bytes": 34055437,
       "sha256": "7ee3fd338f2306e4fa5739d70b23ad4edcce00b031d26b92521a7d2bd7904044",
       "job_id": "4fe15a7172ad59f08c13f5f99e8db7d3"
+    },
+    {
+      "youtube_id": "bWyJaAFA9aw",
+      "file": "downloads/rubino/toplayer/bWyJaAFA9aw.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/bWyJaAFA9aw.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/bWyJaAFA9aw.mp4",
+      "title": "مگس نباید بهش زنگ میزد 🤐",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "مگس نباید بهش زنگ میزد 🤐\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-19T14:33:12+00:00",
+      "upload_date": "20260926",
+      "upload_timestamp": 1790429990,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=bWyJaAFA9aw",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 38,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 26291761,
+      "sha256": "041db7e4f5d12c240dc35012904a214d0bb23666ca5e016aff4d2149495953da",
+      "job_id": "2ca0a571132e5b6795b02ccfa3a761fd"
     }
   ]
 }
