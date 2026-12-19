@@ -106,10 +106,9 @@ async def main() -> None:
     try:
         await bot.delete_webhook(drop_pending_updates=False)
         async def _graceful_stop() -> None:
-            # Stop before GitHub's 6h job limit; an external scheduler starts the next run.
-            limit = max(600, int(os.getenv("BOT_MAX_RUNTIME_SECONDS", "21300") or 21300))
-            await asyncio.sleep(limit)
-            logger.info("Maximum runtime reached (%ss); shutting down cleanly for the next scheduled run", limit)
+            from src.runlimit import wait_until_stop
+            await wait_until_stop(logger)
+            logger.info("Shutting down cleanly; the next run was already queued")
             await dispatcher.stop_polling()
 
         async def _alert_pump() -> None:
