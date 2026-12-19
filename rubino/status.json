@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T06:53:14+00:00",
+  "updated_at": "2026-12-19T06:53:20+00:00",
   "events": [
-    {
-      "id": "progress:9e19298529515f13b287253164ddfd04:1:runflare_download:36",
-      "time": "2026-12-19T03:37:06+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 36%",
-      "job_id": "9e19298529515f13b287253164ddfd04",
-      "title": "مگس = فردوسی جدید",
-      "stage": "runflare_download",
-      "percent": 36,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9e19298529515f13b287253164ddfd04:1:runflare_download:40",
       "time": "2026-12-19T03:37:11+00:00",
@@ -1834,6 +1822,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "b66911a36e0554c09fc2238e7d6e4459",
+      "time": "2026-12-19T06:53:19+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2629aee4aa8a2a9d6b7fac قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/WL2NU3h5ndg.mp4",
+      "rubino_url": "https://rubika.ir/post/qaJYGcHLfM",
+      "date": "2026-12-19T06:53:04+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=WL2NU3h5ndg",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b2629aee4aa8a2a9d6b7fac",
+      "youtube_id": "WL2NU3h5ndg",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797666789,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b2629aee4aa8a2a9d6b7fac",
+      "verification_method": "profile_feed",
+      "job_id": "2262bc67a67a5e1597a1ecec239b04d1"
     }
   ],
   "progress": {
