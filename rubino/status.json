@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T07:53:20+00:00",
+  "updated_at": "2026-12-19T07:53:34+00:00",
   "events": [
-    {
-      "id": "progress:9e19298529515f13b287253164ddfd04:1:runflare_download:54",
-      "time": "2026-12-19T03:37:27+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 54%",
-      "job_id": "9e19298529515f13b287253164ddfd04",
-      "title": "مگس = فردوسی جدید",
-      "stage": "runflare_download",
-      "percent": 54,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9e19298529515f13b287253164ddfd04:1:runflare_download:58",
       "time": "2026-12-19T03:37:32+00:00",
@@ -1845,6 +1833,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:d5dc1a790df157a29dd22057a7cafceb:1:runflare_download:0",
+      "time": "2026-12-19T07:53:34+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "d5dc1a790df157a29dd22057a7cafceb",
+      "title": "معلم شدن دارک اشتباه بود!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -4057,6 +4057,23 @@
         }
       },
       "updated_at": "2026-12-19T06:53:14+00:00"
+    },
+    "d5dc1a790df157a29dd22057a7cafceb": {
+      "job_id": "d5dc1a790df157a29dd22057a7cafceb",
+      "title": "معلم شدن دارک اشتباه بود!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-19T07:53:34+00:00"
+        }
+      },
+      "updated_at": "2026-12-19T07:53:34+00:00"
     }
   }
 }
