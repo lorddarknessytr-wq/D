@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T08:56:33+00:00",
+  "updated_at": "2026-12-19T08:56:39+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4068,6 +4068,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "4f9f7fef6f64593d93ded87474822867": {
+      "status": "downloading",
+      "created_at": "2026-12-19T08:56:38+00:00",
+      "event_key": "4f9f7fef6f64593d93ded87474822867",
+      "account_id": "de74cf61db",
+      "youtube_id": "Qojrt95ba20",
+      "title": "مدرسه ماینکرفت روز 2",
+      "youtube_url": "https://www.youtube.com/watch?v=Qojrt95ba20",
+      "final_caption": "مدرسه ماینکرفت روز 2\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-19T08:56:39+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
