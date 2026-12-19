@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T20:55:32+00:00",
+  "updated_at": "2026-12-19T20:55:45+00:00",
   "events": [
-    {
-      "id": "progress:15725ad7bc235a93b2e7c178e859ab53:1:runflare_download:37",
-      "time": "2026-12-19T16:34:25+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 37%",
-      "job_id": "15725ad7bc235a93b2e7c178e859ab53",
-      "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
-      "stage": "runflare_download",
-      "percent": 37,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:15725ad7bc235a93b2e7c178e859ab53:1:runflare_download:41",
       "time": "2026-12-19T16:34:31+00:00",
@@ -1843,6 +1831,18 @@
       "title": "قوی ترین سلاح ماینکرفت پیدا شد؟!!",
       "stage": "runflare_download",
       "percent": 84,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e8102c5eddc852c380772252e0cc9216:1:runflare_download:90",
+      "time": "2026-12-19T20:55:45+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 90%",
+      "job_id": "e8102c5eddc852c380772252e0cc9216",
+      "title": "قوی ترین سلاح ماینکرفت پیدا شد؟!!",
+      "stage": "runflare_download",
+      "percent": 90,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4358,18 +4358,18 @@
       "job_id": "e8102c5eddc852c380772252e0cc9216",
       "title": "قوی ترین سلاح ماینکرفت پیدا شد؟!!",
       "stage": "runflare_download",
-      "percent": 84,
-      "message": "دریافت فایل آماده از GitHub: 84%",
+      "percent": 90,
+      "message": "دریافت فایل آماده از GitHub: 90%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 84,
-          "message": "دریافت فایل آماده از GitHub: 84%",
-          "updated_at": "2026-12-19T20:55:32+00:00"
+          "percent": 90,
+          "message": "دریافت فایل آماده از GitHub: 90%",
+          "updated_at": "2026-12-19T20:55:45+00:00"
         }
       },
-      "updated_at": "2026-12-19T20:55:32+00:00"
+      "updated_at": "2026-12-19T20:55:45+00:00"
     }
   }
 }
