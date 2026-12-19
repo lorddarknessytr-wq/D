@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T19:48:16+00:00",
+  "updated_at": "2026-12-19T19:48:25+00:00",
   "events": [
-    {
-      "id": "progress:2ca0a571132e5b6795b02ccfa3a761fd:1:runflare_download:51",
-      "time": "2026-12-19T15:29:54+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 51%",
-      "job_id": "2ca0a571132e5b6795b02ccfa3a761fd",
-      "title": "مگس نباید بهش زنگ میزد 🤐",
-      "stage": "runflare_download",
-      "percent": 51,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2ca0a571132e5b6795b02ccfa3a761fd:1:runflare_download:55",
       "time": "2026-12-19T15:29:59+00:00",
@@ -1843,6 +1831,18 @@
       "title": "هیچوقت به آرمور استند اعتماد نکن!",
       "stage": "runflare_download",
       "percent": 12,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:8f99c3ec040e586ea856afeb4b691a77:1:runflare_download:25",
+      "time": "2026-12-19T19:48:25+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 25%",
+      "job_id": "8f99c3ec040e586ea856afeb4b691a77",
+      "title": "هیچوقت به آرمور استند اعتماد نکن!",
+      "stage": "runflare_download",
+      "percent": 25,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4321,18 +4321,18 @@
       "job_id": "8f99c3ec040e586ea856afeb4b691a77",
       "title": "هیچوقت به آرمور استند اعتماد نکن!",
       "stage": "runflare_download",
-      "percent": 12,
-      "message": "دریافت فایل آماده از GitHub: 12%",
+      "percent": 25,
+      "message": "دریافت فایل آماده از GitHub: 25%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 12,
-          "message": "دریافت فایل آماده از GitHub: 12%",
-          "updated_at": "2026-12-19T19:48:16+00:00"
+          "percent": 25,
+          "message": "دریافت فایل آماده از GitHub: 25%",
+          "updated_at": "2026-12-19T19:48:25+00:00"
         }
       },
-      "updated_at": "2026-12-19T19:48:16+00:00"
+      "updated_at": "2026-12-19T19:48:25+00:00"
     }
   }
 }
