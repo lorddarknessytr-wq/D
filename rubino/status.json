@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T03:38:49+00:00",
+  "updated_at": "2026-12-19T03:38:57+00:00",
   "events": [
-    {
-      "id": "progress:db8759a7478e52a29bd3b5646628daad:1:runflare_download:92",
-      "time": "2026-12-18T18:47:38+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 92%",
-      "job_id": "db8759a7478e52a29bd3b5646628daad",
-      "title": "دتس لپیس!!",
-      "stage": "runflare_download",
-      "percent": 92,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:db8759a7478e52a29bd3b5646628daad:1:runflare_download:98",
       "time": "2026-12-18T18:47:43+00:00",
@@ -1840,6 +1828,18 @@
       "title": "مگس = فردوسی جدید",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9e19298529515f13b287253164ddfd04:1:rubino_upload:0",
+      "time": "2026-12-19T03:38:57+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "9e19298529515f13b287253164ddfd04",
+      "title": "مگس = فردوسی جدید",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3910,9 +3910,9 @@
     "9e19298529515f13b287253164ddfd04": {
       "job_id": "9e19298529515f13b287253164ddfd04",
       "title": "مگس = فردوسی جدید",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3925,9 +3925,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-19T03:38:49+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-19T03:38:57+00:00"
         }
       },
-      "updated_at": "2026-12-19T03:38:49+00:00"
+      "updated_at": "2026-12-19T03:38:57+00:00"
     }
   }
 }
