@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T19:47:46+00:00",
+  "updated_at": "2026-12-19T19:50:07+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4506,7 +4506,14 @@
       "final_caption": "هیچوقت به آرمور استند اعتماد نکن!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-19T19:47:46+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/yMqIX0WpyX0.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/yMqIX0WpyX0.mp4",
+      "sha256": "becfb15c0d74b4e895e145899c96134b6ed98fa1fd3a7404e6515ba39c299deb",
+      "size_bytes": 8300356,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
