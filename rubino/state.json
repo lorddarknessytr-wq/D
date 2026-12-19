@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T20:58:17+00:00",
+  "updated_at": "2026-12-19T20:58:26+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4584,7 +4584,6 @@
       "sha256": "0f776c9b256544d19b4e705ef76f26262c09b846dca4e403ae5e9ea3d5abb9a2",
       "size_bytes": 18639375,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "قوی ترین سلاح ماینکرفت پیدا شد؟!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -4631,7 +4630,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-19T20:58:17+00:00",
       "verified_item_id": "6b26efb345fc5c59f26b7e19",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "f719d93f0b7259a293e8d2b758656fba",
+      "completion_notified": false
     }
   },
   "channels": {},
