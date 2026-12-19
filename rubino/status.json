@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T18:45:05+00:00",
+  "updated_at": "2026-12-19T18:45:11+00:00",
   "events": [
-    {
-      "id": "progress:4fe15a7172ad59f08c13f5f99e8db7d3:1:rubino_verify:100",
-      "time": "2026-12-19T14:28:10+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "4fe15a7172ad59f08c13f5f99e8db7d3",
-      "title": "دارک بدترین رکب زندگیشو خورد!",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:4fe15a7172ad59f08c13f5f99e8db7d3:1:complete:100",
       "time": "2026-12-19T14:28:23+00:00",
@@ -1843,6 +1831,18 @@
       "title": "کی سریعتر ی خونه میسازه؟!",
       "stage": "runflare_download",
       "percent": 89,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:991adb7559f65aa4bfd60d0c879a81f9:1:runflare_download:94",
+      "time": "2026-12-19T18:45:11+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 94%",
+      "job_id": "991adb7559f65aa4bfd60d0c879a81f9",
+      "title": "کی سریعتر ی خونه میسازه؟!",
+      "stage": "runflare_download",
+      "percent": 94,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4284,18 +4284,18 @@
       "job_id": "991adb7559f65aa4bfd60d0c879a81f9",
       "title": "کی سریعتر ی خونه میسازه؟!",
       "stage": "runflare_download",
-      "percent": 89,
-      "message": "دریافت فایل آماده از GitHub: 89%",
+      "percent": 94,
+      "message": "دریافت فایل آماده از GitHub: 94%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 89,
-          "message": "دریافت فایل آماده از GitHub: 89%",
-          "updated_at": "2026-12-19T18:45:05+00:00"
+          "percent": 94,
+          "message": "دریافت فایل آماده از GitHub: 94%",
+          "updated_at": "2026-12-19T18:45:11+00:00"
         }
       },
-      "updated_at": "2026-12-19T18:45:05+00:00"
+      "updated_at": "2026-12-19T18:45:11+00:00"
     }
   }
 }
