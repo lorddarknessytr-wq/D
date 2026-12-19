@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T08:57:56+00:00",
+  "updated_at": "2026-12-19T08:58:01+00:00",
   "events": [
-    {
-      "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:runflare_download:49",
-      "time": "2026-12-19T04:41:55+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 49%",
-      "job_id": "2a7398f12915509ea18d8a9e318d7b01",
-      "title": "بهترین در تو تاریخ ماینکرفت!",
-      "stage": "runflare_download",
-      "percent": 49,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:runflare_download:51",
       "time": "2026-12-19T04:42:01+00:00",
@@ -1843,6 +1831,18 @@
       "title": "مدرسه ماینکرفت روز 2",
       "stage": "runflare_download",
       "percent": 99,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:4f9f7fef6f64593d93ded87474822867:1:runflare_download:100",
+      "time": "2026-12-19T08:58:01+00:00",
+      "type": "progress",
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "job_id": "4f9f7fef6f64593d93ded87474822867",
+      "title": "مدرسه ماینکرفت روز 2",
+      "stage": "runflare_download",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4099,18 +4099,18 @@
       "job_id": "4f9f7fef6f64593d93ded87474822867",
       "title": "مدرسه ماینکرفت روز 2",
       "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "percent": 100,
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-19T08:57:56+00:00"
+          "percent": 100,
+          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+          "updated_at": "2026-12-19T08:58:01+00:00"
         }
       },
-      "updated_at": "2026-12-19T08:57:56+00:00"
+      "updated_at": "2026-12-19T08:58:01+00:00"
     }
   }
 }
