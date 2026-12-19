@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T22:01:59+00:00",
+  "updated_at": "2026-12-19T22:02:09+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4638,7 +4638,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "e2b8e1aa3ea95d28ba3397b32d22034e": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-19T21:58:57+00:00",
       "event_key": "e2b8e1aa3ea95d28ba3397b32d22034e",
       "account_id": "de74cf61db",
@@ -4647,7 +4647,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=hX3YKZOqL6w",
       "final_caption": "مگس = باهوش ترین موجود جهان\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-19T22:01:28+00:00",
+      "updated_at": "2026-12-19T22:02:09+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/hX3YKZOqL6w.mp4",
@@ -4696,7 +4696,13 @@
       "reservation_key": "topplayer_asli:hX3YKZOqL6w",
       "publish_response_at": "2026-12-19T22:01:44+00:00",
       "verification_last_check_epoch": 1797717719.5957918,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b26fec7e4aa8a2a9d6b813e",
+      "rubino_url": "https://rubika.ir/post/vMDqPrKoyR",
+      "verified_after_response": true,
+      "verified_at": "2026-12-19T22:02:09+00:00",
+      "verified_item_id": "6b26fec7e4aa8a2a9d6b813e",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -5704,6 +5710,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/NZMcSpZHAI",
       "verified_at": "2026-12-19T20:58:17+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:hX3YKZOqL6w": {
+      "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e",
+      "verified_item_id": "6b26fec7e4aa8a2a9d6b813e",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/vMDqPrKoyR",
+      "verified_at": "2026-12-19T22:02:09+00:00"
+    },
+    "topplayer_asli:hX3YKZOqL6w": {
+      "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e",
+      "verified_item_id": "6b26fec7e4aa8a2a9d6b813e",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/vMDqPrKoyR",
+      "verified_at": "2026-12-19T22:02:09+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -6748,8 +6769,12 @@
       "title": "مگس = باهوش ترین موجود جهان",
       "caption_hash": "779ec9028a31399e90452803556974a68d9ceb8aec6eaf93f8fcb470fd25177c",
       "sha256": "ec5fb90c7e36f3d671978a74d8d20889e118caadfa78cda2b3c86592485f0899",
-      "status": "publishing",
-      "updated_at": "2026-12-19T22:01:28+00:00"
+      "status": "published",
+      "updated_at": "2026-12-19T22:02:09+00:00",
+      "verified_item_id": "6b26fec7e4aa8a2a9d6b813e",
+      "rubino_url": "https://rubika.ir/post/vMDqPrKoyR",
+      "publish_mode": "post",
+      "verified_at": "2026-12-19T22:02:09+00:00"
     }
   },
   "applied_recovery_actions": [
