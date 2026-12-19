@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T03:39:34+00:00",
+  "updated_at": "2026-12-19T03:39:43+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3732,7 +3732,6 @@
       "sha256": "d047a9c5f3a7c89c5098cb661307c11d1893ce66795bf9d7f36d423973a62de3",
       "size_bytes": 23237704,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "مگس = فردوسی جدید\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -3779,7 +3778,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-19T03:39:34+00:00",
       "verified_item_id": "6b25fc5c1f9d36818b6b7dc7",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "0c106b04defb50169519899b3cfd6a28",
+      "completion_notified": false
     }
   },
   "channels": {},
