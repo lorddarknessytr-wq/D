@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T16:37:25+00:00",
+  "updated_at": "2026-12-19T16:37:34+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4300,7 +4300,6 @@
       "sha256": "aae8f4213a1830147cbbe41ea1b53b1e3aea1ff3c9fe5b731c060707b6e8766b",
       "size_bytes": 30619221,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -4347,7 +4346,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-19T16:37:25+00:00",
       "verified_item_id": "6b26b2a845fc5c59f26b7df6",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "51f03965028c5c6498fd53135db0f5c3",
+      "completion_notified": false
     }
   },
   "channels": {},
