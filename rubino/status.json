@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T14:24:51+00:00",
+  "updated_at": "2026-12-19T14:24:56+00:00",
   "events": [
-    {
-      "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:complete:100",
-      "time": "2026-12-19T04:45:22+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "2a7398f12915509ea18d8a9e318d7b01",
-      "title": "بهترین در تو تاریخ ماینکرفت!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "37e077fd0251526f849edf01b68682fc",
       "time": "2026-12-19T04:45:28+00:00",
@@ -1854,6 +1842,18 @@
       "title": "دارک بدترین رکب زندگیشو خورد!",
       "stage": "runflare_download",
       "percent": 46,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:4fe15a7172ad59f08c13f5f99e8db7d3:1:runflare_download:49",
+      "time": "2026-12-19T14:24:56+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 49%",
+      "job_id": "4fe15a7172ad59f08c13f5f99e8db7d3",
+      "title": "دارک بدترین رکب زندگیشو خورد!",
+      "stage": "runflare_download",
+      "percent": 49,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4147,18 +4147,18 @@
       "job_id": "4fe15a7172ad59f08c13f5f99e8db7d3",
       "title": "دارک بدترین رکب زندگیشو خورد!",
       "stage": "runflare_download",
-      "percent": 46,
-      "message": "دریافت فایل آماده از GitHub: 46%",
+      "percent": 49,
+      "message": "دریافت فایل آماده از GitHub: 49%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 46,
-          "message": "دریافت فایل آماده از GitHub: 46%",
-          "updated_at": "2026-12-19T14:24:51+00:00"
+          "percent": 49,
+          "message": "دریافت فایل آماده از GitHub: 49%",
+          "updated_at": "2026-12-19T14:24:56+00:00"
         }
       },
-      "updated_at": "2026-12-19T14:24:51+00:00"
+      "updated_at": "2026-12-19T14:24:56+00:00"
     }
   }
 }
