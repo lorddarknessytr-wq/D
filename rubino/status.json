@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T05:47:22+00:00",
+  "updated_at": "2026-12-19T05:47:27+00:00",
   "events": [
-    {
-      "id": "progress:7b3b29126be659acaa4ea974f99db761:1:runflare_download:3",
-      "time": "2026-12-19T02:31:52+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 3%",
-      "job_id": "7b3b29126be659acaa4ea974f99db761",
-      "title": "اگه تونستی بفهم چی گفت! 😭",
-      "stage": "runflare_download",
-      "percent": 3,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7b3b29126be659acaa4ea974f99db761:1:runflare_download:7",
       "time": "2026-12-19T02:31:57+00:00",
@@ -1832,6 +1820,18 @@
       "title": "مدرسه یک دروغ بزرگه!",
       "stage": "runflare_download",
       "percent": 74,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a093c747a7065583ae4cbb3977c67f4e:1:runflare_download:79",
+      "time": "2026-12-19T05:47:27+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 79%",
+      "job_id": "a093c747a7065583ae4cbb3977c67f4e",
+      "title": "مدرسه یک دروغ بزرگه!",
+      "stage": "runflare_download",
+      "percent": 79,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3977,18 +3977,18 @@
       "job_id": "a093c747a7065583ae4cbb3977c67f4e",
       "title": "مدرسه یک دروغ بزرگه!",
       "stage": "runflare_download",
-      "percent": 74,
-      "message": "دریافت فایل آماده از GitHub: 74%",
+      "percent": 79,
+      "message": "دریافت فایل آماده از GitHub: 79%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 74,
-          "message": "دریافت فایل آماده از GitHub: 74%",
-          "updated_at": "2026-12-19T05:47:22+00:00"
+          "percent": 79,
+          "message": "دریافت فایل آماده از GitHub: 79%",
+          "updated_at": "2026-12-19T05:47:27+00:00"
         }
       },
-      "updated_at": "2026-12-19T05:47:22+00:00"
+      "updated_at": "2026-12-19T05:47:27+00:00"
     }
   }
 }
