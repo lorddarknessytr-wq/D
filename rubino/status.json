@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T16:37:50+00:00",
+  "updated_at": "2026-12-19T16:37:55+00:00",
   "events": [
-    {
-      "id": "progress:4f9f7fef6f64593d93ded87474822867:1:runflare_download:39",
-      "time": "2026-12-19T08:57:13+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 39%",
-      "job_id": "4f9f7fef6f64593d93ded87474822867",
-      "title": "مدرسه ماینکرفت روز 2",
-      "stage": "runflare_download",
-      "percent": 39,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:4f9f7fef6f64593d93ded87474822867:1:runflare_download:47",
       "time": "2026-12-19T08:57:19+00:00",
@@ -1849,6 +1837,17 @@
       "verified_item_id": "6b26b2a845fc5c59f26b7df6",
       "verification_method": "profile_feed",
       "job_id": "15725ad7bc235a93b2e7c178e859ab53"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797698259",
+      "time": "2026-12-19T16:37:55+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-19 17:37 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797701859,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
