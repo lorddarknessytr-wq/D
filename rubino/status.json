@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T06:53:01+00:00",
+  "updated_at": "2026-12-19T06:53:14+00:00",
   "events": [
-    {
-      "id": "progress:9e19298529515f13b287253164ddfd04:1:runflare_download:31",
-      "time": "2026-12-19T03:37:02+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 31%",
-      "job_id": "9e19298529515f13b287253164ddfd04",
-      "title": "مگس = فردوسی جدید",
-      "stage": "runflare_download",
-      "percent": 31,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9e19298529515f13b287253164ddfd04:1:runflare_download:36",
       "time": "2026-12-19T03:37:06+00:00",
@@ -1831,6 +1819,18 @@
       "job_id": "2262bc67a67a5e1597a1ecec239b04d1",
       "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2262bc67a67a5e1597a1ecec239b04d1:1:complete:100",
+      "time": "2026-12-19T06:53:14+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "2262bc67a67a5e1597a1ecec239b04d1",
+      "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4013,9 +4013,9 @@
     "2262bc67a67a5e1597a1ecec239b04d1": {
       "job_id": "2262bc67a67a5e1597a1ecec239b04d1",
       "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4038,9 +4038,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-19T06:53:01+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-19T06:53:14+00:00"
         }
       },
-      "updated_at": "2026-12-19T06:53:01+00:00"
+      "updated_at": "2026-12-19T06:53:14+00:00"
     }
   }
 }
