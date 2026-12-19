@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T15:32:13+00:00",
+  "updated_at": "2026-12-19T15:32:24+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4212,7 +4212,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "2ca0a571132e5b6795b02ccfa3a761fd": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-19T15:28:33+00:00",
       "event_key": "2ca0a571132e5b6795b02ccfa3a761fd",
       "account_id": "de74cf61db",
@@ -4221,7 +4221,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=bWyJaAFA9aw",
       "final_caption": "مگس نباید بهش زنگ میزد 🤐\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-19T15:31:37+00:00",
+      "updated_at": "2026-12-19T15:32:24+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/bWyJaAFA9aw.mp4",
@@ -4270,7 +4270,13 @@
       "reservation_key": "topplayer_asli:bWyJaAFA9aw",
       "publish_response_at": "2026-12-19T15:31:54+00:00",
       "verification_last_check_epoch": 1797694333.7438376,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b26a36a544a892edf6b7fbf",
+      "rubino_url": "https://rubika.ir/post/cCaMTSHjOY",
+      "verified_after_response": true,
+      "verified_at": "2026-12-19T15:32:24+00:00",
+      "verified_item_id": "6b26a36a544a892edf6b7fbf",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -5188,6 +5194,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/GynyjIuYVR",
       "verified_at": "2026-12-19T14:28:05+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:bWyJaAFA9aw": {
+      "job_id": "2ca0a571132e5b6795b02ccfa3a761fd",
+      "verified_item_id": "6b26a36a544a892edf6b7fbf",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/cCaMTSHjOY",
+      "verified_at": "2026-12-19T15:32:24+00:00"
+    },
+    "topplayer_asli:bWyJaAFA9aw": {
+      "job_id": "2ca0a571132e5b6795b02ccfa3a761fd",
+      "verified_item_id": "6b26a36a544a892edf6b7fbf",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/cCaMTSHjOY",
+      "verified_at": "2026-12-19T15:32:24+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -6142,8 +6163,12 @@
       "title": "مگس نباید بهش زنگ میزد 🤐",
       "caption_hash": "768836cd5841e7d58484e25cddce930fbbd0daeaff01b9cefc3487865a0539f9",
       "sha256": "041db7e4f5d12c240dc35012904a214d0bb23666ca5e016aff4d2149495953da",
-      "status": "publishing",
-      "updated_at": "2026-12-19T15:31:37+00:00"
+      "status": "published",
+      "updated_at": "2026-12-19T15:32:24+00:00",
+      "verified_item_id": "6b26a36a544a892edf6b7fbf",
+      "rubino_url": "https://rubika.ir/post/cCaMTSHjOY",
+      "publish_mode": "post",
+      "verified_at": "2026-12-19T15:32:24+00:00"
     }
   },
   "applied_recovery_actions": [
