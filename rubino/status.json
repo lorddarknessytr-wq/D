@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T15:33:31+00:00",
+  "updated_at": "2026-12-19T16:33:03+00:00",
   "events": [
-    {
-      "id": "progress:2262bc67a67a5e1597a1ecec239b04d1:1:rubino_verify:22",
-      "time": "2026-12-19T06:52:52+00:00",
-      "type": "progress",
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-      "job_id": "2262bc67a67a5e1597a1ecec239b04d1",
-      "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2262bc67a67a5e1597a1ecec239b04d1:1:rubino_verify:100",
       "time": "2026-12-19T06:53:01+00:00",
@@ -1860,6 +1848,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797697982",
+      "time": "2026-12-19T16:33:03+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
