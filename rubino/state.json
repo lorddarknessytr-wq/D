@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T19:51:52+00:00",
+  "updated_at": "2026-12-19T19:52:01+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4513,7 +4513,6 @@
       "sha256": "becfb15c0d74b4e895e145899c96134b6ed98fa1fd3a7404e6515ba39c299deb",
       "size_bytes": 8300356,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "هیچوقت به آرمور استند اعتماد نکن!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -4560,7 +4559,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-19T19:51:52+00:00",
       "verified_item_id": "6b26e02e1f9d36818b6b7e2b",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "18464b2face153ac9454c9125e944d6a",
+      "completion_notified": false
     }
   },
   "channels": {},
