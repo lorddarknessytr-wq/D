@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T07:56:11+00:00",
+  "updated_at": "2026-12-19T07:56:21+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4016,7 +4016,6 @@
       "sha256": "5b260ae053deaef39d762f7062c0a6515de40f803980dd3186c6fffc579af8a9",
       "size_bytes": 13928916,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "معلم شدن دارک اشتباه بود!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -4063,7 +4062,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-19T07:56:11+00:00",
       "verified_item_id": "6b26387fe4aa8a2a9d6b7ff2",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "4d65145d84a35cd7b7773bdaadcd9d31",
+      "completion_notified": false
     }
   },
   "channels": {},
