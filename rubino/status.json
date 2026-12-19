@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T04:45:28+00:00",
+  "updated_at": "2026-12-19T04:45:34+00:00",
   "events": [
-    {
-      "id": "progress:665b93036eec584b9936ae1c1a08a73b:1:runflare_download:0",
-      "time": "2026-12-19T02:26:38+00:00",
-      "type": "progress",
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-      "job_id": "665b93036eec584b9936ae1c1a08a73b",
-      "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
-      "stage": "runflare_download",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:665b93036eec584b9936ae1c1a08a73b:1:runflare_download:11",
       "time": "2026-12-19T02:26:45+00:00",
@@ -1842,6 +1830,17 @@
       "verified_item_id": "6b260bb51f9d36818b6b7dd4",
       "verification_method": "profile_feed",
       "job_id": "2a7398f12915509ea18d8a9e318d7b01"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797655517",
+      "time": "2026-12-19T04:45:34+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-19 05:45 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797659117,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
