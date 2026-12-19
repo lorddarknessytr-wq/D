@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T18:47:02+00:00",
+  "updated_at": "2026-12-19T18:47:11+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4425,7 +4425,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "991adb7559f65aa4bfd60d0c879a81f9": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-19T18:42:52+00:00",
       "event_key": "991adb7559f65aa4bfd60d0c879a81f9",
       "account_id": "de74cf61db",
@@ -4434,7 +4434,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=mCk0dqJA_0k",
       "final_caption": "کی سریعتر ی خونه میسازه؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-19T18:46:10+00:00",
+      "updated_at": "2026-12-19T18:47:11+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/mCk0dqJA_0k.mp4",
@@ -4483,7 +4483,13 @@
       "reservation_key": "topplayer_asli:mCk0dqJA_0k",
       "publish_response_at": "2026-12-19T18:46:36+00:00",
       "verification_last_check_epoch": 1797706022.3172283,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b26d10945fc5c59f26b7e0e",
+      "rubino_url": "https://rubika.ir/post/GYltHKJtbO",
+      "verified_after_response": true,
+      "verified_at": "2026-12-19T18:47:11+00:00",
+      "verified_item_id": "6b26d10945fc5c59f26b7e0e",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -5446,6 +5452,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/NwEQOuMYUA",
       "verified_at": "2026-12-19T17:42:08+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:mCk0dqJA_0k": {
+      "job_id": "991adb7559f65aa4bfd60d0c879a81f9",
+      "verified_item_id": "6b26d10945fc5c59f26b7e0e",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/GYltHKJtbO",
+      "verified_at": "2026-12-19T18:47:11+00:00"
+    },
+    "topplayer_asli:mCk0dqJA_0k": {
+      "job_id": "991adb7559f65aa4bfd60d0c879a81f9",
+      "verified_item_id": "6b26d10945fc5c59f26b7e0e",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/GYltHKJtbO",
+      "verified_at": "2026-12-19T18:47:11+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -6445,8 +6466,12 @@
       "title": "کی سریعتر ی خونه میسازه؟!",
       "caption_hash": "003aa9c3f108d387dfe5d7f3ae837dedc6e4dd0e78ff907e044ad7b7cf728f7d",
       "sha256": "a399b71c95a16a3d626451c6075ddba1c8424f0c4fd587d8e0d5ebc138bec31f",
-      "status": "publishing",
-      "updated_at": "2026-12-19T18:46:10+00:00"
+      "status": "published",
+      "updated_at": "2026-12-19T18:47:11+00:00",
+      "verified_item_id": "6b26d10945fc5c59f26b7e0e",
+      "rubino_url": "https://rubika.ir/post/GYltHKJtbO",
+      "publish_mode": "post",
+      "verified_at": "2026-12-19T18:47:11+00:00"
     }
   },
   "applied_recovery_actions": [
