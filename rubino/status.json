@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T03:37:02+00:00",
+  "updated_at": "2026-12-19T03:37:06+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797619544",
-      "time": "2026-12-18T18:45:45+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:db8759a7478e52a29bd3b5646628daad:1:runflare_download:0",
       "time": "2026-12-18T18:46:02+00:00",
@@ -1836,6 +1828,18 @@
       "title": "مگس = فردوسی جدید",
       "stage": "runflare_download",
       "percent": 31,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9e19298529515f13b287253164ddfd04:1:runflare_download:36",
+      "time": "2026-12-19T03:37:06+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 36%",
+      "job_id": "9e19298529515f13b287253164ddfd04",
+      "title": "مگس = فردوسی جدید",
+      "stage": "runflare_download",
+      "percent": 36,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3907,18 +3911,18 @@
       "job_id": "9e19298529515f13b287253164ddfd04",
       "title": "مگس = فردوسی جدید",
       "stage": "runflare_download",
-      "percent": 31,
-      "message": "دریافت فایل آماده از GitHub: 31%",
+      "percent": 36,
+      "message": "دریافت فایل آماده از GitHub: 36%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 31,
-          "message": "دریافت فایل آماده از GitHub: 31%",
-          "updated_at": "2026-12-19T03:37:02+00:00"
+          "percent": 36,
+          "message": "دریافت فایل آماده از GitHub: 36%",
+          "updated_at": "2026-12-19T03:37:06+00:00"
         }
       },
-      "updated_at": "2026-12-19T03:37:02+00:00"
+      "updated_at": "2026-12-19T03:37:06+00:00"
     }
   }
 }
