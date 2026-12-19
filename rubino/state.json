@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T06:52:46+00:00",
+  "updated_at": "2026-12-19T06:52:55+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3928,7 +3928,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "2262bc67a67a5e1597a1ecec239b04d1": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-19T06:49:47+00:00",
       "event_key": "2262bc67a67a5e1597a1ecec239b04d1",
       "account_id": "de74cf61db",
@@ -3937,7 +3937,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=WL2NU3h5ndg",
       "final_caption": "روز اول مدرسه مگس! ( خوب پیش نرفت )\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-19T06:52:12+00:00",
+      "updated_at": "2026-12-19T06:52:55+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/WL2NU3h5ndg.mp4",
@@ -3986,7 +3986,13 @@
       "reservation_key": "topplayer_asli:WL2NU3h5ndg",
       "publish_response_at": "2026-12-19T06:52:30+00:00",
       "verification_last_check_epoch": 1797663166.8910038,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b2629aee4aa8a2a9d6b7fac",
+      "rubino_url": "https://rubika.ir/post/qaJYGcHLfM",
+      "verified_after_response": true,
+      "verified_at": "2026-12-19T06:52:55+00:00",
+      "verified_item_id": "6b2629aee4aa8a2a9d6b7fac",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -4844,6 +4850,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/OlnANTdFDv",
       "verified_at": "2026-12-19T05:49:13+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:WL2NU3h5ndg": {
+      "job_id": "2262bc67a67a5e1597a1ecec239b04d1",
+      "verified_item_id": "6b2629aee4aa8a2a9d6b7fac",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/qaJYGcHLfM",
+      "verified_at": "2026-12-19T06:52:55+00:00"
+    },
+    "topplayer_asli:WL2NU3h5ndg": {
+      "job_id": "2262bc67a67a5e1597a1ecec239b04d1",
+      "verified_item_id": "6b2629aee4aa8a2a9d6b7fac",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/qaJYGcHLfM",
+      "verified_at": "2026-12-19T06:52:55+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -5738,8 +5759,12 @@
       "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
       "caption_hash": "34db76501174d262a2429f5010202a1cef5622ce429323577b3c4edc2492071c",
       "sha256": "ddd1432633644753822b114ffbb109c1feaea5ee5fa783a1ede84b40a4116047",
-      "status": "publishing",
-      "updated_at": "2026-12-19T06:52:12+00:00"
+      "status": "published",
+      "updated_at": "2026-12-19T06:52:55+00:00",
+      "verified_item_id": "6b2629aee4aa8a2a9d6b7fac",
+      "rubino_url": "https://rubika.ir/post/qaJYGcHLfM",
+      "publish_mode": "post",
+      "verified_at": "2026-12-19T06:52:55+00:00"
     }
   },
   "applied_recovery_actions": [
