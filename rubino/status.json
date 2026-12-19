@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T02:32:25+00:00",
+  "updated_at": "2026-12-19T02:32:30+00:00",
   "events": [
-    {
-      "id": "progress:39ac33972757542388e41220b2afb829:1:runflare_download:97",
-      "time": "2026-12-18T16:39:37+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 97%",
-      "job_id": "39ac33972757542388e41220b2afb829",
-      "title": "دارک غار نشین شد!",
-      "stage": "runflare_download",
-      "percent": 97,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:39ac33972757542388e41220b2afb829:1:runflare_download:99",
       "time": "2026-12-18T16:39:42+00:00",
@@ -1851,6 +1839,18 @@
       "title": "اگه تونستی بفهم چی گفت! 😭",
       "stage": "runflare_download",
       "percent": 25,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7b3b29126be659acaa4ea974f99db761:1:runflare_download:28",
+      "time": "2026-12-19T02:32:30+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 28%",
+      "job_id": "7b3b29126be659acaa4ea974f99db761",
+      "title": "اگه تونستی بفهم چی گفت! 😭",
+      "stage": "runflare_download",
+      "percent": 28,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3885,18 +3885,18 @@
       "job_id": "7b3b29126be659acaa4ea974f99db761",
       "title": "اگه تونستی بفهم چی گفت! 😭",
       "stage": "runflare_download",
-      "percent": 25,
-      "message": "دریافت فایل آماده از GitHub: 25%",
+      "percent": 28,
+      "message": "دریافت فایل آماده از GitHub: 28%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 25,
-          "message": "دریافت فایل آماده از GitHub: 25%",
-          "updated_at": "2026-12-19T02:32:25+00:00"
+          "percent": 28,
+          "message": "دریافت فایل آماده از GitHub: 28%",
+          "updated_at": "2026-12-19T02:32:30+00:00"
         }
       },
-      "updated_at": "2026-12-19T02:32:25+00:00"
+      "updated_at": "2026-12-19T02:32:30+00:00"
     }
   }
 }
