@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T17:42:08+00:00",
+  "updated_at": "2026-12-19T17:42:17+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4371,7 +4371,6 @@
       "sha256": "00a54323d871517cb3f01619b7136d6b0187a72c2bb571e2d0115cd57424b408",
       "size_bytes": 26678875,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "هیچوقت به دارک دروغ نگو!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -4418,7 +4417,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-19T17:42:08+00:00",
       "verified_item_id": "6b26c1d2e4aa8a2a9d6b811c",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "230ee039357155d0b290f0d5ffe6a2e5",
+      "completion_notified": false
     }
   },
   "channels": {},
