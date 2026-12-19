@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T22:00:12+00:00",
+  "updated_at": "2026-12-19T22:00:18+00:00",
   "events": [
-    {
-      "id": "cc65b10fd7424d0c822c19971eabd2bd",
-      "time": "2026-12-19T16:38:30+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-19 17:37 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797701859,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797701883",
       "time": "2026-12-19T17:38:04+00:00",
@@ -1840,6 +1827,18 @@
       "title": "مگس = باهوش ترین موجود جهان",
       "stage": "runflare_download",
       "percent": 65,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e2b8e1aa3ea95d28ba3397b32d22034e:1:runflare_download:71",
+      "time": "2026-12-19T22:00:18+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 71%",
+      "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e",
+      "title": "مگس = باهوش ترین موجود جهان",
+      "stage": "runflare_download",
+      "percent": 71,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4392,18 +4391,18 @@
       "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e",
       "title": "مگس = باهوش ترین موجود جهان",
       "stage": "runflare_download",
-      "percent": 65,
-      "message": "دریافت فایل آماده از GitHub: 65%",
+      "percent": 71,
+      "message": "دریافت فایل آماده از GitHub: 71%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 65,
-          "message": "دریافت فایل آماده از GitHub: 65%",
-          "updated_at": "2026-12-19T22:00:12+00:00"
+          "percent": 71,
+          "message": "دریافت فایل آماده از GitHub: 71%",
+          "updated_at": "2026-12-19T22:00:18+00:00"
         }
       },
-      "updated_at": "2026-12-19T22:00:12+00:00"
+      "updated_at": "2026-12-19T22:00:18+00:00"
     }
   }
 }
