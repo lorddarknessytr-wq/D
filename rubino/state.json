@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T16:33:13+00:00",
+  "updated_at": "2026-12-19T16:36:08+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4293,7 +4293,14 @@
       "final_caption": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-19T16:33:13+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/RBZ7ibxdXrM.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/RBZ7ibxdXrM.mp4",
+      "sha256": "aae8f4213a1830147cbbe41ea1b53b1e3aea1ff3c9fe5b731c060707b6e8766b",
+      "size_bytes": 30619221,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
