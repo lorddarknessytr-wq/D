@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T22:01:24+00:00",
+  "updated_at": "2026-12-19T22:01:33+00:00",
   "events": [
-    {
-      "id": "progress:a4002afad5b356d9847dedbe3076d730:1:runflare_download:35",
-      "time": "2026-12-19T17:39:10+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 35%",
-      "job_id": "a4002afad5b356d9847dedbe3076d730",
-      "title": "هیچوقت به دارک دروغ نگو!",
-      "stage": "runflare_download",
-      "percent": 35,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a4002afad5b356d9847dedbe3076d730:1:runflare_download:39",
       "time": "2026-12-19T17:39:15+00:00",
@@ -1843,6 +1831,18 @@
       "title": "مگس = باهوش ترین موجود جهان",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e2b8e1aa3ea95d28ba3397b32d22034e:1:rubino_upload:0",
+      "time": "2026-12-19T22:01:33+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e",
+      "title": "مگس = باهوش ترین موجود جهان",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4394,9 +4394,9 @@
     "e2b8e1aa3ea95d28ba3397b32d22034e": {
       "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e",
       "title": "مگس = باهوش ترین موجود جهان",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4409,9 +4409,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-19T22:01:24+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-19T22:01:33+00:00"
         }
       },
-      "updated_at": "2026-12-19T22:01:24+00:00"
+      "updated_at": "2026-12-19T22:01:33+00:00"
     }
   }
 }
