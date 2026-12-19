@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T21:58:58+00:00",
+  "updated_at": "2026-12-19T22:00:58+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4648,7 +4648,14 @@
       "final_caption": "مگس = باهوش ترین موجود جهان\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-19T21:58:58+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/hX3YKZOqL6w.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/hX3YKZOqL6w.mp4",
+      "sha256": "ec5fb90c7e36f3d671978a74d8d20889e118caadfa78cda2b3c86592485f0899",
+      "size_bytes": 19168020,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
