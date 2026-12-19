@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T06:53:20+00:00",
+  "updated_at": "2026-12-19T06:53:25+00:00",
   "events": [
-    {
-      "id": "progress:9e19298529515f13b287253164ddfd04:1:runflare_download:40",
-      "time": "2026-12-19T03:37:11+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 40%",
-      "job_id": "9e19298529515f13b287253164ddfd04",
-      "title": "مگس = فردوسی جدید",
-      "stage": "runflare_download",
-      "percent": 40,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9e19298529515f13b287253164ddfd04:1:runflare_download:45",
       "time": "2026-12-19T03:37:17+00:00",
@@ -1849,6 +1837,17 @@
       "verified_item_id": "6b2629aee4aa8a2a9d6b7fac",
       "verification_method": "profile_feed",
       "job_id": "2262bc67a67a5e1597a1ecec239b04d1"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797663189",
+      "time": "2026-12-19T06:53:25+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-19 07:53 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797666789,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
