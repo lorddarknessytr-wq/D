@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: telegram-bot-${{ github.ref }}
@@ -18,7 +19,7 @@ jobs:
   run-bot:
     name: Run Telegram bot and GitHub Rubino preparation
     runs-on: ubuntu-24.04
-    timeout-minutes: 358
+    timeout-minutes: 360
     env:
       TOKEN: ${{ secrets.TOKEN }}
       ADMIN: ${{ secrets.ADMIN }}
@@ -37,6 +38,9 @@ jobs:
       FFPROBE_BINARY: ${{ github.workspace }}/library/bin/ffprobe
 
     steps:
+      - name: ثبت زمان شروع job برای خاموشی تمیز
+        run: echo "JOB_START_EPOCH=$(date +%s)" >> "$GITHUB_ENV"
+
       - name: دریافت سورس پروژه
         uses: actions/checkout@v7
         with:
@@ -326,6 +330,10 @@ jobs:
           echo 'ربات تلگرام و آماده‌سازی ویدیوهای روبینو در GitHub فعال هستند؛ انتشار نهایی را self-bot رانفلر انجام می‌دهد.'
 
       - name: اجرای ربات تلگرام و آماده‌سازی ویدیوهای روبینو با Python داخل library
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BOT_STOP_AFTER_SECONDS: '21420'
+          BOT_DRAIN_SECONDS: '90'
         run: '"$GITHUB_WORKSPACE/library/venv-bot/bin/python" main.py'
 
       - name: ذخیره checkpoint دانلودهای روبینو برای اجرای بعدی
