@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T02:36:14+00:00",
+  "updated_at": "2026-12-19T02:36:49+00:00",
   "events": [
-    {
-      "id": "progress:5f66c9f93a6258058bdbbe5d0ded5f0d:1:rubino_preflight:100",
-      "time": "2026-12-18T17:44:05+00:00",
-      "type": "progress",
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-      "job_id": "5f66c9f93a6258058bdbbe5d0ded5f0d",
-      "title": "خفن ترین ویدیو تاریخ 👍",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:5f66c9f93a6258058bdbbe5d0ded5f0d:1:rubino_upload:0",
       "time": "2026-12-18T17:44:15+00:00",
@@ -1856,6 +1844,19 @@
       "pause_until": 1797651358,
       "window_seconds": 3600,
       "window_limit": 1
+    },
+    {
+      "id": "8f162a2aa2d346fe9090bcc285e3a350",
+      "time": "2026-12-19T02:36:49+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-19 03:35 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797651358,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 3600
     }
   ],
   "progress": {
