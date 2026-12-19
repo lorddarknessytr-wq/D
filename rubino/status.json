@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T02:28:02+00:00",
+  "updated_at": "2026-12-19T02:28:11+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797611886",
-      "time": "2026-12-18T16:38:08+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:39ac33972757542388e41220b2afb829:1:runflare_download:0",
       "time": "2026-12-18T16:38:25+00:00",
@@ -1843,6 +1835,18 @@
       "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:665b93036eec584b9936ae1c1a08a73b:1:rubino_upload:0",
+      "time": "2026-12-19T02:28:11+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "665b93036eec584b9936ae1c1a08a73b",
+      "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3844,9 +3848,9 @@
     "665b93036eec584b9936ae1c1a08a73b": {
       "job_id": "665b93036eec584b9936ae1c1a08a73b",
       "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3859,9 +3863,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-19T02:28:02+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-19T02:28:11+00:00"
         }
       },
-      "updated_at": "2026-12-19T02:28:02+00:00"
+      "updated_at": "2026-12-19T02:28:11+00:00"
     }
   }
 }
