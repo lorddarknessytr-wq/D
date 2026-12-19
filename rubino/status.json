@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T07:56:45+00:00",
+  "updated_at": "2026-12-19T07:57:19+00:00",
   "events": [
-    {
-      "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:runflare_download:7",
-      "time": "2026-12-19T04:40:27+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 7%",
-      "job_id": "2a7398f12915509ea18d8a9e318d7b01",
-      "title": "بهترین در تو تاریخ ماینکرفت!",
-      "stage": "runflare_download",
-      "percent": 7,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:runflare_download:10",
       "time": "2026-12-19T04:40:32+00:00",
@@ -1848,6 +1836,19 @@
       "pause_until": 1797670585,
       "window_seconds": 3600,
       "window_limit": 1
+    },
+    {
+      "id": "323ede0e1db84b29b081332846e55b6b",
+      "time": "2026-12-19T07:57:19+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-19 08:56 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797670585,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 3600
     }
   ],
   "progress": {
