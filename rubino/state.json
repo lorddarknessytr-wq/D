@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T15:28:29+00:00",
+  "updated_at": "2026-12-19T15:28:34+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4210,6 +4210,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "2ca0a571132e5b6795b02ccfa3a761fd": {
+      "status": "downloading",
+      "created_at": "2026-12-19T15:28:33+00:00",
+      "event_key": "2ca0a571132e5b6795b02ccfa3a761fd",
+      "account_id": "de74cf61db",
+      "youtube_id": "bWyJaAFA9aw",
+      "title": "مگس نباید بهش زنگ میزد 🤐",
+      "youtube_url": "https://www.youtube.com/watch?v=bWyJaAFA9aw",
+      "final_caption": "مگس نباید بهش زنگ میزد 🤐\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-19T15:28:34+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
