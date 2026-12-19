@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T02:27:38+00:00",
+  "updated_at": "2026-12-19T02:28:05+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3580,7 +3580,7 @@
       "publish_rejected": true
     },
     "665b93036eec584b9936ae1c1a08a73b": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-19T02:26:32+00:00",
       "event_key": "665b93036eec584b9936ae1c1a08a73b",
       "account_id": "de74cf61db",
@@ -3589,7 +3589,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=oOct0Z76mTk",
       "final_caption": "غیر قابل پیشبینی ترین ویدیو تاریخ!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-19T02:26:33+00:00",
+      "updated_at": "2026-12-19T02:28:05+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/oOct0Z76mTk.mp4",
@@ -3597,7 +3597,45 @@
       "sha256": "da18bc9264bcba908676c747f13bce8eb3f9f222a65472301ec5dba193ad4c5d",
       "size_bytes": 8951453,
       "quality": 1080,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "غیر قابل پیشبینی ترین ویدیو تاریخ!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b235872facb5c78ec6b7d5a",
+        "6b236849e4aa8a2a9d6b7e7b",
+        "6b237780facb5c78ec6b7d66",
+        "6b2386a793e00ec9af6b7d4a",
+        "6b2395991f9d36818b6b7d90",
+        "6b23a482544a892edf6b7e5c",
+        "6b23f29e544a892edf6b7e6f",
+        "6b2401cbe4aa8a2a9d6b7e9f",
+        "6b2410ac45fc5c59f26b7d96",
+        "6b241f7fe4aa8a2a9d6b7eab",
+        "6b242e57e4aa8a2a9d6b7eba",
+        "6b243d84544a892edf6b7e8d",
+        "6b2468b7544a892edf6b7ea2",
+        "6b24b826facb5c78ec6b7d7c",
+        "6b24c6eae4aa8a2a9d6b7ee8",
+        "6b24d58de4aa8a2a9d6b7ef7",
+        "6b24e469e4aa8a2a9d6b7f03",
+        "6b24f361e4aa8a2a9d6b7f1a",
+        "6b254430e4aa8a2a9d6b7f40",
+        "6b255321544a892edf6b7ee1",
+        "6b25620de4aa8a2a9d6b7f4c",
+        "6b2570fd544a892edf6b7eef",
+        "6b258013544a892edf6b7efd",
+        "6b258ef5544a892edf6b7f0c"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-19T02:28:05+00:00",
+      "publish_started_epoch": 1797647285.6489959,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-19T02:28:05+00:00",
+      "reservation_key": "topplayer_asli:oOct0Z76mTk"
     }
   },
   "channels": {},
@@ -5207,6 +5245,17 @@
       "updated_at": "2026-12-18T20:56:23+00:00",
       "rejected_at": "2026-12-18T20:56:23+00:00",
       "error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}"
+    },
+    "topplayer_asli:oOct0Z76mTk": {
+      "job_id": "665b93036eec584b9936ae1c1a08a73b",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "oOct0Z76mTk",
+      "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
+      "caption_hash": "d82ef76d93aa5581984084884853bef2f331c81cd465f8e4454ce54dd40d698a",
+      "sha256": "da18bc9264bcba908676c747f13bce8eb3f9f222a65472301ec5dba193ad4c5d",
+      "status": "publishing",
+      "updated_at": "2026-12-19T02:28:05+00:00"
     }
   },
   "applied_recovery_actions": [
