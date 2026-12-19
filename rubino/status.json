@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T02:36:09+00:00",
+  "updated_at": "2026-12-19T02:36:14+00:00",
   "events": [
-    {
-      "id": "progress:5f66c9f93a6258058bdbbe5d0ded5f0d:1:rubino_preflight:40",
-      "time": "2026-12-18T17:43:55+00:00",
-      "type": "progress",
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-      "job_id": "5f66c9f93a6258058bdbbe5d0ded5f0d",
-      "title": "خفن ترین ویدیو تاریخ 👍",
-      "stage": "rubino_preflight",
-      "percent": 40,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:5f66c9f93a6258058bdbbe5d0ded5f0d:1:rubino_preflight:100",
       "time": "2026-12-18T17:44:05+00:00",
@@ -1857,6 +1845,17 @@
       "verified_item_id": "6b25ed64e4aa8a2a9d6b7f5c",
       "verification_method": "profile_feed",
       "job_id": "7b3b29126be659acaa4ea974f99db761"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797647758",
+      "time": "2026-12-19T02:36:14+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-19 03:35 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797651358,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
