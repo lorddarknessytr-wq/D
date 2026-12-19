@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T02:28:43+00:00",
+  "updated_at": "2026-12-19T02:28:55+00:00",
   "events": [
-    {
-      "id": "progress:39ac33972757542388e41220b2afb829:1:runflare_download:22",
-      "time": "2026-12-18T16:38:43+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 22%",
-      "job_id": "39ac33972757542388e41220b2afb829",
-      "title": "دارک غار نشین شد!",
-      "stage": "runflare_download",
-      "percent": 22,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:39ac33972757542388e41220b2afb829:1:runflare_download:29",
       "time": "2026-12-18T16:38:48+00:00",
@@ -1849,6 +1837,22 @@
       "percent": 22,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "01085c3eead54384b0e4391daad60518",
+      "time": "2026-12-19T02:28:54+00:00",
+      "type": "error",
+      "message": "❌ روبینو درخواست انتشار «غیر قابل پیشبینی ترین ویدیو تاریخ!» را صریحاً رد کرد (InvalidInput). هیچ انتشار تأییدشده‌ای پیدا نشد؛ برای اصلاح مشخصات، مورد را بررسی کن.",
+      "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/oOct0Z76mTk.mp4",
+      "youtube_url": "https://www.youtube.com/watch?v=oOct0Z76mTk",
+      "rubino": "@topplayer_asli",
+      "publish_mode": "post",
+      "job_id": "665b93036eec584b9936ae1c1a08a73b",
+      "youtube_id": "oOct0Z76mTk",
+      "verification_status": "rejected",
+      "returned_id_is_verified": false,
+      "retry_blocked": false
     }
   ],
   "progress": {
