@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T06:51:31+00:00",
+  "updated_at": "2026-12-19T06:51:36+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797647758",
-      "time": "2026-12-19T02:36:14+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-19 03:35 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797651358,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "8f162a2aa2d346fe9090bcc285e3a350",
       "time": "2026-12-19T02:36:49+00:00",
@@ -1828,6 +1817,18 @@
       "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
       "stage": "runflare_download",
       "percent": 95,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2262bc67a67a5e1597a1ecec239b04d1:1:runflare_download:99",
+      "time": "2026-12-19T06:51:36+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 99%",
+      "job_id": "2262bc67a67a5e1597a1ecec239b04d1",
+      "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
+      "stage": "runflare_download",
+      "percent": 99,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4010,18 +4011,18 @@
       "job_id": "2262bc67a67a5e1597a1ecec239b04d1",
       "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
       "stage": "runflare_download",
-      "percent": 95,
-      "message": "دریافت فایل آماده از GitHub: 95%",
+      "percent": 99,
+      "message": "دریافت فایل آماده از GitHub: 99%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 95,
-          "message": "دریافت فایل آماده از GitHub: 95%",
-          "updated_at": "2026-12-19T06:51:31+00:00"
+          "percent": 99,
+          "message": "دریافت فایل آماده از GitHub: 99%",
+          "updated_at": "2026-12-19T06:51:36+00:00"
         }
       },
-      "updated_at": "2026-12-19T06:51:31+00:00"
+      "updated_at": "2026-12-19T06:51:36+00:00"
     }
   }
 }
