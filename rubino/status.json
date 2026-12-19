@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T18:47:18+00:00",
+  "updated_at": "2026-12-19T18:47:36+00:00",
   "events": [
-    {
-      "id": "progress:2ca0a571132e5b6795b02ccfa3a761fd:1:runflare_download:23",
-      "time": "2026-12-19T15:29:16+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 23%",
-      "job_id": "2ca0a571132e5b6795b02ccfa3a761fd",
-      "title": "مگس نباید بهش زنگ میزد 🤐",
-      "stage": "runflare_download",
-      "percent": 23,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2ca0a571132e5b6795b02ccfa3a761fd:1:runflare_download:27",
       "time": "2026-12-19T15:29:23+00:00",
@@ -1831,6 +1819,18 @@
       "job_id": "991adb7559f65aa4bfd60d0c879a81f9",
       "title": "کی سریعتر ی خونه میسازه؟!",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:991adb7559f65aa4bfd60d0c879a81f9:1:complete:100",
+      "time": "2026-12-19T18:47:36+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "991adb7559f65aa4bfd60d0c879a81f9",
+      "title": "کی سریعتر ی خونه میسازه؟!",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4272,9 +4272,9 @@
     "991adb7559f65aa4bfd60d0c879a81f9": {
       "job_id": "991adb7559f65aa4bfd60d0c879a81f9",
       "title": "کی سریعتر ی خونه میسازه؟!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4297,9 +4297,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-19T18:47:18+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-19T18:47:36+00:00"
         }
       },
-      "updated_at": "2026-12-19T18:47:18+00:00"
+      "updated_at": "2026-12-19T18:47:36+00:00"
     }
   }
 }
