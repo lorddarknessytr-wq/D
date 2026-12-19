@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T07:56:03+00:00",
+  "updated_at": "2026-12-19T07:56:11+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -3999,7 +3999,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "d5dc1a790df157a29dd22057a7cafceb": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-19T07:53:28+00:00",
       "event_key": "d5dc1a790df157a29dd22057a7cafceb",
       "account_id": "de74cf61db",
@@ -4008,7 +4008,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=Io1NsSU6Ejw",
       "final_caption": "معلم شدن دارک اشتباه بود!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-19T07:55:29+00:00",
+      "updated_at": "2026-12-19T07:56:11+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/Io1NsSU6Ejw.mp4",
@@ -4057,7 +4057,13 @@
       "reservation_key": "topplayer_asli:Io1NsSU6Ejw",
       "publish_response_at": "2026-12-19T07:55:44+00:00",
       "verification_last_check_epoch": 1797666963.1645277,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b26387fe4aa8a2a9d6b7ff2",
+      "rubino_url": "https://rubika.ir/post/qCyVNXaZbI",
+      "verified_after_response": true,
+      "verified_at": "2026-12-19T07:56:11+00:00",
+      "verified_item_id": "6b26387fe4aa8a2a9d6b7ff2",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -4930,6 +4936,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/qaJYGcHLfM",
       "verified_at": "2026-12-19T06:52:55+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:Io1NsSU6Ejw": {
+      "job_id": "d5dc1a790df157a29dd22057a7cafceb",
+      "verified_item_id": "6b26387fe4aa8a2a9d6b7ff2",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/qCyVNXaZbI",
+      "verified_at": "2026-12-19T07:56:11+00:00"
+    },
+    "topplayer_asli:Io1NsSU6Ejw": {
+      "job_id": "d5dc1a790df157a29dd22057a7cafceb",
+      "verified_item_id": "6b26387fe4aa8a2a9d6b7ff2",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/qCyVNXaZbI",
+      "verified_at": "2026-12-19T07:56:11+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -5839,8 +5860,12 @@
       "title": "معلم شدن دارک اشتباه بود!",
       "caption_hash": "a7daccafc178185cae379faf2f9af0ecef012ec4fe19f390cff072cf37bbc1cd",
       "sha256": "5b260ae053deaef39d762f7062c0a6515de40f803980dd3186c6fffc579af8a9",
-      "status": "publishing",
-      "updated_at": "2026-12-19T07:55:29+00:00"
+      "status": "published",
+      "updated_at": "2026-12-19T07:56:11+00:00",
+      "verified_item_id": "6b26387fe4aa8a2a9d6b7ff2",
+      "rubino_url": "https://rubika.ir/post/qCyVNXaZbI",
+      "publish_mode": "post",
+      "verified_at": "2026-12-19T07:56:11+00:00"
     }
   },
   "applied_recovery_actions": [
