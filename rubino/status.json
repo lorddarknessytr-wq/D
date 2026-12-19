@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T05:49:31+00:00",
+  "updated_at": "2026-12-19T05:49:36+00:00",
   "events": [
-    {
-      "id": "progress:7b3b29126be659acaa4ea974f99db761:1:runflare_download:60",
-      "time": "2026-12-19T02:33:20+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 60%",
-      "job_id": "7b3b29126be659acaa4ea974f99db761",
-      "title": "اگه تونستی بفهم چی گفت! 😭",
-      "stage": "runflare_download",
-      "percent": 60,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7b3b29126be659acaa4ea974f99db761:1:runflare_download:64",
       "time": "2026-12-19T02:33:27+00:00",
@@ -1834,6 +1822,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "746603826bcb5185a65211b5bc8c6cc2",
+      "time": "2026-12-19T05:49:36+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b261ac0e4aa8a2a9d6b7f6e قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "مدرسه یک دروغ بزرگه!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/WEV4Xl0owlk.mp4",
+      "rubino_url": "https://rubika.ir/post/OlnANTdFDv",
+      "date": "2026-12-19T05:49:22+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=WEV4Xl0owlk",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b261ac0e4aa8a2a9d6b7f6e",
+      "youtube_id": "WEV4Xl0owlk",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797662966,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b261ac0e4aa8a2a9d6b7f6e",
+      "verification_method": "profile_feed",
+      "job_id": "a093c747a7065583ae4cbb3977c67f4e"
     }
   ],
   "progress": {
