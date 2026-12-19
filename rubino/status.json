@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T08:58:01+00:00",
+  "updated_at": "2026-12-19T08:58:11+00:00",
   "events": [
-    {
-      "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:runflare_download:51",
-      "time": "2026-12-19T04:42:01+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 51%",
-      "job_id": "2a7398f12915509ea18d8a9e318d7b01",
-      "title": "بهترین در تو تاریخ ماینکرفت!",
-      "stage": "runflare_download",
-      "percent": 51,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:runflare_download:54",
       "time": "2026-12-19T04:42:06+00:00",
@@ -1843,6 +1831,18 @@
       "title": "مدرسه ماینکرفت روز 2",
       "stage": "runflare_download",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:4f9f7fef6f64593d93ded87474822867:1:rubino_preflight:0",
+      "time": "2026-12-19T08:58:11+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "4f9f7fef6f64593d93ded87474822867",
+      "title": "مدرسه ماینکرفت روز 2",
+      "stage": "rubino_preflight",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4098,9 +4098,9 @@
     "4f9f7fef6f64593d93ded87474822867": {
       "job_id": "4f9f7fef6f64593d93ded87474822867",
       "title": "مدرسه ماینکرفت روز 2",
-      "stage": "runflare_download",
-      "percent": 100,
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4108,9 +4108,14 @@
           "percent": 100,
           "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
           "updated_at": "2026-12-19T08:58:01+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-19T08:58:11+00:00"
         }
       },
-      "updated_at": "2026-12-19T08:58:01+00:00"
+      "updated_at": "2026-12-19T08:58:11+00:00"
     }
   }
 }
