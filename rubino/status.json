@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T17:40:00+00:00",
+  "updated_at": "2026-12-19T17:40:05+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797674377",
-      "time": "2026-12-19T09:59:39+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:4fe15a7172ad59f08c13f5f99e8db7d3:1:runflare_download:0",
       "time": "2026-12-19T14:23:28+00:00",
@@ -1828,6 +1820,18 @@
       "title": "هیچوقت به دارک دروغ نگو!",
       "stage": "runflare_download",
       "percent": 70,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a4002afad5b356d9847dedbe3076d730:1:runflare_download:74",
+      "time": "2026-12-19T17:40:05+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 74%",
+      "job_id": "a4002afad5b356d9847dedbe3076d730",
+      "title": "هیچوقت به دارک دروغ نگو!",
+      "stage": "runflare_download",
+      "percent": 74,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4232,18 +4236,18 @@
       "job_id": "a4002afad5b356d9847dedbe3076d730",
       "title": "هیچوقت به دارک دروغ نگو!",
       "stage": "runflare_download",
-      "percent": 70,
-      "message": "دریافت فایل آماده از GitHub: 70%",
+      "percent": 74,
+      "message": "دریافت فایل آماده از GitHub: 74%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 70,
-          "message": "دریافت فایل آماده از GitHub: 70%",
-          "updated_at": "2026-12-19T17:40:00+00:00"
+          "percent": 74,
+          "message": "دریافت فایل آماده از GitHub: 74%",
+          "updated_at": "2026-12-19T17:40:05+00:00"
         }
       },
-      "updated_at": "2026-12-19T17:40:00+00:00"
+      "updated_at": "2026-12-19T17:40:05+00:00"
     }
   }
 }
