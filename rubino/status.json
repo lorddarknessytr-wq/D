@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T20:53:02+00:00",
+  "updated_at": "2026-12-19T20:53:13+00:00",
   "events": [
-    {
-      "id": "7c0a5b0be32b498f985f7aa64d0f64ab",
-      "time": "2026-12-19T15:33:30+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-19 16:32 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797697958,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797697982",
       "time": "2026-12-19T16:33:03+00:00",
@@ -1840,6 +1827,18 @@
       "title": "قوی ترین سلاح ماینکرفت پیدا شد؟!!",
       "stage": "runflare_download",
       "percent": 11,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e8102c5eddc852c380772252e0cc9216:1:runflare_download:16",
+      "time": "2026-12-19T20:53:13+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 16%",
+      "job_id": "e8102c5eddc852c380772252e0cc9216",
+      "title": "قوی ترین سلاح ماینکرفت پیدا شد؟!!",
+      "stage": "runflare_download",
+      "percent": 16,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4355,18 +4354,18 @@
       "job_id": "e8102c5eddc852c380772252e0cc9216",
       "title": "قوی ترین سلاح ماینکرفت پیدا شد؟!!",
       "stage": "runflare_download",
-      "percent": 11,
-      "message": "دریافت فایل آماده از GitHub: 11%",
+      "percent": 16,
+      "message": "دریافت فایل آماده از GitHub: 16%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 11,
-          "message": "دریافت فایل آماده از GitHub: 11%",
-          "updated_at": "2026-12-19T20:53:02+00:00"
+          "percent": 16,
+          "message": "دریافت فایل آماده از GitHub: 16%",
+          "updated_at": "2026-12-19T20:53:13+00:00"
         }
       },
-      "updated_at": "2026-12-19T20:53:02+00:00"
+      "updated_at": "2026-12-19T20:53:13+00:00"
     }
   }
 }
