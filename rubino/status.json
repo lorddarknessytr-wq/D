@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T05:49:41+00:00",
+  "updated_at": "2026-12-19T05:50:16+00:00",
   "events": [
-    {
-      "id": "progress:7b3b29126be659acaa4ea974f99db761:1:runflare_download:68",
-      "time": "2026-12-19T02:33:32+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 68%",
-      "job_id": "7b3b29126be659acaa4ea974f99db761",
-      "title": "اگه تونستی بفهم چی گفت! 😭",
-      "stage": "runflare_download",
-      "percent": 68,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7b3b29126be659acaa4ea974f99db761:1:runflare_download:71",
       "time": "2026-12-19T02:33:37+00:00",
@@ -1848,6 +1836,19 @@
       "pause_until": 1797662966,
       "window_seconds": 3600,
       "window_limit": 1
+    },
+    {
+      "id": "df91b71de9c94c7ea3edfa8eee7e13c3",
+      "time": "2026-12-19T05:50:16+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-19 06:49 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797662966,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 3600
     }
   ],
   "progress": {
