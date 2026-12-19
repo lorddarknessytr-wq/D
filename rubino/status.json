@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T03:36:57+00:00",
+  "updated_at": "2026-12-19T03:37:02+00:00",
   "events": [
-    {
-      "id": "70aaabcb3e9c40ffabd1785b792eb2f4",
-      "time": "2026-12-18T17:46:16+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-18 18:45 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797619524,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797619544",
       "time": "2026-12-18T18:45:45+00:00",
@@ -1837,6 +1824,18 @@
       "title": "مگس = فردوسی جدید",
       "stage": "runflare_download",
       "percent": 27,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9e19298529515f13b287253164ddfd04:1:runflare_download:31",
+      "time": "2026-12-19T03:37:02+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 31%",
+      "job_id": "9e19298529515f13b287253164ddfd04",
+      "title": "مگس = فردوسی جدید",
+      "stage": "runflare_download",
+      "percent": 31,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3908,18 +3907,18 @@
       "job_id": "9e19298529515f13b287253164ddfd04",
       "title": "مگس = فردوسی جدید",
       "stage": "runflare_download",
-      "percent": 27,
-      "message": "دریافت فایل آماده از GitHub: 27%",
+      "percent": 31,
+      "message": "دریافت فایل آماده از GitHub: 31%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 27,
-          "message": "دریافت فایل آماده از GitHub: 27%",
-          "updated_at": "2026-12-19T03:36:57+00:00"
+          "percent": 31,
+          "message": "دریافت فایل آماده از GitHub: 31%",
+          "updated_at": "2026-12-19T03:37:02+00:00"
         }
       },
-      "updated_at": "2026-12-19T03:36:57+00:00"
+      "updated_at": "2026-12-19T03:37:02+00:00"
     }
   }
 }
