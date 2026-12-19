@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T16:33:27+00:00",
+  "updated_at": "2026-12-19T16:33:32+00:00",
   "events": [
-    {
-      "id": "b66911a36e0554c09fc2238e7d6e4459",
-      "time": "2026-12-19T06:53:19+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2629aee4aa8a2a9d6b7fac قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "روز اول مدرسه مگس! ( خوب پیش نرفت )",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/WL2NU3h5ndg.mp4",
-      "rubino_url": "https://rubika.ir/post/qaJYGcHLfM",
-      "date": "2026-12-19T06:53:04+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=WL2NU3h5ndg",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b2629aee4aa8a2a9d6b7fac",
-      "youtube_id": "WL2NU3h5ndg",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797666789,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b2629aee4aa8a2a9d6b7fac",
-      "verification_method": "profile_feed",
-      "job_id": "2262bc67a67a5e1597a1ecec239b04d1"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797663189",
       "time": "2026-12-19T06:53:25+00:00",
@@ -1854,6 +1827,18 @@
       "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
       "stage": "runflare_download",
       "percent": 3,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:15725ad7bc235a93b2e7c178e859ab53:1:runflare_download:6",
+      "time": "2026-12-19T16:33:32+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 6%",
+      "job_id": "15725ad7bc235a93b2e7c178e859ab53",
+      "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
+      "stage": "runflare_download",
+      "percent": 6,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4221,18 +4206,18 @@
       "job_id": "15725ad7bc235a93b2e7c178e859ab53",
       "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
       "stage": "runflare_download",
-      "percent": 3,
-      "message": "دریافت فایل آماده از GitHub: 3%",
+      "percent": 6,
+      "message": "دریافت فایل آماده از GitHub: 6%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 3,
-          "message": "دریافت فایل آماده از GitHub: 3%",
-          "updated_at": "2026-12-19T16:33:27+00:00"
+          "percent": 6,
+          "message": "دریافت فایل آماده از GitHub: 6%",
+          "updated_at": "2026-12-19T16:33:32+00:00"
         }
       },
-      "updated_at": "2026-12-19T16:33:27+00:00"
+      "updated_at": "2026-12-19T16:33:32+00:00"
     }
   }
 }
