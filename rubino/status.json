@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T23:05:08+00:00",
+  "updated_at": "2026-12-19T23:05:13+00:00",
   "events": [
-    {
-      "id": "b4fb1ab8b38549e5928169f528aa235f",
-      "time": "2026-12-19T17:43:14+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-19 18:42 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797705742,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797705762",
       "time": "2026-12-19T18:42:44+00:00",
@@ -1842,6 +1829,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "344de9b5a00e53c487eda5d95522903d",
+      "time": "2026-12-19T23:05:13+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b270d7745fc5c59f26b7e27 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "مگس فکر میکرد خونه دارکو خراب کرده!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/8aH2r2PHy9A.mp4",
+      "rubino_url": "https://rubika.ir/post/TDysHTBWUP",
+      "date": "2026-12-19T23:04:58+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=8aH2r2PHy9A",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b270d7745fc5c59f26b7e27",
+      "youtube_id": "8aH2r2PHy9A",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797725103,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b270d7745fc5c59f26b7e27",
+      "verification_method": "profile_feed",
+      "job_id": "de1efe06ed1850ec81e41f85439bc8aa"
     }
   ],
   "progress": {
