@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T17:41:59+00:00",
+  "updated_at": "2026-12-19T17:42:08+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4354,7 +4354,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "a4002afad5b356d9847dedbe3076d730": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-19T17:38:13+00:00",
       "event_key": "a4002afad5b356d9847dedbe3076d730",
       "account_id": "de74cf61db",
@@ -4363,7 +4363,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=CVqAUnyaiY0",
       "final_caption": "هیچوقت به دارک دروغ نگو!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-19T17:41:20+00:00",
+      "updated_at": "2026-12-19T17:42:08+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/CVqAUnyaiY0.mp4",
@@ -4412,7 +4412,13 @@
       "reservation_key": "topplayer_asli:CVqAUnyaiY0",
       "publish_response_at": "2026-12-19T17:41:39+00:00",
       "verification_last_check_epoch": 1797702119.3072155,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b26c1d2e4aa8a2a9d6b811c",
+      "rubino_url": "https://rubika.ir/post/NwEQOuMYUA",
+      "verified_after_response": true,
+      "verified_at": "2026-12-19T17:42:08+00:00",
+      "verified_item_id": "6b26c1d2e4aa8a2a9d6b811c",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -5360,6 +5366,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/BwlwNvChCd",
       "verified_at": "2026-12-19T16:37:25+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:CVqAUnyaiY0": {
+      "job_id": "a4002afad5b356d9847dedbe3076d730",
+      "verified_item_id": "6b26c1d2e4aa8a2a9d6b811c",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/NwEQOuMYUA",
+      "verified_at": "2026-12-19T17:42:08+00:00"
+    },
+    "topplayer_asli:CVqAUnyaiY0": {
+      "job_id": "a4002afad5b356d9847dedbe3076d730",
+      "verified_item_id": "6b26c1d2e4aa8a2a9d6b811c",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/NwEQOuMYUA",
+      "verified_at": "2026-12-19T17:42:08+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -6344,8 +6365,12 @@
       "title": "هیچوقت به دارک دروغ نگو!",
       "caption_hash": "c1d73235f2d940b91719930fd2eb285197900eeb1502a7eae1cab856c12722cd",
       "sha256": "00a54323d871517cb3f01619b7136d6b0187a72c2bb571e2d0115cd57424b408",
-      "status": "publishing",
-      "updated_at": "2026-12-19T17:41:20+00:00"
+      "status": "published",
+      "updated_at": "2026-12-19T17:42:08+00:00",
+      "verified_item_id": "6b26c1d2e4aa8a2a9d6b811c",
+      "rubino_url": "https://rubika.ir/post/NwEQOuMYUA",
+      "publish_mode": "post",
+      "verified_at": "2026-12-19T17:42:08+00:00"
     }
   },
   "applied_recovery_actions": [
