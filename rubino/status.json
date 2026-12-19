@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T20:58:54+00:00",
+  "updated_at": "2026-12-19T20:59:30+00:00",
   "events": [
-    {
-      "id": "progress:15725ad7bc235a93b2e7c178e859ab53:1:runflare_download:89",
-      "time": "2026-12-19T16:35:47+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 89%",
-      "job_id": "15725ad7bc235a93b2e7c178e859ab53",
-      "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
-      "stage": "runflare_download",
-      "percent": 89,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:15725ad7bc235a93b2e7c178e859ab53:1:runflare_download:92",
       "time": "2026-12-19T16:35:52+00:00",
@@ -1859,6 +1847,19 @@
       "pause_until": 1797717511,
       "window_seconds": 3600,
       "window_limit": 1
+    },
+    {
+      "id": "4c80eac7524945b2855efa90e4c04530",
+      "time": "2026-12-19T20:59:30+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-19 21:58 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797717511,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 3600
     }
   ],
   "progress": {
