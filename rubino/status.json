@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T04:42:44+00:00",
+  "updated_at": "2026-12-19T04:42:49+00:00",
   "events": [
-    {
-      "id": "498ae79ca31c4233ad3b314255d4d207",
-      "time": "2026-12-18T19:54:11+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-18 20:53 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797627193,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797627214",
       "time": "2026-12-18T20:53:35+00:00",
@@ -1826,6 +1813,18 @@
       "title": "بهترین در تو تاریخ ماینکرفت!",
       "stage": "runflare_download",
       "percent": 72,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:runflare_download:75",
+      "time": "2026-12-19T04:42:49+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 75%",
+      "job_id": "2a7398f12915509ea18d8a9e318d7b01",
+      "title": "بهترین در تو تاریخ ماینکرفت!",
+      "stage": "runflare_download",
+      "percent": 75,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3934,18 +3933,18 @@
       "job_id": "2a7398f12915509ea18d8a9e318d7b01",
       "title": "بهترین در تو تاریخ ماینکرفت!",
       "stage": "runflare_download",
-      "percent": 72,
-      "message": "دریافت فایل آماده از GitHub: 72%",
+      "percent": 75,
+      "message": "دریافت فایل آماده از GitHub: 75%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 72,
-          "message": "دریافت فایل آماده از GitHub: 72%",
-          "updated_at": "2026-12-19T04:42:44+00:00"
+          "percent": 75,
+          "message": "دریافت فایل آماده از GitHub: 75%",
+          "updated_at": "2026-12-19T04:42:49+00:00"
         }
       },
-      "updated_at": "2026-12-19T04:42:44+00:00"
+      "updated_at": "2026-12-19T04:42:49+00:00"
     }
   }
 }
