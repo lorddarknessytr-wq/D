@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T04:43:27+00:00",
+  "updated_at": "2026-12-19T04:43:32+00:00",
   "events": [
-    {
-      "id": "progress:119751b0fbed5d7a801d4bb0176d1e2a:1:runflare_download:69",
-      "time": "2026-12-18T20:54:31+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 69%",
-      "job_id": "119751b0fbed5d7a801d4bb0176d1e2a",
-      "title": "POV: When the Builder Forgets to Build in Time",
-      "stage": "runflare_download",
-      "percent": 69,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:119751b0fbed5d7a801d4bb0176d1e2a:1:runflare_download:81",
       "time": "2026-12-18T20:54:37+00:00",
@@ -1829,6 +1817,18 @@
       "title": "بهترین در تو تاریخ ماینکرفت!",
       "stage": "runflare_download",
       "percent": 93,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:runflare_download:96",
+      "time": "2026-12-19T04:43:32+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 96%",
+      "job_id": "2a7398f12915509ea18d8a9e318d7b01",
+      "title": "بهترین در تو تاریخ ماینکرفت!",
+      "stage": "runflare_download",
+      "percent": 96,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3937,18 +3937,18 @@
       "job_id": "2a7398f12915509ea18d8a9e318d7b01",
       "title": "بهترین در تو تاریخ ماینکرفت!",
       "stage": "runflare_download",
-      "percent": 93,
-      "message": "دریافت فایل آماده از GitHub: 93%",
+      "percent": 96,
+      "message": "دریافت فایل آماده از GitHub: 96%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 93,
-          "message": "دریافت فایل آماده از GitHub: 93%",
-          "updated_at": "2026-12-19T04:43:26+00:00"
+          "percent": 96,
+          "message": "دریافت فایل آماده از GitHub: 96%",
+          "updated_at": "2026-12-19T04:43:32+00:00"
         }
       },
-      "updated_at": "2026-12-19T04:43:26+00:00"
+      "updated_at": "2026-12-19T04:43:32+00:00"
     }
   }
 }
