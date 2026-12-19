@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T08:59:13+00:00",
+  "updated_at": "2026-12-19T08:59:22+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4087,7 +4087,6 @@
       "sha256": "ff55696562afe2f439a451537bb9f3a74914026390c74dc18d2acff445533d2e",
       "size_bytes": 13188100,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "مدرسه ماینکرفت روز 2\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -4134,7 +4133,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-19T08:59:13+00:00",
       "verified_item_id": "6b26474645fc5c59f26b7de2",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "009df6bdcb5558ceb35d3fa885f68b39",
+      "completion_notified": false
     }
   },
   "channels": {},
