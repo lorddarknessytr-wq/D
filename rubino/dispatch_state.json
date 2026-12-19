@@ -11,7 +11,7 @@
       "seed_upload_timestamp_video_id": "HI5sw_MYh1o",
       "needs_manual_recovery": true,
       "last_error": "نقطهٔ شروع در فهرست پیدا نشد، یا ترتیب فهرست با RSS/زمان دقیق قابل‌تأیید نبود؛ برای جلوگیری از جاافتادن ویدیو یا انتشار ویدیوی قدیمی، صف و cursor تغییر داده نشد.",
-      "last_successful_scan": 1797658291,
+      "last_successful_scan": 1797658624,
       "startup_scan_boot_id": "813e5d7e806d4a2982df8a4a3deb9f88",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1025,7 +1025,7 @@
         },
         {
           "id": "VbV4WsXaYag",
-          "title": "بدرد بخور ترین کار در تاریخ ماینکرفت!",
+          "title": "The Most Useful Thing in Minecraft History!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=VbV4WsXaYag",
@@ -1033,7 +1033,7 @@
         },
         {
           "id": "K7E4VrgY9NU",
-          "title": "مگس بازم بیس مخفی ساخت!",
+          "title": "Magas made a secret base again!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=K7E4VrgY9NU",
@@ -1041,7 +1041,7 @@
         },
         {
           "id": "wO_VH6hQQ8U",
-          "title": "مگس کوشته شد!",
+          "title": "The fly was killed!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=wO_VH6hQQ8U",
@@ -1049,7 +1049,7 @@
         },
         {
           "id": "ssOOm3kPrZU",
-          "title": "داری اشتباه میکنی!!",
+          "title": "YOU'RE DOING IT WRONG!!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=ssOOm3kPrZU",
@@ -1057,7 +1057,7 @@
         },
         {
           "id": "MPLuAw7zvW4",
-          "title": "این ماب هیچوقت نباید اضافه میشد!!",
+          "title": "This mob should have never been added!!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=MPLuAw7zvW4",
@@ -1065,7 +1065,7 @@
         },
         {
           "id": "LBE9mwxFI1M",
-          "title": "بیس مخفی مگس!",
+          "title": "Secret Fly Base!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=LBE9mwxFI1M",
@@ -1081,7 +1081,7 @@
         },
         {
           "id": "O2qeurw8O4I",
-          "title": "ماینکرفت بدون راه رفتن؟!",
+          "title": "Minecraft Without Walking?!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=O2qeurw8O4I",
@@ -1089,7 +1089,7 @@
         },
         {
           "id": "el9aVQm1UA8",
-          "title": "نباید اینطوری میشد!",
+          "title": "It shouldn't have happened like this!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=el9aVQm1UA8",
@@ -1097,7 +1097,7 @@
         },
         {
           "id": "sPeZl78eh5c",
-          "title": "بهترین اینچنت ماینکرفت!",
+          "title": "The Best Minecraft Enchantment!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=sPeZl78eh5c",
@@ -1105,7 +1105,7 @@
         },
         {
           "id": "Aa2DLrYHJUQ",
-          "title": "کمیاب ترین دراپ ماینکرفت چیه؟!",
+          "title": "What is the rarest drop in Minecraft?!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=Aa2DLrYHJUQ",
@@ -1113,7 +1113,7 @@
         },
         {
           "id": "pqVE2bp6wkI",
-          "title": "چه عددی بدست اوردی؟ 😂",
+          "title": "What number did you get? 😂",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=pqVE2bp6wkI",
@@ -1121,7 +1121,7 @@
         },
         {
           "id": "HI5sw_MYh1o",
-          "title": "تاپ پلیر زندست!",
+          "title": "The top player is alive!",
           "upload_date": "",
           "timestamp": null,
           "url": "https://www.youtube.com/watch?v=HI5sw_MYh1o",
@@ -1166,5 +1166,5 @@
       "monitor_version": 1
     }
   },
-  "updated_at": "2026-12-19T05:37:02+00:00"
+  "updated_at": "2026-12-19T05:37:04+00:00"
 }
