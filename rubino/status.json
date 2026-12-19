@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T18:47:47+00:00",
+  "updated_at": "2026-12-19T18:48:23+00:00",
   "events": [
-    {
-      "id": "progress:2ca0a571132e5b6795b02ccfa3a761fd:1:runflare_download:35",
-      "time": "2026-12-19T15:29:33+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 35%",
-      "job_id": "2ca0a571132e5b6795b02ccfa3a761fd",
-      "title": "مگس نباید بهش زنگ میزد 🤐",
-      "stage": "runflare_download",
-      "percent": 35,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2ca0a571132e5b6795b02ccfa3a761fd:1:runflare_download:39",
       "time": "2026-12-19T15:29:38+00:00",
@@ -1848,6 +1836,19 @@
       "pause_until": 1797709647,
       "window_seconds": 3600,
       "window_limit": 1
+    },
+    {
+      "id": "7b8c4e5ada644f57b92e1b4caf0671c1",
+      "time": "2026-12-19T18:48:23+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-19 19:47 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797709647,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 3600
     }
   ],
   "progress": {
