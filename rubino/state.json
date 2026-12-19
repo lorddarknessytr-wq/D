@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T20:52:25+00:00",
+  "updated_at": "2026-12-19T20:56:19+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4577,7 +4577,14 @@
       "final_caption": "قوی ترین سلاح ماینکرفت پیدا شد؟!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-19T20:52:25+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/rF7-5ZfQiaw.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/rF7-5ZfQiaw.mp4",
+      "sha256": "0f776c9b256544d19b4e705ef76f26262c09b846dca4e403ae5e9ea3d5abb9a2",
+      "size_bytes": 18639375,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
