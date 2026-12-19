@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T23:04:49+00:00",
+  "updated_at": "2026-12-19T23:04:58+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4726,7 +4726,6 @@
       "sha256": "b6987a30abc2bcfdb4993bf67efaa0b993767053ffc8ff1baf37e1522b2ec828",
       "size_bytes": 8986368,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "مگس فکر میکرد خونه دارکو خراب کرده!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -4773,7 +4772,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-19T23:04:49+00:00",
       "verified_item_id": "6b270d7745fc5c59f26b7e27",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "344de9b5a00e53c487eda5d95522903d",
+      "completion_notified": false
     }
   },
   "channels": {},
