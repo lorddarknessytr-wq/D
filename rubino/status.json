@@ -1,23 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T04:45:09+00:00",
+  "updated_at": "2026-12-19T04:45:23+00:00",
   "events": [
-    {
-      "id": "edc67d3302304042aede44d66555f4fc",
-      "time": "2026-12-18T20:56:29+00:00",
-      "type": "error",
-      "message": "❌ روبینو درخواست انتشار «POV: When the Builder Forgets to Build in Time» را صریحاً رد کرد (InvalidInput). هیچ انتشار تأییدشده‌ای پیدا نشد؛ برای اصلاح مشخصات، مورد را بررسی کن.",
-      "title": "POV: When the Builder Forgets to Build in Time",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/UInB1MCEktE.mp4",
-      "youtube_url": "https://www.youtube.com/watch?v=UInB1MCEktE",
-      "rubino": "@topplayer_asli",
-      "publish_mode": "post",
-      "job_id": "119751b0fbed5d7a801d4bb0176d1e2a",
-      "youtube_id": "UInB1MCEktE",
-      "verification_status": "rejected",
-      "returned_id_is_verified": false,
-      "retry_blocked": false
-    },
     {
       "id": "progress:119751b0fbed5d7a801d4bb0176d1e2a:1:failed:100",
       "time": "2026-12-18T20:56:38+00:00",
@@ -1828,6 +1812,18 @@
       "job_id": "2a7398f12915509ea18d8a9e318d7b01",
       "title": "بهترین در تو تاریخ ماینکرفت!",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2a7398f12915509ea18d8a9e318d7b01:1:complete:100",
+      "time": "2026-12-19T04:45:22+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "2a7398f12915509ea18d8a9e318d7b01",
+      "title": "بهترین در تو تاریخ ماینکرفت!",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -3936,9 +3932,9 @@
     "2a7398f12915509ea18d8a9e318d7b01": {
       "job_id": "2a7398f12915509ea18d8a9e318d7b01",
       "title": "بهترین در تو تاریخ ماینکرفت!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3961,9 +3957,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-19T04:45:09+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-19T04:45:22+00:00"
         }
       },
-      "updated_at": "2026-12-19T04:45:09+00:00"
+      "updated_at": "2026-12-19T04:45:22+00:00"
     }
   }
 }
