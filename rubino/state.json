@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T17:38:08+00:00",
+  "updated_at": "2026-12-19T17:38:14+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4352,6 +4352,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "a4002afad5b356d9847dedbe3076d730": {
+      "status": "downloading",
+      "created_at": "2026-12-19T17:38:13+00:00",
+      "event_key": "a4002afad5b356d9847dedbe3076d730",
+      "account_id": "de74cf61db",
+      "youtube_id": "CVqAUnyaiY0",
+      "title": "هیچوقت به دارک دروغ نگو!",
+      "youtube_url": "https://www.youtube.com/watch?v=CVqAUnyaiY0",
+      "final_caption": "هیچوقت به دارک دروغ نگو!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-19T17:38:14+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
