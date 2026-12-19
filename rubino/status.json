@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T14:25:01+00:00",
+  "updated_at": "2026-12-19T14:25:07+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797655517",
-      "time": "2026-12-19T04:45:34+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-19 05:45 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797659117,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "38a8c33e31c144bdaddfc7193c098711",
       "time": "2026-12-19T04:46:30+00:00",
@@ -1839,6 +1828,18 @@
       "title": "دارک بدترین رکب زندگیشو خورد!",
       "stage": "runflare_download",
       "percent": 52,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:4fe15a7172ad59f08c13f5f99e8db7d3:1:runflare_download:55",
+      "time": "2026-12-19T14:25:07+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 55%",
+      "job_id": "4fe15a7172ad59f08c13f5f99e8db7d3",
+      "title": "دارک بدترین رکب زندگیشو خورد!",
+      "stage": "runflare_download",
+      "percent": 55,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4132,18 +4133,18 @@
       "job_id": "4fe15a7172ad59f08c13f5f99e8db7d3",
       "title": "دارک بدترین رکب زندگیشو خورد!",
       "stage": "runflare_download",
-      "percent": 52,
-      "message": "دریافت فایل آماده از GitHub: 52%",
+      "percent": 55,
+      "message": "دریافت فایل آماده از GitHub: 55%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 52,
-          "message": "دریافت فایل آماده از GitHub: 52%",
-          "updated_at": "2026-12-19T14:25:01+00:00"
+          "percent": 55,
+          "message": "دریافت فایل آماده از GitHub: 55%",
+          "updated_at": "2026-12-19T14:25:07+00:00"
         }
       },
-      "updated_at": "2026-12-19T14:25:01+00:00"
+      "updated_at": "2026-12-19T14:25:07+00:00"
     }
   }
 }
