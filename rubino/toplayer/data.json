@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-19T18:48:35+00:00",
+  "updated_at": "2026-12-19T20:32:50+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -1744,6 +1744,32 @@
       "size_bytes": 8300356,
       "sha256": "becfb15c0d74b4e895e145899c96134b6ed98fa1fd3a7404e6515ba39c299deb",
       "job_id": "8f99c3ec040e586ea856afeb4b691a77"
+    },
+    {
+      "youtube_id": "rF7-5ZfQiaw",
+      "file": "downloads/rubino/toplayer/rF7-5ZfQiaw.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/rF7-5ZfQiaw.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/rF7-5ZfQiaw.mp4",
+      "title": "قوی ترین سلاح ماینکرفت پیدا شد؟!!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "قوی ترین سلاح ماینکرفت پیدا شد؟!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-19T20:32:50+00:00",
+      "upload_date": "20261002",
+      "upload_timestamp": 1790949561,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=rF7-5ZfQiaw",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 36,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 18639375,
+      "sha256": "0f776c9b256544d19b4e705ef76f26262c09b846dca4e403ae5e9ea3d5abb9a2",
+      "job_id": "e8102c5eddc852c380772252e0cc9216"
     }
   ]
 }
