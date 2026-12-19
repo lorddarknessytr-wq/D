@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-19T02:31:18+00:00",
+  "updated_at": "2026-12-19T02:37:26+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -1432,6 +1432,32 @@
       "size_bytes": 29258038,
       "sha256": "c1d6c7481c4273fb8ef3c0b8f2a761f45b051e67490152c89e8c6cba94a42d6c",
       "job_id": "7b3b29126be659acaa4ea974f99db761"
+    },
+    {
+      "youtube_id": "rmRbLNAPsc8",
+      "file": "downloads/rubino/toplayer/rmRbLNAPsc8.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/rmRbLNAPsc8.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/rmRbLNAPsc8.mp4",
+      "title": "مگس = فردوسی جدید",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "مگس = فردوسی جدید\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-19T02:37:26+00:00",
+      "upload_date": "20260917",
+      "upload_timestamp": 1789643640,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=rmRbLNAPsc8",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 43,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 23237704,
+      "sha256": "d047a9c5f3a7c89c5098cb661307c11d1893ce66795bf9d7f36d423973a62de3",
+      "job_id": "9e19298529515f13b287253164ddfd04"
     }
   ]
 }
