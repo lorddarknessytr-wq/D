@@ -1132,18 +1132,31 @@
       "last_video_timestamp": 1797379200
     },
     "cc200492f7:UC5Mh7pyEugsGMEXvtz2cMCw": {
-      "last_video_id": "r5rw_q3NLuU",
+      "last_video_id": "g6H8nrYh2Q4",
       "seed_video_id": "GX77Pgq3YPI",
-      "last_scan": 1797668443,
+      "last_scan": 1797690165,
       "warned_seed_missing": false,
-      "pending_videos": [],
+      "pending_videos": [
+        {
+          "id": "6DI2teG4qdQ",
+          "title": "جملات سنگین ماینکرفت💔#shorts",
+          "upload_date": "",
+          "timestamp": null
+        },
+        {
+          "id": "g6H8nrYh2Q4",
+          "title": "از چه ارتفاعی زنده میمونی؟😂💀#shorts",
+          "upload_date": "",
+          "timestamp": null
+        }
+      ],
       "seed_upload_timestamp": 1797335101,
       "seed_upload_timestamp_video_id": "GX77Pgq3YPI",
       "last_video_timestamp": 1797335101,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797668443,
-      "startup_scan_boot_id": "813e5d7e806d4a2982df8a4a3deb9f88",
+      "last_successful_scan": 1797690165,
+      "startup_scan_boot_id": "7c5c7f219b8f42b595f195848420d63a",
       "seed_recovery_version": 3,
       "recent_videos": [
         {
@@ -1166,5 +1179,5 @@
       "monitor_version": 1
     }
   },
-  "updated_at": "2026-12-19T08:20:44+00:00"
+  "updated_at": "2026-12-19T14:22:49+00:00"
 }
