@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T21:58:48+00:00",
+  "updated_at": "2026-12-19T21:59:03+00:00",
   "events": [
-    {
-      "id": "progress:15725ad7bc235a93b2e7c178e859ab53:1:runflare_download:95",
-      "time": "2026-12-19T16:35:57+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 95%",
-      "job_id": "15725ad7bc235a93b2e7c178e859ab53",
-      "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
-      "stage": "runflare_download",
-      "percent": 95,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:15725ad7bc235a93b2e7c178e859ab53:1:runflare_download:99",
       "time": "2026-12-19T16:36:03+00:00",
@@ -1856,6 +1844,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:e2b8e1aa3ea95d28ba3397b32d22034e:1:runflare_download:0",
+      "time": "2026-12-19T21:59:03+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e",
+      "title": "مگس = باهوش ترین موجود جهان",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -4401,6 +4401,23 @@
         }
       },
       "updated_at": "2026-12-19T20:58:40+00:00"
+    },
+    "e2b8e1aa3ea95d28ba3397b32d22034e": {
+      "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e",
+      "title": "مگس = باهوش ترین موجود جهان",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-19T21:59:03+00:00"
+        }
+      },
+      "updated_at": "2026-12-19T21:59:03+00:00"
     }
   }
 }
