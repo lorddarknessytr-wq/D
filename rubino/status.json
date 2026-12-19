@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T05:48:37+00:00",
+  "updated_at": "2026-12-19T05:48:54+00:00",
   "events": [
-    {
-      "id": "progress:7b3b29126be659acaa4ea974f99db761:1:runflare_download:43",
-      "time": "2026-12-19T02:32:52+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 43%",
-      "job_id": "7b3b29126be659acaa4ea974f99db761",
-      "title": "اگه تونستی بفهم چی گفت! 😭",
-      "stage": "runflare_download",
-      "percent": 43,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7b3b29126be659acaa4ea974f99db761:1:runflare_download:46",
       "time": "2026-12-19T02:32:58+00:00",
@@ -1832,6 +1820,18 @@
       "title": "مدرسه یک دروغ بزرگه!",
       "stage": "rubino_upload",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a093c747a7065583ae4cbb3977c67f4e:1:rubino_upload:100",
+      "time": "2026-12-19T05:48:54+00:00",
+      "type": "progress",
+      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "job_id": "a093c747a7065583ae4cbb3977c67f4e",
+      "title": "مدرسه یک دروغ بزرگه!",
+      "stage": "rubino_upload",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -3977,8 +3977,8 @@
       "job_id": "a093c747a7065583ae4cbb3977c67f4e",
       "title": "مدرسه یک دروغ بزرگه!",
       "stage": "rubino_upload",
-      "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "percent": 100,
+      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -3993,12 +3993,12 @@
           "updated_at": "2026-12-19T05:48:28+00:00"
         },
         "rubino_upload": {
-          "percent": 0,
-          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-          "updated_at": "2026-12-19T05:48:37+00:00"
+          "percent": 100,
+          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+          "updated_at": "2026-12-19T05:48:54+00:00"
         }
       },
-      "updated_at": "2026-12-19T05:48:37+00:00"
+      "updated_at": "2026-12-19T05:48:54+00:00"
     }
   }
 }
