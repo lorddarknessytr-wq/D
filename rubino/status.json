@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T19:47:31+00:00",
+  "updated_at": "2026-12-19T19:47:52+00:00",
   "events": [
-    {
-      "id": "progress:2ca0a571132e5b6795b02ccfa3a761fd:1:runflare_download:43",
-      "time": "2026-12-19T15:29:44+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 43%",
-      "job_id": "2ca0a571132e5b6795b02ccfa3a761fd",
-      "title": "مگس نباید بهش زنگ میزد 🤐",
-      "stage": "runflare_download",
-      "percent": 43,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2ca0a571132e5b6795b02ccfa3a761fd:1:runflare_download:47",
       "time": "2026-12-19T15:29:49+00:00",
@@ -1845,6 +1833,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:8f99c3ec040e586ea856afeb4b691a77:1:runflare_download:0",
+      "time": "2026-12-19T19:47:52+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "8f99c3ec040e586ea856afeb4b691a77",
+      "title": "هیچوقت به آرمور استند اعتماد نکن!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -4316,6 +4316,23 @@
         }
       },
       "updated_at": "2026-12-19T18:47:36+00:00"
+    },
+    "8f99c3ec040e586ea856afeb4b691a77": {
+      "job_id": "8f99c3ec040e586ea856afeb4b691a77",
+      "title": "هیچوقت به آرمور استند اعتماد نکن!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-19T19:47:52+00:00"
+        }
+      },
+      "updated_at": "2026-12-19T19:47:52+00:00"
     }
   }
 }
