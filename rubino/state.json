@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T22:02:09+00:00",
+  "updated_at": "2026-12-19T22:02:18+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4655,7 +4655,6 @@
       "sha256": "ec5fb90c7e36f3d671978a74d8d20889e118caadfa78cda2b3c86592485f0899",
       "size_bytes": 19168020,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "مگس = باهوش ترین موجود جهان\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -4702,7 +4701,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-19T22:02:09+00:00",
       "verified_item_id": "6b26fec7e4aa8a2a9d6b813e",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "e2812657634854418514efd91d6570ca",
+      "completion_notified": false
     }
   },
   "channels": {},
