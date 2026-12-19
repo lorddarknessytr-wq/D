@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T18:48:37+00:00",
+  "updated_at": "2026-12-19T20:32:49+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -2630,7 +2630,7 @@
       "attempt": 1,
       "type": "upload_video",
       "source": "youtube_channel",
-      "status": "ready",
+      "status": "published",
       "account_id": "de74cf61db",
       "youtube_url": "https://www.youtube.com/watch?v=yMqIX0WpyX0",
       "youtube_id": "yMqIX0WpyX0",
@@ -2657,7 +2657,8 @@
       "video_duration": 11,
       "is_long": false,
       "prepared_at": "2026-12-19T18:48:37+00:00",
-      "prepare_attempts": 1
+      "prepare_attempts": 1,
+      "published_at": "2026-12-19T19:51:52+00:00"
     },
     {
       "id": "e8102c5eddc852c380772252e0cc9216",
