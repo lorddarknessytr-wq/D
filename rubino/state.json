@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T15:28:34+00:00",
+  "updated_at": "2026-12-19T15:31:07+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4222,7 +4222,14 @@
       "final_caption": "مگس نباید بهش زنگ میزد 🤐\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-19T15:28:34+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/bWyJaAFA9aw.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/bWyJaAFA9aw.mp4",
+      "sha256": "041db7e4f5d12c240dc35012904a214d0bb23666ca5e016aff4d2149495953da",
+      "size_bytes": 26291761,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
