@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T15:29:33+00:00",
+  "updated_at": "2026-12-19T15:29:38+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797662978",
-      "time": "2026-12-19T06:49:39+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:2262bc67a67a5e1597a1ecec239b04d1:1:runflare_download:0",
       "time": "2026-12-19T06:49:53+00:00",
@@ -1839,6 +1831,18 @@
       "title": "مگس نباید بهش زنگ میزد 🤐",
       "stage": "runflare_download",
       "percent": 35,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2ca0a571132e5b6795b02ccfa3a761fd:1:runflare_download:39",
+      "time": "2026-12-19T15:29:38+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 39%",
+      "job_id": "2ca0a571132e5b6795b02ccfa3a761fd",
+      "title": "مگس نباید بهش زنگ میزد 🤐",
+      "stage": "runflare_download",
+      "percent": 39,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4169,18 +4173,18 @@
       "job_id": "2ca0a571132e5b6795b02ccfa3a761fd",
       "title": "مگس نباید بهش زنگ میزد 🤐",
       "stage": "runflare_download",
-      "percent": 35,
-      "message": "دریافت فایل آماده از GitHub: 35%",
+      "percent": 39,
+      "message": "دریافت فایل آماده از GitHub: 39%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 35,
-          "message": "دریافت فایل آماده از GitHub: 35%",
-          "updated_at": "2026-12-19T15:29:33+00:00"
+          "percent": 39,
+          "message": "دریافت فایل آماده از GitHub: 39%",
+          "updated_at": "2026-12-19T15:29:38+00:00"
         }
       },
-      "updated_at": "2026-12-19T15:29:33+00:00"
+      "updated_at": "2026-12-19T15:29:38+00:00"
     }
   }
 }
