@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T20:57:52+00:00",
+  "updated_at": "2026-12-19T20:58:17+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4567,7 +4567,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "e8102c5eddc852c380772252e0cc9216": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-19T20:52:20+00:00",
       "event_key": "e8102c5eddc852c380772252e0cc9216",
       "account_id": "de74cf61db",
@@ -4576,7 +4576,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=rF7-5ZfQiaw",
       "final_caption": "قوی ترین سلاح ماینکرفت پیدا شد؟!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-19T20:57:00+00:00",
+      "updated_at": "2026-12-19T20:58:17+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/rF7-5ZfQiaw.mp4",
@@ -4625,7 +4625,13 @@
       "reservation_key": "topplayer_asli:rF7-5ZfQiaw",
       "publish_response_at": "2026-12-19T20:57:26+00:00",
       "verification_last_check_epoch": 1797713872.172843,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b26efb345fc5c59f26b7e19",
+      "rubino_url": "https://rubika.ir/post/NZMcSpZHAI",
+      "verified_after_response": true,
+      "verified_at": "2026-12-19T20:58:17+00:00",
+      "verified_item_id": "6b26efb345fc5c59f26b7e19",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -5618,6 +5624,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/fjkDhiMvnN",
       "verified_at": "2026-12-19T19:51:52+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:rF7-5ZfQiaw": {
+      "job_id": "e8102c5eddc852c380772252e0cc9216",
+      "verified_item_id": "6b26efb345fc5c59f26b7e19",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/NZMcSpZHAI",
+      "verified_at": "2026-12-19T20:58:17+00:00"
+    },
+    "topplayer_asli:rF7-5ZfQiaw": {
+      "job_id": "e8102c5eddc852c380772252e0cc9216",
+      "verified_item_id": "6b26efb345fc5c59f26b7e19",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/NZMcSpZHAI",
+      "verified_at": "2026-12-19T20:58:17+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -6647,8 +6668,12 @@
       "title": "قوی ترین سلاح ماینکرفت پیدا شد؟!!",
       "caption_hash": "43a21d72566ce6f43cf55c0d585f504e20b73af872dcb201a779a2c77e28f42f",
       "sha256": "0f776c9b256544d19b4e705ef76f26262c09b846dca4e403ae5e9ea3d5abb9a2",
-      "status": "publishing",
-      "updated_at": "2026-12-19T20:57:00+00:00"
+      "status": "published",
+      "updated_at": "2026-12-19T20:58:17+00:00",
+      "verified_item_id": "6b26efb345fc5c59f26b7e19",
+      "rubino_url": "https://rubika.ir/post/NZMcSpZHAI",
+      "publish_mode": "post",
+      "verified_at": "2026-12-19T20:58:17+00:00"
     }
   },
   "applied_recovery_actions": [
