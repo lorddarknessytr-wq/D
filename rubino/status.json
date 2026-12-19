@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T18:45:30+00:00",
+  "updated_at": "2026-12-19T18:45:41+00:00",
   "events": [
-    {
-      "id": "2ec93f359246418cb2a3b69d11413e73",
-      "time": "2026-12-19T14:29:08+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-19 15:28 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797694098,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797694104",
       "time": "2026-12-19T15:28:25+00:00",
@@ -1829,6 +1816,18 @@
       "title": "کی سریعتر ی خونه میسازه؟!",
       "stage": "runflare_download",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:991adb7559f65aa4bfd60d0c879a81f9:1:rubino_preflight:0",
+      "time": "2026-12-19T18:45:40+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "991adb7559f65aa4bfd60d0c879a81f9",
+      "title": "کی سریعتر ی خونه میسازه؟!",
+      "stage": "rubino_preflight",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4269,9 +4268,9 @@
     "991adb7559f65aa4bfd60d0c879a81f9": {
       "job_id": "991adb7559f65aa4bfd60d0c879a81f9",
       "title": "کی سریعتر ی خونه میسازه؟!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4279,9 +4278,14 @@
           "percent": 100,
           "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
           "updated_at": "2026-12-19T18:45:30+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-19T18:45:40+00:00"
         }
       },
-      "updated_at": "2026-12-19T18:45:30+00:00"
+      "updated_at": "2026-12-19T18:45:40+00:00"
     }
   }
 }
