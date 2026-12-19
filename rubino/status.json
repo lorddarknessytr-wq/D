@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T14:28:23+00:00",
+  "updated_at": "2026-12-19T14:28:28+00:00",
   "events": [
-    {
-      "id": "progress:a093c747a7065583ae4cbb3977c67f4e:1:runflare_download:99",
-      "time": "2026-12-19T05:47:54+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 99%",
-      "job_id": "a093c747a7065583ae4cbb3977c67f4e",
-      "title": "مدرسه یک دروغ بزرگه!",
-      "stage": "runflare_download",
-      "percent": 99,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a093c747a7065583ae4cbb3977c67f4e:1:runflare_download:100",
       "time": "2026-12-19T05:48:00+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "4e69d1682ebb5f808fb87212b6e9fdbd",
+      "time": "2026-12-19T14:28:28+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b269451544a892edf6b7fb4 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "دارک بدترین رکب زندگیشو خورد!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/9BTsSd-8YDI.mp4",
+      "rubino_url": "https://rubika.ir/post/GynyjIuYVR",
+      "date": "2026-12-19T14:28:14+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=9BTsSd-8YDI",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b269451544a892edf6b7fb4",
+      "youtube_id": "9BTsSd-8YDI",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797694098,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b269451544a892edf6b7fb4",
+      "verification_method": "profile_feed",
+      "job_id": "4fe15a7172ad59f08c13f5f99e8db7d3"
     }
   ],
   "progress": {
