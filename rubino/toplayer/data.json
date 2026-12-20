@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-20T14:00:18+00:00",
+  "updated_at": "2026-12-20T15:03:26+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -2212,6 +2212,32 @@
       "size_bytes": 7614358,
       "sha256": "caedd5d2730516723f3f8248fdd1b3641e3382ef30855ad3b938c81ab646cc39",
       "job_id": "45f79715dbe5512eadf702bb62172e18"
+    },
+    {
+      "youtube_id": "f-WE2Uyo6G8",
+      "file": "downloads/rubino/toplayer/f-WE2Uyo6G8.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/f-WE2Uyo6G8.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/f-WE2Uyo6G8.mp4",
+      "title": "فقط باید درو بسته نگه میداشتی!!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "فقط باید درو بسته نگه میداشتی!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-20T15:03:26+00:00",
+      "upload_date": "20261104",
+      "upload_timestamp": 1793788223,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=f-WE2Uyo6G8",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 24,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 17562697,
+      "sha256": "84f961dfbb78fecc7d3e61dba6ff9eb5444063ab0257a32c0b113f8e138a93db",
+      "job_id": "62fc90bfd8ab5903b44fcd2410ad75a8"
     }
   ]
 }
