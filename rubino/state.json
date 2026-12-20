@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T11:48:48+00:00",
+  "updated_at": "2026-12-20T11:48:58+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5561,7 +5561,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "52c3c3b03213534a944632ec299965fd": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-20T11:45:39+00:00",
       "event_key": "52c3c3b03213534a944632ec299965fd",
       "account_id": "de74cf61db",
@@ -5570,7 +5570,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=fxaufNIK6Zk",
       "final_caption": "هیچوقت ایکس ری نزن!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T11:48:11+00:00",
+      "updated_at": "2026-12-20T11:48:58+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/fxaufNIK6Zk.mp4",
@@ -5619,7 +5619,13 @@
       "reservation_key": "topplayer_asli:fxaufNIK6Zk",
       "publish_response_at": "2026-12-20T11:48:31+00:00",
       "verification_last_check_epoch": 1797767328.9255016,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b27c08fe4aa8a2a9d6b82d0",
+      "rubino_url": "https://rubika.ir/post/KLtNjdYnUu",
+      "verified_after_response": true,
+      "verified_at": "2026-12-20T11:48:58+00:00",
+      "verified_item_id": "6b27c08fe4aa8a2a9d6b82d0",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -6822,6 +6828,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/tlVRuXJLZd",
       "verified_at": "2026-12-20T10:45:12+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:fxaufNIK6Zk": {
+      "job_id": "52c3c3b03213534a944632ec299965fd",
+      "verified_item_id": "6b27c08fe4aa8a2a9d6b82d0",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/KLtNjdYnUu",
+      "verified_at": "2026-12-20T11:48:58+00:00"
+    },
+    "topplayer_asli:fxaufNIK6Zk": {
+      "job_id": "52c3c3b03213534a944632ec299965fd",
+      "verified_item_id": "6b27c08fe4aa8a2a9d6b82d0",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/KLtNjdYnUu",
+      "verified_at": "2026-12-20T11:48:58+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -8061,8 +8082,12 @@
       "title": "هیچوقت ایکس ری نزن!",
       "caption_hash": "678cc1206f19556c2e5998cee0f4410d0cba0c593b4b63fc8b5ea83f2b3cda07",
       "sha256": "b54197dc8a6245095a2dc390be0a15868c8b56c1641f1948e96590527d1e2609",
-      "status": "publishing",
-      "updated_at": "2026-12-20T11:48:11+00:00"
+      "status": "published",
+      "updated_at": "2026-12-20T11:48:58+00:00",
+      "verified_item_id": "6b27c08fe4aa8a2a9d6b82d0",
+      "rubino_url": "https://rubika.ir/post/KLtNjdYnUu",
+      "publish_mode": "post",
+      "verified_at": "2026-12-20T11:48:58+00:00"
     }
   },
   "applied_recovery_actions": [
