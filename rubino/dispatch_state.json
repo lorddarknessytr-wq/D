@@ -1143,10 +1143,18 @@
       "last_video_timestamp": 1797724800,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797770396,
+      "last_successful_scan": 1797770402,
       "startup_scan_boot_id": "299e3404041a4657883adaebbcd8358b",
       "seed_recovery_version": 3,
       "recent_videos": [
+        {
+          "id": "vm6AjnoHYAc",
+          "title": "ماینکرفت برای بچه ها نیست💔#shorts",
+          "upload_date": "",
+          "timestamp": null,
+          "url": "https://www.youtube.com/watch?v=vm6AjnoHYAc",
+          "job_id": "2bc643588350533c93ea1cefe45413c0"
+        },
         {
           "id": "SSkXNPKKcGY",
           "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅#shorts",
@@ -1192,5 +1200,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-20T12:40:01+00:00"
+  "updated_at": "2026-12-20T12:40:02+00:00"
 }
