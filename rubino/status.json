@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T12:54:08+00:00",
+  "updated_at": "2026-12-20T12:54:13+00:00",
   "events": [
-    {
-      "id": "progress:de2d9b0fed225a2fa00c816581624806:1:runflare_download:100",
-      "time": "2026-12-20T08:36:16+00:00",
-      "type": "progress",
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-      "job_id": "de2d9b0fed225a2fa00c816581624806",
-      "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
-      "stage": "runflare_download",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:de2d9b0fed225a2fa00c816581624806:1:rubino_preflight:0",
       "time": "2026-12-20T08:36:26+00:00",
@@ -1860,6 +1848,17 @@
       "verified_item_id": "6b27cfbae4aa8a2a9d6b82ea",
       "verification_method": "profile_feed",
       "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797771237",
+      "time": "2026-12-20T12:54:13+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-20 13:53 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797774837,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
