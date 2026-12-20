@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T12:49:34+00:00",
+  "updated_at": "2026-12-20T12:52:28+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5642,7 +5642,14 @@
       "final_caption": "اسکلتون خیلی ضعیفه ( بعیید!‌ )\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-20T12:49:34+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/PJwXjSr-bXQ.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/PJwXjSr-bXQ.mp4",
+      "sha256": "1fff5086f71b94e038dadcb7b35d80dcc9216da8124f6f304c06e7f89906e263",
+      "size_bytes": 31765527,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
