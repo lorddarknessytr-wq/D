@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-20T18:15:48+00:00",
+  "updated_at": "2026-12-20T19:22:08+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -2316,6 +2316,32 @@
       "size_bytes": 15480114,
       "sha256": "a7e7394560033f3b4646e0b172bed8b285abfe7cd096754ca20de2c0e25316c5",
       "job_id": "55e5d9a7661751f9b8fba15b592f3e20"
+    },
+    {
+      "youtube_id": "rBBiVAxlMY8",
+      "file": "downloads/rubino/toplayer/rBBiVAxlMY8.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/rBBiVAxlMY8.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/rBBiVAxlMY8.mp4",
+      "title": "هیچوقت با دایمند های دارک چیزی نساز!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "هیچوقت با دایمند های دارک چیزی نساز!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-20T19:22:08+00:00",
+      "upload_date": "20261111",
+      "upload_timestamp": 1794393000,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=rBBiVAxlMY8",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 20,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 12500910,
+      "sha256": "c97ab58a65008622a52e128bc8cb658d7c4abde65dbe17f71b286719c2533a6b",
+      "job_id": "b13418f10ed35713a28ea28f148ce605"
     }
   ]
 }
