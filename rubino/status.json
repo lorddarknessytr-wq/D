@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T11:49:18+00:00",
+  "updated_at": "2026-12-20T11:49:24+00:00",
   "events": [
-    {
-      "id": "progress:30d1eab33002511da1b61292a61babb4:1:runflare_download:56",
-      "time": "2026-12-20T07:31:31+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 56%",
-      "job_id": "30d1eab33002511da1b61292a61babb4",
-      "title": "یوتیوبرای هاردکور ماینکرفت 😭",
-      "stage": "runflare_download",
-      "percent": 56,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:30d1eab33002511da1b61292a61babb4:1:runflare_download:64",
       "time": "2026-12-20T07:31:36+00:00",
@@ -1839,6 +1827,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "1f74e46baaf557d880b7fbd1bff1fa00",
+      "time": "2026-12-20T11:49:24+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b27c08fe4aa8a2a9d6b82d0 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "هیچوقت ایکس ری نزن!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/fxaufNIK6Zk.mp4",
+      "rubino_url": "https://rubika.ir/post/KLtNjdYnUu",
+      "date": "2026-12-20T11:49:08+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=fxaufNIK6Zk",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b27c08fe4aa8a2a9d6b82d0",
+      "youtube_id": "fxaufNIK6Zk",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797770953,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b27c08fe4aa8a2a9d6b82d0",
+      "verification_method": "profile_feed",
+      "job_id": "52c3c3b03213534a944632ec299965fd"
     }
   ],
   "progress": {
