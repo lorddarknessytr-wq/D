@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T17:08:29+00:00",
+  "updated_at": "2026-12-20T17:08:40+00:00",
   "events": [
-    {
-      "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:runflare_download:0",
-      "time": "2026-12-20T12:49:40+00:00",
-      "type": "progress",
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-      "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
-      "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
-      "stage": "runflare_download",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:runflare_download:3",
       "time": "2026-12-20T12:49:48+00:00",
@@ -1838,6 +1826,18 @@
       "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
       "stage": "runflare_download",
       "percent": 100,
+      "attempt": 2,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:bc9e9cd3d20e5f719d60f9bc8a137305:2:rubino_preflight:0",
+      "time": "2026-12-20T17:08:39+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "bc9e9cd3d20e5f719d60f9bc8a137305",
+      "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
+      "stage": "rubino_preflight",
+      "percent": 0,
       "attempt": 2,
       "retry_from": "runflare_download"
     }
@@ -4759,9 +4759,9 @@
     "bc9e9cd3d20e5f719d60f9bc8a137305": {
       "job_id": "bc9e9cd3d20e5f719d60f9bc8a137305",
       "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 2,
       "retry_from": "runflare_download",
       "stages": {
@@ -4769,9 +4769,14 @@
           "percent": 100,
           "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
           "updated_at": "2026-12-20T17:08:29+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-20T17:08:39+00:00"
         }
       },
-      "updated_at": "2026-12-20T17:08:29+00:00"
+      "updated_at": "2026-12-20T17:08:39+00:00"
     }
   }
 }
