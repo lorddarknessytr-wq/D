@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T21:21:35+00:00",
+  "updated_at": "2026-12-20T21:21:41+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797782471",
-      "time": "2026-12-20T16:01:13+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:62fc90bfd8ab5903b44fcd2410ad75a8:1:runflare_download:0",
       "time": "2026-12-20T16:01:28+00:00",
@@ -1845,6 +1837,18 @@
       "title": "شخصیت جدید!",
       "stage": "runflare_download",
       "percent": 15,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7512a01c860a521784acfae9513daba7:1:runflare_download:31",
+      "time": "2026-12-20T21:21:41+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 31%",
+      "job_id": "7512a01c860a521784acfae9513daba7",
+      "title": "شخصیت جدید!",
+      "stage": "runflare_download",
+      "percent": 31,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4767,18 +4771,18 @@
       "job_id": "7512a01c860a521784acfae9513daba7",
       "title": "شخصیت جدید!",
       "stage": "runflare_download",
-      "percent": 15,
-      "message": "دریافت فایل آماده از GitHub: 15%",
+      "percent": 31,
+      "message": "دریافت فایل آماده از GitHub: 31%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 15,
-          "message": "دریافت فایل آماده از GitHub: 15%",
-          "updated_at": "2026-12-20T21:21:35+00:00"
+          "percent": 31,
+          "message": "دریافت فایل آماده از GitHub: 31%",
+          "updated_at": "2026-12-20T21:21:41+00:00"
         }
       },
-      "updated_at": "2026-12-20T21:21:35+00:00"
+      "updated_at": "2026-12-20T21:21:41+00:00"
     }
   }
 }
