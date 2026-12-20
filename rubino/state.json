@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T04:22:06+00:00",
+  "updated_at": "2026-12-20T04:22:15+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5081,7 +5081,6 @@
       "sha256": "5f4c81558ff565ee4195e267327d0631b27dc3ad64f4a575218924fee4c3499e",
       "size_bytes": 19296117,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "اسکلتون کیست؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -5128,7 +5127,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-20T04:22:06+00:00",
       "verified_item_id": "6b2757d545fc5c59f26b7e33",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "2ed5b145357b5ebca0f07711a84ef2d1",
+      "completion_notified": false
     }
   },
   "channels": {},
