@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T20:17:42+00:00",
+  "updated_at": "2026-12-20T20:19:11+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6141,7 +6141,14 @@
       "final_caption": "هیچوقت با دایمند های دارک چیزی نساز!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-20T20:17:42+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/rBBiVAxlMY8.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/rBBiVAxlMY8.mp4",
+      "sha256": "c97ab58a65008622a52e128bc8cb658d7c4abde65dbe17f71b286719c2533a6b",
+      "size_bytes": 12500910,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
