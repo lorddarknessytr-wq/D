@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T21:23:21+00:00",
+  "updated_at": "2026-12-20T21:23:30+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6202,7 +6202,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "7512a01c860a521784acfae9513daba7": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-20T21:21:21+00:00",
       "event_key": "7512a01c860a521784acfae9513daba7",
       "account_id": "de74cf61db",
@@ -6211,7 +6211,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=N2aGmQmSFws",
       "final_caption": "شخصیت جدید!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T21:22:49+00:00",
+      "updated_at": "2026-12-20T21:23:30+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/N2aGmQmSFws.mp4",
@@ -6260,7 +6260,13 @@
       "reservation_key": "topplayer_asli:N2aGmQmSFws",
       "publish_response_at": "2026-12-20T21:23:03+00:00",
       "verification_last_check_epoch": 1797801801.2602396,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b28473645fc5c59f26b7eb1",
+      "rubino_url": "https://rubika.ir/post/wppXERVNio",
+      "verified_after_response": true,
+      "verified_at": "2026-12-20T21:23:30+00:00",
+      "verified_item_id": "6b28473645fc5c59f26b7eb1",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -7598,6 +7604,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/QFffBVgUDK",
       "verified_at": "2026-12-20T20:20:38+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:N2aGmQmSFws": {
+      "job_id": "7512a01c860a521784acfae9513daba7",
+      "verified_item_id": "6b28473645fc5c59f26b7eb1",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/wppXERVNio",
+      "verified_at": "2026-12-20T21:23:30+00:00"
+    },
+    "topplayer_asli:N2aGmQmSFws": {
+      "job_id": "7512a01c860a521784acfae9513daba7",
+      "verified_item_id": "6b28473645fc5c59f26b7eb1",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/wppXERVNio",
+      "verified_at": "2026-12-20T21:23:30+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -8972,8 +8993,12 @@
       "title": "شخصیت جدید!",
       "caption_hash": "076a2211a6170d0ff765421aaaa852ab36a8e84c4f3094932bc82c8b103c8511",
       "sha256": "33a0b01c80def198ef7932c3401009ff9578246852af38cbf31c88364fd4c949",
-      "status": "publishing",
-      "updated_at": "2026-12-20T21:22:49+00:00"
+      "status": "published",
+      "updated_at": "2026-12-20T21:23:30+00:00",
+      "verified_item_id": "6b28473645fc5c59f26b7eb1",
+      "rubino_url": "https://rubika.ir/post/wppXERVNio",
+      "publish_mode": "post",
+      "verified_at": "2026-12-20T21:23:30+00:00"
     }
   },
   "applied_recovery_actions": [
