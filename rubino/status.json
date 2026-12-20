@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T02:15:32+00:00",
+  "updated_at": "2026-12-20T02:15:41+00:00",
   "events": [
-    {
-      "id": "progress:e8102c5eddc852c380772252e0cc9216:1:complete:100",
-      "time": "2026-12-19T20:58:40+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "e8102c5eddc852c380772252e0cc9216",
-      "title": "قوی ترین سلاح ماینکرفت پیدا شد؟!!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "f719d93f0b7259a293e8d2b758656fba",
       "time": "2026-12-19T20:58:49+00:00",
@@ -1871,6 +1859,17 @@
       "verified_item_id": "6b273a10544a892edf6b7fde",
       "verification_method": "profile_feed",
       "job_id": "2243f9e308af58d5b9f7262adf179234"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797732921",
+      "time": "2026-12-20T02:15:41+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-20 03:15 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797736521,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
