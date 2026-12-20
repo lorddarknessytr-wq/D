@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T20:19:54+00:00",
+  "updated_at": "2026-12-20T20:20:12+00:00",
   "events": [
-    {
-      "id": "progress:45f79715dbe5512eadf702bb62172e18:1:rubino_preflight:40",
-      "time": "2026-12-20T14:59:43+00:00",
-      "type": "progress",
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-      "job_id": "45f79715dbe5512eadf702bb62172e18",
-      "title": "دارک از تورچی هم منتفره!",
-      "stage": "rubino_preflight",
-      "percent": 40,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:45f79715dbe5512eadf702bb62172e18:1:rubino_preflight:100",
       "time": "2026-12-20T14:59:53+00:00",
@@ -1849,6 +1837,18 @@
       "title": "هیچوقت با دایمند های دارک چیزی نساز!",
       "stage": "rubino_upload",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b13418f10ed35713a28ea28f148ce605:1:rubino_upload:100",
+      "time": "2026-12-20T20:20:12+00:00",
+      "type": "progress",
+      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "job_id": "b13418f10ed35713a28ea28f148ce605",
+      "title": "هیچوقت با دایمند های دارک چیزی نساز!",
+      "stage": "rubino_upload",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4771,8 +4771,8 @@
       "job_id": "b13418f10ed35713a28ea28f148ce605",
       "title": "هیچوقت با دایمند های دارک چیزی نساز!",
       "stage": "rubino_upload",
-      "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "percent": 100,
+      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4787,12 +4787,12 @@
           "updated_at": "2026-12-20T20:19:42+00:00"
         },
         "rubino_upload": {
-          "percent": 0,
-          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-          "updated_at": "2026-12-20T20:19:54+00:00"
+          "percent": 100,
+          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+          "updated_at": "2026-12-20T20:20:12+00:00"
         }
       },
-      "updated_at": "2026-12-20T20:19:54+00:00"
+      "updated_at": "2026-12-20T20:20:12+00:00"
     }
   }
 }
