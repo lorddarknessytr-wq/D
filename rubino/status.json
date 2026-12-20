@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T08:37:55+00:00",
+  "updated_at": "2026-12-20T08:38:00+00:00",
   "events": [
-    {
-      "id": "progress:7120d8bb6b4150acb2949e12d254ccb9:1:runflare_download:65",
-      "time": "2026-12-20T04:20:07+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 65%",
-      "job_id": "7120d8bb6b4150acb2949e12d254ccb9",
-      "title": "اسکلتون کیست؟!",
-      "stage": "runflare_download",
-      "percent": 65,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7120d8bb6b4150acb2949e12d254ccb9:1:runflare_download:70",
       "time": "2026-12-20T04:20:12+00:00",
@@ -1839,6 +1827,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "c76099329b795d65a0d0667dbdb9aca9",
+      "time": "2026-12-20T08:38:00+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2793b3e4aa8a2a9d6b8231 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/ywVQFQBNDgc.mp4",
+      "rubino_url": "https://rubika.ir/post/aPeyCxbaBu",
+      "date": "2026-12-20T08:37:45+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=ywVQFQBNDgc",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b2793b3e4aa8a2a9d6b8231",
+      "youtube_id": "ywVQFQBNDgc",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797759470,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b2793b3e4aa8a2a9d6b8231",
+      "verification_method": "profile_feed",
+      "job_id": "de2d9b0fed225a2fa00c816581624806"
     }
   ],
   "progress": {
