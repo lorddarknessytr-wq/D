@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T20:20:26+00:00",
+  "updated_at": "2026-12-20T20:20:38+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6131,7 +6131,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "b13418f10ed35713a28ea28f148ce605": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-20T20:17:41+00:00",
       "event_key": "b13418f10ed35713a28ea28f148ce605",
       "account_id": "de74cf61db",
@@ -6140,7 +6140,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=rBBiVAxlMY8",
       "final_caption": "هیچوقت با دایمند های دارک چیزی نساز!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T20:19:46+00:00",
+      "updated_at": "2026-12-20T20:20:38+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/rBBiVAxlMY8.mp4",
@@ -6189,7 +6189,13 @@
       "reservation_key": "topplayer_asli:rBBiVAxlMY8",
       "publish_response_at": "2026-12-20T20:20:06+00:00",
       "verification_last_check_epoch": 1797798026.1563303,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b283875e4aa8a2a9d6b831d",
+      "rubino_url": "https://rubika.ir/post/QFffBVgUDK",
+      "verified_after_response": true,
+      "verified_at": "2026-12-20T20:20:38+00:00",
+      "verified_item_id": "6b283875e4aa8a2a9d6b831d",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -7512,6 +7518,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/GSvOBaUxiS",
       "verified_at": "2026-12-20T19:17:06+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:rBBiVAxlMY8": {
+      "job_id": "b13418f10ed35713a28ea28f148ce605",
+      "verified_item_id": "6b283875e4aa8a2a9d6b831d",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/QFffBVgUDK",
+      "verified_at": "2026-12-20T20:20:38+00:00"
+    },
+    "topplayer_asli:rBBiVAxlMY8": {
+      "job_id": "b13418f10ed35713a28ea28f148ce605",
+      "verified_item_id": "6b283875e4aa8a2a9d6b831d",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/QFffBVgUDK",
+      "verified_at": "2026-12-20T20:20:38+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -8871,8 +8892,12 @@
       "title": "هیچوقت با دایمند های دارک چیزی نساز!",
       "caption_hash": "19c17209ffbb0ec318bda95d34c23e8b18c4098c9470e1dc602afb4823980f24",
       "sha256": "c97ab58a65008622a52e128bc8cb658d7c4abde65dbe17f71b286719c2533a6b",
-      "status": "publishing",
-      "updated_at": "2026-12-20T20:19:46+00:00"
+      "status": "published",
+      "updated_at": "2026-12-20T20:20:38+00:00",
+      "verified_item_id": "6b283875e4aa8a2a9d6b831d",
+      "rubino_url": "https://rubika.ir/post/QFffBVgUDK",
+      "publish_mode": "post",
+      "verified_at": "2026-12-20T20:20:38+00:00"
     }
   },
   "applied_recovery_actions": [
