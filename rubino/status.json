@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T14:58:28+00:00",
+  "updated_at": "2026-12-20T14:58:35+00:00",
   "events": [
-    {
-      "id": "progress:d29251ddb4b95e50b0fa7befc11c7ab0:1:rubino_verify:100",
-      "time": "2026-12-20T09:41:18+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "d29251ddb4b95e50b0fa7befc11c7ab0",
-      "title": "هیچوقت یک پلیر هاردکور رو نکش!",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:d29251ddb4b95e50b0fa7befc11c7ab0:1:complete:100",
       "time": "2026-12-20T09:41:32+00:00",
@@ -1854,6 +1842,18 @@
       "title": "دارک از تورچی هم منتفره!",
       "stage": "runflare_download",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:45f79715dbe5512eadf702bb62172e18:1:runflare_download:13",
+      "time": "2026-12-20T14:58:35+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 13%",
+      "job_id": "45f79715dbe5512eadf702bb62172e18",
+      "title": "دارک از تورچی هم منتفره!",
+      "stage": "runflare_download",
+      "percent": 13,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4776,18 +4776,18 @@
       "job_id": "45f79715dbe5512eadf702bb62172e18",
       "title": "دارک از تورچی هم منتفره!",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 13,
+      "message": "دریافت فایل آماده از GitHub: 13%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-20T14:58:28+00:00"
+          "percent": 13,
+          "message": "دریافت فایل آماده از GitHub: 13%",
+          "updated_at": "2026-12-20T14:58:35+00:00"
         }
       },
-      "updated_at": "2026-12-20T14:58:28+00:00"
+      "updated_at": "2026-12-20T14:58:35+00:00"
     }
   }
 }
