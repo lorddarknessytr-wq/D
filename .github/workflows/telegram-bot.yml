@@ -5,7 +5,7 @@ on:
   repository_dispatch:
     types: [start-bot]
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '0 */23 * * *'
 
 permissions:
   contents: write
