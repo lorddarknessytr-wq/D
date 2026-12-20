@@ -1278,7 +1278,7 @@ def _seed_upload_epoch(channel_slug: str, seed_video_id: str) -> int | None:
         return _entry_upload_epoch(info if isinstance(info, dict) else {})
     except Exception as exc:
         LOG.warning("Could not resolve exact timestamp for seed %s: %s", seed_video_id, exc)
-        _SEED_TS_RETRY_AFTER[seed_video_id] = time.time() + 6 * 3600
+        _SEED_TS_RETRY_AFTER[seed_video_id] = time.time() + 600
     return None
 
 
@@ -1409,6 +1409,18 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                     )
                     continue
 
+                if not entries:
+                    # YouTube returned no listing (temporary block/limit): NOT a seed problem.
+                    # Do not flag manual recovery; simply retry on the next scan.
+                    LOG.warning("Channel %s: YouTube returned an empty uploads list; retrying next scan", channel_slug)
+                    try:
+                        from src.alerts import queue_alert
+                        queue_alert(f"yt-list-{channel_slug}",
+                                    f"❌ فهرست ویدیوهای کانال {channel_slug} از یوتیوب خالی برگشت (محدودیت یا بلاک موقت آی‌پی/کوکی). اسکن بعدی دوباره تلاش می‌کند.")
+                    except Exception:
+                        pass
+                    continue
+
                 last_id = str(cursor.get("last_video_id") or "").strip()
                 seed_id = str(cursor.get("seed_video_id") or seed_id).strip()
                 force_seed_scan = force_seed_recovery or force_rescan
@@ -1420,6 +1432,8 @@ async def _prepare_next_channel_job(bot: Any, control: dict[str, Any]) -> bool:
                         fallback_epoch = cursor.get("seed_upload_timestamp")
                 else:
                     fallback_epoch = cursor.get("last_video_timestamp")
+                    if not fallback_epoch and str(cursor.get("seed_upload_timestamp_video_id") or "") == seed_id:
+                        fallback_epoch = cursor.get("seed_upload_timestamp")
                 try:
                     fallback_epoch = int(float(fallback_epoch)) if fallback_epoch else None
                 except (TypeError, ValueError, OverflowError):

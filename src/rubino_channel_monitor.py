@@ -231,7 +231,8 @@ def _install_capture(pipeline) -> None:
             LOG.info("Reusing recent uploads scan for %s (%s entries); next full scan in <= %ss", channel_label, len(entries), int(ttl))
         else:
             entries = original_raw(channel)
-            _FULL_SCAN_CACHE[channel_label] = (time.time(), entries)
+            if entries:
+                _FULL_SCAN_CACHE[channel_label] = (time.time(), entries)
             LOG.info("YouTube uploads scan completed for %s: %s entries", channel_label, len(entries))
         refs = {
             _norm(channel.get("channel_id")),

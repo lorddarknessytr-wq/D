@@ -211,7 +211,7 @@ def _run_ytdlp_impl(
         elif not isinstance(current_formats, (list, tuple)):
             current_formats = []
         youtube_args["formats"] = list(dict.fromkeys([*current_formats, "duplicate"]))
-        if client_idx > 0:
+        if client_idx > 0 and not options.get("extract_flat"):
             youtube_args["player_client"] = list(_FALLBACK_CLIENT_SETS[client_idx - 1])
             # tv / android_vr / embedded clients do not need the watch page: skipping it
             # saves one request per attempt, which avoids HTTP 429 on shared runner IPs.
@@ -302,6 +302,12 @@ def _run_ytdlp_impl(
             attempt_warnings = list(collector.messages)
             all_warnings.extend(attempt_warnings)
             diagnostic_text = "\n".join([str(exc), *all_warnings]).casefold()
+            if "no longer valid" in diagnostic_text and "cookie" in diagnostic_text:
+                try:
+                    from src.alerts import queue_alert
+                    queue_alert("youtube-cookies-expired", "❌ کوکی یوتیوب (YOUTUBE_COOKIES) توسط یوتیوب باطل شده است؛ لطفاً کوکی تازه بگذارید. (با ذخیره خودکار کوکی چرخش‌یافته این اتفاق کمتر می‌افتد.)", cooldown=3 * 3600)
+                except Exception:
+                    pass
             if (
                 not _is_rate_limit_error(exc, attempt_warnings)
                 and ("only images are available" in diagnostic_text or "requested format is not available" in diagnostic_text)
@@ -411,6 +417,20 @@ def _run_ytdlp(*args, **kwargs):
     with _ACTIVE_OPS_LOCK:
         _ACTIVE_OPS += 1
     try:
+        extra = kwargs.get("extra_options") or {}
+        if extra.get("extract_flat") and "cookiefile" not in extra:
+            # Public channel listings do not need a login. Try WITHOUT cookies first so an
+            # expired/rotated cookie can never break the video list or its ordering.
+            try:
+                plain = _run_ytdlp_impl(*args, **{**kwargs, "extra_options": {**extra, "cookiefile": None}})
+                entries = plain.get("entries") if isinstance(plain, dict) else None
+                if entries is not None and not isinstance(entries, list):
+                    entries = list(entries)
+                    plain["entries"] = entries
+                if entries:
+                    return plain
+            except Exception:
+                pass  # fall through to the normal (cookie) attempt
         return _run_ytdlp_impl(*args, **kwargs)
     finally:
         with _ACTIVE_OPS_LOCK:
