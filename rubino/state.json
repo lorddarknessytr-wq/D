@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T19:17:06+00:00",
+  "updated_at": "2026-12-20T19:17:16+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6077,7 +6077,6 @@
       "sha256": "a7e7394560033f3b4646e0b172bed8b285abfe7cd096754ca20de2c0e25316c5",
       "size_bytes": 15480114,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "گربه واقعی در مقابل گربه ماینکرفت\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -6124,7 +6123,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-20T19:17:06+00:00",
       "verified_item_id": "6b28298b1f9d36818b6b7ea5",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "ce89424f1ae45bd1af4b2b6b2d39d1bc",
+      "completion_notified": false
     }
   },
   "channels": {},
