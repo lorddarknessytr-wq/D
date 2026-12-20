@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T10:43:08+00:00",
+  "updated_at": "2026-12-20T10:43:14+00:00",
   "events": [
-    {
-      "id": "progress:fc3e4c8929225b47abac3c4bd9ae6980:1:runflare_download:98",
-      "time": "2026-12-20T05:24:57+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 98%",
-      "job_id": "fc3e4c8929225b47abac3c4bd9ae6980",
-      "title": "اسکلتون بدراک؟!",
-      "stage": "runflare_download",
-      "percent": 98,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:fc3e4c8929225b47abac3c4bd9ae6980:1:runflare_download:99",
       "time": "2026-12-20T05:25:02+00:00",
@@ -1848,6 +1836,18 @@
       "title": "هیچوقت کلنگ چوبیتو ننداز دور!",
       "stage": "runflare_download",
       "percent": 57,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2d23062f441a5ae68fbd12aefd575d4d:1:runflare_download:63",
+      "time": "2026-12-20T10:43:14+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 63%",
+      "job_id": "2d23062f441a5ae68fbd12aefd575d4d",
+      "title": "هیچوقت کلنگ چوبیتو ننداز دور!",
+      "stage": "runflare_download",
+      "percent": 63,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4770,18 +4770,18 @@
       "job_id": "2d23062f441a5ae68fbd12aefd575d4d",
       "title": "هیچوقت کلنگ چوبیتو ننداز دور!",
       "stage": "runflare_download",
-      "percent": 57,
-      "message": "دریافت فایل آماده از GitHub: 57%",
+      "percent": 63,
+      "message": "دریافت فایل آماده از GitHub: 63%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 57,
-          "message": "دریافت فایل آماده از GitHub: 57%",
-          "updated_at": "2026-12-20T10:43:08+00:00"
+          "percent": 63,
+          "message": "دریافت فایل آماده از GitHub: 63%",
+          "updated_at": "2026-12-20T10:43:14+00:00"
         }
       },
-      "updated_at": "2026-12-20T10:43:08+00:00"
+      "updated_at": "2026-12-20T10:43:14+00:00"
     }
   }
 }
