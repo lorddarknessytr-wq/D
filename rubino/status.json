@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T12:50:15+00:00",
+  "updated_at": "2026-12-20T12:50:21+00:00",
   "events": [
-    {
-      "id": "progress:30d1eab33002511da1b61292a61babb4:1:rubino_upload:0",
-      "time": "2026-12-20T07:32:48+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "30d1eab33002511da1b61292a61babb4",
-      "title": "یوتیوبرای هاردکور ماینکرفت 😭",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:30d1eab33002511da1b61292a61babb4:1:rubino_upload:100",
       "time": "2026-12-20T07:33:03+00:00",
@@ -1848,6 +1836,18 @@
       "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
       "stage": "runflare_download",
       "percent": 19,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:runflare_download:23",
+      "time": "2026-12-20T12:50:21+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 23%",
+      "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
+      "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
+      "stage": "runflare_download",
+      "percent": 23,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4770,18 +4770,18 @@
       "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
       "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
       "stage": "runflare_download",
-      "percent": 19,
-      "message": "دریافت فایل آماده از GitHub: 19%",
+      "percent": 23,
+      "message": "دریافت فایل آماده از GitHub: 23%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 19,
-          "message": "دریافت فایل آماده از GitHub: 19%",
-          "updated_at": "2026-12-20T12:50:15+00:00"
+          "percent": 23,
+          "message": "دریافت فایل آماده از GitHub: 23%",
+          "updated_at": "2026-12-20T12:50:21+00:00"
         }
       },
-      "updated_at": "2026-12-20T12:50:15+00:00"
+      "updated_at": "2026-12-20T12:50:21+00:00"
     }
   }
 }
