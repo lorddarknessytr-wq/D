@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T05:26:41+00:00",
+  "updated_at": "2026-12-20T05:26:50+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5135,7 +5135,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "fc3e4c8929225b47abac3c4bd9ae6980": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-20T05:22:43+00:00",
       "event_key": "fc3e4c8929225b47abac3c4bd9ae6980",
       "account_id": "de74cf61db",
@@ -5144,7 +5144,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=1X6SpwW3s94",
       "final_caption": "اسکلتون بدراک؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T05:26:06+00:00",
+      "updated_at": "2026-12-20T05:26:50+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/1X6SpwW3s94.mp4",
@@ -5193,7 +5193,13 @@
       "reservation_key": "topplayer_asli:1X6SpwW3s94",
       "publish_response_at": "2026-12-20T05:26:24+00:00",
       "verification_last_check_epoch": 1797744401.040981,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b276700e4aa8a2a9d6b8157",
+      "rubino_url": "https://rubika.ir/post/hGCjrNOytx",
+      "verified_after_response": true,
+      "verified_at": "2026-12-20T05:26:50+00:00",
+      "verified_item_id": "6b276700e4aa8a2a9d6b8157",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -6306,6 +6312,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/SaTFXHiPYf",
       "verified_at": "2026-12-20T04:22:06+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:1X6SpwW3s94": {
+      "job_id": "fc3e4c8929225b47abac3c4bd9ae6980",
+      "verified_item_id": "6b276700e4aa8a2a9d6b8157",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/hGCjrNOytx",
+      "verified_at": "2026-12-20T05:26:50+00:00"
+    },
+    "topplayer_asli:1X6SpwW3s94": {
+      "job_id": "fc3e4c8929225b47abac3c4bd9ae6980",
+      "verified_item_id": "6b276700e4aa8a2a9d6b8157",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/hGCjrNOytx",
+      "verified_at": "2026-12-20T05:26:50+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -7455,8 +7476,12 @@
       "title": "اسکلتون بدراک؟!",
       "caption_hash": "3b56745e170fc4b6283e4dcbbfcdd4babab6a3f48545c2ffd175afe23fa8fd8d",
       "sha256": "dffb89640878fd015b40041e25ce9ba9080c09d966f0bf4a8d7556692b501914",
-      "status": "publishing",
-      "updated_at": "2026-12-20T05:26:06+00:00"
+      "status": "published",
+      "updated_at": "2026-12-20T05:26:50+00:00",
+      "verified_item_id": "6b276700e4aa8a2a9d6b8157",
+      "rubino_url": "https://rubika.ir/post/hGCjrNOytx",
+      "publish_mode": "post",
+      "verified_at": "2026-12-20T05:26:50+00:00"
     }
   },
   "applied_recovery_actions": [
