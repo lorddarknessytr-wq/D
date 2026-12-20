@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T04:19:40+00:00",
+  "updated_at": "2026-12-20T04:19:46+00:00",
   "events": [
-    {
-      "id": "progress:de1efe06ed1850ec81e41f85439bc8aa:1:runflare_download:11",
-      "time": "2026-12-19T23:02:48+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 11%",
-      "job_id": "de1efe06ed1850ec81e41f85439bc8aa",
-      "title": "مگس فکر میکرد خونه دارکو خراب کرده!",
-      "stage": "runflare_download",
-      "percent": 11,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:de1efe06ed1850ec81e41f85439bc8aa:1:runflare_download:23",
       "time": "2026-12-19T23:02:53+00:00",
@@ -1854,6 +1842,18 @@
       "title": "اسکلتون کیست؟!",
       "stage": "runflare_download",
       "percent": 38,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7120d8bb6b4150acb2949e12d254ccb9:1:runflare_download:43",
+      "time": "2026-12-20T04:19:46+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 43%",
+      "job_id": "7120d8bb6b4150acb2949e12d254ccb9",
+      "title": "اسکلتون کیست؟!",
+      "stage": "runflare_download",
+      "percent": 43,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4628,18 +4628,18 @@
       "job_id": "7120d8bb6b4150acb2949e12d254ccb9",
       "title": "اسکلتون کیست؟!",
       "stage": "runflare_download",
-      "percent": 38,
-      "message": "دریافت فایل آماده از GitHub: 38%",
+      "percent": 43,
+      "message": "دریافت فایل آماده از GitHub: 43%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 38,
-          "message": "دریافت فایل آماده از GitHub: 38%",
-          "updated_at": "2026-12-20T04:19:40+00:00"
+          "percent": 43,
+          "message": "دریافت فایل آماده از GitHub: 43%",
+          "updated_at": "2026-12-20T04:19:46+00:00"
         }
       },
-      "updated_at": "2026-12-20T04:19:40+00:00"
+      "updated_at": "2026-12-20T04:19:46+00:00"
     }
   }
 }
