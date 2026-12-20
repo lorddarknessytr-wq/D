@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T10:43:52+00:00",
+  "updated_at": "2026-12-20T10:44:03+00:00",
   "events": [
-    {
-      "id": "progress:fc3e4c8929225b47abac3c4bd9ae6980:1:rubino_verify:0",
-      "time": "2026-12-20T05:26:35+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "fc3e4c8929225b47abac3c4bd9ae6980",
-      "title": "اسکلتون بدراک؟!",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:fc3e4c8929225b47abac3c4bd9ae6980:1:rubino_verify:22",
       "time": "2026-12-20T05:26:46+00:00",
@@ -1848,6 +1836,18 @@
       "title": "هیچوقت کلنگ چوبیتو ننداز دور!",
       "stage": "runflare_download",
       "percent": 99,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2d23062f441a5ae68fbd12aefd575d4d:1:rubino_preflight:0",
+      "time": "2026-12-20T10:44:03+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "2d23062f441a5ae68fbd12aefd575d4d",
+      "title": "هیچوقت کلنگ چوبیتو ننداز دور!",
+      "stage": "rubino_preflight",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4769,9 +4769,9 @@
     "2d23062f441a5ae68fbd12aefd575d4d": {
       "job_id": "2d23062f441a5ae68fbd12aefd575d4d",
       "title": "هیچوقت کلنگ چوبیتو ننداز دور!",
-      "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4779,9 +4779,14 @@
           "percent": 99,
           "message": "دریافت فایل آماده از GitHub: 99%",
           "updated_at": "2026-12-20T10:43:52+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-20T10:44:03+00:00"
         }
       },
-      "updated_at": "2026-12-20T10:43:52+00:00"
+      "updated_at": "2026-12-20T10:44:03+00:00"
     }
   }
 }
