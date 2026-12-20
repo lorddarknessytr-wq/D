@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T22:27:44+00:00",
+  "updated_at": "2026-12-20T22:27:54+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6273,7 +6273,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "ca6ce327b87d58bbb49ba9ca93bed356": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-20T22:24:00+00:00",
       "event_key": "ca6ce327b87d58bbb49ba9ca93bed356",
       "account_id": "de74cf61db",
@@ -6282,7 +6282,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=lyL930BAyQ8",
       "final_caption": "هیچوقت وارد خونه دارک نشید!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T22:26:31+00:00",
+      "updated_at": "2026-12-20T22:27:54+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/lyL930BAyQ8.mp4",
@@ -6331,7 +6331,13 @@
       "reservation_key": "topplayer_asli:lyL930BAyQ8",
       "publish_response_at": "2026-12-20T22:27:19+00:00",
       "verification_last_check_epoch": 1797805664.5384712,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b285645e4aa8a2a9d6b8336",
+      "rubino_url": "https://rubika.ir/post/cMTlKAcntQ",
+      "verified_after_response": true,
+      "verified_at": "2026-12-20T22:27:54+00:00",
+      "verified_item_id": "6b285645e4aa8a2a9d6b8336",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -7684,6 +7690,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/wppXERVNio",
       "verified_at": "2026-12-20T21:23:30+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:lyL930BAyQ8": {
+      "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
+      "verified_item_id": "6b285645e4aa8a2a9d6b8336",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/cMTlKAcntQ",
+      "verified_at": "2026-12-20T22:27:54+00:00"
+    },
+    "topplayer_asli:lyL930BAyQ8": {
+      "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
+      "verified_item_id": "6b285645e4aa8a2a9d6b8336",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/cMTlKAcntQ",
+      "verified_at": "2026-12-20T22:27:54+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -9073,8 +9094,12 @@
       "title": "هیچوقت وارد خونه دارک نشید!",
       "caption_hash": "381ac727761bb76adbed29e11bc14ac37fcbaf486640cbbbcb9ed78f627b00b1",
       "sha256": "c712bb515e4532041459774add4690bbfc027c169f62c61104a30d3ca939d74a",
-      "status": "publishing",
-      "updated_at": "2026-12-20T22:26:31+00:00"
+      "status": "published",
+      "updated_at": "2026-12-20T22:27:54+00:00",
+      "verified_item_id": "6b285645e4aa8a2a9d6b8336",
+      "rubino_url": "https://rubika.ir/post/cMTlKAcntQ",
+      "publish_mode": "post",
+      "verified_at": "2026-12-20T22:27:54+00:00"
     }
   },
   "applied_recovery_actions": [
