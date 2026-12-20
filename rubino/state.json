@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T22:25:58+00:00",
+  "updated_at": "2026-12-20T22:26:31+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6273,7 +6273,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "ca6ce327b87d58bbb49ba9ca93bed356": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-20T22:24:00+00:00",
       "event_key": "ca6ce327b87d58bbb49ba9ca93bed356",
       "account_id": "de74cf61db",
@@ -6282,7 +6282,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=lyL930BAyQ8",
       "final_caption": "هیچوقت وارد خونه دارک نشید!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T22:24:04+00:00",
+      "updated_at": "2026-12-20T22:26:31+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/lyL930BAyQ8.mp4",
@@ -6290,7 +6290,45 @@
       "sha256": "c712bb515e4532041459774add4690bbfc027c169f62c61104a30d3ca939d74a",
       "size_bytes": 18157628,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "هیچوقت وارد خونه دارک نشید!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b26efb345fc5c59f26b7e19",
+        "6b26fec7e4aa8a2a9d6b813e",
+        "6b270d7745fc5c59f26b7e27",
+        "6b271c6e544a892edf6b7fd3",
+        "6b272b26c9bc314c856b7d42",
+        "6b273a10544a892edf6b7fde",
+        "6b2748e9544a892edf6b7fea",
+        "6b2757d545fc5c59f26b7e33",
+        "6b276700e4aa8a2a9d6b8157",
+        "6b2775d3e4aa8a2a9d6b8166",
+        "6b2784a9e4aa8a2a9d6b81a0",
+        "6b2793b3e4aa8a2a9d6b8231",
+        "6b27a29b8cd791f6976b7d77",
+        "6b27b19ce4aa8a2a9d6b82b2",
+        "6b27c08fe4aa8a2a9d6b82d0",
+        "6b27cfbae4aa8a2a9d6b82ea",
+        "6b27debb544a892edf6b80aa",
+        "6b27ed7f1f9d36818b6b7e98",
+        "6b27fc6fe4aa8a2a9d6b82fd",
+        "6b280bc2e4aa8a2a9d6b830c",
+        "6b281a98facb5c78ec6b7df4",
+        "6b28298b1f9d36818b6b7ea5",
+        "6b283875e4aa8a2a9d6b831d",
+        "6b28473645fc5c59f26b7eb1"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-20T22:26:31+00:00",
+      "publish_started_epoch": 1797805591.655133,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-20T22:26:31+00:00",
+      "reservation_key": "topplayer_asli:lyL930BAyQ8"
     }
   },
   "channels": {},
@@ -9023,6 +9061,17 @@
       "rubino_url": "https://rubika.ir/post/wppXERVNio",
       "publish_mode": "post",
       "verified_at": "2026-12-20T21:23:30+00:00"
+    },
+    "topplayer_asli:lyL930BAyQ8": {
+      "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "lyL930BAyQ8",
+      "title": "هیچوقت وارد خونه دارک نشید!",
+      "caption_hash": "381ac727761bb76adbed29e11bc14ac37fcbaf486640cbbbcb9ed78f627b00b1",
+      "sha256": "c712bb515e4532041459774add4690bbfc027c169f62c61104a30d3ca939d74a",
+      "status": "publishing",
+      "updated_at": "2026-12-20T22:26:31+00:00"
     }
   },
   "applied_recovery_actions": [
