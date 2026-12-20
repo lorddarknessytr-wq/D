@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T06:27:15+00:00",
+  "updated_at": "2026-12-20T06:27:34+00:00",
   "events": [
-    {
-      "id": "progress:f785396ed84e5a97b6f6ff7d31ab0447:1:rubino_preflight:0",
-      "time": "2026-12-20T01:10:25+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "f785396ed84e5a97b6f6ff7d31ab0447",
-      "title": "تو ماینکرفت به دوستاتون اعتماد کنید!",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:f785396ed84e5a97b6f6ff7d31ab0447:1:rubino_preflight:40",
       "time": "2026-12-20T01:10:39+00:00",
@@ -1856,6 +1844,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:70e8fe477eb4553da1207debfb3320bd:1:runflare_download:0",
+      "time": "2026-12-20T06:27:34+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "70e8fe477eb4553da1207debfb3320bd",
+      "title": "هیچوقت بچه زامبی رو دست کم نگیر!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -4697,6 +4697,23 @@
         }
       },
       "updated_at": "2026-12-20T05:27:09+00:00"
+    },
+    "70e8fe477eb4553da1207debfb3320bd": {
+      "job_id": "70e8fe477eb4553da1207debfb3320bd",
+      "title": "هیچوقت بچه زامبی رو دست کم نگیر!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-20T06:27:34+00:00"
+        }
+      },
+      "updated_at": "2026-12-20T06:27:34+00:00"
     }
   }
 }
