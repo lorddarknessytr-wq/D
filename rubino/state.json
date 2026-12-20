@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T07:30:36+00:00",
+  "updated_at": "2026-12-20T07:30:43+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5275,6 +5275,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "30d1eab33002511da1b61292a61babb4": {
+      "status": "downloading",
+      "created_at": "2026-12-20T07:30:40+00:00",
+      "event_key": "30d1eab33002511da1b61292a61babb4",
+      "account_id": "de74cf61db",
+      "youtube_id": "o72i5SOFMHE",
+      "title": "یوتیوبرای هاردکور ماینکرفت 😭",
+      "youtube_url": "https://www.youtube.com/watch?v=o72i5SOFMHE",
+      "final_caption": "یوتیوبرای هاردکور ماینکرفت 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-20T07:30:43+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
