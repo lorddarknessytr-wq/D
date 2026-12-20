@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T15:01:18+00:00",
+  "updated_at": "2026-12-20T15:01:23+00:00",
   "events": [
-    {
-      "id": "progress:2d23062f441a5ae68fbd12aefd575d4d:1:runflare_download:68",
-      "time": "2026-12-20T10:43:19+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 68%",
-      "job_id": "2d23062f441a5ae68fbd12aefd575d4d",
-      "title": "هیچوقت کلنگ چوبیتو ننداز دور!",
-      "stage": "runflare_download",
-      "percent": 68,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2d23062f441a5ae68fbd12aefd575d4d:1:runflare_download:73",
       "time": "2026-12-20T10:43:24+00:00",
@@ -1860,6 +1848,17 @@
       "verified_item_id": "6b27ed7f1f9d36818b6b7e98",
       "verification_method": "profile_feed",
       "job_id": "45f79715dbe5512eadf702bb62172e18"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797778866",
+      "time": "2026-12-20T15:01:23+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-20 16:01 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797782466,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
