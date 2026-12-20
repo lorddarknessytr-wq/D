@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T19:13:33+00:00",
+  "updated_at": "2026-12-20T19:13:51+00:00",
   "events": [
-    {
-      "id": "842b640dd8725aaf950e30522012e70c",
-      "time": "2026-12-20T12:54:08+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b27cfbae4aa8a2a9d6b82ea قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/PJwXjSr-bXQ.mp4",
-      "rubino_url": "https://rubika.ir/post/xXgzPTRzXR",
-      "date": "2026-12-20T12:53:52+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=PJwXjSr-bXQ",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b27cfbae4aa8a2a9d6b82ea",
-      "youtube_id": "PJwXjSr-bXQ",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797774837,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b27cfbae4aa8a2a9d6b82ea",
-      "verification_method": "profile_feed",
-      "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797771237",
       "time": "2026-12-20T12:54:13+00:00",
@@ -1862,46 +1835,21 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:55e5d9a7661751f9b8fba15b592f3e20:1:runflare_download:0",
+      "time": "2026-12-20T19:13:51+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "55e5d9a7661751f9b8fba15b592f3e20",
+      "title": "گربه واقعی در مقابل گربه ماینکرفت",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "8357d49ddb96527d997ecd4278141f76": {
-      "job_id": "8357d49ddb96527d997ecd4278141f76",
-      "title": "داری اشتباه میکنی!!",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 100,
-          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-          "updated_at": "2026-12-16T00:35:06+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-16T00:35:34+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-16T00:35:56+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-16T00:36:17+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-16T00:36:29+00:00"
-        }
-      },
-      "updated_at": "2026-12-16T00:36:29+00:00"
-    },
     "29f0c045faf05c5fb3ffd9c33fdf061c": {
       "job_id": "29f0c045faf05c5fb3ffd9c33fdf061c",
       "title": "مگس کوشته شد!",
@@ -4814,6 +4762,23 @@
         }
       },
       "updated_at": "2026-12-20T18:13:33+00:00"
+    },
+    "55e5d9a7661751f9b8fba15b592f3e20": {
+      "job_id": "55e5d9a7661751f9b8fba15b592f3e20",
+      "title": "گربه واقعی در مقابل گربه ماینکرفت",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-20T19:13:51+00:00"
+        }
+      },
+      "updated_at": "2026-12-20T19:13:51+00:00"
     }
   }
 }
