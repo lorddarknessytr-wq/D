@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T05:25:07+00:00",
+  "updated_at": "2026-12-20T05:25:17+00:00",
   "events": [
-    {
-      "id": "05cd39c22a5c5e14bb65ce7918303b9c",
-      "time": "2026-12-20T00:09:06+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b271c6e544a892edf6b7fd3 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "هیچوقت قدرت اسکلتون رو دست کم نگیر!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/MDZC-mEV1zU.mp4",
-      "rubino_url": "https://rubika.ir/post/ASLlVWqDnL",
-      "date": "2026-12-20T00:08:51+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=MDZC-mEV1zU",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b271c6e544a892edf6b7fd3",
-      "youtube_id": "MDZC-mEV1zU",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797728936,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b271c6e544a892edf6b7fd3",
-      "verification_method": "profile_feed",
-      "job_id": "2ceb6578692855adb91a8d670bb1ac3b"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797725336",
       "time": "2026-12-20T00:09:12+00:00",
@@ -1854,6 +1827,18 @@
       "title": "اسکلتون بدراک؟!",
       "stage": "runflare_download",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:fc3e4c8929225b47abac3c4bd9ae6980:1:rubino_preflight:0",
+      "time": "2026-12-20T05:25:17+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "fc3e4c8929225b47abac3c4bd9ae6980",
+      "title": "اسکلتون بدراک؟!",
+      "stage": "rubino_preflight",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4664,9 +4649,9 @@
     "fc3e4c8929225b47abac3c4bd9ae6980": {
       "job_id": "fc3e4c8929225b47abac3c4bd9ae6980",
       "title": "اسکلتون بدراک؟!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4674,9 +4659,14 @@
           "percent": 100,
           "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
           "updated_at": "2026-12-20T05:25:07+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-20T05:25:17+00:00"
         }
       },
-      "updated_at": "2026-12-20T05:25:07+00:00"
+      "updated_at": "2026-12-20T05:25:17+00:00"
     }
   }
 }
