@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T22:27:50+00:00",
+  "updated_at": "2026-12-20T22:28:00+00:00",
   "events": [
-    {
-      "id": "progress:bc9e9cd3d20e5f719d60f9bc8a137305:2:runflare_download:90",
-      "time": "2026-12-20T17:08:12+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 90%",
-      "job_id": "bc9e9cd3d20e5f719d60f9bc8a137305",
-      "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
-      "stage": "runflare_download",
-      "percent": 90,
-      "attempt": 2,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:bc9e9cd3d20e5f719d60f9bc8a137305:2:runflare_download:97",
       "time": "2026-12-20T17:08:19+00:00",
@@ -1854,6 +1842,18 @@
       "title": "هیچوقت وارد خونه دارک نشید!",
       "stage": "rubino_verify",
       "percent": 22,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:ca6ce327b87d58bbb49ba9ca93bed356:1:rubino_verify:100",
+      "time": "2026-12-20T22:28:00+00:00",
+      "type": "progress",
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
+      "title": "هیچوقت وارد خونه دارک نشید!",
+      "stage": "rubino_verify",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4776,8 +4776,8 @@
       "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
       "title": "هیچوقت وارد خونه دارک نشید!",
       "stage": "rubino_verify",
-      "percent": 22,
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+      "percent": 100,
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4797,12 +4797,12 @@
           "updated_at": "2026-12-20T22:27:25+00:00"
         },
         "rubino_verify": {
-          "percent": 22,
-          "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-          "updated_at": "2026-12-20T22:27:50+00:00"
+          "percent": 100,
+          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+          "updated_at": "2026-12-20T22:28:00+00:00"
         }
       },
-      "updated_at": "2026-12-20T22:27:50+00:00"
+      "updated_at": "2026-12-20T22:28:00+00:00"
     }
   }
 }
