@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T04:18:43+00:00",
+  "updated_at": "2026-12-20T04:18:58+00:00",
   "events": [
-    {
-      "id": "progress:e2b8e1aa3ea95d28ba3397b32d22034e:1:rubino_verify:22",
-      "time": "2026-12-19T22:02:05+00:00",
-      "type": "progress",
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-      "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e",
-      "title": "مگس = باهوش ترین موجود جهان",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e2b8e1aa3ea95d28ba3397b32d22034e:1:rubino_verify:100",
       "time": "2026-12-19T22:02:14+00:00",
@@ -1867,6 +1855,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:7120d8bb6b4150acb2949e12d254ccb9:1:runflare_download:0",
+      "time": "2026-12-20T04:18:58+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "7120d8bb6b4150acb2949e12d254ccb9",
+      "title": "اسکلتون کیست؟!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -4634,6 +4634,23 @@
         }
       },
       "updated_at": "2026-12-20T03:18:46+00:00"
+    },
+    "7120d8bb6b4150acb2949e12d254ccb9": {
+      "job_id": "7120d8bb6b4150acb2949e12d254ccb9",
+      "title": "اسکلتون کیست؟!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-20T04:18:58+00:00"
+        }
+      },
+      "updated_at": "2026-12-20T04:18:58+00:00"
     }
   }
 }
