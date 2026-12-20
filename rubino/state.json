@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T09:41:02+00:00",
+  "updated_at": "2026-12-20T09:41:12+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5419,7 +5419,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "d29251ddb4b95e50b0fa7befc11c7ab0": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-20T09:38:25+00:00",
       "event_key": "d29251ddb4b95e50b0fa7befc11c7ab0",
       "account_id": "de74cf61db",
@@ -5428,7 +5428,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=z_hFuNdsSDA",
       "final_caption": "هیچوقت یک پلیر هاردکور رو نکش!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T09:40:27+00:00",
+      "updated_at": "2026-12-20T09:41:12+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/z_hFuNdsSDA.mp4",
@@ -5477,7 +5477,13 @@
       "reservation_key": "topplayer_asli:z_hFuNdsSDA",
       "publish_response_at": "2026-12-20T09:40:44+00:00",
       "verification_last_check_epoch": 1797759662.5120423,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b27a29b8cd791f6976b7d77",
+      "rubino_url": "https://rubika.ir/post/adHJKNhmIw",
+      "verified_after_response": true,
+      "verified_at": "2026-12-20T09:41:12+00:00",
+      "verified_item_id": "6b27a29b8cd791f6976b7d77",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -6650,6 +6656,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/aPeyCxbaBu",
       "verified_at": "2026-12-20T08:37:34+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:z_hFuNdsSDA": {
+      "job_id": "d29251ddb4b95e50b0fa7befc11c7ab0",
+      "verified_item_id": "6b27a29b8cd791f6976b7d77",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/adHJKNhmIw",
+      "verified_at": "2026-12-20T09:41:12+00:00"
+    },
+    "topplayer_asli:z_hFuNdsSDA": {
+      "job_id": "d29251ddb4b95e50b0fa7befc11c7ab0",
+      "verified_item_id": "6b27a29b8cd791f6976b7d77",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/adHJKNhmIw",
+      "verified_at": "2026-12-20T09:41:12+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -7859,8 +7880,12 @@
       "title": "هیچوقت یک پلیر هاردکور رو نکش!",
       "caption_hash": "fb5217a48c19fa7f28bec015f63ddb14b2e6af07c0d5ea57fea46ef29a5c59b6",
       "sha256": "bfc494ce6ae16ed783b21a092c8b8c6e3f5bf5903f7cc2b46866638860c8d64c",
-      "status": "publishing",
-      "updated_at": "2026-12-20T09:40:27+00:00"
+      "status": "published",
+      "updated_at": "2026-12-20T09:41:12+00:00",
+      "verified_item_id": "6b27a29b8cd791f6976b7d77",
+      "rubino_url": "https://rubika.ir/post/adHJKNhmIw",
+      "publish_mode": "post",
+      "verified_at": "2026-12-20T09:41:12+00:00"
     }
   },
   "applied_recovery_actions": [
