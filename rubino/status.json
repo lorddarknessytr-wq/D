@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T17:10:17+00:00",
+  "updated_at": "2026-12-20T17:10:22+00:00",
   "events": [
-    {
-      "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:runflare_download:29",
-      "time": "2026-12-20T12:50:31+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 29%",
-      "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
-      "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
-      "stage": "runflare_download",
-      "percent": 29,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:runflare_download:33",
       "time": "2026-12-20T12:50:37+00:00",
@@ -1840,6 +1828,33 @@
       "percent": 100,
       "attempt": 2,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "22f18673d88850209b3e0adf584e21ab",
+      "time": "2026-12-20T17:10:22+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b280bc2e4aa8a2a9d6b830c قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Zud73VO0WWY.mp4",
+      "rubino_url": "https://rubika.ir/post/BpvuNECfsE",
+      "date": "2026-12-20T17:10:07+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=Zud73VO0WWY",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b280bc2e4aa8a2a9d6b830c",
+      "youtube_id": "Zud73VO0WWY",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797790211,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b280bc2e4aa8a2a9d6b830c",
+      "verification_method": "profile_feed",
+      "job_id": "bc9e9cd3d20e5f719d60f9bc8a137305"
     }
   ],
   "progress": {
