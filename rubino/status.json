@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T00:07:55+00:00",
+  "updated_at": "2026-12-20T00:08:05+00:00",
   "events": [
-    {
-      "id": "progress:991adb7559f65aa4bfd60d0c879a81f9:1:rubino_preflight:0",
-      "time": "2026-12-19T18:45:40+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "991adb7559f65aa4bfd60d0c879a81f9",
-      "title": "کی سریعتر ی خونه میسازه؟!",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:991adb7559f65aa4bfd60d0c879a81f9:1:rubino_preflight:40",
       "time": "2026-12-19T18:45:55+00:00",
@@ -1854,6 +1842,18 @@
       "title": "هیچوقت قدرت اسکلتون رو دست کم نگیر!",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2ceb6578692855adb91a8d670bb1ac3b:1:rubino_upload:0",
+      "time": "2026-12-20T00:08:05+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "2ceb6578692855adb91a8d670bb1ac3b",
+      "title": "هیچوقت قدرت اسکلتون رو دست کم نگیر!",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4479,9 +4479,9 @@
     "2ceb6578692855adb91a8d670bb1ac3b": {
       "job_id": "2ceb6578692855adb91a8d670bb1ac3b",
       "title": "هیچوقت قدرت اسکلتون رو دست کم نگیر!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4494,9 +4494,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-20T00:07:55+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-20T00:08:05+00:00"
         }
       },
-      "updated_at": "2026-12-20T00:07:55+00:00"
+      "updated_at": "2026-12-20T00:08:05+00:00"
     }
   }
 }
