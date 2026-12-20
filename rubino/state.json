@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T16:04:28+00:00",
+  "updated_at": "2026-12-20T16:04:39+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5862,7 +5862,6 @@
       "sha256": "84f961dfbb78fecc7d3e61dba6ff9eb5444063ab0257a32c0b113f8e138a93db",
       "size_bytes": 17562697,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "فقط باید درو بسته نگه میداشتی!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -5909,7 +5908,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-20T16:04:28+00:00",
       "verified_item_id": "6b27fc6fe4aa8a2a9d6b82fd",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "929ae79377cc5adcb7c71f4b7d4e1c0e",
+      "completion_notified": false
     }
   },
   "channels": {},
