@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T02:15:07+00:00",
+  "updated_at": "2026-12-20T02:15:17+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4939,7 +4939,6 @@
       "sha256": "afcba44215950083933aa23e86b405e216f3c8c0915a7b502b9b42b124bcfc14",
       "size_bytes": 20618974,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "مرد + مرد = ؟\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -4986,7 +4985,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-20T02:15:07+00:00",
       "verified_item_id": "6b273a10544a892edf6b7fde",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "f585a67353b95b0d8f4f72eb48ad9ec2",
+      "completion_notified": false
     }
   },
   "channels": {},
