@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T21:23:30+00:00",
+  "updated_at": "2026-12-20T21:23:40+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6219,7 +6219,6 @@
       "sha256": "33a0b01c80def198ef7932c3401009ff9578246852af38cbf31c88364fd4c949",
       "size_bytes": 6614425,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "شخصیت جدید!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -6266,7 +6265,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-20T21:23:30+00:00",
       "verified_item_id": "6b28473645fc5c59f26b7eb1",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "791f63376e3155ed8417a655fe79a7ec",
+      "completion_notified": false
     }
   },
   "channels": {},
