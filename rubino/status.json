@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T22:24:55+00:00",
+  "updated_at": "2026-12-20T22:25:00+00:00",
   "events": [
-    {
-      "id": "929ae79377cc5adcb7c71f4b7d4e1c0e",
-      "time": "2026-12-20T16:05:05+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b27fc6fe4aa8a2a9d6b82fd قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "فقط باید درو بسته نگه میداشتی!!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/f-WE2Uyo6G8.mp4",
-      "rubino_url": "https://rubika.ir/post/mWICqbRfpI",
-      "date": "2026-12-20T16:04:39+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=f-WE2Uyo6G8",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b27fc6fe4aa8a2a9d6b82fd",
-      "youtube_id": "f-WE2Uyo6G8",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797786284,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b27fc6fe4aa8a2a9d6b82fd",
-      "verification_method": "profile_feed",
-      "job_id": "62fc90bfd8ab5903b44fcd2410ad75a8"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797782684",
       "time": "2026-12-20T16:05:11+00:00",
@@ -1860,6 +1833,18 @@
       "title": "هیچوقت وارد خونه دارک نشید!",
       "stage": "runflare_download",
       "percent": 46,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:ca6ce327b87d58bbb49ba9ca93bed356:1:runflare_download:51",
+      "time": "2026-12-20T22:25:00+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 51%",
+      "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
+      "title": "هیچوقت وارد خونه دارک نشید!",
+      "stage": "runflare_download",
+      "percent": 51,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4782,18 +4767,18 @@
       "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
       "title": "هیچوقت وارد خونه دارک نشید!",
       "stage": "runflare_download",
-      "percent": 46,
-      "message": "دریافت فایل آماده از GitHub: 46%",
+      "percent": 51,
+      "message": "دریافت فایل آماده از GitHub: 51%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 46,
-          "message": "دریافت فایل آماده از GitHub: 46%",
-          "updated_at": "2026-12-20T22:24:54+00:00"
+          "percent": 51,
+          "message": "دریافت فایل آماده از GitHub: 51%",
+          "updated_at": "2026-12-20T22:25:00+00:00"
         }
       },
-      "updated_at": "2026-12-20T22:24:54+00:00"
+      "updated_at": "2026-12-20T22:25:00+00:00"
     }
   }
 }
