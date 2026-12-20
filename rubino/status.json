@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T00:05:43+00:00",
+  "updated_at": "2026-12-20T00:05:51+00:00",
   "events": [
-    {
-      "id": "progress:991adb7559f65aa4bfd60d0c879a81f9:1:runflare_download:13",
-      "time": "2026-12-19T18:43:24+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 13%",
-      "job_id": "991adb7559f65aa4bfd60d0c879a81f9",
-      "title": "کی سریعتر ی خونه میسازه؟!",
-      "stage": "runflare_download",
-      "percent": 13,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:991adb7559f65aa4bfd60d0c879a81f9:1:runflare_download:17",
       "time": "2026-12-19T18:43:29+00:00",
@@ -1854,6 +1842,18 @@
       "title": "هیچوقت قدرت اسکلتون رو دست کم نگیر!",
       "stage": "runflare_download",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2ceb6578692855adb91a8d670bb1ac3b:1:runflare_download:5",
+      "time": "2026-12-20T00:05:51+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 5%",
+      "job_id": "2ceb6578692855adb91a8d670bb1ac3b",
+      "title": "هیچوقت قدرت اسکلتون رو دست کم نگیر!",
+      "stage": "runflare_download",
+      "percent": 5,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4480,18 +4480,18 @@
       "job_id": "2ceb6578692855adb91a8d670bb1ac3b",
       "title": "هیچوقت قدرت اسکلتون رو دست کم نگیر!",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 5,
+      "message": "دریافت فایل آماده از GitHub: 5%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-20T00:05:43+00:00"
+          "percent": 5,
+          "message": "دریافت فایل آماده از GitHub: 5%",
+          "updated_at": "2026-12-20T00:05:51+00:00"
         }
       },
-      "updated_at": "2026-12-20T00:05:43+00:00"
+      "updated_at": "2026-12-20T00:05:51+00:00"
     }
   }
 }
