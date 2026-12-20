@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T14:58:52+00:00",
+  "updated_at": "2026-12-20T14:58:57+00:00",
   "events": [
-    {
-      "id": "83afb2a2bebe4a44bbc9982d92f253e8",
-      "time": "2026-12-20T09:42:18+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-20 10:41 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797763287,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797763309",
       "time": "2026-12-20T10:41:51+00:00",
@@ -1840,6 +1827,18 @@
       "title": "دارک از تورچی هم منتفره!",
       "stage": "runflare_download",
       "percent": 55,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:45f79715dbe5512eadf702bb62172e18:1:runflare_download:68",
+      "time": "2026-12-20T14:58:57+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 68%",
+      "job_id": "45f79715dbe5512eadf702bb62172e18",
+      "title": "دارک از تورچی هم منتفره!",
+      "stage": "runflare_download",
+      "percent": 68,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4762,18 +4761,18 @@
       "job_id": "45f79715dbe5512eadf702bb62172e18",
       "title": "دارک از تورچی هم منتفره!",
       "stage": "runflare_download",
-      "percent": 55,
-      "message": "دریافت فایل آماده از GitHub: 55%",
+      "percent": 68,
+      "message": "دریافت فایل آماده از GitHub: 68%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 55,
-          "message": "دریافت فایل آماده از GitHub: 55%",
-          "updated_at": "2026-12-20T14:58:52+00:00"
+          "percent": 68,
+          "message": "دریافت فایل آماده از GitHub: 68%",
+          "updated_at": "2026-12-20T14:58:57+00:00"
         }
       },
-      "updated_at": "2026-12-20T14:58:52+00:00"
+      "updated_at": "2026-12-20T14:58:57+00:00"
     }
   }
 }
