@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T12:52:44+00:00",
+  "updated_at": "2026-12-20T12:52:50+00:00",
   "events": [
-    {
-      "id": "progress:de2d9b0fed225a2fa00c816581624806:1:runflare_download:68",
-      "time": "2026-12-20T08:35:34+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 68%",
-      "job_id": "de2d9b0fed225a2fa00c816581624806",
-      "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
-      "stage": "runflare_download",
-      "percent": 68,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:de2d9b0fed225a2fa00c816581624806:1:runflare_download:72",
       "time": "2026-12-20T08:35:39+00:00",
@@ -1843,6 +1831,18 @@
       "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
       "stage": "rubino_preflight",
       "percent": 40,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:rubino_preflight:100",
+      "time": "2026-12-20T12:52:50+00:00",
+      "type": "progress",
+      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
+      "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
+      "stage": "rubino_preflight",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4765,8 +4765,8 @@
       "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
       "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
       "stage": "rubino_preflight",
-      "percent": 40,
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "percent": 100,
+      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4776,12 +4776,12 @@
           "updated_at": "2026-12-20T12:52:23+00:00"
         },
         "rubino_preflight": {
-          "percent": 40,
-          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-          "updated_at": "2026-12-20T12:52:44+00:00"
+          "percent": 100,
+          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+          "updated_at": "2026-12-20T12:52:50+00:00"
         }
       },
-      "updated_at": "2026-12-20T12:52:44+00:00"
+      "updated_at": "2026-12-20T12:52:50+00:00"
     }
   }
 }
