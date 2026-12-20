@@ -1,7 +1,7 @@
 {
   "version": 1,
   "platform": "telegram",
-  "updated_at": "2026-12-20T05:10:16+03:30",
+  "updated_at": "2026-12-20T05:11:02+03:30",
   "owner_username": "TheLord_Darkness",
   "stats": {
     "users": 2,
@@ -41,7 +41,7 @@
       {
         "slug": "barbarii",
         "handle": "@barbariio",
-        "last_video_id": "6DI2teG4qdQ"
+        "last_video_id": "g6H8nrYh2Q4"
       }
     ],
     "forced_join_channels": {
