@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T13:58:12+00:00",
+  "updated_at": "2026-12-20T13:58:49+00:00",
   "events": [
-    {
-      "id": "progress:d29251ddb4b95e50b0fa7befc11c7ab0:1:rubino_upload:100",
-      "time": "2026-12-20T09:40:50+00:00",
-      "type": "progress",
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-      "job_id": "d29251ddb4b95e50b0fa7befc11c7ab0",
-      "title": "هیچوقت یک پلیر هاردکور رو نکش!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:d29251ddb4b95e50b0fa7befc11c7ab0:1:rubino_verify:0",
       "time": "2026-12-20T09:40:56+00:00",
@@ -1859,6 +1847,19 @@
       "pause_until": 1797778677,
       "window_seconds": 3600,
       "window_limit": 1
+    },
+    {
+      "id": "67cc6ff29e0d4b28a71751e4425237de",
+      "time": "2026-12-20T13:58:48+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-20 14:57 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797778677,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 3600
     }
   ],
   "progress": {
