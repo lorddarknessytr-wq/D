@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T07:33:43+00:00",
+  "updated_at": "2026-12-20T07:33:48+00:00",
   "events": [
-    {
-      "id": "progress:1e1f2ae7d0725094af6d5669804a2399:1:runflare_download:19",
-      "time": "2026-12-20T03:16:08+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 19%",
-      "job_id": "1e1f2ae7d0725094af6d5669804a2399",
-      "title": "کار وریتی تمومه!",
-      "stage": "runflare_download",
-      "percent": 19,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:1e1f2ae7d0725094af6d5669804a2399:1:runflare_download:26",
       "time": "2026-12-20T03:16:13+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "b0aa73accdb35e16b6a18c237d10ccdd",
+      "time": "2026-12-20T07:33:48+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2784a9e4aa8a2a9d6b81a0 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "یوتیوبرای هاردکور ماینکرفت 😭",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/o72i5SOFMHE.mp4",
+      "rubino_url": "https://rubika.ir/post/tMXgKTAuCx",
+      "date": "2026-12-20T07:33:33+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=o72i5SOFMHE",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b2784a9e4aa8a2a9d6b81a0",
+      "youtube_id": "o72i5SOFMHE",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797755617,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b2784a9e4aa8a2a9d6b81a0",
+      "verification_method": "profile_feed",
+      "job_id": "30d1eab33002511da1b61292a61babb4"
     }
   ],
   "progress": {
