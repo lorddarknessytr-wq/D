@@ -1143,10 +1143,18 @@
       "last_video_timestamp": 1797335101,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797767632,
+      "last_successful_scan": 1797767641,
       "startup_scan_boot_id": "299e3404041a4657883adaebbcd8358b",
       "seed_recovery_version": 3,
       "recent_videos": [
+        {
+          "id": "SSkXNPKKcGY",
+          "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅#shorts",
+          "upload_date": "",
+          "timestamp": null,
+          "url": "https://www.youtube.com/watch?v=SSkXNPKKcGY",
+          "job_id": "8bca6ddb481057b2b95bea54c697d2a8"
+        },
         {
           "id": "g6H8nrYh2Q4",
           "title": "از چه ارتفاعی زنده میمونی؟😂💀#shorts",
@@ -1184,5 +1192,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-20T11:53:59+00:00"
+  "updated_at": "2026-12-20T11:54:01+00:00"
 }
