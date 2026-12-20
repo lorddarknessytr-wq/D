@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T05:27:56+00:00",
+  "updated_at": "2026-12-20T06:27:15+00:00",
   "events": [
-    {
-      "id": "progress:f785396ed84e5a97b6f6ff7d31ab0447:1:runflare_download:100",
-      "time": "2026-12-20T01:10:15+00:00",
-      "type": "progress",
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-      "job_id": "f785396ed84e5a97b6f6ff7d31ab0447",
-      "title": "تو ماینکرفت به دوستاتون اعتماد کنید!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:f785396ed84e5a97b6f6ff7d31ab0447:1:rubino_preflight:0",
       "time": "2026-12-20T01:10:25+00:00",
@@ -1860,6 +1848,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797748034",
+      "time": "2026-12-20T06:27:15+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
