@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T00:07:59+00:00",
+  "updated_at": "2026-12-20T00:08:15+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4835,7 +4835,8 @@
       "verification_checks": 0,
       "verification_last_check": null,
       "preflight_completed_at": "2026-12-20T00:07:59+00:00",
-      "reservation_key": "topplayer_asli:MDZC-mEV1zU"
+      "reservation_key": "topplayer_asli:MDZC-mEV1zU",
+      "publish_response_at": "2026-12-20T00:08:15+00:00"
     }
   },
   "channels": {},
