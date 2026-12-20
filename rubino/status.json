@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T16:02:15+00:00",
+  "updated_at": "2026-12-20T16:02:22+00:00",
   "events": [
-    {
-      "id": "progress:2d23062f441a5ae68fbd12aefd575d4d:1:rubino_verify:0",
-      "time": "2026-12-20T10:44:57+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "2d23062f441a5ae68fbd12aefd575d4d",
-      "title": "هیچوقت کلنگ چوبیتو ننداز دور!",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2d23062f441a5ae68fbd12aefd575d4d:1:rubino_verify:22",
       "time": "2026-12-20T10:45:08+00:00",
@@ -1854,6 +1842,18 @@
       "title": "فقط باید درو بسته نگه میداشتی!!",
       "stage": "runflare_download",
       "percent": 47,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:62fc90bfd8ab5903b44fcd2410ad75a8:1:runflare_download:53",
+      "time": "2026-12-20T16:02:21+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 53%",
+      "job_id": "62fc90bfd8ab5903b44fcd2410ad75a8",
+      "title": "فقط باید درو بسته نگه میداشتی!!",
+      "stage": "runflare_download",
+      "percent": 53,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4776,18 +4776,18 @@
       "job_id": "62fc90bfd8ab5903b44fcd2410ad75a8",
       "title": "فقط باید درو بسته نگه میداشتی!!",
       "stage": "runflare_download",
-      "percent": 47,
-      "message": "دریافت فایل آماده از GitHub: 47%",
+      "percent": 53,
+      "message": "دریافت فایل آماده از GitHub: 53%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 47,
-          "message": "دریافت فایل آماده از GitHub: 47%",
-          "updated_at": "2026-12-20T16:02:15+00:00"
+          "percent": 53,
+          "message": "دریافت فایل آماده از GitHub: 53%",
+          "updated_at": "2026-12-20T16:02:21+00:00"
         }
       },
-      "updated_at": "2026-12-20T16:02:15+00:00"
+      "updated_at": "2026-12-20T16:02:21+00:00"
     }
   }
 }
