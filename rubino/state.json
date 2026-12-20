@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T01:11:19+00:00",
+  "updated_at": "2026-12-20T01:11:29+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4851,7 +4851,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "f785396ed84e5a97b6f6ff7d31ab0447": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-20T01:09:24+00:00",
       "event_key": "f785396ed84e5a97b6f6ff7d31ab0447",
       "account_id": "de74cf61db",
@@ -4860,7 +4860,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=9DmGMn8YkV8",
       "final_caption": "تو ماینکرفت به دوستاتون اعتماد کنید!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T01:10:49+00:00",
+      "updated_at": "2026-12-20T01:11:29+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/9DmGMn8YkV8.mp4",
@@ -4909,7 +4909,13 @@
       "reservation_key": "topplayer_asli:9DmGMn8YkV8",
       "publish_response_at": "2026-12-20T01:11:03+00:00",
       "verification_last_check_epoch": 1797729079.5281863,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b272b26c9bc314c856b7d42",
+      "rubino_url": "https://rubika.ir/post/hjDSvnhuyC",
+      "verified_after_response": true,
+      "verified_at": "2026-12-20T01:11:29+00:00",
+      "verified_item_id": "6b272b26c9bc314c856b7d42",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -5962,6 +5968,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/ASLlVWqDnL",
       "verified_at": "2026-12-20T00:08:42+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:9DmGMn8YkV8": {
+      "job_id": "f785396ed84e5a97b6f6ff7d31ab0447",
+      "verified_item_id": "6b272b26c9bc314c856b7d42",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/hjDSvnhuyC",
+      "verified_at": "2026-12-20T01:11:29+00:00"
+    },
+    "topplayer_asli:9DmGMn8YkV8": {
+      "job_id": "f785396ed84e5a97b6f6ff7d31ab0447",
+      "verified_item_id": "6b272b26c9bc314c856b7d42",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/hjDSvnhuyC",
+      "verified_at": "2026-12-20T01:11:29+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -7051,8 +7072,12 @@
       "title": "تو ماینکرفت به دوستاتون اعتماد کنید!",
       "caption_hash": "19eeb267c7feab73c55bf4cfa918b26e4ab4c9ac43c3814122bc3f5d2864869c",
       "sha256": "fae7cc9970db19b1accc303a2d6edf473a214f569f59e6c6ae08c625f961e094",
-      "status": "publishing",
-      "updated_at": "2026-12-20T01:10:49+00:00"
+      "status": "published",
+      "updated_at": "2026-12-20T01:11:29+00:00",
+      "verified_item_id": "6b272b26c9bc314c856b7d42",
+      "rubino_url": "https://rubika.ir/post/hjDSvnhuyC",
+      "publish_mode": "post",
+      "verified_at": "2026-12-20T01:11:29+00:00"
     }
   },
   "applied_recovery_actions": [
