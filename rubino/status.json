@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T19:14:50+00:00",
+  "updated_at": "2026-12-20T19:14:55+00:00",
   "events": [
-    {
-      "id": "progress:e541e32b767054d9811cc94f68025ae7:1:runflare_download:39",
-      "time": "2026-12-20T13:54:55+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 39%",
-      "job_id": "e541e32b767054d9811cc94f68025ae7",
-      "title": "دارک شدیدا از در منتفره!",
-      "stage": "runflare_download",
-      "percent": 39,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e541e32b767054d9811cc94f68025ae7:1:runflare_download:45",
       "time": "2026-12-20T13:55:00+00:00",
@@ -1849,6 +1837,18 @@
       "title": "گربه واقعی در مقابل گربه ماینکرفت",
       "stage": "runflare_download",
       "percent": 67,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:55e5d9a7661751f9b8fba15b592f3e20:1:runflare_download:74",
+      "time": "2026-12-20T19:14:55+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 74%",
+      "job_id": "55e5d9a7661751f9b8fba15b592f3e20",
+      "title": "گربه واقعی در مقابل گربه ماینکرفت",
+      "stage": "runflare_download",
+      "percent": 74,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4771,18 +4771,18 @@
       "job_id": "55e5d9a7661751f9b8fba15b592f3e20",
       "title": "گربه واقعی در مقابل گربه ماینکرفت",
       "stage": "runflare_download",
-      "percent": 67,
-      "message": "دریافت فایل آماده از GitHub: 67%",
+      "percent": 74,
+      "message": "دریافت فایل آماده از GitHub: 74%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 67,
-          "message": "دریافت فایل آماده از GitHub: 67%",
-          "updated_at": "2026-12-20T19:14:49+00:00"
+          "percent": 74,
+          "message": "دریافت فایل آماده از GitHub: 74%",
+          "updated_at": "2026-12-20T19:14:55+00:00"
         }
       },
-      "updated_at": "2026-12-20T19:14:49+00:00"
+      "updated_at": "2026-12-20T19:14:55+00:00"
     }
   }
 }
