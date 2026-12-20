@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T04:22:25+00:00",
+  "updated_at": "2026-12-20T04:22:30+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797725127",
-      "time": "2026-12-20T00:05:28+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:2ceb6578692855adb91a8d670bb1ac3b:1:runflare_download:0",
       "time": "2026-12-20T00:05:43+00:00",
@@ -1841,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "2ed5b145357b5ebca0f07711a84ef2d1",
+      "time": "2026-12-20T04:22:30+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2757d545fc5c59f26b7e33 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "اسکلتون کیست؟!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/TqXNPIVmrWU.mp4",
+      "rubino_url": "https://rubika.ir/post/SaTFXHiPYf",
+      "date": "2026-12-20T04:22:15+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=TqXNPIVmrWU",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b2757d545fc5c59f26b7e33",
+      "youtube_id": "TqXNPIVmrWU",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797744140,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b2757d545fc5c59f26b7e33",
+      "verification_method": "profile_feed",
+      "job_id": "7120d8bb6b4150acb2949e12d254ccb9"
     }
   ],
   "progress": {
