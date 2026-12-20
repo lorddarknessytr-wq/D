@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T07:55:07+00:00",
+  "updated_at": "2026-12-20T08:33:57+00:00",
   "events": [
-    {
-      "id": "progress:1e1f2ae7d0725094af6d5669804a2399:1:runflare_download:46",
-      "time": "2026-12-20T03:16:29+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 46%",
-      "job_id": "1e1f2ae7d0725094af6d5669804a2399",
-      "title": "کار وریتی تمومه!",
-      "stage": "runflare_download",
-      "percent": 46,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:1e1f2ae7d0725094af6d5669804a2399:1:runflare_download:53",
       "time": "2026-12-20T03:16:35+00:00",
@@ -1854,6 +1842,14 @@
       "time": "2026-12-20T07:55:07+00:00",
       "type": "resumed",
       "message": "صف روبینو با فرمان مالک ادامه پیدا کرد؛ محدودیت انتشار موفق هر صفحه (پیش‌فرض ۱۲ ویدیو در ۱۲ ساعت؛ قابل‌تنظیم) همچنان برای همان صفحه اعمال می‌شود."
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797755635",
+      "time": "2026-12-20T08:33:57+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
