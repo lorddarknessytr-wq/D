@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T04:19:18+00:00",
+  "updated_at": "2026-12-20T04:19:23+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797717743",
-      "time": "2026-12-19T22:02:40+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-19 23:02 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797721343,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "b36317f964e94644b9b9905f3695303c",
       "time": "2026-12-19T22:03:15+00:00",
@@ -1850,6 +1839,18 @@
       "title": "اسکلتون کیست؟!",
       "stage": "runflare_download",
       "percent": 16,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7120d8bb6b4150acb2949e12d254ccb9:1:runflare_download:21",
+      "time": "2026-12-20T04:19:23+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 21%",
+      "job_id": "7120d8bb6b4150acb2949e12d254ccb9",
+      "title": "اسکلتون کیست؟!",
+      "stage": "runflare_download",
+      "percent": 21,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4624,18 +4625,18 @@
       "job_id": "7120d8bb6b4150acb2949e12d254ccb9",
       "title": "اسکلتون کیست؟!",
       "stage": "runflare_download",
-      "percent": 16,
-      "message": "دریافت فایل آماده از GitHub: 16%",
+      "percent": 21,
+      "message": "دریافت فایل آماده از GitHub: 21%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 16,
-          "message": "دریافت فایل آماده از GitHub: 16%",
-          "updated_at": "2026-12-20T04:19:18+00:00"
+          "percent": 21,
+          "message": "دریافت فایل آماده از GitHub: 21%",
+          "updated_at": "2026-12-20T04:19:23+00:00"
         }
       },
-      "updated_at": "2026-12-20T04:19:18+00:00"
+      "updated_at": "2026-12-20T04:19:23+00:00"
     }
   }
 }
