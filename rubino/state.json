@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T16:04:18+00:00",
+  "updated_at": "2026-12-20T16:04:28+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5845,7 +5845,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "62fc90bfd8ab5903b44fcd2410ad75a8": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-20T16:01:21+00:00",
       "event_key": "62fc90bfd8ab5903b44fcd2410ad75a8",
       "account_id": "de74cf61db",
@@ -5854,7 +5854,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=f-WE2Uyo6G8",
       "final_caption": "فقط باید درو بسته نگه میداشتی!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T16:03:44+00:00",
+      "updated_at": "2026-12-20T16:04:28+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/f-WE2Uyo6G8.mp4",
@@ -5903,7 +5903,13 @@
       "reservation_key": "topplayer_asli:f-WE2Uyo6G8",
       "publish_response_at": "2026-12-20T16:04:01+00:00",
       "verification_last_check_epoch": 1797782658.7311926,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b27fc6fe4aa8a2a9d6b82fd",
+      "rubino_url": "https://rubika.ir/post/mWICqbRfpI",
+      "verified_after_response": true,
+      "verified_at": "2026-12-20T16:04:28+00:00",
+      "verified_item_id": "6b27fc6fe4aa8a2a9d6b82fd",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -7166,6 +7172,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/hJkJkLhiGN",
       "verified_at": "2026-12-20T15:00:53+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:f-WE2Uyo6G8": {
+      "job_id": "62fc90bfd8ab5903b44fcd2410ad75a8",
+      "verified_item_id": "6b27fc6fe4aa8a2a9d6b82fd",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/mWICqbRfpI",
+      "verified_at": "2026-12-20T16:04:28+00:00"
+    },
+    "topplayer_asli:f-WE2Uyo6G8": {
+      "job_id": "62fc90bfd8ab5903b44fcd2410ad75a8",
+      "verified_item_id": "6b27fc6fe4aa8a2a9d6b82fd",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/mWICqbRfpI",
+      "verified_at": "2026-12-20T16:04:28+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -8465,8 +8486,12 @@
       "title": "فقط باید درو بسته نگه میداشتی!!",
       "caption_hash": "eae215b0869fbc782f14208c62c398c22815179596300019a9670087bb2ec794",
       "sha256": "84f961dfbb78fecc7d3e61dba6ff9eb5444063ab0257a32c0b113f8e138a93db",
-      "status": "publishing",
-      "updated_at": "2026-12-20T16:03:44+00:00"
+      "status": "published",
+      "updated_at": "2026-12-20T16:04:28+00:00",
+      "verified_item_id": "6b27fc6fe4aa8a2a9d6b82fd",
+      "rubino_url": "https://rubika.ir/post/mWICqbRfpI",
+      "publish_mode": "post",
+      "verified_at": "2026-12-20T16:04:28+00:00"
     }
   },
   "applied_recovery_actions": [
