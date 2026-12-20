@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T06:28:34+00:00",
+  "updated_at": "2026-12-20T06:28:40+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797732705",
-      "time": "2026-12-20T02:11:47+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:2243f9e308af58d5b9f7262adf179234:1:runflare_download:0",
       "time": "2026-12-20T02:12:00+00:00",
@@ -1839,6 +1831,18 @@
       "title": "هیچوقت بچه زامبی رو دست کم نگیر!",
       "stage": "runflare_download",
       "percent": 97,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:70e8fe477eb4553da1207debfb3320bd:1:runflare_download:99",
+      "time": "2026-12-20T06:28:40+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 99%",
+      "job_id": "70e8fe477eb4553da1207debfb3320bd",
+      "title": "هیچوقت بچه زامبی رو دست کم نگیر!",
+      "stage": "runflare_download",
+      "percent": 99,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4687,18 +4691,18 @@
       "job_id": "70e8fe477eb4553da1207debfb3320bd",
       "title": "هیچوقت بچه زامبی رو دست کم نگیر!",
       "stage": "runflare_download",
-      "percent": 97,
-      "message": "دریافت فایل آماده از GitHub: 97%",
+      "percent": 99,
+      "message": "دریافت فایل آماده از GitHub: 99%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 97,
-          "message": "دریافت فایل آماده از GitHub: 97%",
-          "updated_at": "2026-12-20T06:28:34+00:00"
+          "percent": 99,
+          "message": "دریافت فایل آماده از GitHub: 99%",
+          "updated_at": "2026-12-20T06:28:40+00:00"
         }
       },
-      "updated_at": "2026-12-20T06:28:34+00:00"
+      "updated_at": "2026-12-20T06:28:40+00:00"
     }
   }
 }
