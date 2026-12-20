@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T00:08:42+00:00",
+  "updated_at": "2026-12-20T00:08:51+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4797,7 +4797,6 @@
       "sha256": "6fee0593ab70068a7239d82718075344a9b0b7bc8d1ee8a3ebcd2d801713b5b7",
       "size_bytes": 18836228,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "هیچوقت قدرت اسکلتون رو دست کم نگیر!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -4844,7 +4843,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-20T00:08:42+00:00",
       "verified_item_id": "6b271c6e544a892edf6b7fd3",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "05cd39c22a5c5e14bb65ce7918303b9c",
+      "completion_notified": false
     }
   },
   "channels": {},
