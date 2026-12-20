@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T13:55:05+00:00",
+  "updated_at": "2026-12-20T13:55:37+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797759495",
-      "time": "2026-12-20T09:38:16+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:d29251ddb4b95e50b0fa7befc11c7ab0:1:runflare_download:0",
       "time": "2026-12-20T09:38:32+00:00",
@@ -1839,6 +1831,18 @@
       "title": "دارک شدیدا از در منتفره!",
       "stage": "runflare_download",
       "percent": 51,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e541e32b767054d9811cc94f68025ae7:1:runflare_download:56",
+      "time": "2026-12-20T13:55:37+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 56%",
+      "job_id": "e541e32b767054d9811cc94f68025ae7",
+      "title": "دارک شدیدا از در منتفره!",
+      "stage": "runflare_download",
+      "percent": 56,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4761,18 +4765,18 @@
       "job_id": "e541e32b767054d9811cc94f68025ae7",
       "title": "دارک شدیدا از در منتفره!",
       "stage": "runflare_download",
-      "percent": 51,
-      "message": "دریافت فایل آماده از GitHub: 51%",
+      "percent": 56,
+      "message": "دریافت فایل آماده از GitHub: 56%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 51,
-          "message": "دریافت فایل آماده از GitHub: 51%",
-          "updated_at": "2026-12-20T13:55:05+00:00"
+          "percent": 56,
+          "message": "دریافت فایل آماده از GitHub: 56%",
+          "updated_at": "2026-12-20T13:55:37+00:00"
         }
       },
-      "updated_at": "2026-12-20T13:55:05+00:00"
+      "updated_at": "2026-12-20T13:55:37+00:00"
     }
   }
 }
