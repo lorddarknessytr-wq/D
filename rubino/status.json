@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T02:15:27+00:00",
+  "updated_at": "2026-12-20T02:15:32+00:00",
   "events": [
-    {
-      "id": "progress:e8102c5eddc852c380772252e0cc9216:1:rubino_verify:100",
-      "time": "2026-12-19T20:58:22+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "e8102c5eddc852c380772252e0cc9216",
-      "title": "قوی ترین سلاح ماینکرفت پیدا شد؟!!",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e8102c5eddc852c380772252e0cc9216:1:complete:100",
       "time": "2026-12-19T20:58:40+00:00",
@@ -1856,6 +1844,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "f585a67353b95b0d8f4f72eb48ad9ec2",
+      "time": "2026-12-20T02:15:32+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b273a10544a892edf6b7fde قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "مرد + مرد = ؟",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/olgdUtgFZLQ.mp4",
+      "rubino_url": "https://rubika.ir/post/dJiSmGmVwJ",
+      "date": "2026-12-20T02:15:17+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=olgdUtgFZLQ",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b273a10544a892edf6b7fde",
+      "youtube_id": "olgdUtgFZLQ",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797736521,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b273a10544a892edf6b7fde",
+      "verification_method": "profile_feed",
+      "job_id": "2243f9e308af58d5b9f7262adf179234"
     }
   ],
   "progress": {
