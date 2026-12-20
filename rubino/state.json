@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T13:57:34+00:00",
+  "updated_at": "2026-12-20T13:57:43+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5703,7 +5703,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "e541e32b767054d9811cc94f68025ae7": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-20T13:54:08+00:00",
       "event_key": "e541e32b767054d9811cc94f68025ae7",
       "account_id": "de74cf61db",
@@ -5712,7 +5712,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=2UAOKY4TkW8",
       "final_caption": "دارک شدیدا از در منتفره!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T13:57:00+00:00",
+      "updated_at": "2026-12-20T13:57:43+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/2UAOKY4TkW8.mp4",
@@ -5761,7 +5761,13 @@
       "reservation_key": "topplayer_asli:2UAOKY4TkW8",
       "publish_response_at": "2026-12-20T13:57:16+00:00",
       "verification_last_check_epoch": 1797775054.199019,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b27debb544a892edf6b80aa",
+      "rubino_url": "https://rubika.ir/post/YoynewAAjT",
+      "verified_after_response": true,
+      "verified_at": "2026-12-20T13:57:43+00:00",
+      "verified_item_id": "6b27debb544a892edf6b80aa",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -6994,6 +7000,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/xXgzPTRzXR",
       "verified_at": "2026-12-20T12:53:42+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:2UAOKY4TkW8": {
+      "job_id": "e541e32b767054d9811cc94f68025ae7",
+      "verified_item_id": "6b27debb544a892edf6b80aa",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/YoynewAAjT",
+      "verified_at": "2026-12-20T13:57:43+00:00"
+    },
+    "topplayer_asli:2UAOKY4TkW8": {
+      "job_id": "e541e32b767054d9811cc94f68025ae7",
+      "verified_item_id": "6b27debb544a892edf6b80aa",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/YoynewAAjT",
+      "verified_at": "2026-12-20T13:57:43+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -8263,8 +8284,12 @@
       "title": "دارک شدیدا از در منتفره!",
       "caption_hash": "53eabe5e9b3ef5cc0ba2c871e8a32a79c4546d71aa0169fe8b3ec4d25be382b2",
       "sha256": "ef22c4e3b403f7fb8b0492ded35fb7c43c7d6f3c5bdc4491f8b01951e88c2471",
-      "status": "publishing",
-      "updated_at": "2026-12-20T13:57:00+00:00"
+      "status": "published",
+      "updated_at": "2026-12-20T13:57:43+00:00",
+      "verified_item_id": "6b27debb544a892edf6b80aa",
+      "rubino_url": "https://rubika.ir/post/YoynewAAjT",
+      "publish_mode": "post",
+      "verified_at": "2026-12-20T13:57:43+00:00"
     }
   },
   "applied_recovery_actions": [
