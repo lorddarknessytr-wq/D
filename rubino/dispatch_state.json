@@ -4,14 +4,99 @@
     "de74cf61db:UCkRv4SHQcv5O5pAxiN8s0hw": {
       "last_video_id": "X-lq--vpzaQ",
       "seed_video_id": "HI5sw_MYh1o",
-      "last_scan": 1797753262,
+      "last_scan": 1797753305,
       "warned_seed_missing": false,
-      "pending_videos": [],
+      "pending_videos": [
+        {
+          "id": "EjTnzeFPbbk",
+          "title": "نهههه!! این کارو نکن!!",
+          "upload_date": "",
+          "timestamp": null
+        },
+        {
+          "id": "nbai8akXwow",
+          "title": "مگس کارش تمومه!",
+          "upload_date": "",
+          "timestamp": null
+        },
+        {
+          "id": "DE3yjq1mads",
+          "title": "مگس نابغه شده!!",
+          "upload_date": "",
+          "timestamp": null
+        },
+        {
+          "id": "MRSCIjl1m7A",
+          "title": "مگس به شدت اعتراض داره!",
+          "upload_date": "",
+          "timestamp": null
+        },
+        {
+          "id": "3jCOaOQiK0s",
+          "title": "مگس اشتباه نمیکنه!!",
+          "upload_date": "",
+          "timestamp": null
+        },
+        {
+          "id": "DRJnKX7J4o4",
+          "title": "مگس کش رو بده من!",
+          "upload_date": "",
+          "timestamp": null
+        },
+        {
+          "id": "DyxuTS7tfFw",
+          "title": "مگس باز فکت گفت!",
+          "upload_date": "",
+          "timestamp": null
+        },
+        {
+          "id": "tw4oZ9ws0YU",
+          "title": "مگس برا خودش چنل زده!",
+          "upload_date": "",
+          "timestamp": null
+        },
+        {
+          "id": "HC7JFlKP0ZE",
+          "title": "مگس هیچوقت اشتباه نمیکنه!",
+          "upload_date": "",
+          "timestamp": null
+        },
+        {
+          "id": "i-KjLr1RMmk",
+          "title": "آیا چنل مگس واقعا خفنه؟!",
+          "upload_date": "",
+          "timestamp": null
+        },
+        {
+          "id": "uRAfjBJIDOU",
+          "title": "دارک داره از کنترل خارج میشه!",
+          "upload_date": "",
+          "timestamp": null
+        },
+        {
+          "id": "UsmeyfjrvFk",
+          "title": "پایان وریتی",
+          "upload_date": "",
+          "timestamp": null
+        },
+        {
+          "id": "UInB1MCEktE",
+          "title": "POV: When the Builder Forgets to Build in Time",
+          "upload_date": "",
+          "timestamp": null
+        },
+        {
+          "id": "oOct0Z76mTk",
+          "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
+          "upload_date": "",
+          "timestamp": null
+        }
+      ],
       "seed_upload_timestamp": 1779974705,
       "seed_upload_timestamp_video_id": "HI5sw_MYh1o",
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797753263,
+      "last_successful_scan": 1797753305,
       "startup_scan_boot_id": "fa20a1ffdb3e45da8b9167e3b62b98fd",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1129,7 +1214,8 @@
         }
       ],
       "monitor_version": 1,
-      "last_video_timestamp": 1797379200
+      "last_video_timestamp": 1797379200,
+      "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     },
     "cc200492f7:UC5Mh7pyEugsGMEXvtz2cMCw": {
       "last_video_id": "g6H8nrYh2Q4",
@@ -1182,5 +1268,5 @@
       "monitor_version": 1
     }
   },
-  "updated_at": "2026-12-20T07:55:03+00:00"
+  "updated_at": "2026-12-20T07:55:05+00:00"
 }
