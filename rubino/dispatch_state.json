@@ -4,15 +4,15 @@
     "de74cf61db:UCkRv4SHQcv5O5pAxiN8s0hw": {
       "last_video_id": "X-lq--vpzaQ",
       "seed_video_id": "HI5sw_MYh1o",
-      "last_scan": 1797754535,
+      "last_scan": 1797755573,
       "warned_seed_missing": false,
       "pending_videos": [],
       "seed_upload_timestamp": 1779974705,
       "seed_upload_timestamp_video_id": "HI5sw_MYh1o",
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797754537,
-      "startup_scan_boot_id": "fa20a1ffdb3e45da8b9167e3b62b98fd",
+      "last_successful_scan": 1797755573,
+      "startup_scan_boot_id": "299e3404041a4657883adaebbcd8358b",
       "seed_recovery_version": 3,
       "recent_videos": [
         {
@@ -1184,5 +1184,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-20T08:32:50+00:00"
+  "updated_at": "2026-12-20T08:33:17+00:00"
 }
