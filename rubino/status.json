@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T09:41:32+00:00",
+  "updated_at": "2026-12-20T09:41:38+00:00",
   "events": [
-    {
-      "id": "progress:fc3e4c8929225b47abac3c4bd9ae6980:1:runflare_download:30",
-      "time": "2026-12-20T05:23:30+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 30%",
-      "job_id": "fc3e4c8929225b47abac3c4bd9ae6980",
-      "title": "اسکلتون بدراک؟!",
-      "stage": "runflare_download",
-      "percent": 30,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:fc3e4c8929225b47abac3c4bd9ae6980:1:runflare_download:34",
       "time": "2026-12-20T05:23:36+00:00",
@@ -1839,6 +1827,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "a7b55f4f4a7d589a987f0dcc0ffcacf3",
+      "time": "2026-12-20T09:41:38+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b27a29b8cd791f6976b7d77 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "هیچوقت یک پلیر هاردکور رو نکش!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/z_hFuNdsSDA.mp4",
+      "rubino_url": "https://rubika.ir/post/adHJKNhmIw",
+      "date": "2026-12-20T09:41:22+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=z_hFuNdsSDA",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b27a29b8cd791f6976b7d77",
+      "youtube_id": "z_hFuNdsSDA",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797763287,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b27a29b8cd791f6976b7d77",
+      "verification_method": "profile_feed",
+      "job_id": "d29251ddb4b95e50b0fa7befc11c7ab0"
     }
   ],
   "progress": {
