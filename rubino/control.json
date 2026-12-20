@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T11:53:57+00:00",
+  "updated_at": "2026-12-20T12:29:41+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -4381,6 +4381,25 @@
       "publish_mode": "post",
       "upload_date": "",
       "created_at": "2026-12-20T11:53:57+00:00"
+    },
+    {
+      "id": "2bc643588350533c93ea1cefe45413c0",
+      "attempt": 1,
+      "type": "upload_video",
+      "source": "youtube_channel",
+      "status": "queued",
+      "account_id": "cc200492f7",
+      "youtube_url": "https://www.youtube.com/watch?v=vm6AjnoHYAc",
+      "youtube_id": "vm6AjnoHYAc",
+      "title": "ماینکرفت برای بچه ها نیست💔#shorts",
+      "caption": "",
+      "channel_slug": "barbariio",
+      "channel_handle": "@Barbariio",
+      "quality": 1920,
+      "post_format": "Reels",
+      "publish_mode": "post",
+      "upload_date": "20261220",
+      "created_at": "2026-12-20T12:29:41+00:00"
     }
   ],
   "resume_token": "d42c1dbad6464646b4ff850e3ba585f2",
