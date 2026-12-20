@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T17:09:31+00:00",
+  "updated_at": "2026-12-20T17:09:37+00:00",
   "events": [
-    {
-      "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:runflare_download:16",
-      "time": "2026-12-20T12:50:09+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 16%",
-      "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
-      "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
-      "stage": "runflare_download",
-      "percent": 16,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:runflare_download:19",
       "time": "2026-12-20T12:50:15+00:00",
@@ -1838,6 +1826,18 @@
       "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
       "stage": "rubino_upload",
       "percent": 100,
+      "attempt": 2,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:bc9e9cd3d20e5f719d60f9bc8a137305:2:rubino_verify:0",
+      "time": "2026-12-20T17:09:37+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "bc9e9cd3d20e5f719d60f9bc8a137305",
+      "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
+      "stage": "rubino_verify",
+      "percent": 0,
       "attempt": 2,
       "retry_from": "runflare_download"
     }
@@ -4759,9 +4759,9 @@
     "bc9e9cd3d20e5f719d60f9bc8a137305": {
       "job_id": "bc9e9cd3d20e5f719d60f9bc8a137305",
       "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 2,
       "retry_from": "runflare_download",
       "stages": {
@@ -4779,9 +4779,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-20T17:09:30+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-20T17:09:37+00:00"
         }
       },
-      "updated_at": "2026-12-20T17:09:30+00:00"
+      "updated_at": "2026-12-20T17:09:37+00:00"
     }
   }
 }
