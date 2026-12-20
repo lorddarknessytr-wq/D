@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T16:04:59+00:00",
+  "updated_at": "2026-12-20T16:05:05+00:00",
   "events": [
-    {
-      "id": "progress:52c3c3b03213534a944632ec299965fd:1:runflare_download:57",
-      "time": "2026-12-20T11:46:50+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 57%",
-      "job_id": "52c3c3b03213534a944632ec299965fd",
-      "title": "هیچوقت ایکس ری نزن!",
-      "stage": "runflare_download",
-      "percent": 57,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:52c3c3b03213534a944632ec299965fd:1:runflare_download:62",
       "time": "2026-12-20T11:46:55+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "929ae79377cc5adcb7c71f4b7d4e1c0e",
+      "time": "2026-12-20T16:05:05+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b27fc6fe4aa8a2a9d6b82fd قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "فقط باید درو بسته نگه میداشتی!!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/f-WE2Uyo6G8.mp4",
+      "rubino_url": "https://rubika.ir/post/mWICqbRfpI",
+      "date": "2026-12-20T16:04:39+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=f-WE2Uyo6G8",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b27fc6fe4aa8a2a9d6b82fd",
+      "youtube_id": "f-WE2Uyo6G8",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797786284,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b27fc6fe4aa8a2a9d6b82fd",
+      "verification_method": "profile_feed",
+      "job_id": "62fc90bfd8ab5903b44fcd2410ad75a8"
     }
   ],
   "progress": {
