@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T08:35:39+00:00",
+  "updated_at": "2026-12-20T08:35:45+00:00",
   "events": [
-    {
-      "id": "63b5416bb34757c7936c5e2c5808eb0e",
-      "time": "2026-12-20T03:18:51+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2748e9544a892edf6b7fea قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "کار وریتی تمومه!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/cMmX_glXDRk.mp4",
-      "rubino_url": "https://rubika.ir/post/kgGpHwpJkg",
-      "date": "2026-12-20T03:18:37+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=cMmX_glXDRk",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b2748e9544a892edf6b7fea",
-      "youtube_id": "cMmX_glXDRk",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797740321,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b2748e9544a892edf6b7fea",
-      "verification_method": "profile_feed",
-      "job_id": "1e1f2ae7d0725094af6d5669804a2399"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797736721",
       "time": "2026-12-20T03:19:01+00:00",
@@ -1848,6 +1821,18 @@
       "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
       "stage": "runflare_download",
       "percent": 72,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:de2d9b0fed225a2fa00c816581624806:1:runflare_download:77",
+      "time": "2026-12-20T08:35:44+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 77%",
+      "job_id": "de2d9b0fed225a2fa00c816581624806",
+      "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
+      "stage": "runflare_download",
+      "percent": 77,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4770,18 +4755,18 @@
       "job_id": "de2d9b0fed225a2fa00c816581624806",
       "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
       "stage": "runflare_download",
-      "percent": 72,
-      "message": "دریافت فایل آماده از GitHub: 72%",
+      "percent": 77,
+      "message": "دریافت فایل آماده از GitHub: 77%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 72,
-          "message": "دریافت فایل آماده از GitHub: 72%",
-          "updated_at": "2026-12-20T08:35:39+00:00"
+          "percent": 77,
+          "message": "دریافت فایل آماده از GitHub: 77%",
+          "updated_at": "2026-12-20T08:35:44+00:00"
         }
       },
-      "updated_at": "2026-12-20T08:35:39+00:00"
+      "updated_at": "2026-12-20T08:35:44+00:00"
     }
   }
 }
