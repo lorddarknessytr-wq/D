@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T08:37:25+00:00",
+  "updated_at": "2026-12-20T08:37:34+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5348,7 +5348,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "de2d9b0fed225a2fa00c816581624806": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-20T08:34:04+00:00",
       "event_key": "de2d9b0fed225a2fa00c816581624806",
       "account_id": "de74cf61db",
@@ -5357,7 +5357,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=ywVQFQBNDgc",
       "final_caption": "اسکلتونا اصلا شوخی ندارن! 🤫\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T08:36:50+00:00",
+      "updated_at": "2026-12-20T08:37:34+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/ywVQFQBNDgc.mp4",
@@ -5406,7 +5406,13 @@
       "reservation_key": "topplayer_asli:ywVQFQBNDgc",
       "publish_response_at": "2026-12-20T08:37:08+00:00",
       "verification_last_check_epoch": 1797755845.4183142,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b2793b3e4aa8a2a9d6b8231",
+      "rubino_url": "https://rubika.ir/post/aPeyCxbaBu",
+      "verified_after_response": true,
+      "verified_at": "2026-12-20T08:37:34+00:00",
+      "verified_item_id": "6b2793b3e4aa8a2a9d6b8231",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -6564,6 +6570,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/tMXgKTAuCx",
       "verified_at": "2026-12-20T07:33:24+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:ywVQFQBNDgc": {
+      "job_id": "de2d9b0fed225a2fa00c816581624806",
+      "verified_item_id": "6b2793b3e4aa8a2a9d6b8231",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/aPeyCxbaBu",
+      "verified_at": "2026-12-20T08:37:34+00:00"
+    },
+    "topplayer_asli:ywVQFQBNDgc": {
+      "job_id": "de2d9b0fed225a2fa00c816581624806",
+      "verified_item_id": "6b2793b3e4aa8a2a9d6b8231",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/aPeyCxbaBu",
+      "verified_at": "2026-12-20T08:37:34+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -7758,8 +7779,12 @@
       "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
       "caption_hash": "ee3aa9799fb0d18d62a29917c1711a0f9195f2a153ca7d3fbf34f6267daa7903",
       "sha256": "f9d3b1f1342f1561d528ad350f8419912918c479fa992d25472bbd8766b0cd1b",
-      "status": "publishing",
-      "updated_at": "2026-12-20T08:36:50+00:00"
+      "status": "published",
+      "updated_at": "2026-12-20T08:37:34+00:00",
+      "verified_item_id": "6b2793b3e4aa8a2a9d6b8231",
+      "rubino_url": "https://rubika.ir/post/aPeyCxbaBu",
+      "publish_mode": "post",
+      "verified_at": "2026-12-20T08:37:34+00:00"
     }
   },
   "applied_recovery_actions": [
