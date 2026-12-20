@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T20:18:09+00:00",
+  "updated_at": "2026-12-20T20:18:14+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797775077",
-      "time": "2026-12-20T13:58:12+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-20 14:57 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797778677,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "67cc6ff29e0d4b28a71751e4425237de",
       "time": "2026-12-20T13:58:48+00:00",
@@ -1845,6 +1834,18 @@
       "title": "هیچوقت با دایمند های دارک چیزی نساز!",
       "stage": "runflare_download",
       "percent": 25,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b13418f10ed35713a28ea28f148ce605:1:runflare_download:33",
+      "time": "2026-12-20T20:18:14+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 33%",
+      "job_id": "b13418f10ed35713a28ea28f148ce605",
+      "title": "هیچوقت با دایمند های دارک چیزی نساز!",
+      "stage": "runflare_download",
+      "percent": 33,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4767,18 +4768,18 @@
       "job_id": "b13418f10ed35713a28ea28f148ce605",
       "title": "هیچوقت با دایمند های دارک چیزی نساز!",
       "stage": "runflare_download",
-      "percent": 25,
-      "message": "دریافت فایل آماده از GitHub: 25%",
+      "percent": 33,
+      "message": "دریافت فایل آماده از GitHub: 33%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 25,
-          "message": "دریافت فایل آماده از GitHub: 25%",
-          "updated_at": "2026-12-20T20:18:09+00:00"
+          "percent": 33,
+          "message": "دریافت فایل آماده از GitHub: 33%",
+          "updated_at": "2026-12-20T20:18:14+00:00"
         }
       },
-      "updated_at": "2026-12-20T20:18:09+00:00"
+      "updated_at": "2026-12-20T20:18:14+00:00"
     }
   }
 }
