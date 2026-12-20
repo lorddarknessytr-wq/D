@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T04:22:12+00:00",
+  "updated_at": "2026-12-20T04:22:25+00:00",
   "events": [
-    {
-      "id": "7fae5a33ba6d49d0be66f3a058200714",
-      "time": "2026-12-19T23:05:54+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-20 00:05 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797725103,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797725127",
       "time": "2026-12-20T00:05:28+00:00",
@@ -1839,6 +1826,18 @@
       "job_id": "7120d8bb6b4150acb2949e12d254ccb9",
       "title": "اسکلتون کیست؟!",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7120d8bb6b4150acb2949e12d254ccb9:1:complete:100",
+      "time": "2026-12-20T04:22:25+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "7120d8bb6b4150acb2949e12d254ccb9",
+      "title": "اسکلتون کیست؟!",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4613,9 +4612,9 @@
     "7120d8bb6b4150acb2949e12d254ccb9": {
       "job_id": "7120d8bb6b4150acb2949e12d254ccb9",
       "title": "اسکلتون کیست؟!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4638,9 +4637,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-20T04:22:12+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-20T04:22:25+00:00"
         }
       },
-      "updated_at": "2026-12-20T04:22:12+00:00"
+      "updated_at": "2026-12-20T04:22:25+00:00"
     }
   }
 }
