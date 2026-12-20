@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T03:15:38+00:00",
+  "updated_at": "2026-12-20T03:15:52+00:00",
   "events": [
-    {
-      "id": "4c80eac7524945b2855efa90e4c04530",
-      "time": "2026-12-19T20:59:30+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-19 21:58 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797717511,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797717526",
       "time": "2026-12-19T21:58:48+00:00",
@@ -1853,6 +1840,18 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:1e1f2ae7d0725094af6d5669804a2399:1:runflare_download:0",
+      "time": "2026-12-20T03:15:52+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "1e1f2ae7d0725094af6d5669804a2399",
+      "title": "کار وریتی تمومه!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -4583,6 +4582,23 @@
         }
       },
       "updated_at": "2026-12-20T02:15:27+00:00"
+    },
+    "1e1f2ae7d0725094af6d5669804a2399": {
+      "job_id": "1e1f2ae7d0725094af6d5669804a2399",
+      "title": "کار وریتی تمومه!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-20T03:15:52+00:00"
+        }
+      },
+      "updated_at": "2026-12-20T03:15:52+00:00"
     }
   }
 }
