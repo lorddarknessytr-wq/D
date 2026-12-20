@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T07:33:03+00:00",
+  "updated_at": "2026-12-20T07:33:09+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797736536",
-      "time": "2026-12-20T03:15:38+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:1e1f2ae7d0725094af6d5669804a2399:1:runflare_download:0",
       "time": "2026-12-20T03:15:52+00:00",
@@ -1839,6 +1831,18 @@
       "title": "یوتیوبرای هاردکور ماینکرفت 😭",
       "stage": "rubino_upload",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:30d1eab33002511da1b61292a61babb4:1:rubino_verify:0",
+      "time": "2026-12-20T07:33:09+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "30d1eab33002511da1b61292a61babb4",
+      "title": "یوتیوبرای هاردکور ماینکرفت 😭",
+      "stage": "rubino_verify",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4723,9 +4727,9 @@
     "30d1eab33002511da1b61292a61babb4": {
       "job_id": "30d1eab33002511da1b61292a61babb4",
       "title": "یوتیوبرای هاردکور ماینکرفت 😭",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4743,9 +4747,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-20T07:33:03+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-20T07:33:09+00:00"
         }
       },
-      "updated_at": "2026-12-20T07:33:03+00:00"
+      "updated_at": "2026-12-20T07:33:09+00:00"
     }
   }
 }
