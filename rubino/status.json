@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T01:11:08+00:00",
+  "updated_at": "2026-12-20T01:11:14+00:00",
   "events": [
-    {
-      "id": "progress:8f99c3ec040e586ea856afeb4b691a77:1:rubino_preflight:40",
-      "time": "2026-12-19T19:50:31+00:00",
-      "type": "progress",
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-      "job_id": "8f99c3ec040e586ea856afeb4b691a77",
-      "title": "هیچوقت به آرمور استند اعتماد نکن!",
-      "stage": "rubino_preflight",
-      "percent": 40,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8f99c3ec040e586ea856afeb4b691a77:1:rubino_preflight:100",
       "time": "2026-12-19T19:50:43+00:00",
@@ -1854,6 +1842,18 @@
       "title": "تو ماینکرفت به دوستاتون اعتماد کنید!",
       "stage": "rubino_upload",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:f785396ed84e5a97b6f6ff7d31ab0447:1:rubino_verify:0",
+      "time": "2026-12-20T01:11:13+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "f785396ed84e5a97b6f6ff7d31ab0447",
+      "title": "تو ماینکرفت به دوستاتون اعتماد کنید!",
+      "stage": "rubino_verify",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4516,9 +4516,9 @@
     "f785396ed84e5a97b6f6ff7d31ab0447": {
       "job_id": "f785396ed84e5a97b6f6ff7d31ab0447",
       "title": "تو ماینکرفت به دوستاتون اعتماد کنید!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4536,9 +4536,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-20T01:11:08+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-20T01:11:13+00:00"
         }
       },
-      "updated_at": "2026-12-20T01:11:08+00:00"
+      "updated_at": "2026-12-20T01:11:13+00:00"
     }
   }
 }
