@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T02:12:18+00:00",
+  "updated_at": "2026-12-20T02:12:23+00:00",
   "events": [
-    {
-      "id": "progress:e8102c5eddc852c380772252e0cc9216:1:runflare_download:0",
-      "time": "2026-12-19T20:52:35+00:00",
-      "type": "progress",
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-      "job_id": "e8102c5eddc852c380772252e0cc9216",
-      "title": "قوی ترین سلاح ماینکرفت پیدا شد؟!!",
-      "stage": "runflare_download",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e8102c5eddc852c380772252e0cc9216:1:runflare_download:5",
       "time": "2026-12-19T20:52:49+00:00",
@@ -1854,6 +1842,18 @@
       "title": "مرد + مرد = ؟",
       "stage": "runflare_download",
       "percent": 15,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2243f9e308af58d5b9f7262adf179234:1:runflare_download:20",
+      "time": "2026-12-20T02:12:23+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 20%",
+      "job_id": "2243f9e308af58d5b9f7262adf179234",
+      "title": "مرد + مرد = ؟",
+      "stage": "runflare_download",
+      "percent": 20,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4554,18 +4554,18 @@
       "job_id": "2243f9e308af58d5b9f7262adf179234",
       "title": "مرد + مرد = ؟",
       "stage": "runflare_download",
-      "percent": 15,
-      "message": "دریافت فایل آماده از GitHub: 15%",
+      "percent": 20,
+      "message": "دریافت فایل آماده از GitHub: 20%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 15,
-          "message": "دریافت فایل آماده از GitHub: 15%",
-          "updated_at": "2026-12-20T02:12:18+00:00"
+          "percent": 20,
+          "message": "دریافت فایل آماده از GitHub: 20%",
+          "updated_at": "2026-12-20T02:12:23+00:00"
         }
       },
-      "updated_at": "2026-12-20T02:12:18+00:00"
+      "updated_at": "2026-12-20T02:12:23+00:00"
     }
   }
 }
