@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T06:30:07+00:00",
+  "updated_at": "2026-12-20T06:30:16+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5223,7 +5223,6 @@
       "sha256": "f6ed3c4be1eff0bf0c8d6b352acefde31124684310b5109f45658efd71ae8e35",
       "size_bytes": 11805114,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "هیچوقت بچه زامبی رو دست کم نگیر!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -5270,7 +5269,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-20T06:30:07+00:00",
       "verified_item_id": "6b2775d3e4aa8a2a9d6b8166",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "3cd9812b8c755f11b0e81629f033827f",
+      "completion_notified": false
     }
   },
   "channels": {},
