@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T17:10:28+00:00",
+  "updated_at": "2026-12-20T17:11:04+00:00",
   "events": [
-    {
-      "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:runflare_download:36",
-      "time": "2026-12-20T12:50:42+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 36%",
-      "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
-      "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
-      "stage": "runflare_download",
-      "percent": 36,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:runflare_download:39",
       "time": "2026-12-20T12:50:48+00:00",
@@ -1854,6 +1842,19 @@
       "pause_until": 1797790211,
       "window_seconds": 3600,
       "window_limit": 1
+    },
+    {
+      "id": "873e925845f444788232eaad9386b7b4",
+      "time": "2026-12-20T17:11:04+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-20 18:10 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797790211,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 3600
     }
   ],
   "progress": {
