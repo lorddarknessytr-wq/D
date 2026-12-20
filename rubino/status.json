@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T04:22:30+00:00",
+  "updated_at": "2026-12-20T04:22:35+00:00",
   "events": [
-    {
-      "id": "progress:2ceb6578692855adb91a8d670bb1ac3b:1:runflare_download:0",
-      "time": "2026-12-20T00:05:43+00:00",
-      "type": "progress",
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-      "job_id": "2ceb6578692855adb91a8d670bb1ac3b",
-      "title": "هیچوقت قدرت اسکلتون رو دست کم نگیر!",
-      "stage": "runflare_download",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2ceb6578692855adb91a8d670bb1ac3b:1:runflare_download:5",
       "time": "2026-12-20T00:05:51+00:00",
@@ -1860,6 +1848,17 @@
       "verified_item_id": "6b2757d545fc5c59f26b7e33",
       "verification_method": "profile_feed",
       "job_id": "7120d8bb6b4150acb2949e12d254ccb9"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797740540",
+      "time": "2026-12-20T04:22:35+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-20 05:22 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797744140,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
