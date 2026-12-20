@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T17:09:46+00:00",
+  "updated_at": "2026-12-20T17:09:56+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5916,7 +5916,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "bc9e9cd3d20e5f719d60f9bc8a137305": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-20T17:05:11+00:00",
       "event_key": "bc9e9cd3d20e5f719d60f9bc8a137305",
       "account_id": "de74cf61db",
@@ -5925,7 +5925,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=Zud73VO0WWY",
       "final_caption": "قانون اول: هیچوقت با دارک شوخی نکن!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T17:09:06+00:00",
+      "updated_at": "2026-12-20T17:09:56+00:00",
       "runflare_attempts": 2,
       "retry_stage": "rubino_preflight",
       "retry_after": 1797786415,
@@ -5976,7 +5976,13 @@
       "reservation_key": "topplayer_asli:Zud73VO0WWY",
       "publish_response_at": "2026-12-20T17:09:24+00:00",
       "verification_last_check_epoch": 1797786586.8641093,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b280bc2e4aa8a2a9d6b830c",
+      "rubino_url": "https://rubika.ir/post/BpvuNECfsE",
+      "verified_after_response": true,
+      "verified_at": "2026-12-20T17:09:56+00:00",
+      "verified_item_id": "6b280bc2e4aa8a2a9d6b830c",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -7254,6 +7260,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/mWICqbRfpI",
       "verified_at": "2026-12-20T16:04:28+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:Zud73VO0WWY": {
+      "job_id": "bc9e9cd3d20e5f719d60f9bc8a137305",
+      "verified_item_id": "6b280bc2e4aa8a2a9d6b830c",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/BpvuNECfsE",
+      "verified_at": "2026-12-20T17:09:56+00:00"
+    },
+    "topplayer_asli:Zud73VO0WWY": {
+      "job_id": "bc9e9cd3d20e5f719d60f9bc8a137305",
+      "verified_item_id": "6b280bc2e4aa8a2a9d6b830c",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/BpvuNECfsE",
+      "verified_at": "2026-12-20T17:09:56+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -8568,8 +8589,12 @@
       "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
       "caption_hash": "f2570d9059b37ad3d71a1ec332cb4a700d4de158bc43aa75461196b901af6f46",
       "sha256": "d1c0379a7ddb75bf5f636192281e49c490a32d2c296cd8041b6e500358a48b6b",
-      "status": "publishing",
-      "updated_at": "2026-12-20T17:09:06+00:00"
+      "status": "published",
+      "updated_at": "2026-12-20T17:09:56+00:00",
+      "verified_item_id": "6b280bc2e4aa8a2a9d6b830c",
+      "rubino_url": "https://rubika.ir/post/BpvuNECfsE",
+      "publish_mode": "post",
+      "verified_at": "2026-12-20T17:09:56+00:00"
     }
   },
   "applied_recovery_actions": [
