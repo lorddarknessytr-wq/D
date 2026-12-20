@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T03:16:57+00:00",
+  "updated_at": "2026-12-20T03:17:02+00:00",
   "events": [
-    {
-      "id": "progress:e2b8e1aa3ea95d28ba3397b32d22034e:1:runflare_download:60",
-      "time": "2026-12-19T22:00:07+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 60%",
-      "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e",
-      "title": "مگس = باهوش ترین موجود جهان",
-      "stage": "runflare_download",
-      "percent": 60,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e2b8e1aa3ea95d28ba3397b32d22034e:1:runflare_download:65",
       "time": "2026-12-19T22:00:12+00:00",
@@ -1854,6 +1842,18 @@
       "title": "کار وریتی تمومه!",
       "stage": "runflare_download",
       "percent": 79,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:1e1f2ae7d0725094af6d5669804a2399:1:runflare_download:86",
+      "time": "2026-12-20T03:17:02+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 86%",
+      "job_id": "1e1f2ae7d0725094af6d5669804a2399",
+      "title": "کار وریتی تمومه!",
+      "stage": "runflare_download",
+      "percent": 86,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4591,18 +4591,18 @@
       "job_id": "1e1f2ae7d0725094af6d5669804a2399",
       "title": "کار وریتی تمومه!",
       "stage": "runflare_download",
-      "percent": 79,
-      "message": "دریافت فایل آماده از GitHub: 79%",
+      "percent": 86,
+      "message": "دریافت فایل آماده از GitHub: 86%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 79,
-          "message": "دریافت فایل آماده از GitHub: 79%",
-          "updated_at": "2026-12-20T03:16:56+00:00"
+          "percent": 86,
+          "message": "دریافت فایل آماده از GitHub: 86%",
+          "updated_at": "2026-12-20T03:17:02+00:00"
         }
       },
-      "updated_at": "2026-12-20T03:16:56+00:00"
+      "updated_at": "2026-12-20T03:17:02+00:00"
     }
   }
 }
