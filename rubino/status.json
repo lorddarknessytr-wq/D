@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T04:20:50+00:00",
+  "updated_at": "2026-12-20T04:21:00+00:00",
   "events": [
-    {
-      "id": "progress:de1efe06ed1850ec81e41f85439bc8aa:1:rubino_upload:0",
-      "time": "2026-12-19T23:04:14+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "de1efe06ed1850ec81e41f85439bc8aa",
-      "title": "مگس فکر میکرد خونه دارکو خراب کرده!",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:de1efe06ed1850ec81e41f85439bc8aa:1:rubino_upload:100",
       "time": "2026-12-19T23:04:29+00:00",
@@ -1854,6 +1842,18 @@
       "title": "اسکلتون کیست؟!",
       "stage": "runflare_download",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7120d8bb6b4150acb2949e12d254ccb9:1:rubino_preflight:0",
+      "time": "2026-12-20T04:21:00+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "7120d8bb6b4150acb2949e12d254ccb9",
+      "title": "اسکلتون کیست؟!",
+      "stage": "rubino_preflight",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4627,9 +4627,9 @@
     "7120d8bb6b4150acb2949e12d254ccb9": {
       "job_id": "7120d8bb6b4150acb2949e12d254ccb9",
       "title": "اسکلتون کیست؟!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4637,9 +4637,14 @@
           "percent": 100,
           "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
           "updated_at": "2026-12-20T04:20:50+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-20T04:21:00+00:00"
         }
       },
-      "updated_at": "2026-12-20T04:20:50+00:00"
+      "updated_at": "2026-12-20T04:21:00+00:00"
     }
   }
 }
