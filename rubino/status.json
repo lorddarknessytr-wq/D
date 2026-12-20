@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T16:01:13+00:00",
+  "updated_at": "2026-12-20T16:01:28+00:00",
   "events": [
-    {
-      "id": "progress:2d23062f441a5ae68fbd12aefd575d4d:1:runflare_download:84",
-      "time": "2026-12-20T10:43:35+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 84%",
-      "job_id": "2d23062f441a5ae68fbd12aefd575d4d",
-      "title": "هیچوقت کلنگ چوبیتو ننداز دور!",
-      "stage": "runflare_download",
-      "percent": 84,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2d23062f441a5ae68fbd12aefd575d4d:1:runflare_download:89",
       "time": "2026-12-20T10:43:41+00:00",
@@ -1856,46 +1844,21 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:62fc90bfd8ab5903b44fcd2410ad75a8:1:runflare_download:0",
+      "time": "2026-12-20T16:01:28+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "62fc90bfd8ab5903b44fcd2410ad75a8",
+      "title": "فقط باید درو بسته نگه میداشتی!!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "eb595620d6165c15b75c887f37f90f7b": {
-      "job_id": "eb595620d6165c15b75c887f37f90f7b",
-      "title": "هیچکس وارد خونه مگس نمیشه!",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 100,
-          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-          "updated_at": "2026-12-16T00:12:31+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-16T00:12:59+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-16T00:13:32+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-16T00:13:54+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-16T00:14:05+00:00"
-        }
-      },
-      "updated_at": "2026-12-16T00:14:05+00:00"
-    },
     "8c915688aa0a5c78935b84c19c3872ce": {
       "job_id": "8c915688aa0a5c78935b84c19c3872ce",
       "title": "بیس مخفی مگس!",
@@ -4808,6 +4771,23 @@
         }
       },
       "updated_at": "2026-12-20T15:01:12+00:00"
+    },
+    "62fc90bfd8ab5903b44fcd2410ad75a8": {
+      "job_id": "62fc90bfd8ab5903b44fcd2410ad75a8",
+      "title": "فقط باید درو بسته نگه میداشتی!!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-20T16:01:28+00:00"
+        }
+      },
+      "updated_at": "2026-12-20T16:01:28+00:00"
     }
   }
 }
