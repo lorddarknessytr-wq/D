@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T09:38:49+00:00",
+  "updated_at": "2026-12-20T09:38:54+00:00",
   "events": [
-    {
-      "id": "progress:7120d8bb6b4150acb2949e12d254ccb9:1:runflare_download:100",
-      "time": "2026-12-20T04:20:50+00:00",
-      "type": "progress",
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-      "job_id": "7120d8bb6b4150acb2949e12d254ccb9",
-      "title": "اسکلتون کیست؟!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7120d8bb6b4150acb2949e12d254ccb9:1:rubino_preflight:0",
       "time": "2026-12-20T04:21:00+00:00",
@@ -1848,6 +1836,18 @@
       "title": "هیچوقت یک پلیر هاردکور رو نکش!",
       "stage": "runflare_download",
       "percent": 22,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:d29251ddb4b95e50b0fa7befc11c7ab0:1:runflare_download:29",
+      "time": "2026-12-20T09:38:54+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 29%",
+      "job_id": "d29251ddb4b95e50b0fa7befc11c7ab0",
+      "title": "هیچوقت یک پلیر هاردکور رو نکش!",
+      "stage": "runflare_download",
+      "percent": 29,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4770,18 +4770,18 @@
       "job_id": "d29251ddb4b95e50b0fa7befc11c7ab0",
       "title": "هیچوقت یک پلیر هاردکور رو نکش!",
       "stage": "runflare_download",
-      "percent": 22,
-      "message": "دریافت فایل آماده از GitHub: 22%",
+      "percent": 29,
+      "message": "دریافت فایل آماده از GitHub: 29%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 22,
-          "message": "دریافت فایل آماده از GitHub: 22%",
-          "updated_at": "2026-12-20T09:38:49+00:00"
+          "percent": 29,
+          "message": "دریافت فایل آماده از GitHub: 29%",
+          "updated_at": "2026-12-20T09:38:54+00:00"
         }
       },
-      "updated_at": "2026-12-20T09:38:49+00:00"
+      "updated_at": "2026-12-20T09:38:54+00:00"
     }
   }
 }
