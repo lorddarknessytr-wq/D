@@ -11,7 +11,7 @@
       "seed_upload_timestamp_video_id": "HI5sw_MYh1o",
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797767299,
+      "last_successful_scan": 1797767301,
       "startup_scan_boot_id": "299e3404041a4657883adaebbcd8358b",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1133,17 +1133,24 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     },
     "cc200492f7:UC5Mh7pyEugsGMEXvtz2cMCw": {
-      "last_video_id": "g6H8nrYh2Q4",
+      "last_video_id": "SSkXNPKKcGY",
       "seed_video_id": "GX77Pgq3YPI",
-      "last_scan": 1797767297,
+      "last_scan": 1797767632,
       "warned_seed_missing": false,
-      "pending_videos": [],
+      "pending_videos": [
+        {
+          "id": "SSkXNPKKcGY",
+          "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅#shorts",
+          "upload_date": "",
+          "timestamp": null
+        }
+      ],
       "seed_upload_timestamp": 1797335101,
       "seed_upload_timestamp_video_id": "GX77Pgq3YPI",
       "last_video_timestamp": 1797335101,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797767297,
+      "last_successful_scan": 1797767632,
       "startup_scan_boot_id": "299e3404041a4657883adaebbcd8358b",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1184,5 +1191,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-20T11:48:19+00:00"
+  "updated_at": "2026-12-20T11:53:56+00:00"
 }
