@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T10:43:41+00:00",
+  "updated_at": "2026-12-20T10:43:46+00:00",
   "events": [
-    {
-      "id": "progress:fc3e4c8929225b47abac3c4bd9ae6980:1:rubino_upload:0",
-      "time": "2026-12-20T05:26:12+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "fc3e4c8929225b47abac3c4bd9ae6980",
-      "title": "اسکلتون بدراک؟!",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:fc3e4c8929225b47abac3c4bd9ae6980:1:rubino_upload:100",
       "time": "2026-12-20T05:26:30+00:00",
@@ -1848,6 +1836,18 @@
       "title": "هیچوقت کلنگ چوبیتو ننداز دور!",
       "stage": "runflare_download",
       "percent": 89,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2d23062f441a5ae68fbd12aefd575d4d:1:runflare_download:94",
+      "time": "2026-12-20T10:43:46+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 94%",
+      "job_id": "2d23062f441a5ae68fbd12aefd575d4d",
+      "title": "هیچوقت کلنگ چوبیتو ننداز دور!",
+      "stage": "runflare_download",
+      "percent": 94,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4770,18 +4770,18 @@
       "job_id": "2d23062f441a5ae68fbd12aefd575d4d",
       "title": "هیچوقت کلنگ چوبیتو ننداز دور!",
       "stage": "runflare_download",
-      "percent": 89,
-      "message": "دریافت فایل آماده از GitHub: 89%",
+      "percent": 94,
+      "message": "دریافت فایل آماده از GitHub: 94%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 89,
-          "message": "دریافت فایل آماده از GitHub: 89%",
-          "updated_at": "2026-12-20T10:43:41+00:00"
+          "percent": 94,
+          "message": "دریافت فایل آماده از GitHub: 94%",
+          "updated_at": "2026-12-20T10:43:46+00:00"
         }
       },
-      "updated_at": "2026-12-20T10:43:41+00:00"
+      "updated_at": "2026-12-20T10:43:46+00:00"
     }
   }
 }
