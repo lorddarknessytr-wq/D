@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T19:13:44+00:00",
+  "updated_at": "2026-12-20T19:15:31+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6070,7 +6070,14 @@
       "final_caption": "گربه واقعی در مقابل گربه ماینکرفت\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-20T19:13:44+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/2Hwb7QaG2k8.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/2Hwb7QaG2k8.mp4",
+      "sha256": "a7e7394560033f3b4646e0b172bed8b285abfe7cd096754ca20de2c0e25316c5",
+      "size_bytes": 15480114,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
