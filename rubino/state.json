@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T20:17:37+00:00",
+  "updated_at": "2026-12-20T20:17:42+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6129,6 +6129,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "b13418f10ed35713a28ea28f148ce605": {
+      "status": "downloading",
+      "created_at": "2026-12-20T20:17:41+00:00",
+      "event_key": "b13418f10ed35713a28ea28f148ce605",
+      "account_id": "de74cf61db",
+      "youtube_id": "rBBiVAxlMY8",
+      "title": "هیچوقت با دایمند های دارک چیزی نساز!",
+      "youtube_url": "https://www.youtube.com/watch?v=rBBiVAxlMY8",
+      "final_caption": "هیچوقت با دایمند های دارک چیزی نساز!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-20T20:17:42+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
