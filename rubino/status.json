@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T08:37:19+00:00",
+  "updated_at": "2026-12-20T08:37:31+00:00",
   "events": [
-    {
-      "id": "progress:7120d8bb6b4150acb2949e12d254ccb9:1:runflare_download:48",
-      "time": "2026-12-20T04:19:51+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 48%",
-      "job_id": "7120d8bb6b4150acb2949e12d254ccb9",
-      "title": "اسکلتون کیست؟!",
-      "stage": "runflare_download",
-      "percent": 48,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7120d8bb6b4150acb2949e12d254ccb9:1:runflare_download:54",
       "time": "2026-12-20T04:19:56+00:00",
@@ -1837,6 +1825,18 @@
       "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
       "stage": "rubino_verify",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:de2d9b0fed225a2fa00c816581624806:1:rubino_verify:22",
+      "time": "2026-12-20T08:37:30+00:00",
+      "type": "progress",
+      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+      "job_id": "de2d9b0fed225a2fa00c816581624806",
+      "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
+      "stage": "rubino_verify",
+      "percent": 22,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4759,8 +4759,8 @@
       "job_id": "de2d9b0fed225a2fa00c816581624806",
       "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
       "stage": "rubino_verify",
-      "percent": 0,
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "percent": 22,
+      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4780,12 +4780,12 @@
           "updated_at": "2026-12-20T08:37:13+00:00"
         },
         "rubino_verify": {
-          "percent": 0,
-          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-          "updated_at": "2026-12-20T08:37:19+00:00"
+          "percent": 22,
+          "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+          "updated_at": "2026-12-20T08:37:30+00:00"
         }
       },
-      "updated_at": "2026-12-20T08:37:19+00:00"
+      "updated_at": "2026-12-20T08:37:30+00:00"
     }
   }
 }
