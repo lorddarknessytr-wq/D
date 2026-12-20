@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T20:21:06+00:00",
+  "updated_at": "2026-12-20T20:21:11+00:00",
   "events": [
-    {
-      "id": "progress:45f79715dbe5512eadf702bb62172e18:1:rubino_verify:100",
-      "time": "2026-12-20T15:00:58+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "45f79715dbe5512eadf702bb62172e18",
-      "title": "دارک از تورچی هم منتفره!",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:45f79715dbe5512eadf702bb62172e18:1:complete:100",
       "time": "2026-12-20T15:01:12+00:00",
@@ -1866,6 +1854,17 @@
       "verified_item_id": "6b283875e4aa8a2a9d6b831d",
       "verification_method": "profile_feed",
       "job_id": "b13418f10ed35713a28ea28f148ce605"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797798054",
+      "time": "2026-12-20T20:21:11+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-20 21:20 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797801654,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
