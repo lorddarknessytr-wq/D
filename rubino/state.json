@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T07:30:43+00:00",
+  "updated_at": "2026-12-20T07:32:12+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5287,7 +5287,14 @@
       "final_caption": "یوتیوبرای هاردکور ماینکرفت 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-20T07:30:43+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/o72i5SOFMHE.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/o72i5SOFMHE.mp4",
+      "sha256": "f4565bb71b30555ae3ff821d11c6acd31d4af7f17d1f9a06a167951711a39020",
+      "size_bytes": 13031367,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
