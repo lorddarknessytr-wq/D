@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T16:02:44+00:00",
+  "updated_at": "2026-12-20T16:02:49+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797763527",
-      "time": "2026-12-20T10:45:43+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-20 11:45 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797767127,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "6fa07b4eaad54fc38a1d044979de5a35",
       "time": "2026-12-20T10:46:19+00:00",
@@ -1839,6 +1828,18 @@
       "title": "فقط باید درو بسته نگه میداشتی!!",
       "stage": "runflare_download",
       "percent": 77,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:62fc90bfd8ab5903b44fcd2410ad75a8:1:runflare_download:83",
+      "time": "2026-12-20T16:02:49+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 83%",
+      "job_id": "62fc90bfd8ab5903b44fcd2410ad75a8",
+      "title": "فقط باید درو بسته نگه میداشتی!!",
+      "stage": "runflare_download",
+      "percent": 83,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4761,18 +4762,18 @@
       "job_id": "62fc90bfd8ab5903b44fcd2410ad75a8",
       "title": "فقط باید درو بسته نگه میداشتی!!",
       "stage": "runflare_download",
-      "percent": 77,
-      "message": "دریافت فایل آماده از GitHub: 77%",
+      "percent": 83,
+      "message": "دریافت فایل آماده از GitHub: 83%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 77,
-          "message": "دریافت فایل آماده از GitHub: 77%",
-          "updated_at": "2026-12-20T16:02:44+00:00"
+          "percent": 83,
+          "message": "دریافت فایل آماده از GitHub: 83%",
+          "updated_at": "2026-12-20T16:02:49+00:00"
         }
       },
-      "updated_at": "2026-12-20T16:02:44+00:00"
+      "updated_at": "2026-12-20T16:02:49+00:00"
     }
   }
 }
