@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T17:06:31+00:00",
+  "updated_at": "2026-12-20T17:07:06+00:00",
   "events": [
-    {
-      "id": "progress:52c3c3b03213534a944632ec299965fd:1:runflare_download:88",
-      "time": "2026-12-20T11:47:22+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 88%",
-      "job_id": "52c3c3b03213534a944632ec299965fd",
-      "title": "هیچوقت ایکس ری نزن!",
-      "stage": "runflare_download",
-      "percent": 88,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:52c3c3b03213534a944632ec299965fd:1:runflare_download:94",
       "time": "2026-12-20T11:47:27+00:00",
@@ -1851,6 +1839,18 @@
       "type": "warning",
       "message": "دریافت فایل آماده موقتاً ناموفق بود؛ تلاش بعدی حدود 30 ثانیه دیگر انجام می‌شود (1/3): URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)>",
       "job_id": "bc9e9cd3d20e5f719d60f9bc8a137305"
+    },
+    {
+      "id": "progress:bc9e9cd3d20e5f719d60f9bc8a137305:2:runflare_download:0",
+      "time": "2026-12-20T17:07:06+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "bc9e9cd3d20e5f719d60f9bc8a137305",
+      "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 2,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -4773,16 +4773,16 @@
       "stage": "runflare_download",
       "percent": 0,
       "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-      "attempt": 1,
+      "attempt": 2,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
           "percent": 0,
           "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-20T17:05:21+00:00"
+          "updated_at": "2026-12-20T17:07:06+00:00"
         }
       },
-      "updated_at": "2026-12-20T17:05:21+00:00"
+      "updated_at": "2026-12-20T17:07:06+00:00"
     }
   }
 }
