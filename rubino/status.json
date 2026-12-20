@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T10:41:51+00:00",
+  "updated_at": "2026-12-20T10:42:06+00:00",
   "events": [
-    {
-      "id": "progress:fc3e4c8929225b47abac3c4bd9ae6980:1:runflare_download:47",
-      "time": "2026-12-20T05:23:52+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 47%",
-      "job_id": "fc3e4c8929225b47abac3c4bd9ae6980",
-      "title": "اسکلتون بدراک؟!",
-      "stage": "runflare_download",
-      "percent": 47,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:fc3e4c8929225b47abac3c4bd9ae6980:1:runflare_download:51",
       "time": "2026-12-20T05:23:57+00:00",
@@ -1850,46 +1838,21 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:2d23062f441a5ae68fbd12aefd575d4d:1:runflare_download:0",
+      "time": "2026-12-20T10:42:06+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "2d23062f441a5ae68fbd12aefd575d4d",
+      "title": "هیچوقت کلنگ چوبیتو ننداز دور!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "e93a2a5d9110597fbd20d373c43c822d": {
-      "job_id": "e93a2a5d9110597fbd20d373c43c822d",
-      "title": "چه عددی بدست اوردی؟ 😂",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 100,
-          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-          "updated_at": "2026-12-15T22:18:21+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-15T22:18:47+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-15T22:19:08+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-15T22:19:28+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-15T22:19:38+00:00"
-        }
-      },
-      "updated_at": "2026-12-15T22:19:38+00:00"
-    },
     "e574ccb6493652c086a3d73e5427eb45": {
       "job_id": "e574ccb6493652c086a3d73e5427eb45",
       "title": "بهترین اینچنت ماینکرفت!",
@@ -4802,6 +4765,23 @@
         }
       },
       "updated_at": "2026-12-20T09:41:32+00:00"
+    },
+    "2d23062f441a5ae68fbd12aefd575d4d": {
+      "job_id": "2d23062f441a5ae68fbd12aefd575d4d",
+      "title": "هیچوقت کلنگ چوبیتو ننداز دور!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-20T10:42:06+00:00"
+        }
+      },
+      "updated_at": "2026-12-20T10:42:06+00:00"
     }
   }
 }
