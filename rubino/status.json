@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T20:19:01+00:00",
+  "updated_at": "2026-12-20T20:19:07+00:00",
   "events": [
-    {
-      "id": "progress:45f79715dbe5512eadf702bb62172e18:1:runflare_download:82",
-      "time": "2026-12-20T14:59:03+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 82%",
-      "job_id": "45f79715dbe5512eadf702bb62172e18",
-      "title": "دارک از تورچی هم منتفره!",
-      "stage": "runflare_download",
-      "percent": 82,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:45f79715dbe5512eadf702bb62172e18:1:runflare_download:96",
       "time": "2026-12-20T14:59:08+00:00",
@@ -1849,6 +1837,18 @@
       "title": "هیچوقت با دایمند های دارک چیزی نساز!",
       "stage": "runflare_download",
       "percent": 99,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b13418f10ed35713a28ea28f148ce605:1:runflare_download:100",
+      "time": "2026-12-20T20:19:07+00:00",
+      "type": "progress",
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "job_id": "b13418f10ed35713a28ea28f148ce605",
+      "title": "هیچوقت با دایمند های دارک چیزی نساز!",
+      "stage": "runflare_download",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4771,18 +4771,18 @@
       "job_id": "b13418f10ed35713a28ea28f148ce605",
       "title": "هیچوقت با دایمند های دارک چیزی نساز!",
       "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "percent": 100,
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-20T20:19:01+00:00"
+          "percent": 100,
+          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+          "updated_at": "2026-12-20T20:19:07+00:00"
         }
       },
-      "updated_at": "2026-12-20T20:19:01+00:00"
+      "updated_at": "2026-12-20T20:19:07+00:00"
     }
   }
 }
