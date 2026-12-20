@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T22:27:54+00:00",
+  "updated_at": "2026-12-20T22:28:03+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6290,7 +6290,6 @@
       "sha256": "c712bb515e4532041459774add4690bbfc027c169f62c61104a30d3ca939d74a",
       "size_bytes": 18157628,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "هیچوقت وارد خونه دارک نشید!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -6337,7 +6336,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-20T22:27:54+00:00",
       "verified_item_id": "6b285645e4aa8a2a9d6b8336",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "1274e2e32a8f51f7a108727ae3ddd5cb",
+      "completion_notified": false
     }
   },
   "channels": {},
