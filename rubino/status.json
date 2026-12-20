@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T01:11:49+00:00",
+  "updated_at": "2026-12-20T01:11:54+00:00",
   "events": [
-    {
-      "id": "progress:8f99c3ec040e586ea856afeb4b691a77:1:rubino_verify:0",
-      "time": "2026-12-19T19:51:27+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "8f99c3ec040e586ea856afeb4b691a77",
-      "title": "هیچوقت به آرمور استند اعتماد نکن!",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8f99c3ec040e586ea856afeb4b691a77:1:rubino_verify:22",
       "time": "2026-12-19T19:51:48+00:00",
@@ -1856,6 +1844,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "aa84fb63d4a055b09c1370a0b2bc6454",
+      "time": "2026-12-20T01:11:54+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b272b26c9bc314c856b7d42 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "تو ماینکرفت به دوستاتون اعتماد کنید!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/9DmGMn8YkV8.mp4",
+      "rubino_url": "https://rubika.ir/post/hjDSvnhuyC",
+      "date": "2026-12-20T01:11:39+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=9DmGMn8YkV8",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b272b26c9bc314c856b7d42",
+      "youtube_id": "9DmGMn8YkV8",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797732703,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b272b26c9bc314c856b7d42",
+      "verification_method": "profile_feed",
+      "job_id": "f785396ed84e5a97b6f6ff7d31ab0447"
     }
   ],
   "progress": {
