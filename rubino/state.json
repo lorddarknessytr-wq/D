@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T07:32:12+00:00",
+  "updated_at": "2026-12-20T07:32:43+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5277,7 +5277,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "30d1eab33002511da1b61292a61babb4": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-20T07:30:40+00:00",
       "event_key": "30d1eab33002511da1b61292a61babb4",
       "account_id": "de74cf61db",
@@ -5286,7 +5286,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=o72i5SOFMHE",
       "final_caption": "یوتیوبرای هاردکور ماینکرفت 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T07:30:43+00:00",
+      "updated_at": "2026-12-20T07:32:43+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/o72i5SOFMHE.mp4",
@@ -5294,7 +5294,45 @@
       "sha256": "f4565bb71b30555ae3ff821d11c6acd31d4af7f17d1f9a06a167951711a39020",
       "size_bytes": 13031367,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "یوتیوبرای هاردکور ماینکرفت 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b258ef5544a892edf6b7f0c",
+        "6b25ed64e4aa8a2a9d6b7f5c",
+        "6b25fc5c1f9d36818b6b7dc7",
+        "6b260bb51f9d36818b6b7dd4",
+        "6b261ac0e4aa8a2a9d6b7f6e",
+        "6b2629aee4aa8a2a9d6b7fac",
+        "6b26387fe4aa8a2a9d6b7ff2",
+        "6b26474645fc5c59f26b7de2",
+        "6b269451544a892edf6b7fb4",
+        "6b26a36a544a892edf6b7fbf",
+        "6b26b2a845fc5c59f26b7df6",
+        "6b26c1d2e4aa8a2a9d6b811c",
+        "6b26d10945fc5c59f26b7e0e",
+        "6b26e02e1f9d36818b6b7e2b",
+        "6b26efb345fc5c59f26b7e19",
+        "6b26fec7e4aa8a2a9d6b813e",
+        "6b270d7745fc5c59f26b7e27",
+        "6b271c6e544a892edf6b7fd3",
+        "6b272b26c9bc314c856b7d42",
+        "6b273a10544a892edf6b7fde",
+        "6b2748e9544a892edf6b7fea",
+        "6b2757d545fc5c59f26b7e33",
+        "6b276700e4aa8a2a9d6b8157",
+        "6b2775d3e4aa8a2a9d6b8166"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-20T07:32:43+00:00",
+      "publish_started_epoch": 1797751963.1005445,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-20T07:32:43+00:00",
+      "reservation_key": "topplayer_asli:o72i5SOFMHE"
     }
   },
   "channels": {},
@@ -7607,6 +7645,17 @@
       "rubino_url": "https://rubika.ir/post/OyjyqFwUdv",
       "publish_mode": "post",
       "verified_at": "2026-12-20T06:30:07+00:00"
+    },
+    "topplayer_asli:o72i5SOFMHE": {
+      "job_id": "30d1eab33002511da1b61292a61babb4",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "o72i5SOFMHE",
+      "title": "یوتیوبرای هاردکور ماینکرفت 😭",
+      "caption_hash": "1ac9c03d5fd6f4cea562c087675473759b83cc72ac90613a35271c25b5a10dd8",
+      "sha256": "f4565bb71b30555ae3ff821d11c6acd31d4af7f17d1f9a06a167951711a39020",
+      "status": "publishing",
+      "updated_at": "2026-12-20T07:32:43+00:00"
     }
   },
   "applied_recovery_actions": [
