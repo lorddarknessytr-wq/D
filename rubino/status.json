@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T00:07:22+00:00",
+  "updated_at": "2026-12-20T00:07:27+00:00",
   "events": [
-    {
-      "id": "progress:991adb7559f65aa4bfd60d0c879a81f9:1:runflare_download:94",
-      "time": "2026-12-19T18:45:11+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 94%",
-      "job_id": "991adb7559f65aa4bfd60d0c879a81f9",
-      "title": "کی سریعتر ی خونه میسازه؟!",
-      "stage": "runflare_download",
-      "percent": 94,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:991adb7559f65aa4bfd60d0c879a81f9:1:runflare_download:98",
       "time": "2026-12-19T18:45:19+00:00",
@@ -1854,6 +1842,18 @@
       "title": "هیچوقت قدرت اسکلتون رو دست کم نگیر!",
       "stage": "runflare_download",
       "percent": 99,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2ceb6578692855adb91a8d670bb1ac3b:1:runflare_download:100",
+      "time": "2026-12-20T00:07:27+00:00",
+      "type": "progress",
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "job_id": "2ceb6578692855adb91a8d670bb1ac3b",
+      "title": "هیچوقت قدرت اسکلتون رو دست کم نگیر!",
+      "stage": "runflare_download",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4480,18 +4480,18 @@
       "job_id": "2ceb6578692855adb91a8d670bb1ac3b",
       "title": "هیچوقت قدرت اسکلتون رو دست کم نگیر!",
       "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "percent": 100,
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-20T00:07:21+00:00"
+          "percent": 100,
+          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+          "updated_at": "2026-12-20T00:07:27+00:00"
         }
       },
-      "updated_at": "2026-12-20T00:07:21+00:00"
+      "updated_at": "2026-12-20T00:07:27+00:00"
     }
   }
 }
