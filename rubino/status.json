@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T13:54:49+00:00",
+  "updated_at": "2026-12-20T13:54:55+00:00",
   "events": [
-    {
-      "id": "c76099329b795d65a0d0667dbdb9aca9",
-      "time": "2026-12-20T08:38:00+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2793b3e4aa8a2a9d6b8231 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/ywVQFQBNDgc.mp4",
-      "rubino_url": "https://rubika.ir/post/aPeyCxbaBu",
-      "date": "2026-12-20T08:37:45+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=ywVQFQBNDgc",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b2793b3e4aa8a2a9d6b8231",
-      "youtube_id": "ywVQFQBNDgc",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797759470,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b2793b3e4aa8a2a9d6b8231",
-      "verification_method": "profile_feed",
-      "job_id": "de2d9b0fed225a2fa00c816581624806"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797755870",
       "time": "2026-12-20T08:38:05+00:00",
@@ -1854,6 +1827,18 @@
       "title": "دارک شدیدا از در منتفره!",
       "stage": "runflare_download",
       "percent": 34,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e541e32b767054d9811cc94f68025ae7:1:runflare_download:39",
+      "time": "2026-12-20T13:54:55+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 39%",
+      "job_id": "e541e32b767054d9811cc94f68025ae7",
+      "title": "دارک شدیدا از در منتفره!",
+      "stage": "runflare_download",
+      "percent": 39,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4776,18 +4761,18 @@
       "job_id": "e541e32b767054d9811cc94f68025ae7",
       "title": "دارک شدیدا از در منتفره!",
       "stage": "runflare_download",
-      "percent": 34,
-      "message": "دریافت فایل آماده از GitHub: 34%",
+      "percent": 39,
+      "message": "دریافت فایل آماده از GitHub: 39%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 34,
-          "message": "دریافت فایل آماده از GitHub: 34%",
-          "updated_at": "2026-12-20T13:54:49+00:00"
+          "percent": 39,
+          "message": "دریافت فایل آماده از GitHub: 39%",
+          "updated_at": "2026-12-20T13:54:55+00:00"
         }
       },
-      "updated_at": "2026-12-20T13:54:49+00:00"
+      "updated_at": "2026-12-20T13:54:55+00:00"
     }
   }
 }
