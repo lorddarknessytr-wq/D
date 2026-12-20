@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T11:49:24+00:00",
+  "updated_at": "2026-12-20T11:49:29+00:00",
   "events": [
-    {
-      "id": "progress:30d1eab33002511da1b61292a61babb4:1:runflare_download:64",
-      "time": "2026-12-20T07:31:36+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 64%",
-      "job_id": "30d1eab33002511da1b61292a61babb4",
-      "title": "یوتیوبرای هاردکور ماینکرفت 😭",
-      "stage": "runflare_download",
-      "percent": 64,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:30d1eab33002511da1b61292a61babb4:1:runflare_download:72",
       "time": "2026-12-20T07:31:42+00:00",
@@ -1854,6 +1842,17 @@
       "verified_item_id": "6b27c08fe4aa8a2a9d6b82d0",
       "verification_method": "profile_feed",
       "job_id": "52c3c3b03213534a944632ec299965fd"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797767353",
+      "time": "2026-12-20T11:49:29+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-20 12:49 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797770953,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
