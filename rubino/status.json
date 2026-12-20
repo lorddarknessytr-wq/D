@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T06:30:37+00:00",
+  "updated_at": "2026-12-20T06:31:13+00:00",
   "events": [
-    {
-      "id": "progress:2243f9e308af58d5b9f7262adf179234:1:runflare_download:61",
-      "time": "2026-12-20T02:13:04+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 61%",
-      "job_id": "2243f9e308af58d5b9f7262adf179234",
-      "title": "مرد + مرد = ؟",
-      "stage": "runflare_download",
-      "percent": 61,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2243f9e308af58d5b9f7262adf179234:1:runflare_download:66",
       "time": "2026-12-20T02:13:09+00:00",
@@ -1859,6 +1847,19 @@
       "pause_until": 1797751820,
       "window_seconds": 3600,
       "window_limit": 1
+    },
+    {
+      "id": "2765c59700ab490186d807eeeef4450f",
+      "time": "2026-12-20T06:31:12+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-20 07:30 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797751820,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 3600
     }
   ],
   "progress": {
