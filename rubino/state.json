@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T05:22:40+00:00",
+  "updated_at": "2026-12-20T05:22:44+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5133,6 +5133,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "fc3e4c8929225b47abac3c4bd9ae6980": {
+      "status": "downloading",
+      "created_at": "2026-12-20T05:22:43+00:00",
+      "event_key": "fc3e4c8929225b47abac3c4bd9ae6980",
+      "account_id": "de74cf61db",
+      "youtube_id": "1X6SpwW3s94",
+      "title": "اسکلتون بدراک؟!",
+      "youtube_url": "https://www.youtube.com/watch?v=1X6SpwW3s94",
+      "final_caption": "اسکلتون بدراک؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-20T05:22:44+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
