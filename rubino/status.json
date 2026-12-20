@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T22:24:10+00:00",
+  "updated_at": "2026-12-20T22:24:17+00:00",
   "events": [
-    {
-      "id": "progress:62fc90bfd8ab5903b44fcd2410ad75a8:1:rubino_preflight:40",
-      "time": "2026-12-20T16:03:33+00:00",
-      "type": "progress",
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-      "job_id": "62fc90bfd8ab5903b44fcd2410ad75a8",
-      "title": "فقط باید درو بسته نگه میداشتی!!",
-      "stage": "rubino_preflight",
-      "percent": 40,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:62fc90bfd8ab5903b44fcd2410ad75a8:1:rubino_preflight:100",
       "time": "2026-12-20T16:03:40+00:00",
@@ -1860,6 +1848,18 @@
       "title": "هیچوقت وارد خونه دارک نشید!",
       "stage": "runflare_download",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:ca6ce327b87d58bbb49ba9ca93bed356:1:runflare_download:5",
+      "time": "2026-12-20T22:24:17+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 5%",
+      "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
+      "title": "هیچوقت وارد خونه دارک نشید!",
+      "stage": "runflare_download",
+      "percent": 5,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4782,18 +4782,18 @@
       "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
       "title": "هیچوقت وارد خونه دارک نشید!",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 5,
+      "message": "دریافت فایل آماده از GitHub: 5%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-20T22:24:10+00:00"
+          "percent": 5,
+          "message": "دریافت فایل آماده از GitHub: 5%",
+          "updated_at": "2026-12-20T22:24:17+00:00"
         }
       },
-      "updated_at": "2026-12-20T22:24:10+00:00"
+      "updated_at": "2026-12-20T22:24:17+00:00"
     }
   }
 }
