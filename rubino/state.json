@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T19:13:37+00:00",
+  "updated_at": "2026-12-20T19:13:44+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6058,6 +6058,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "55e5d9a7661751f9b8fba15b592f3e20": {
+      "status": "downloading",
+      "created_at": "2026-12-20T19:13:41+00:00",
+      "event_key": "55e5d9a7661751f9b8fba15b592f3e20",
+      "account_id": "de74cf61db",
+      "youtube_id": "2Hwb7QaG2k8",
+      "title": "گربه واقعی در مقابل گربه ماینکرفت",
+      "youtube_url": "https://www.youtube.com/watch?v=2Hwb7QaG2k8",
+      "final_caption": "گربه واقعی در مقابل گربه ماینکرفت\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-20T19:13:44+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
