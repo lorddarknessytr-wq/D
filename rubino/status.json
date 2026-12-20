@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T00:09:06+00:00",
+  "updated_at": "2026-12-20T00:09:12+00:00",
   "events": [
-    {
-      "id": "progress:991adb7559f65aa4bfd60d0c879a81f9:1:rubino_verify:100",
-      "time": "2026-12-19T18:47:18+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "991adb7559f65aa4bfd60d0c879a81f9",
-      "title": "کی سریعتر ی خونه میسازه؟!",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:991adb7559f65aa4bfd60d0c879a81f9:1:complete:100",
       "time": "2026-12-19T18:47:36+00:00",
@@ -1871,6 +1859,17 @@
       "verified_item_id": "6b271c6e544a892edf6b7fd3",
       "verification_method": "profile_feed",
       "job_id": "2ceb6578692855adb91a8d670bb1ac3b"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797725336",
+      "time": "2026-12-20T00:09:12+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-20 01:08 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797728936,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
