@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T03:18:17+00:00",
+  "updated_at": "2026-12-20T03:18:27+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -4993,7 +4993,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "1e1f2ae7d0725094af6d5669804a2399": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-20T03:15:46+00:00",
       "event_key": "1e1f2ae7d0725094af6d5669804a2399",
       "account_id": "de74cf61db",
@@ -5002,7 +5002,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=cMmX_glXDRk",
       "final_caption": "کار وریتی تمومه!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T03:17:46+00:00",
+      "updated_at": "2026-12-20T03:18:27+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/cMmX_glXDRk.mp4",
@@ -5051,7 +5051,13 @@
       "reservation_key": "topplayer_asli:cMmX_glXDRk",
       "publish_response_at": "2026-12-20T03:18:01+00:00",
       "verification_last_check_epoch": 1797736697.9229982,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b2748e9544a892edf6b7fea",
+      "rubino_url": "https://rubika.ir/post/kgGpHwpJkg",
+      "verified_after_response": true,
+      "verified_at": "2026-12-20T03:18:27+00:00",
+      "verified_item_id": "6b2748e9544a892edf6b7fea",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -6134,6 +6140,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/dJiSmGmVwJ",
       "verified_at": "2026-12-20T02:15:07+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:cMmX_glXDRk": {
+      "job_id": "1e1f2ae7d0725094af6d5669804a2399",
+      "verified_item_id": "6b2748e9544a892edf6b7fea",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/kgGpHwpJkg",
+      "verified_at": "2026-12-20T03:18:27+00:00"
+    },
+    "topplayer_asli:cMmX_glXDRk": {
+      "job_id": "1e1f2ae7d0725094af6d5669804a2399",
+      "verified_item_id": "6b2748e9544a892edf6b7fea",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/kgGpHwpJkg",
+      "verified_at": "2026-12-20T03:18:27+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -7253,8 +7274,12 @@
       "title": "کار وریتی تمومه!",
       "caption_hash": "9aa89d1b382014854eee9ae70a3c1beee87331f13cd4470729afbf35b508e3f9",
       "sha256": "4551ad403c41c8aa6f2d41b8f628e497f1a37d3ce1d48508b88090ba176e1d08",
-      "status": "publishing",
-      "updated_at": "2026-12-20T03:17:46+00:00"
+      "status": "published",
+      "updated_at": "2026-12-20T03:18:27+00:00",
+      "verified_item_id": "6b2748e9544a892edf6b7fea",
+      "rubino_url": "https://rubika.ir/post/kgGpHwpJkg",
+      "publish_mode": "post",
+      "verified_at": "2026-12-20T03:18:27+00:00"
     }
   },
   "applied_recovery_actions": [
