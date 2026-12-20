@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T17:05:03+00:00",
+  "updated_at": "2026-12-20T17:05:21+00:00",
   "events": [
-    {
-      "id": "progress:52c3c3b03213534a944632ec299965fd:1:runflare_download:78",
-      "time": "2026-12-20T11:47:11+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 78%",
-      "job_id": "52c3c3b03213534a944632ec299965fd",
-      "title": "هیچوقت ایکس ری نزن!",
-      "stage": "runflare_download",
-      "percent": 78,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:52c3c3b03213534a944632ec299965fd:1:runflare_download:83",
       "time": "2026-12-20T11:47:17+00:00",
@@ -1856,46 +1844,21 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:bc9e9cd3d20e5f719d60f9bc8a137305:1:runflare_download:0",
+      "time": "2026-12-20T17:05:21+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "bc9e9cd3d20e5f719d60f9bc8a137305",
+      "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "8c915688aa0a5c78935b84c19c3872ce": {
-      "job_id": "8c915688aa0a5c78935b84c19c3872ce",
-      "title": "بیس مخفی مگس!",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 100,
-          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-          "updated_at": "2026-12-16T00:19:44+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-16T00:20:10+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-16T00:21:26+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-16T00:21:48+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-16T00:22:00+00:00"
-        }
-      },
-      "updated_at": "2026-12-16T00:22:00+00:00"
-    },
     "2e6cd9193c5d5216b0c35cff75b557b0": {
       "job_id": "2e6cd9193c5d5216b0c35cff75b557b0",
       "title": "این ماب هیچوقت نباید اضافه میشد!!",
@@ -4808,6 +4771,23 @@
         }
       },
       "updated_at": "2026-12-20T16:04:59+00:00"
+    },
+    "bc9e9cd3d20e5f719d60f9bc8a137305": {
+      "job_id": "bc9e9cd3d20e5f719d60f9bc8a137305",
+      "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-20T17:05:21+00:00"
+        }
+      },
+      "updated_at": "2026-12-20T17:05:21+00:00"
     }
   }
 }
