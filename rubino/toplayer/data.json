@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-20T05:30:14+00:00",
+  "updated_at": "2026-12-20T06:33:01+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -2004,6 +2004,32 @@
       "size_bytes": 11805114,
       "sha256": "f6ed3c4be1eff0bf0c8d6b352acefde31124684310b5109f45658efd71ae8e35",
       "job_id": "70e8fe477eb4553da1207debfb3320bd"
+    },
+    {
+      "youtube_id": "o72i5SOFMHE",
+      "file": "downloads/rubino/toplayer/o72i5SOFMHE.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/o72i5SOFMHE.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/o72i5SOFMHE.mp4",
+      "title": "یوتیوبرای هاردکور ماینکرفت 😭",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "یوتیوبرای هاردکور ماینکرفت 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-20T06:33:01+00:00",
+      "upload_date": "20261021",
+      "upload_timestamp": 1792578990,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=o72i5SOFMHE",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 19,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 13031367,
+      "sha256": "f4565bb71b30555ae3ff821d11c6acd31d4af7f17d1f9a06a167951711a39020",
+      "job_id": "30d1eab33002511da1b61292a61babb4"
     }
   ]
 }
