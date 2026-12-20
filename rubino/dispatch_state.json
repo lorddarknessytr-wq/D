@@ -11,7 +11,7 @@
       "seed_upload_timestamp_video_id": "HI5sw_MYh1o",
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797741641,
+      "last_successful_scan": 1797741663,
       "startup_scan_boot_id": "da68a8f2fd0e475aa5259d5618df35ae",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1134,15 +1134,15 @@
     "cc200492f7:UC5Mh7pyEugsGMEXvtz2cMCw": {
       "last_video_id": "g6H8nrYh2Q4",
       "seed_video_id": "GX77Pgq3YPI",
-      "last_scan": 1797741639,
-      "warned_seed_missing": false,
+      "last_scan": 1797741944,
+      "warned_seed_missing": true,
       "pending_videos": [],
       "seed_upload_timestamp": 1797335101,
       "seed_upload_timestamp_video_id": "GX77Pgq3YPI",
       "last_video_timestamp": 1797335101,
-      "needs_manual_recovery": false,
-      "last_error": null,
-      "last_successful_scan": 1797741639,
+      "needs_manual_recovery": true,
+      "last_error": "نقطهٔ شروع در فهرست پیدا نشد، یا ترتیب فهرست با RSS/زمان دقیق قابل‌تأیید نبود؛ برای جلوگیری از جاافتادن ویدیو یا انتشار ویدیوی قدیمی، صف و cursor تغییر داده نشد.",
+      "last_successful_scan": 1797741663,
       "startup_scan_boot_id": "da68a8f2fd0e475aa5259d5618df35ae",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1182,5 +1182,5 @@
       "monitor_version": 1
     }
   },
-  "updated_at": "2026-12-20T04:41:01+00:00"
+  "updated_at": "2026-12-20T04:45:45+00:00"
 }
