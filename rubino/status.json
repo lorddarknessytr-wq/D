@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T05:25:17+00:00",
+  "updated_at": "2026-12-20T05:25:30+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797725336",
-      "time": "2026-12-20T00:09:12+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-20 01:08 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797728936,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "e2382428855b460582e3b2fc3387196c",
       "time": "2026-12-20T00:09:47+00:00",
@@ -1839,6 +1828,18 @@
       "title": "اسکلتون بدراک؟!",
       "stage": "rubino_preflight",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:fc3e4c8929225b47abac3c4bd9ae6980:1:rubino_preflight:40",
+      "time": "2026-12-20T05:25:30+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "fc3e4c8929225b47abac3c4bd9ae6980",
+      "title": "اسکلتون بدراک؟!",
+      "stage": "rubino_preflight",
+      "percent": 40,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4650,8 +4651,8 @@
       "job_id": "fc3e4c8929225b47abac3c4bd9ae6980",
       "title": "اسکلتون بدراک؟!",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4661,12 +4662,12 @@
           "updated_at": "2026-12-20T05:25:07+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-20T05:25:17+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-20T05:25:30+00:00"
         }
       },
-      "updated_at": "2026-12-20T05:25:17+00:00"
+      "updated_at": "2026-12-20T05:25:30+00:00"
     }
   }
 }
