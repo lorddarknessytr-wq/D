@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T09:40:23+00:00",
+  "updated_at": "2026-12-20T09:40:33+00:00",
   "events": [
-    {
-      "id": "progress:fc3e4c8929225b47abac3c4bd9ae6980:1:runflare_download:4",
-      "time": "2026-12-20T05:22:58+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 4%",
-      "job_id": "fc3e4c8929225b47abac3c4bd9ae6980",
-      "title": "اسکلتون بدراک؟!",
-      "stage": "runflare_download",
-      "percent": 4,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:fc3e4c8929225b47abac3c4bd9ae6980:1:runflare_download:8",
       "time": "2026-12-20T05:23:03+00:00",
@@ -1837,6 +1825,18 @@
       "title": "هیچوقت یک پلیر هاردکور رو نکش!",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:d29251ddb4b95e50b0fa7befc11c7ab0:1:rubino_upload:0",
+      "time": "2026-12-20T09:40:33+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "d29251ddb4b95e50b0fa7befc11c7ab0",
+      "title": "هیچوقت یک پلیر هاردکور رو نکش!",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4758,9 +4758,9 @@
     "d29251ddb4b95e50b0fa7befc11c7ab0": {
       "job_id": "d29251ddb4b95e50b0fa7befc11c7ab0",
       "title": "هیچوقت یک پلیر هاردکور رو نکش!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4773,9 +4773,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-20T09:40:23+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-20T09:40:33+00:00"
         }
       },
-      "updated_at": "2026-12-20T09:40:23+00:00"
+      "updated_at": "2026-12-20T09:40:33+00:00"
     }
   }
 }
