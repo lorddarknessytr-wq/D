@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T08:35:55+00:00",
+  "updated_at": "2026-12-20T08:36:01+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797740322",
-      "time": "2026-12-20T04:18:43+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:7120d8bb6b4150acb2949e12d254ccb9:1:runflare_download:0",
       "time": "2026-12-20T04:18:58+00:00",
@@ -1833,6 +1825,18 @@
       "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
       "stage": "runflare_download",
       "percent": 86,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:de2d9b0fed225a2fa00c816581624806:1:runflare_download:90",
+      "time": "2026-12-20T08:36:01+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 90%",
+      "job_id": "de2d9b0fed225a2fa00c816581624806",
+      "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
+      "stage": "runflare_download",
+      "percent": 90,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4755,18 +4759,18 @@
       "job_id": "de2d9b0fed225a2fa00c816581624806",
       "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
       "stage": "runflare_download",
-      "percent": 86,
-      "message": "دریافت فایل آماده از GitHub: 86%",
+      "percent": 90,
+      "message": "دریافت فایل آماده از GitHub: 90%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 86,
-          "message": "دریافت فایل آماده از GitHub: 86%",
-          "updated_at": "2026-12-20T08:35:55+00:00"
+          "percent": 90,
+          "message": "دریافت فایل آماده از GitHub: 90%",
+          "updated_at": "2026-12-20T08:36:01+00:00"
         }
       },
-      "updated_at": "2026-12-20T08:35:55+00:00"
+      "updated_at": "2026-12-20T08:36:01+00:00"
     }
   }
 }
