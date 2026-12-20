@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T12:53:48+00:00",
+  "updated_at": "2026-12-20T12:54:02+00:00",
   "events": [
-    {
-      "id": "progress:de2d9b0fed225a2fa00c816581624806:1:runflare_download:95",
-      "time": "2026-12-20T08:36:06+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 95%",
-      "job_id": "de2d9b0fed225a2fa00c816581624806",
-      "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
-      "stage": "runflare_download",
-      "percent": 95,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:de2d9b0fed225a2fa00c816581624806:1:runflare_download:99",
       "time": "2026-12-20T08:36:11+00:00",
@@ -1842,6 +1830,18 @@
       "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
       "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:complete:100",
+      "time": "2026-12-20T12:54:02+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
+      "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4764,9 +4764,9 @@
     "40f1a2b5ff4958c09b1753ab9d86d5e0": {
       "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
       "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4789,9 +4789,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-20T12:53:48+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-20T12:54:02+00:00"
         }
       },
-      "updated_at": "2026-12-20T12:53:48+00:00"
+      "updated_at": "2026-12-20T12:54:02+00:00"
     }
   }
 }
