@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T00:09:01+00:00",
+  "updated_at": "2026-12-20T00:09:06+00:00",
   "events": [
-    {
-      "id": "progress:991adb7559f65aa4bfd60d0c879a81f9:1:rubino_verify:22",
-      "time": "2026-12-19T18:47:07+00:00",
-      "type": "progress",
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-      "job_id": "991adb7559f65aa4bfd60d0c879a81f9",
-      "title": "کی سریعتر ی خونه میسازه؟!",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:991adb7559f65aa4bfd60d0c879a81f9:1:rubino_verify:100",
       "time": "2026-12-19T18:47:18+00:00",
@@ -1856,6 +1844,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "05cd39c22a5c5e14bb65ce7918303b9c",
+      "time": "2026-12-20T00:09:06+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b271c6e544a892edf6b7fd3 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "هیچوقت قدرت اسکلتون رو دست کم نگیر!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/MDZC-mEV1zU.mp4",
+      "rubino_url": "https://rubika.ir/post/ASLlVWqDnL",
+      "date": "2026-12-20T00:08:51+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=MDZC-mEV1zU",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b271c6e544a892edf6b7fd3",
+      "youtube_id": "MDZC-mEV1zU",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797728936,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b271c6e544a892edf6b7fd3",
+      "verification_method": "profile_feed",
+      "job_id": "2ceb6578692855adb91a8d670bb1ac3b"
     }
   ],
   "progress": {
