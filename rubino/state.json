@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T19:16:52+00:00",
+  "updated_at": "2026-12-20T19:17:06+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6060,7 +6060,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "55e5d9a7661751f9b8fba15b592f3e20": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-20T19:13:41+00:00",
       "event_key": "55e5d9a7661751f9b8fba15b592f3e20",
       "account_id": "de74cf61db",
@@ -6069,7 +6069,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=2Hwb7QaG2k8",
       "final_caption": "گربه واقعی در مقابل گربه ماینکرفت\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T19:16:04+00:00",
+      "updated_at": "2026-12-20T19:17:06+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/2Hwb7QaG2k8.mp4",
@@ -6118,7 +6118,13 @@
       "reservation_key": "topplayer_asli:2Hwb7QaG2k8",
       "publish_response_at": "2026-12-20T19:16:30+00:00",
       "verification_last_check_epoch": 1797794212.9220657,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b28298b1f9d36818b6b7ea5",
+      "rubino_url": "https://rubika.ir/post/GSvOBaUxiS",
+      "verified_after_response": true,
+      "verified_at": "2026-12-20T19:17:06+00:00",
+      "verified_item_id": "6b28298b1f9d36818b6b7ea5",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -7426,6 +7432,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/EFvdEUlSMb",
       "verified_at": "2026-12-20T18:13:09+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:2Hwb7QaG2k8": {
+      "job_id": "55e5d9a7661751f9b8fba15b592f3e20",
+      "verified_item_id": "6b28298b1f9d36818b6b7ea5",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/GSvOBaUxiS",
+      "verified_at": "2026-12-20T19:17:06+00:00"
+    },
+    "topplayer_asli:2Hwb7QaG2k8": {
+      "job_id": "55e5d9a7661751f9b8fba15b592f3e20",
+      "verified_item_id": "6b28298b1f9d36818b6b7ea5",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/GSvOBaUxiS",
+      "verified_at": "2026-12-20T19:17:06+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -8770,8 +8791,12 @@
       "title": "گربه واقعی در مقابل گربه ماینکرفت",
       "caption_hash": "9dd3cb1d14bf9fda93f7831163a134c2ee6e9196632ff5ad1ea5a6af73fa9a5e",
       "sha256": "a7e7394560033f3b4646e0b172bed8b285abfe7cd096754ca20de2c0e25316c5",
-      "status": "publishing",
-      "updated_at": "2026-12-20T19:16:04+00:00"
+      "status": "published",
+      "updated_at": "2026-12-20T19:17:06+00:00",
+      "verified_item_id": "6b28298b1f9d36818b6b7ea5",
+      "rubino_url": "https://rubika.ir/post/GSvOBaUxiS",
+      "publish_mode": "post",
+      "verified_at": "2026-12-20T19:17:06+00:00"
     }
   },
   "applied_recovery_actions": [
