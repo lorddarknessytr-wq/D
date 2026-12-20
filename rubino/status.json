@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T17:09:02+00:00",
+  "updated_at": "2026-12-20T17:09:12+00:00",
   "events": [
-    {
-      "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:runflare_download:9",
-      "time": "2026-12-20T12:49:59+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 9%",
-      "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
-      "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
-      "stage": "runflare_download",
-      "percent": 9,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:runflare_download:13",
       "time": "2026-12-20T12:50:04+00:00",
@@ -1838,6 +1826,18 @@
       "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 2,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:bc9e9cd3d20e5f719d60f9bc8a137305:2:rubino_upload:0",
+      "time": "2026-12-20T17:09:11+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "bc9e9cd3d20e5f719d60f9bc8a137305",
+      "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 2,
       "retry_from": "runflare_download"
     }
@@ -4759,9 +4759,9 @@
     "bc9e9cd3d20e5f719d60f9bc8a137305": {
       "job_id": "bc9e9cd3d20e5f719d60f9bc8a137305",
       "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 2,
       "retry_from": "runflare_download",
       "stages": {
@@ -4774,9 +4774,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-20T17:09:02+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-20T17:09:11+00:00"
         }
       },
-      "updated_at": "2026-12-20T17:09:02+00:00"
+      "updated_at": "2026-12-20T17:09:11+00:00"
     }
   }
 }
