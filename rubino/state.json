@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T12:49:29+00:00",
+  "updated_at": "2026-12-20T12:49:34+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5630,6 +5630,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "40f1a2b5ff4958c09b1753ab9d86d5e0": {
+      "status": "downloading",
+      "created_at": "2026-12-20T12:49:33+00:00",
+      "event_key": "40f1a2b5ff4958c09b1753ab9d86d5e0",
+      "account_id": "de74cf61db",
+      "youtube_id": "PJwXjSr-bXQ",
+      "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
+      "youtube_url": "https://www.youtube.com/watch?v=PJwXjSr-bXQ",
+      "final_caption": "اسکلتون خیلی ضعیفه ( بعیید!‌ )\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-20T12:49:34+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
