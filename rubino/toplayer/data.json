@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-20T07:36:41+00:00",
+  "updated_at": "2026-12-20T08:38:01+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -2056,6 +2056,32 @@
       "size_bytes": 23054309,
       "sha256": "f9d3b1f1342f1561d528ad350f8419912918c479fa992d25472bbd8766b0cd1b",
       "job_id": "de2d9b0fed225a2fa00c816581624806"
+    },
+    {
+      "youtube_id": "z_hFuNdsSDA",
+      "file": "downloads/rubino/toplayer/z_hFuNdsSDA.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/z_hFuNdsSDA.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/z_hFuNdsSDA.mp4",
+      "title": "هیچوقت یک پلیر هاردکور رو نکش!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "هیچوقت یک پلیر هاردکور رو نکش!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-20T08:38:01+00:00",
+      "upload_date": "20261023",
+      "upload_timestamp": 1792752333,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=z_hFuNdsSDA",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 20,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 14183193,
+      "sha256": "bfc494ce6ae16ed783b21a092c8b8c6e3f5bf5903f7cc2b46866638860c8d64c",
+      "job_id": "d29251ddb4b95e50b0fa7befc11c7ab0"
     }
   ]
 }
