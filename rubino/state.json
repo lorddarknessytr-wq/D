@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T15:00:53+00:00",
+  "updated_at": "2026-12-20T15:01:02+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5791,7 +5791,6 @@
       "sha256": "caedd5d2730516723f3f8248fdd1b3641e3382ef30855ad3b938c81ab646cc39",
       "size_bytes": 7614358,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "دارک از تورچی هم منتفره!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -5838,7 +5837,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-20T15:00:53+00:00",
       "verified_item_id": "6b27ed7f1f9d36818b6b7e98",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "3fc6136093aa5befb5c05074e58100ee",
+      "completion_notified": false
     }
   },
   "channels": {},
