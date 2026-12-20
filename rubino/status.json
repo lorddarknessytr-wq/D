@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T10:45:38+00:00",
+  "updated_at": "2026-12-20T10:45:43+00:00",
   "events": [
-    {
-      "id": "progress:70e8fe477eb4553da1207debfb3320bd:1:runflare_download:17",
-      "time": "2026-12-20T06:27:46+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 17%",
-      "job_id": "70e8fe477eb4553da1207debfb3320bd",
-      "title": "هیچوقت بچه زامبی رو دست کم نگیر!",
-      "stage": "runflare_download",
-      "percent": 17,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:70e8fe477eb4553da1207debfb3320bd:1:runflare_download:26",
       "time": "2026-12-20T06:27:52+00:00",
@@ -1854,6 +1842,17 @@
       "verified_item_id": "6b27b19ce4aa8a2a9d6b82b2",
       "verification_method": "profile_feed",
       "job_id": "2d23062f441a5ae68fbd12aefd575d4d"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797763527",
+      "time": "2026-12-20T10:45:43+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-20 11:45 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797767127,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
