@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T00:06:24+00:00",
+  "updated_at": "2026-12-20T00:06:29+00:00",
   "events": [
-    {
-      "id": "progress:991adb7559f65aa4bfd60d0c879a81f9:1:runflare_download:44",
-      "time": "2026-12-19T18:44:03+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 44%",
-      "job_id": "991adb7559f65aa4bfd60d0c879a81f9",
-      "title": "کی سریعتر ی خونه میسازه؟!",
-      "stage": "runflare_download",
-      "percent": 44,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:991adb7559f65aa4bfd60d0c879a81f9:1:runflare_download:49",
       "time": "2026-12-19T18:44:10+00:00",
@@ -1854,6 +1842,18 @@
       "title": "هیچوقت قدرت اسکلتون رو دست کم نگیر!",
       "stage": "runflare_download",
       "percent": 38,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2ceb6578692855adb91a8d670bb1ac3b:1:runflare_download:44",
+      "time": "2026-12-20T00:06:29+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 44%",
+      "job_id": "2ceb6578692855adb91a8d670bb1ac3b",
+      "title": "هیچوقت قدرت اسکلتون رو دست کم نگیر!",
+      "stage": "runflare_download",
+      "percent": 44,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4480,18 +4480,18 @@
       "job_id": "2ceb6578692855adb91a8d670bb1ac3b",
       "title": "هیچوقت قدرت اسکلتون رو دست کم نگیر!",
       "stage": "runflare_download",
-      "percent": 38,
-      "message": "دریافت فایل آماده از GitHub: 38%",
+      "percent": 44,
+      "message": "دریافت فایل آماده از GitHub: 44%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 38,
-          "message": "دریافت فایل آماده از GitHub: 38%",
-          "updated_at": "2026-12-20T00:06:24+00:00"
+          "percent": 44,
+          "message": "دریافت فایل آماده از GitHub: 44%",
+          "updated_at": "2026-12-20T00:06:29+00:00"
         }
       },
-      "updated_at": "2026-12-20T00:06:24+00:00"
+      "updated_at": "2026-12-20T00:06:29+00:00"
     }
   }
 }
