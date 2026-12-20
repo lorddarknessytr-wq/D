@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T12:52:28+00:00",
+  "updated_at": "2026-12-20T12:52:54+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5632,7 +5632,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "40f1a2b5ff4958c09b1753ab9d86d5e0": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-20T12:49:33+00:00",
       "event_key": "40f1a2b5ff4958c09b1753ab9d86d5e0",
       "account_id": "de74cf61db",
@@ -5641,7 +5641,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=PJwXjSr-bXQ",
       "final_caption": "اسکلتون خیلی ضعیفه ( بعیید!‌ )\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T12:49:34+00:00",
+      "updated_at": "2026-12-20T12:52:54+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/PJwXjSr-bXQ.mp4",
@@ -5649,7 +5649,45 @@
       "sha256": "1fff5086f71b94e038dadcb7b35d80dcc9216da8124f6f304c06e7f89906e263",
       "size_bytes": 31765527,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "اسکلتون خیلی ضعیفه ( بعیید!‌ )\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b2629aee4aa8a2a9d6b7fac",
+        "6b26387fe4aa8a2a9d6b7ff2",
+        "6b26474645fc5c59f26b7de2",
+        "6b269451544a892edf6b7fb4",
+        "6b26a36a544a892edf6b7fbf",
+        "6b26b2a845fc5c59f26b7df6",
+        "6b26c1d2e4aa8a2a9d6b811c",
+        "6b26d10945fc5c59f26b7e0e",
+        "6b26e02e1f9d36818b6b7e2b",
+        "6b26efb345fc5c59f26b7e19",
+        "6b26fec7e4aa8a2a9d6b813e",
+        "6b270d7745fc5c59f26b7e27",
+        "6b271c6e544a892edf6b7fd3",
+        "6b272b26c9bc314c856b7d42",
+        "6b273a10544a892edf6b7fde",
+        "6b2748e9544a892edf6b7fea",
+        "6b2757d545fc5c59f26b7e33",
+        "6b276700e4aa8a2a9d6b8157",
+        "6b2775d3e4aa8a2a9d6b8166",
+        "6b2784a9e4aa8a2a9d6b81a0",
+        "6b2793b3e4aa8a2a9d6b8231",
+        "6b27a29b8cd791f6976b7d77",
+        "6b27b19ce4aa8a2a9d6b82b2",
+        "6b27c08fe4aa8a2a9d6b82d0"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-20T12:52:54+00:00",
+      "publish_started_epoch": 1797771174.691212,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-20T12:52:54+00:00",
+      "reservation_key": "topplayer_asli:PJwXjSr-bXQ"
     }
   },
   "channels": {},
@@ -8112,6 +8150,17 @@
       "rubino_url": "https://rubika.ir/post/KLtNjdYnUu",
       "publish_mode": "post",
       "verified_at": "2026-12-20T11:48:58+00:00"
+    },
+    "topplayer_asli:PJwXjSr-bXQ": {
+      "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "PJwXjSr-bXQ",
+      "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
+      "caption_hash": "3bf1de85ab533fdb3011a1ba13412d568234e9809723330b9bd9cbe114f503aa",
+      "sha256": "1fff5086f71b94e038dadcb7b35d80dcc9216da8124f6f304c06e7f89906e263",
+      "status": "publishing",
+      "updated_at": "2026-12-20T12:52:54+00:00"
     }
   },
   "applied_recovery_actions": [
