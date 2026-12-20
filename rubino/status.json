@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T22:25:10+00:00",
+  "updated_at": "2026-12-20T22:25:16+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797786301",
-      "time": "2026-12-20T17:05:03+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:bc9e9cd3d20e5f719d60f9bc8a137305:1:runflare_download:0",
       "time": "2026-12-20T17:05:21+00:00",
@@ -1845,6 +1837,18 @@
       "title": "هیچوقت وارد خونه دارک نشید!",
       "stage": "runflare_download",
       "percent": 63,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:ca6ce327b87d58bbb49ba9ca93bed356:1:runflare_download:69",
+      "time": "2026-12-20T22:25:16+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 69%",
+      "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
+      "title": "هیچوقت وارد خونه دارک نشید!",
+      "stage": "runflare_download",
+      "percent": 69,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4767,18 +4771,18 @@
       "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
       "title": "هیچوقت وارد خونه دارک نشید!",
       "stage": "runflare_download",
-      "percent": 63,
-      "message": "دریافت فایل آماده از GitHub: 63%",
+      "percent": 69,
+      "message": "دریافت فایل آماده از GitHub: 69%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 63,
-          "message": "دریافت فایل آماده از GitHub: 63%",
-          "updated_at": "2026-12-20T22:25:10+00:00"
+          "percent": 69,
+          "message": "دریافت فایل آماده از GitHub: 69%",
+          "updated_at": "2026-12-20T22:25:16+00:00"
         }
       },
-      "updated_at": "2026-12-20T22:25:10+00:00"
+      "updated_at": "2026-12-20T22:25:16+00:00"
     }
   }
 }
