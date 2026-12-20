@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T08:37:34+00:00",
+  "updated_at": "2026-12-20T08:37:45+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5365,7 +5365,6 @@
       "sha256": "f9d3b1f1342f1561d528ad350f8419912918c479fa992d25472bbd8766b0cd1b",
       "size_bytes": 23054309,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "اسکلتونا اصلا شوخی ندارن! 🤫\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -5412,7 +5411,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-20T08:37:34+00:00",
       "verified_item_id": "6b2793b3e4aa8a2a9d6b8231",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "c76099329b795d65a0d0667dbdb9aca9",
+      "completion_notified": false
     }
   },
   "channels": {},
