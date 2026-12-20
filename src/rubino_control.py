@@ -235,7 +235,14 @@ def build_account_status(control_data: dict[str, Any], account: dict[str, Any]) 
     queued = sorted((j for j in jobs if j.get("status") == "queued"), key=lambda j: str(j.get("created_at") or ""))
     ready = [j for j in jobs if j.get("status") == "ready"]
     if ready:
-        lines.append(f"در حال ارسال به روبینو: «{html.quote(str(ready[0].get('title') or '')[:70])}»")
+        try:
+            from datetime import datetime as _dt, timezone as _tz
+            _since = _dt.fromisoformat(str(ready[0].get("updated_at") or "").replace("Z", "+00:00"))
+            _minutes = int((_dt.now(_tz.utc) - _since).total_seconds() // 60)
+            _age = f" — {_minutes} دقیقه در انتظار Runflare" if _minutes >= 0 else ""
+        except Exception:
+            _age = ""
+        lines.append(f"در حال ارسال به روبینو: «{html.quote(str(ready[0].get('title') or '')[:70])}»{_age}")
     if queued:
         lines.append(f"نوبت بعدی: «{html.quote(str(queued[0].get('title') or queued[0].get('youtube_id') or '')[:70])}»")
     published = sorted((j for j in jobs if j.get("status") == "published"), key=lambda j: str(j.get("updated_at") or ""))

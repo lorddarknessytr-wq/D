@@ -1874,8 +1874,42 @@ async def _sync_completed_and_find_work(bot: Any) -> tuple[dict[str, Any], dict[
     jobs = [x for x in control.get("jobs", []) if isinstance(x, dict)]
     # Do not prepare or enqueue another video while one prepared upload waits
     # in Runflare. Unknown remote state is treated as pending for safety.
-    pending_accounts = _pending_account_ids(control, remote_state)
     now_epoch = int(time.time())
+    # A "ready" video that Runflare never picked up must not block its page forever.
+    _remote_jobs = remote_state.get("jobs") if isinstance(remote_state.get("jobs"), dict) else {}
+    _stuck_ids: list[str] = []
+    for _job in jobs:
+        if _job.get("status") != "ready":
+            continue
+        _age = now_epoch - int(_parse_iso_epoch(_job.get("updated_at")) or now_epoch)
+        if _age < 1800:
+            continue
+        _jid = str(_job.get("id") or "")
+        if _jid not in _remote_jobs:
+            _stuck_ids.append(_jid)
+        else:
+            try:
+                from src.alerts import queue_alert
+                queue_alert(f"ready-wait-{_jid}",
+                            f"⚠️ ویدیوی «{str(_job.get('title') or '')[:60]}» {_age // 60} دقیقه است آماده و در انتظار Runflare است (وضعیت Runflare: {(_remote_jobs.get(_jid) or {}).get('status')}). اگر سقف انتشار آن صفحه پر نیست، رانفلر را بررسی کنید.",
+                            cooldown=3 * 3600)
+            except Exception:
+                pass
+    if _stuck_ids:
+        async with _CONTROL_LOCK:
+            control = load_control()
+            for _fj in control.get("jobs", []):
+                if isinstance(_fj, dict) and str(_fj.get("id")) in _stuck_ids and _fj.get("status") == "ready":
+                    _fj.update({"status": "queued", "retry_after": 0, "prepare_attempts": 0,
+                                "error": "Runflare این ویدیو را ۳۰ دقیقه دریافت نکرد؛ دوباره به صف برگشت."})
+            await asyncio.to_thread(save_control, control, "بازگرداندن ویدیوهای دریافت‌نشده توسط Runflare به صف")
+        jobs = [x for x in control.get("jobs", []) if isinstance(x, dict)]
+        try:
+            from src.alerts import queue_alert
+            queue_alert("ready-requeued", f"⚠️ {len(_stuck_ids)} ویدیوی آماده که Runflare ۳۰ دقیقه برنداشته بود دوباره به صف برگشت. اگر تکرار شد، اتصال رانفلر/نشست روبیکا را بررسی کنید.", cooldown=3600)
+        except Exception:
+            pass
+    pending_accounts = _pending_account_ids(control, remote_state)
     def retry_is_due(item: dict[str, Any]) -> bool:
         try:
             return int(item.get("retry_after") or 0) <= now_epoch
