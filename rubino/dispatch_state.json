@@ -11,7 +11,7 @@
       "seed_upload_timestamp_video_id": "HI5sw_MYh1o",
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797734273,
+      "last_successful_scan": 1797734275,
       "startup_scan_boot_id": "da68a8f2fd0e475aa5259d5618df35ae",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1134,7 +1134,7 @@
     "cc200492f7:UC5Mh7pyEugsGMEXvtz2cMCw": {
       "last_video_id": "g6H8nrYh2Q4",
       "seed_video_id": "GX77Pgq3YPI",
-      "last_scan": 1797734271,
+      "last_scan": 1797734577,
       "warned_seed_missing": false,
       "pending_videos": [],
       "seed_upload_timestamp": 1797335101,
@@ -1142,7 +1142,7 @@
       "last_video_timestamp": 1797335101,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797734271,
+      "last_successful_scan": 1797734577,
       "startup_scan_boot_id": "da68a8f2fd0e475aa5259d5618df35ae",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1182,5 +1182,5 @@
       "monitor_version": 1
     }
   },
-  "updated_at": "2026-12-20T02:37:53+00:00"
+  "updated_at": "2026-12-20T02:42:57+00:00"
 }
