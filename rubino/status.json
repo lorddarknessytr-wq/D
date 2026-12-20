@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T02:12:07+00:00",
+  "updated_at": "2026-12-20T02:12:13+00:00",
   "events": [
-    {
-      "id": "023a94c3b7d44e7f9c96aa77793d1cbe",
-      "time": "2026-12-19T19:53:13+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-19 20:52 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797713525,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797713530",
       "time": "2026-12-19T20:52:12+00:00",
@@ -1851,6 +1838,18 @@
       "title": "مرد + مرد = ؟",
       "stage": "runflare_download",
       "percent": 5,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2243f9e308af58d5b9f7262adf179234:1:runflare_download:10",
+      "time": "2026-12-20T02:12:13+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 10%",
+      "job_id": "2243f9e308af58d5b9f7262adf179234",
+      "title": "مرد + مرد = ؟",
+      "stage": "runflare_download",
+      "percent": 10,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4551,18 +4550,18 @@
       "job_id": "2243f9e308af58d5b9f7262adf179234",
       "title": "مرد + مرد = ؟",
       "stage": "runflare_download",
-      "percent": 5,
-      "message": "دریافت فایل آماده از GitHub: 5%",
+      "percent": 10,
+      "message": "دریافت فایل آماده از GitHub: 10%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 5,
-          "message": "دریافت فایل آماده از GitHub: 5%",
-          "updated_at": "2026-12-20T02:12:07+00:00"
+          "percent": 10,
+          "message": "دریافت فایل آماده از GitHub: 10%",
+          "updated_at": "2026-12-20T02:12:13+00:00"
         }
       },
-      "updated_at": "2026-12-20T02:12:07+00:00"
+      "updated_at": "2026-12-20T02:12:13+00:00"
     }
   }
 }
