@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T02:14:20+00:00",
+  "updated_at": "2026-12-20T02:14:30+00:00",
   "events": [
-    {
-      "id": "progress:e8102c5eddc852c380772252e0cc9216:1:rubino_preflight:40",
-      "time": "2026-12-19T20:56:41+00:00",
-      "type": "progress",
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-      "job_id": "e8102c5eddc852c380772252e0cc9216",
-      "title": "قوی ترین سلاح ماینکرفت پیدا شد؟!!",
-      "stage": "rubino_preflight",
-      "percent": 40,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e8102c5eddc852c380772252e0cc9216:1:rubino_preflight:100",
       "time": "2026-12-19T20:56:52+00:00",
@@ -1854,6 +1842,18 @@
       "title": "مرد + مرد = ؟",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2243f9e308af58d5b9f7262adf179234:1:rubino_upload:0",
+      "time": "2026-12-20T02:14:29+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "2243f9e308af58d5b9f7262adf179234",
+      "title": "مرد + مرد = ؟",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4553,9 +4553,9 @@
     "2243f9e308af58d5b9f7262adf179234": {
       "job_id": "2243f9e308af58d5b9f7262adf179234",
       "title": "مرد + مرد = ؟",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4568,9 +4568,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-20T02:14:20+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-20T02:14:29+00:00"
         }
       },
-      "updated_at": "2026-12-20T02:14:20+00:00"
+      "updated_at": "2026-12-20T02:14:29+00:00"
     }
   }
 }
