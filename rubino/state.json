@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T03:18:27+00:00",
+  "updated_at": "2026-12-20T03:18:37+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5010,7 +5010,6 @@
       "sha256": "4551ad403c41c8aa6f2d41b8f628e497f1a37d3ce1d48508b88090ba176e1d08",
       "size_bytes": 15749693,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "کار وریتی تمومه!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -5057,7 +5056,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-20T03:18:27+00:00",
       "verified_item_id": "6b2748e9544a892edf6b7fea",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "63b5416bb34757c7936c5e2c5808eb0e",
+      "completion_notified": false
     }
   },
   "channels": {},
