@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T08:38:05+00:00",
+  "updated_at": "2026-12-20T08:38:47+00:00",
   "events": [
-    {
-      "id": "progress:7120d8bb6b4150acb2949e12d254ccb9:1:runflare_download:76",
-      "time": "2026-12-20T04:20:17+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 76%",
-      "job_id": "7120d8bb6b4150acb2949e12d254ccb9",
-      "title": "اسکلتون کیست؟!",
-      "stage": "runflare_download",
-      "percent": 76,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7120d8bb6b4150acb2949e12d254ccb9:1:runflare_download:81",
       "time": "2026-12-20T04:20:23+00:00",
@@ -1853,6 +1841,19 @@
       "pause_until": 1797759470,
       "window_seconds": 3600,
       "window_limit": 1
+    },
+    {
+      "id": "715182d707ff4d12b3c240a20f126a9d",
+      "time": "2026-12-20T08:38:47+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-20 09:37 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797759470,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 3600
     }
   ],
   "progress": {
