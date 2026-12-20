@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T12:51:03+00:00",
+  "updated_at": "2026-12-20T12:51:08+00:00",
   "events": [
-    {
-      "id": "a36d4d93565e4de18b83560b17b86e94",
-      "time": "2026-12-20T07:55:07+00:00",
-      "type": "resumed",
-      "message": "صف روبینو با فرمان مالک ادامه پیدا کرد؛ محدودیت انتشار موفق هر صفحه (پیش‌فرض ۱۲ ویدیو در ۱۲ ساعت؛ قابل‌تنظیم) همچنان برای همان صفحه اعمال می‌شود."
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797755635",
       "time": "2026-12-20T08:33:57+00:00",
@@ -1833,6 +1827,18 @@
       "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
       "stage": "runflare_download",
       "percent": 49,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:runflare_download:52",
+      "time": "2026-12-20T12:51:08+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 52%",
+      "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
+      "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
+      "stage": "runflare_download",
+      "percent": 52,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4755,18 +4761,18 @@
       "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
       "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
       "stage": "runflare_download",
-      "percent": 49,
-      "message": "دریافت فایل آماده از GitHub: 49%",
+      "percent": 52,
+      "message": "دریافت فایل آماده از GitHub: 52%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 49,
-          "message": "دریافت فایل آماده از GitHub: 49%",
-          "updated_at": "2026-12-20T12:51:03+00:00"
+          "percent": 52,
+          "message": "دریافت فایل آماده از GitHub: 52%",
+          "updated_at": "2026-12-20T12:51:08+00:00"
         }
       },
-      "updated_at": "2026-12-20T12:51:03+00:00"
+      "updated_at": "2026-12-20T12:51:08+00:00"
     }
   }
 }
