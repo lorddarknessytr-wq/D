@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T17:07:01+00:00",
+  "updated_at": "2026-12-20T17:08:33+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5927,9 +5927,15 @@
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-20T17:07:01+00:00",
       "runflare_attempts": 2,
-      "retry_stage": "runflare_download",
+      "retry_stage": "rubino_preflight",
       "retry_after": 1797786415,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)>"
+      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)>",
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/Zud73VO0WWY.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Zud73VO0WWY.mp4",
+      "sha256": "d1c0379a7ddb75bf5f636192281e49c490a32d2c296cd8041b6e500358a48b6b",
+      "size_bytes": 13951429,
+      "quality": 1920
     }
   },
   "channels": {},
