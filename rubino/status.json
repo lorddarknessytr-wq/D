@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T16:02:49+00:00",
+  "updated_at": "2026-12-20T16:02:54+00:00",
   "events": [
-    {
-      "id": "6fa07b4eaad54fc38a1d044979de5a35",
-      "time": "2026-12-20T10:46:19+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-20 11:45 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797767127,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797767129",
       "time": "2026-12-20T11:45:31+00:00",
@@ -1840,6 +1827,18 @@
       "title": "فقط باید درو بسته نگه میداشتی!!",
       "stage": "runflare_download",
       "percent": 83,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:62fc90bfd8ab5903b44fcd2410ad75a8:1:runflare_download:89",
+      "time": "2026-12-20T16:02:54+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 89%",
+      "job_id": "62fc90bfd8ab5903b44fcd2410ad75a8",
+      "title": "فقط باید درو بسته نگه میداشتی!!",
+      "stage": "runflare_download",
+      "percent": 89,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4762,18 +4761,18 @@
       "job_id": "62fc90bfd8ab5903b44fcd2410ad75a8",
       "title": "فقط باید درو بسته نگه میداشتی!!",
       "stage": "runflare_download",
-      "percent": 83,
-      "message": "دریافت فایل آماده از GitHub: 83%",
+      "percent": 89,
+      "message": "دریافت فایل آماده از GitHub: 89%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 83,
-          "message": "دریافت فایل آماده از GitHub: 83%",
-          "updated_at": "2026-12-20T16:02:49+00:00"
+          "percent": 89,
+          "message": "دریافت فایل آماده از GitHub: 89%",
+          "updated_at": "2026-12-20T16:02:54+00:00"
         }
       },
-      "updated_at": "2026-12-20T16:02:49+00:00"
+      "updated_at": "2026-12-20T16:02:54+00:00"
     }
   }
 }
