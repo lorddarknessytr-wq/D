@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T07:31:09+00:00",
+  "updated_at": "2026-12-20T07:31:15+00:00",
   "events": [
-    {
-      "id": "progress:2243f9e308af58d5b9f7262adf179234:1:runflare_download:91",
-      "time": "2026-12-20T02:13:34+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 91%",
-      "job_id": "2243f9e308af58d5b9f7262adf179234",
-      "title": "مرد + مرد = ؟",
-      "stage": "runflare_download",
-      "percent": 91,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2243f9e308af58d5b9f7262adf179234:1:runflare_download:96",
       "time": "2026-12-20T02:13:40+00:00",
@@ -1854,6 +1842,18 @@
       "title": "یوتیوبرای هاردکور ماینکرفت 😭",
       "stage": "runflare_download",
       "percent": 24,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:30d1eab33002511da1b61292a61babb4:1:runflare_download:32",
+      "time": "2026-12-20T07:31:15+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 32%",
+      "job_id": "30d1eab33002511da1b61292a61babb4",
+      "title": "یوتیوبرای هاردکور ماینکرفت 😭",
+      "stage": "runflare_download",
+      "percent": 32,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4739,18 +4739,18 @@
       "job_id": "30d1eab33002511da1b61292a61babb4",
       "title": "یوتیوبرای هاردکور ماینکرفت 😭",
       "stage": "runflare_download",
-      "percent": 24,
-      "message": "دریافت فایل آماده از GitHub: 24%",
+      "percent": 32,
+      "message": "دریافت فایل آماده از GitHub: 32%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 24,
-          "message": "دریافت فایل آماده از GitHub: 24%",
-          "updated_at": "2026-12-20T07:31:09+00:00"
+          "percent": 32,
+          "message": "دریافت فایل آماده از GitHub: 32%",
+          "updated_at": "2026-12-20T07:31:15+00:00"
         }
       },
-      "updated_at": "2026-12-20T07:31:09+00:00"
+      "updated_at": "2026-12-20T07:31:15+00:00"
     }
   }
 }
