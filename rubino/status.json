@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T06:30:26+00:00",
+  "updated_at": "2026-12-20T06:30:32+00:00",
   "events": [
-    {
-      "id": "progress:2243f9e308af58d5b9f7262adf179234:1:runflare_download:50",
-      "time": "2026-12-20T02:12:53+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 50%",
-      "job_id": "2243f9e308af58d5b9f7262adf179234",
-      "title": "مرد + مرد = ؟",
-      "stage": "runflare_download",
-      "percent": 50,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2243f9e308af58d5b9f7262adf179234:1:runflare_download:55",
       "time": "2026-12-20T02:12:58+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "3cd9812b8c755f11b0e81629f033827f",
+      "time": "2026-12-20T06:30:32+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2775d3e4aa8a2a9d6b8166 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "هیچوقت بچه زامبی رو دست کم نگیر!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/MK0b7FlbFoE.mp4",
+      "rubino_url": "https://rubika.ir/post/OyjyqFwUdv",
+      "date": "2026-12-20T06:30:16+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=MK0b7FlbFoE",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b2775d3e4aa8a2a9d6b8166",
+      "youtube_id": "MK0b7FlbFoE",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797751820,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b2775d3e4aa8a2a9d6b8166",
+      "verification_method": "profile_feed",
+      "job_id": "70e8fe477eb4553da1207debfb3320bd"
     }
   ],
   "progress": {
