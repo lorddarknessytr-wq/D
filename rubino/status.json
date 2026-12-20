@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T00:09:47+00:00",
+  "updated_at": "2026-12-20T01:09:16+00:00",
   "events": [
-    {
-      "id": "49f75ead2b195b4d8f81d28b30bceb24",
-      "time": "2026-12-19T18:47:41+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b26d10945fc5c59f26b7e0e قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "کی سریعتر ی خونه میسازه؟!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/mCk0dqJA_0k.mp4",
-      "rubino_url": "https://rubika.ir/post/GYltHKJtbO",
-      "date": "2026-12-19T18:47:22+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=mCk0dqJA_0k",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b26d10945fc5c59f26b7e0e",
-      "youtube_id": "mCk0dqJA_0k",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797709647,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b26d10945fc5c59f26b7e0e",
-      "verification_method": "profile_feed",
-      "job_id": "991adb7559f65aa4bfd60d0c879a81f9"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797706047",
       "time": "2026-12-19T18:47:47+00:00",
@@ -1871,6 +1844,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797728954",
+      "time": "2026-12-20T01:09:16+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
