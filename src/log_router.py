@@ -38,6 +38,8 @@ def classify(text: str) -> tuple[str, str]:
     t = (text or "").lstrip()
     if t.startswith(("❌", "⚠️", "⚠")):
         return "error", "#خطا"
+    if t.startswith("📤") and "آپلود شد" in t[:200]:
+        return "new", "#آپلود_شد"
     if "🆕" in t[:6] or "ویدیوی جدید" in t[:120]:
         return "new", "#ویدیو_جدید"
     if "آماده‌سازی ویدیو در GitHub کامل شد" in t or "ذخیره" in t[:60]:

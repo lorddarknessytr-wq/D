@@ -39,6 +39,8 @@ def _parse_channel_reference(reference: str) -> tuple[str | None, str | None]:
 
     if value.startswith("@") and re.fullmatch(r"@[A-Za-z0-9._-]{2,100}", value):
         return None, value[1:].casefold()
+    if re.fullmatch(r"[A-Za-z0-9._-]{2,100}", value) and not re.fullmatch(r"UC[A-Za-z0-9_-]{22}", value):
+        return None, value.casefold()  # bare handle without @ (any letter case)
 
     candidate = value if "://" in value else ("https://" + value.lstrip("/"))
     parsed = urlparse(candidate)
@@ -69,6 +71,20 @@ _KNOWN_HANDLE_CHANNEL_IDS = {
 
 
 def _rss_channel_entries(channel_id: str, limit: int = 10) -> list[dict]:
+    """RSS with retries: YouTube answers 503 now and then; a short retry usually succeeds."""
+    import time as _time
+    last_error: Exception | None = None
+    for attempt in range(3):
+        try:
+            return _rss_channel_entries_once(channel_id, limit)
+        except Exception as exc:
+            last_error = exc
+            if attempt < 2:
+                _time.sleep(1.5 * (attempt + 1))
+    raise last_error  # type: ignore[misc]
+
+
+def _rss_channel_entries_once(channel_id: str, limit: int = 10) -> list[dict]:
     """Read public YouTube channel uploads RSS as a lightweight fallback."""
     import xml.etree.ElementTree as ET
     from urllib.request import Request, urlopen

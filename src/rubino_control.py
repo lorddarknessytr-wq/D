@@ -203,6 +203,48 @@ def _panel_keyboard() -> InlineKeyboardMarkup:
     ])
 
 
+def build_account_status(control_data: dict[str, Any], account: dict[str, Any]) -> str:
+    """Human-readable status of one Rubino page: settings, linked YouTube channels, queue, last upload."""
+    from collections import Counter
+    aid = str(account.get("id") or "")
+    name = str(account.get("username") or account.get("slug") or aid)
+    jobs = [j for j in control_data.get("jobs", []) if isinstance(j, dict) and str(j.get("account_id") or "") == aid]
+    total = Counter(str(j.get("status") or "?") for j in jobs)
+    st = account.get("settings") if isinstance(account.get("settings"), dict) else {}
+    mode_fa = {"video": "ارسال ویدیو", "link": "متن لینک", "post": "اشتراک پست", "reply": "اشتراک پست + ریپلای", "off": "خاموش"}
+    lines = [
+        f"📊 <b>{html.quote(name)}</b> — {'🟢 فعال' if account.get('enabled', True) else '⚪ غیرفعال'}",
+        f"سقف انتشار: {st.get('window_limit') or 12} ویدیو / {st.get('window_hours') or 12} ساعت",
+        f"ارسال به کانال اصلی: {mode_fa.get(str(st.get('channel_post_mode') or 'off'), 'خاموش')}",
+        "",
+        "<b>کانال‌های یوتیوب متصل:</b>",
+    ]
+    channels = [c for c in account.get("channels", []) if isinstance(c, dict)]
+    if not channels:
+        lines.append("— هنوز کانالی متصل نشده —")
+    for ch in channels:
+        slug = str(ch.get("slug") or "")
+        per = Counter(str(j.get("status") or "?") for j in jobs if str(j.get("channel_slug") or "") == slug)
+        label = html.quote(str(ch.get("handle") or ch.get("title") or slug or ch.get("id")))
+        lines.append(
+            f"{'🟢' if ch.get('enabled', True) else '⚪'} {label} — در صف {per.get('queued', 0)} | آماده {per.get('ready', 0)} | "
+            f"منتشر {per.get('published', 0)} | ناموفق {per.get('failed', 0)}"
+        )
+    lines += ["", f"<b>جمع صف این صفحه:</b> در صف {total.get('queued', 0)} | آماده ارسال {total.get('ready', 0)} | "
+                  f"منتشرشده {total.get('published', 0)} | ناموفق {total.get('failed', 0)}"]
+    queued = sorted((j for j in jobs if j.get("status") == "queued"), key=lambda j: str(j.get("created_at") or ""))
+    ready = [j for j in jobs if j.get("status") == "ready"]
+    if ready:
+        lines.append(f"در حال ارسال به روبینو: «{html.quote(str(ready[0].get('title') or '')[:70])}»")
+    if queued:
+        lines.append(f"نوبت بعدی: «{html.quote(str(queued[0].get('title') or queued[0].get('youtube_id') or '')[:70])}»")
+    published = sorted((j for j in jobs if j.get("status") == "published"), key=lambda j: str(j.get("updated_at") or ""))
+    if published:
+        last = published[-1]
+        lines.append(f"آخرین آپلود: «{html.quote(str(last.get('title') or '')[:70])}» ({html.quote(str(last.get('channel_slug') or '-'))})")
+    return "\n".join(lines)
+
+
 def _account_keyboard(account: dict) -> InlineKeyboardMarkup:
     aid = str(account.get("id") or "")
     enabled = bool(account.get("enabled", True))
@@ -218,6 +260,7 @@ def _account_keyboard(account: dict) -> InlineKeyboardMarkup:
             )])
     return InlineKeyboardMarkup(inline_keyboard=[
         *channel_rows,
+        [InlineKeyboardButton(text="📊 وضعیت این صفحه", callback_data=f"rb:status:{aid}")],
         [InlineKeyboardButton(text="🎬 ارسال ویدیو برای این حساب", callback_data=f"rb:upload:{aid}")],
         [InlineKeyboardButton(text="➕ افزودن کانال یوتیوب به این حساب", callback_data=f"rb:channel:{aid}")],
         [InlineKeyboardButton(text="✏️ تغییر کپشن پیش‌فرض کانال", callback_data=f"rb:caption:{aid}")],
@@ -416,6 +459,22 @@ async def toggle_account(callback: CallbackQuery) -> None:
             f"حساب {html.quote(str(account.get('username')))} {'فعال' if account['enabled'] else 'غیرفعال'} شد.\n{html.quote(detail[:300])}",
             reply_markup=_account_keyboard(account),
         )
+
+
+@router.callback_query(F.data.startswith("rb:status:"))
+async def show_account_status(callback: CallbackQuery) -> None:
+    if not _callback_owner_private(callback):
+        await answer_callback_once(callback, "دسترسی غیرمجاز", show_alert=True)
+        return
+    account_id = callback.data.split(":")[2]
+    control = load_control()
+    account = _find_account(control, account_id)
+    if not account:
+        await answer_callback_once(callback, "صفحه پیدا نشد", show_alert=True)
+        return
+    await answer_callback_once(callback, "")
+    if callback.message:
+        await _edit_callback_message(callback.message, build_account_status(control, account), reply_markup=_account_keyboard(account))
 
 
 @router.callback_query(F.data.startswith("rb:chtoggle:"))

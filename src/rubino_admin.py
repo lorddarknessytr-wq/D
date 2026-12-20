@@ -601,3 +601,17 @@ async def rubino_channel(message: Message) -> None:
         f"کپشن ویدیوی بلند (بالای ۵ دقیقه): {html.escape(str(st.get('channel_caption_long') or '-')[:200])}\n"
         + html.escape(str(detail)[:200])
     )
+
+
+@router.message(Command("rubino_status"))
+async def rubino_status(message: Message) -> None:
+    """Status of every Rubino page: what it is doing, linked YouTube channels, queue and last upload."""
+    if not _is_owner_private(message):
+        return
+    data = control.load_control()
+    accounts = [a for a in data.get("accounts", []) if isinstance(a, dict)]
+    if not accounts:
+        await message.answer("هنوز صفحهٔ روبینو ثبت نشده است.")
+        return
+    for account in accounts:
+        await message.answer(control.build_account_status(data, account))

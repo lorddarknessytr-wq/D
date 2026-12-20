@@ -1780,6 +1780,50 @@ def _is_stale_unknown(job: dict[str, Any], state_item: Any) -> bool:
     return (time.time() - max(stamps)) > max(1.0, minutes) * 60.0
 
 
+_LAST_SERVED_ACCOUNT = ""
+
+
+def _pending_account_ids(control: dict[str, Any], remote_state: dict[str, Any]) -> set[str]:
+    """Accounts (Rubino pages) that still have a prepared upload waiting in Runflare.
+    Other pages are NOT blocked by them, so pages upload in turns instead of waiting for each other."""
+    pending: set[str] = set()
+    remote_jobs = remote_state.get("jobs") if isinstance(remote_state.get("jobs"), dict) else {}
+    recovery = _pending_owner_recovery_jobs(control, remote_state)
+    for job in control.get("jobs", []):
+        if not isinstance(job, dict) or job.get("status") not in {"ready", "unknown"}:
+            continue
+        job_id = str(job.get("id") or "")
+        account = str(job.get("account_id") or "")
+        if job_id in recovery:
+            pending.add(account)
+            continue
+        state_item = remote_jobs.get(job_id)
+        remote_status = state_item.get("status") if isinstance(state_item, dict) else None
+        if remote_status not in {"published", "failed"}:
+            if job.get("status") == "unknown" and _is_stale_unknown(job, state_item):
+                continue
+            pending.add(account)
+    return pending
+
+
+def _pick_round_robin(due_jobs: list[dict[str, Any]]) -> dict[str, Any] | None:
+    """Alternate between Rubino pages: serve the page after the one served last."""
+    global _LAST_SERVED_ACCOUNT
+    if not due_jobs:
+        return None
+    order: list[str] = []
+    for item in due_jobs:
+        account = str(item.get("account_id") or "")
+        if account not in order:
+            order.append(account)
+    if _LAST_SERVED_ACCOUNT in order and len(order) > 1:
+        k = order.index(_LAST_SERVED_ACCOUNT)
+        order = order[k + 1:] + order[:k + 1]
+    chosen = order[0]
+    _LAST_SERVED_ACCOUNT = chosen
+    return next(item for item in due_jobs if str(item.get("account_id") or "") == chosen)
+
+
 def _has_pending_runflare_upload(
     control: dict[str, Any], remote_state: dict[str, Any]
 ) -> bool:
@@ -1810,15 +1854,27 @@ async def _sync_completed_and_find_work(bot: Any) -> tuple[dict[str, Any], dict[
     remote_state = await asyncio.to_thread(_read_runflare_state)
     async with _CONTROL_LOCK:
         control = load_control()
-        if _sync_remote_completions(control, remote_state):
+        _before = {str(j.get("id")): j.get("status") for j in control.get("jobs", []) if isinstance(j, dict)}
+        _changed = _sync_remote_completions(control, remote_state)
+        _newly = [j for j in control.get("jobs", []) if isinstance(j, dict) and j.get("status") == "published"
+                  and _before.get(str(j.get("id"))) != "published" and not j.get("publish_notified")]
+        for _job in _newly:
+            _job["publish_notified"] = True
+        if _changed or _newly:
             await asyncio.to_thread(save_control, control, "همگام‌سازی وضعیت انتشار روبینو")
+        _names = {str(a.get("id")): str(a.get("username") or a.get("slug") or "") for a in control.get("accounts", []) if isinstance(a, dict)}
+        for _job in _newly:
+            await _notify_owner(
+                bot,
+                f"📤 ویدیو «{str(_job.get('title') or _job.get('youtube_id') or '')[:90]}» در صفحهٔ روبینو "
+                f"{_names.get(str(_job.get('account_id')), '-')} (کانال یوتیوب {_job.get('channel_slug') or '-'}) آپلود شد.",
+            )
     if remote_state.get("paused") or remote_state.get("_unavailable"):
         return control, remote_state, None
     jobs = [x for x in control.get("jobs", []) if isinstance(x, dict)]
     # Do not prepare or enqueue another video while one prepared upload waits
     # in Runflare. Unknown remote state is treated as pending for safety.
-    if _has_pending_runflare_upload(control, remote_state):
-        return control, remote_state, None
+    pending_accounts = _pending_account_ids(control, remote_state)
     now_epoch = int(time.time())
     def retry_is_due(item: dict[str, Any]) -> bool:
         try:
@@ -1828,11 +1884,12 @@ async def _sync_completed_and_find_work(bot: Any) -> tuple[dict[str, Any], dict[
     due_jobs = [
         item for item in jobs
         if item.get("status") == "queued" and retry_is_due(item)
+        and str(item.get("account_id") or "") not in pending_accounts
     ]
     if (os.getenv("RUBINO_QUEUE_ORDER", "oldest") or "oldest").strip().lower() == "newest":
         # Opt-in only: newest queued video first. Default keeps the queue oldest -> newest.
         due_jobs.sort(key=lambda item: str(item.get("created_at") or ""), reverse=True)
-    next_job = due_jobs[0] if due_jobs else None
+    next_job = _pick_round_robin(due_jobs)
     return control, remote_state, next_job
 
 
@@ -1853,7 +1910,7 @@ async def rubino_dispatch_loop(bot: Any) -> None:
                     LOG.exception("Immediate startup YouTube channel scan failed")
                 await asyncio.sleep(1)
                 continue
-            if remote_state.get("paused") or remote_state.get("_unavailable") or _has_pending_runflare_upload(control, remote_state):
+            if remote_state.get("paused") or remote_state.get("_unavailable"):
                 await asyncio.sleep(PIPELINE_POLL_SECONDS)
                 continue
             if next_job is not None:
