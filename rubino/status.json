@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T08:35:29+00:00",
+  "updated_at": "2026-12-20T08:35:34+00:00",
   "events": [
-    {
-      "id": "progress:1e1f2ae7d0725094af6d5669804a2399:1:rubino_verify:100",
-      "time": "2026-12-20T03:18:33+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "1e1f2ae7d0725094af6d5669804a2399",
-      "title": "کار وریتی تمومه!",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:1e1f2ae7d0725094af6d5669804a2399:1:complete:100",
       "time": "2026-12-20T03:18:46+00:00",
@@ -1848,6 +1836,18 @@
       "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
       "stage": "runflare_download",
       "percent": 63,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:de2d9b0fed225a2fa00c816581624806:1:runflare_download:68",
+      "time": "2026-12-20T08:35:34+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 68%",
+      "job_id": "de2d9b0fed225a2fa00c816581624806",
+      "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
+      "stage": "runflare_download",
+      "percent": 68,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4770,18 +4770,18 @@
       "job_id": "de2d9b0fed225a2fa00c816581624806",
       "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
       "stage": "runflare_download",
-      "percent": 63,
-      "message": "دریافت فایل آماده از GitHub: 63%",
+      "percent": 68,
+      "message": "دریافت فایل آماده از GitHub: 68%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 63,
-          "message": "دریافت فایل آماده از GitHub: 63%",
-          "updated_at": "2026-12-20T08:35:29+00:00"
+          "percent": 68,
+          "message": "دریافت فایل آماده از GitHub: 68%",
+          "updated_at": "2026-12-20T08:35:34+00:00"
         }
       },
-      "updated_at": "2026-12-20T08:35:29+00:00"
+      "updated_at": "2026-12-20T08:35:34+00:00"
     }
   }
 }
