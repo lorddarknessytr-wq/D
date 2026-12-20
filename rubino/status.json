@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T16:02:38+00:00",
+  "updated_at": "2026-12-20T16:02:44+00:00",
   "events": [
-    {
-      "id": "440621f5c71055c38dbb7c95ae21640d",
-      "time": "2026-12-20T10:45:38+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b27b19ce4aa8a2a9d6b82b2 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "هیچوقت کلنگ چوبیتو ننداز دور!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/i7Oan8DqagU.mp4",
-      "rubino_url": "https://rubika.ir/post/tlVRuXJLZd",
-      "date": "2026-12-20T10:45:22+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=i7Oan8DqagU",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b27b19ce4aa8a2a9d6b82b2",
-      "youtube_id": "i7Oan8DqagU",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797767127,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b27b19ce4aa8a2a9d6b82b2",
-      "verification_method": "profile_feed",
-      "job_id": "2d23062f441a5ae68fbd12aefd575d4d"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797763527",
       "time": "2026-12-20T10:45:43+00:00",
@@ -1854,6 +1827,18 @@
       "title": "فقط باید درو بسته نگه میداشتی!!",
       "stage": "runflare_download",
       "percent": 71,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:62fc90bfd8ab5903b44fcd2410ad75a8:1:runflare_download:77",
+      "time": "2026-12-20T16:02:44+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 77%",
+      "job_id": "62fc90bfd8ab5903b44fcd2410ad75a8",
+      "title": "فقط باید درو بسته نگه میداشتی!!",
+      "stage": "runflare_download",
+      "percent": 77,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4776,18 +4761,18 @@
       "job_id": "62fc90bfd8ab5903b44fcd2410ad75a8",
       "title": "فقط باید درو بسته نگه میداشتی!!",
       "stage": "runflare_download",
-      "percent": 71,
-      "message": "دریافت فایل آماده از GitHub: 71%",
+      "percent": 77,
+      "message": "دریافت فایل آماده از GitHub: 77%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 71,
-          "message": "دریافت فایل آماده از GitHub: 71%",
-          "updated_at": "2026-12-20T16:02:38+00:00"
+          "percent": 77,
+          "message": "دریافت فایل آماده از GitHub: 77%",
+          "updated_at": "2026-12-20T16:02:44+00:00"
         }
       },
-      "updated_at": "2026-12-20T16:02:38+00:00"
+      "updated_at": "2026-12-20T16:02:44+00:00"
     }
   }
 }
