@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T05:27:09+00:00",
+  "updated_at": "2026-12-20T05:27:15+00:00",
   "events": [
-    {
-      "id": "progress:f785396ed84e5a97b6f6ff7d31ab0447:1:runflare_download:74",
-      "time": "2026-12-20T01:09:59+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 74%",
-      "job_id": "f785396ed84e5a97b6f6ff7d31ab0447",
-      "title": "تو ماینکرفت به دوستاتون اعتماد کنید!",
-      "stage": "runflare_download",
-      "percent": 74,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:f785396ed84e5a97b6f6ff7d31ab0447:1:runflare_download:89",
       "time": "2026-12-20T01:10:04+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "cfa95f246be45dd5b6ab1402b97ca21b",
+      "time": "2026-12-20T05:27:15+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b276700e4aa8a2a9d6b8157 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "اسکلتون بدراک؟!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/1X6SpwW3s94.mp4",
+      "rubino_url": "https://rubika.ir/post/hGCjrNOytx",
+      "date": "2026-12-20T05:26:59+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=1X6SpwW3s94",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b276700e4aa8a2a9d6b8157",
+      "youtube_id": "1X6SpwW3s94",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797748023,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b276700e4aa8a2a9d6b8157",
+      "verification_method": "profile_feed",
+      "job_id": "fc3e4c8929225b47abac3c4bd9ae6980"
     }
   ],
   "progress": {
