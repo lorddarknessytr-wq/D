@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T18:13:43+00:00",
+  "updated_at": "2026-12-20T18:14:18+00:00",
   "events": [
-    {
-      "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:rubino_verify:100",
-      "time": "2026-12-20T12:53:48+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
-      "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:complete:100",
       "time": "2026-12-20T12:54:02+00:00",
@@ -1865,6 +1853,19 @@
       "pause_until": 1797794007,
       "window_seconds": 3600,
       "window_limit": 1
+    },
+    {
+      "id": "f7b0f5e93d74436e88e7f010a0b7e079",
+      "time": "2026-12-20T18:14:18+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-20 19:13 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797794007,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 3600
     }
   ],
   "progress": {
