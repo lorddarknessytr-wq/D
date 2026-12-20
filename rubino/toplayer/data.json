@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-20T19:22:08+00:00",
+  "updated_at": "2026-12-20T20:23:27+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -2342,6 +2342,32 @@
       "size_bytes": 12500910,
       "sha256": "c97ab58a65008622a52e128bc8cb658d7c4abde65dbe17f71b286719c2533a6b",
       "job_id": "b13418f10ed35713a28ea28f148ce605"
+    },
+    {
+      "youtube_id": "N2aGmQmSFws",
+      "file": "downloads/rubino/toplayer/N2aGmQmSFws.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/N2aGmQmSFws.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/N2aGmQmSFws.mp4",
+      "title": "شخصیت جدید!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "شخصیت جدید!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-20T20:23:27+00:00",
+      "upload_date": "20261112",
+      "upload_timestamp": 1794478883,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=N2aGmQmSFws",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 10,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 6614425,
+      "sha256": "33a0b01c80def198ef7932c3401009ff9578246852af38cbf31c88364fd4c949",
+      "job_id": "7512a01c860a521784acfae9513daba7"
     }
   ]
 }
