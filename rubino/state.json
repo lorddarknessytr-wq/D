@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T17:05:07+00:00",
+  "updated_at": "2026-12-20T17:05:15+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5914,6 +5914,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "bc9e9cd3d20e5f719d60f9bc8a137305": {
+      "status": "downloading",
+      "created_at": "2026-12-20T17:05:11+00:00",
+      "event_key": "bc9e9cd3d20e5f719d60f9bc8a137305",
+      "account_id": "de74cf61db",
+      "youtube_id": "Zud73VO0WWY",
+      "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
+      "youtube_url": "https://www.youtube.com/watch?v=Zud73VO0WWY",
+      "final_caption": "قانون اول: هیچوقت با دارک شوخی نکن!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-20T17:05:15+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
