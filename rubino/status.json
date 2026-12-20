@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T20:21:49+00:00",
+  "updated_at": "2026-12-20T21:21:12+00:00",
   "events": [
-    {
-      "id": "3fc6136093aa5befb5c05074e58100ee",
-      "time": "2026-12-20T15:01:18+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b27ed7f1f9d36818b6b7e98 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "دارک از تورچی هم منتفره!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/tApKpGIlthE.mp4",
-      "rubino_url": "https://rubika.ir/post/hJkJkLhiGN",
-      "date": "2026-12-20T15:01:02+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=tApKpGIlthE",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b27ed7f1f9d36818b6b7e98",
-      "youtube_id": "tApKpGIlthE",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797782466,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b27ed7f1f9d36818b6b7e98",
-      "verification_method": "profile_feed",
-      "job_id": "45f79715dbe5512eadf702bb62172e18"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797778866",
       "time": "2026-12-20T15:01:23+00:00",
@@ -1866,6 +1839,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797801671",
+      "time": "2026-12-20T21:21:12+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
