@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T03:18:46+00:00",
+  "updated_at": "2026-12-20T03:18:52+00:00",
   "events": [
-    {
-      "id": "progress:e2b8e1aa3ea95d28ba3397b32d22034e:1:rubino_preflight:100",
-      "time": "2026-12-19T22:01:24+00:00",
-      "type": "progress",
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-      "job_id": "e2b8e1aa3ea95d28ba3397b32d22034e",
-      "title": "مگس = باهوش ترین موجود جهان",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e2b8e1aa3ea95d28ba3397b32d22034e:1:rubino_upload:0",
       "time": "2026-12-19T22:01:33+00:00",
@@ -1856,6 +1844,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "63b5416bb34757c7936c5e2c5808eb0e",
+      "time": "2026-12-20T03:18:51+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2748e9544a892edf6b7fea قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "کار وریتی تمومه!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/cMmX_glXDRk.mp4",
+      "rubino_url": "https://rubika.ir/post/kgGpHwpJkg",
+      "date": "2026-12-20T03:18:37+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=cMmX_glXDRk",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b2748e9544a892edf6b7fea",
+      "youtube_id": "cMmX_glXDRk",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797740321,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b2748e9544a892edf6b7fea",
+      "verification_method": "profile_feed",
+      "job_id": "1e1f2ae7d0725094af6d5669804a2399"
     }
   ],
   "progress": {
