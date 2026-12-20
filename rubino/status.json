@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T15:01:12+00:00",
+  "updated_at": "2026-12-20T15:01:18+00:00",
   "events": [
-    {
-      "id": "progress:2d23062f441a5ae68fbd12aefd575d4d:1:runflare_download:63",
-      "time": "2026-12-20T10:43:14+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 63%",
-      "job_id": "2d23062f441a5ae68fbd12aefd575d4d",
-      "title": "هیچوقت کلنگ چوبیتو ننداز دور!",
-      "stage": "runflare_download",
-      "percent": 63,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2d23062f441a5ae68fbd12aefd575d4d:1:runflare_download:68",
       "time": "2026-12-20T10:43:19+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "3fc6136093aa5befb5c05074e58100ee",
+      "time": "2026-12-20T15:01:18+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b27ed7f1f9d36818b6b7e98 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "دارک از تورچی هم منتفره!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/tApKpGIlthE.mp4",
+      "rubino_url": "https://rubika.ir/post/hJkJkLhiGN",
+      "date": "2026-12-20T15:01:02+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=tApKpGIlthE",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b27ed7f1f9d36818b6b7e98",
+      "youtube_id": "tApKpGIlthE",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797782466,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b27ed7f1f9d36818b6b7e98",
+      "verification_method": "profile_feed",
+      "job_id": "45f79715dbe5512eadf702bb62172e18"
     }
   ],
   "progress": {
