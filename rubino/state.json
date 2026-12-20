@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T14:59:23+00:00",
+  "updated_at": "2026-12-20T14:59:57+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5774,7 +5774,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "45f79715dbe5512eadf702bb62172e18": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-20T14:58:18+00:00",
       "event_key": "45f79715dbe5512eadf702bb62172e18",
       "account_id": "de74cf61db",
@@ -5783,7 +5783,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=tApKpGIlthE",
       "final_caption": "دارک از تورچی هم منتفره!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T14:58:22+00:00",
+      "updated_at": "2026-12-20T14:59:57+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/tApKpGIlthE.mp4",
@@ -5791,7 +5791,45 @@
       "sha256": "caedd5d2730516723f3f8248fdd1b3641e3382ef30855ad3b938c81ab646cc39",
       "size_bytes": 7614358,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "دارک از تورچی هم منتفره!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b26474645fc5c59f26b7de2",
+        "6b269451544a892edf6b7fb4",
+        "6b26a36a544a892edf6b7fbf",
+        "6b26b2a845fc5c59f26b7df6",
+        "6b26c1d2e4aa8a2a9d6b811c",
+        "6b26d10945fc5c59f26b7e0e",
+        "6b26e02e1f9d36818b6b7e2b",
+        "6b26efb345fc5c59f26b7e19",
+        "6b26fec7e4aa8a2a9d6b813e",
+        "6b270d7745fc5c59f26b7e27",
+        "6b271c6e544a892edf6b7fd3",
+        "6b272b26c9bc314c856b7d42",
+        "6b273a10544a892edf6b7fde",
+        "6b2748e9544a892edf6b7fea",
+        "6b2757d545fc5c59f26b7e33",
+        "6b276700e4aa8a2a9d6b8157",
+        "6b2775d3e4aa8a2a9d6b8166",
+        "6b2784a9e4aa8a2a9d6b81a0",
+        "6b2793b3e4aa8a2a9d6b8231",
+        "6b27a29b8cd791f6976b7d77",
+        "6b27b19ce4aa8a2a9d6b82b2",
+        "6b27c08fe4aa8a2a9d6b82d0",
+        "6b27cfbae4aa8a2a9d6b82ea",
+        "6b27debb544a892edf6b80aa"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-20T14:59:57+00:00",
+      "publish_started_epoch": 1797778797.462102,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-20T14:59:57+00:00",
+      "reservation_key": "topplayer_asli:tApKpGIlthE"
     }
   },
   "channels": {},
@@ -8314,6 +8352,17 @@
       "rubino_url": "https://rubika.ir/post/YoynewAAjT",
       "publish_mode": "post",
       "verified_at": "2026-12-20T13:57:43+00:00"
+    },
+    "topplayer_asli:tApKpGIlthE": {
+      "job_id": "45f79715dbe5512eadf702bb62172e18",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "tApKpGIlthE",
+      "title": "دارک از تورچی هم منتفره!",
+      "caption_hash": "1b663703fac7f4229bbd669ab748d1da1fa7b8b5d4b39be21e7cc9c7fc077ff8",
+      "sha256": "caedd5d2730516723f3f8248fdd1b3641e3382ef30855ad3b938c81ab646cc39",
+      "status": "publishing",
+      "updated_at": "2026-12-20T14:59:57+00:00"
     }
   },
   "applied_recovery_actions": [
