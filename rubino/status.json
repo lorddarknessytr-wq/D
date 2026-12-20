@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T06:30:12+00:00",
+  "updated_at": "2026-12-20T06:30:26+00:00",
   "events": [
-    {
-      "id": "progress:2243f9e308af58d5b9f7262adf179234:1:runflare_download:45",
-      "time": "2026-12-20T02:12:48+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 45%",
-      "job_id": "2243f9e308af58d5b9f7262adf179234",
-      "title": "مرد + مرد = ؟",
-      "stage": "runflare_download",
-      "percent": 45,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2243f9e308af58d5b9f7262adf179234:1:runflare_download:50",
       "time": "2026-12-20T02:12:53+00:00",
@@ -1842,6 +1830,18 @@
       "job_id": "70e8fe477eb4553da1207debfb3320bd",
       "title": "هیچوقت بچه زامبی رو دست کم نگیر!",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:70e8fe477eb4553da1207debfb3320bd:1:complete:100",
+      "time": "2026-12-20T06:30:26+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "70e8fe477eb4553da1207debfb3320bd",
+      "title": "هیچوقت بچه زامبی رو دست کم نگیر!",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4690,9 +4690,9 @@
     "70e8fe477eb4553da1207debfb3320bd": {
       "job_id": "70e8fe477eb4553da1207debfb3320bd",
       "title": "هیچوقت بچه زامبی رو دست کم نگیر!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4715,9 +4715,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-20T06:30:12+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-20T06:30:26+00:00"
         }
       },
-      "updated_at": "2026-12-20T06:30:12+00:00"
+      "updated_at": "2026-12-20T06:30:26+00:00"
     }
   }
 }
