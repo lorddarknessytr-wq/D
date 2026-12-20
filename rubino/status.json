@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T12:53:20+00:00",
+  "updated_at": "2026-12-20T12:53:26+00:00",
   "events": [
-    {
-      "id": "progress:de2d9b0fed225a2fa00c816581624806:1:runflare_download:81",
-      "time": "2026-12-20T08:35:50+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 81%",
-      "job_id": "de2d9b0fed225a2fa00c816581624806",
-      "title": "اسکلتونا اصلا شوخی ندارن! 🤫",
-      "stage": "runflare_download",
-      "percent": 81,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:de2d9b0fed225a2fa00c816581624806:1:runflare_download:86",
       "time": "2026-12-20T08:35:55+00:00",
@@ -1843,6 +1831,18 @@
       "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
       "stage": "rubino_upload",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:rubino_verify:0",
+      "time": "2026-12-20T12:53:26+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
+      "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
+      "stage": "rubino_verify",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4764,9 +4764,9 @@
     "40f1a2b5ff4958c09b1753ab9d86d5e0": {
       "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
       "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4784,9 +4784,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-20T12:53:20+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-20T12:53:26+00:00"
         }
       },
-      "updated_at": "2026-12-20T12:53:20+00:00"
+      "updated_at": "2026-12-20T12:53:26+00:00"
     }
   }
 }
