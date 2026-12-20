@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T19:17:31+00:00",
+  "updated_at": "2026-12-20T19:17:37+00:00",
   "events": [
-    {
-      "id": "progress:e541e32b767054d9811cc94f68025ae7:1:rubino_preflight:100",
-      "time": "2026-12-20T13:56:56+00:00",
-      "type": "progress",
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-      "job_id": "e541e32b767054d9811cc94f68025ae7",
-      "title": "دارک شدیدا از در منتفره!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e541e32b767054d9811cc94f68025ae7:1:rubino_upload:0",
       "time": "2026-12-20T13:57:05+00:00",
@@ -1851,6 +1839,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "ce89424f1ae45bd1af4b2b6b2d39d1bc",
+      "time": "2026-12-20T19:17:37+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b28298b1f9d36818b6b7ea5 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "گربه واقعی در مقابل گربه ماینکرفت",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/2Hwb7QaG2k8.mp4",
+      "rubino_url": "https://rubika.ir/post/GSvOBaUxiS",
+      "date": "2026-12-20T19:17:16+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=2Hwb7QaG2k8",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b28298b1f9d36818b6b7ea5",
+      "youtube_id": "2Hwb7QaG2k8",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797797841,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b28298b1f9d36818b6b7ea5",
+      "verification_method": "profile_feed",
+      "job_id": "55e5d9a7661751f9b8fba15b592f3e20"
     }
   ],
   "progress": {
