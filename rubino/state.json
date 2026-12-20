@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T09:41:12+00:00",
+  "updated_at": "2026-12-20T09:41:22+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5436,7 +5436,6 @@
       "sha256": "bfc494ce6ae16ed783b21a092c8b8c6e3f5bf5903f7cc2b46866638860c8d64c",
       "size_bytes": 14183193,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "هیچوقت یک پلیر هاردکور رو نکش!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -5483,7 +5482,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-20T09:41:12+00:00",
       "verified_item_id": "6b27a29b8cd791f6976b7d77",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "a7b55f4f4a7d589a987f0dcc0ffcacf3",
+      "completion_notified": false
     }
   },
   "channels": {},
