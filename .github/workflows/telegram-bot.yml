@@ -301,6 +301,8 @@ jobs:
       - name: آماده‌سازی امن کوکی یوتیوب (اختیاری)
         env:
           YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
+          COOKIES_KEY: ${{ secrets.COOKIES_KEY }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           cookie_file="$RUNNER_TEMP/youtube-cookies.txt"
@@ -317,6 +319,24 @@ jobs:
           if header not in {'# Netscape HTTP Cookie File', '# HTTP Cookie File'} or not any(line.strip() and not line.lstrip().startswith('#') for line in rest.splitlines()):
               raise SystemExit('Secret YOUTUBE_COOKIES باید یک فایل Netscape کامل و دارای کوکی واقعی باشد.')
           PY
+            SECRET_SHA="$(printf '%s' "$YOUTUBE_COOKIES" | sha256sum | cut -d' ' -f1)"
+            echo "COOKIES_SECRET_SHA=$SECRET_SHA" >> "$GITHUB_ENV"
+            # YouTube rotates cookies while they are used. The rotated copy from the previous run
+            # (stored encrypted in branch cookie-state) is newer than the Secret, so prefer it
+            # unless the Secret itself was replaced by you.
+            if [ -n "${COOKIES_KEY:-}" ] && git ls-remote --exit-code --heads origin cookie-state >/dev/null 2>&1; then
+              TMP="$RUNNER_TEMP/cookiestate"; rm -rf "$TMP"
+              if git clone -q --depth 1 --branch cookie-state "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$TMP" 2>/dev/null \
+                 && [ "$(cat "$TMP/secret.sha" 2>/dev/null)" = "$SECRET_SHA" ] \
+                 && openssl enc -d -aes-256-cbc -pbkdf2 -pass env:COOKIES_KEY -in "$TMP/cookies.enc" -out "$TMP/cookies.txt" 2>/dev/null \
+                 && grep -q '^# ' "$TMP/cookies.txt"; then
+                cp "$TMP/cookies.txt" "$cookie_file"
+                echo 'از نسخهٔ چرخش‌یافتهٔ کوکی (ذخیره‌شده در اجرای قبلی) استفاده شد.'
+              else
+                echo 'از Secret استفاده می‌شود (نسخهٔ ذخیره‌شده نبود یا Secret تغییر کرده است).'
+              fi
+              rm -rf "$TMP"
+            fi
             echo "YOUTUBE_COOKIES_FILE=$cookie_file" >> "$GITHUB_ENV"
             echo 'کوکی یوتیوب به‌صورت موقت آماده شد.'
           else
@@ -342,6 +362,32 @@ jobs:
         with:
           path: downloads/.rubino-work
           key: tlp-rubino-work-v2-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: ذخیرهٔ کوکی چرخش‌یافتهٔ یوتیوب (رمزشده) برای اجرای بعدی
+        if: always()
+        continue-on-error: true
+        env:
+          COOKIES_KEY: ${{ secrets.COOKIES_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cookie_file="$RUNNER_TEMP/youtube-cookies.txt"
+          if [ -z "${COOKIES_KEY:-}" ] || [ ! -s "$cookie_file" ] || [ -z "${COOKIES_SECRET_SHA:-}" ]; then
+            echo 'ذخیرهٔ کوکی چرخش‌یافته غیرفعال است (Secret با نام COOKIES_KEY تنظیم نشده یا کوکی در دسترس نیست).'
+            exit 0
+          fi
+          TMP="$RUNNER_TEMP/cookiesave"; rm -rf "$TMP"; mkdir -p "$TMP"
+          openssl enc -aes-256-cbc -pbkdf2 -pass env:COOKIES_KEY -in "$cookie_file" -out "$TMP/cookies.enc"
+          printf '%s' "$COOKIES_SECRET_SHA" > "$TMP/secret.sha"
+          cd "$TMP"
+          git init -q -b cookie-state
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "cookie state $(date -u +%F)"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push -q --force origin cookie-state
+          echo 'کوکی چرخش‌یافتهٔ جدید به‌صورت رمزشده ذخیره شد.'
 
       - name: حذف فایل موقت کوکی
         if: always()
