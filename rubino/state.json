@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T18:12:59+00:00",
+  "updated_at": "2026-12-20T18:13:09+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5989,7 +5989,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "cd952e320b005405b01bd6b03fd55c85": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-20T18:10:28+00:00",
       "event_key": "cd952e320b005405b01bd6b03fd55c85",
       "account_id": "de74cf61db",
@@ -5998,7 +5998,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=ODwFgB2-M6k",
       "final_caption": "تورچ ها خیلی رو مخن!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T18:12:23+00:00",
+      "updated_at": "2026-12-20T18:13:09+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/ODwFgB2-M6k.mp4",
@@ -6047,7 +6047,13 @@
       "reservation_key": "topplayer_asli:ODwFgB2-M6k",
       "publish_response_at": "2026-12-20T18:12:41+00:00",
       "verification_last_check_epoch": 1797790379.608489,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b281a98facb5c78ec6b7df4",
+      "rubino_url": "https://rubika.ir/post/EFvdEUlSMb",
+      "verified_after_response": true,
+      "verified_at": "2026-12-20T18:13:09+00:00",
+      "verified_item_id": "6b281a98facb5c78ec6b7df4",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -7340,6 +7346,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/BpvuNECfsE",
       "verified_at": "2026-12-20T17:09:56+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:ODwFgB2-M6k": {
+      "job_id": "cd952e320b005405b01bd6b03fd55c85",
+      "verified_item_id": "6b281a98facb5c78ec6b7df4",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/EFvdEUlSMb",
+      "verified_at": "2026-12-20T18:13:09+00:00"
+    },
+    "topplayer_asli:ODwFgB2-M6k": {
+      "job_id": "cd952e320b005405b01bd6b03fd55c85",
+      "verified_item_id": "6b281a98facb5c78ec6b7df4",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/EFvdEUlSMb",
+      "verified_at": "2026-12-20T18:13:09+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -8669,8 +8690,12 @@
       "title": "تورچ ها خیلی رو مخن!",
       "caption_hash": "b66618450d79f25efb683611f4804a44c2b58ad0f63bf5083ec6288ed1d5d744",
       "sha256": "dd2043ee681e7961c793750bbc65bb8038cdf131f2e8d9b84678ef489d55f4ce",
-      "status": "publishing",
-      "updated_at": "2026-12-20T18:12:23+00:00"
+      "status": "published",
+      "updated_at": "2026-12-20T18:13:09+00:00",
+      "verified_item_id": "6b281a98facb5c78ec6b7df4",
+      "rubino_url": "https://rubika.ir/post/EFvdEUlSMb",
+      "publish_mode": "post",
+      "verified_at": "2026-12-20T18:13:09+00:00"
     }
   },
   "applied_recovery_actions": [
