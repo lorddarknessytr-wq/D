@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T20:17:49+00:00",
+  "updated_at": "2026-12-20T20:17:57+00:00",
   "events": [
-    {
-      "id": "progress:e541e32b767054d9811cc94f68025ae7:1:rubino_verify:100",
-      "time": "2026-12-20T13:57:49+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "e541e32b767054d9811cc94f68025ae7",
-      "title": "دارک شدیدا از در منتفره!",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e541e32b767054d9811cc94f68025ae7:1:complete:100",
       "time": "2026-12-20T13:58:02+00:00",
@@ -1860,6 +1848,18 @@
       "title": "هیچوقت با دایمند های دارک چیزی نساز!",
       "stage": "runflare_download",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b13418f10ed35713a28ea28f148ce605:1:runflare_download:8",
+      "time": "2026-12-20T20:17:57+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 8%",
+      "job_id": "b13418f10ed35713a28ea28f148ce605",
+      "title": "هیچوقت با دایمند های دارک چیزی نساز!",
+      "stage": "runflare_download",
+      "percent": 8,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4782,18 +4782,18 @@
       "job_id": "b13418f10ed35713a28ea28f148ce605",
       "title": "هیچوقت با دایمند های دارک چیزی نساز!",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 8,
+      "message": "دریافت فایل آماده از GitHub: 8%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-20T20:17:49+00:00"
+          "percent": 8,
+          "message": "دریافت فایل آماده از GitHub: 8%",
+          "updated_at": "2026-12-20T20:17:57+00:00"
         }
       },
-      "updated_at": "2026-12-20T20:17:49+00:00"
+      "updated_at": "2026-12-20T20:17:57+00:00"
     }
   }
 }
