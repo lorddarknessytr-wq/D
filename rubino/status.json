@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T19:16:00+00:00",
+  "updated_at": "2026-12-20T19:16:10+00:00",
   "events": [
-    {
-      "id": "progress:e541e32b767054d9811cc94f68025ae7:1:runflare_download:90",
-      "time": "2026-12-20T13:56:10+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 90%",
-      "job_id": "e541e32b767054d9811cc94f68025ae7",
-      "title": "دارک شدیدا از در منتفره!",
-      "stage": "runflare_download",
-      "percent": 90,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e541e32b767054d9811cc94f68025ae7:1:runflare_download:96",
       "time": "2026-12-20T13:56:15+00:00",
@@ -1849,6 +1837,18 @@
       "title": "گربه واقعی در مقابل گربه ماینکرفت",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:55e5d9a7661751f9b8fba15b592f3e20:1:rubino_upload:0",
+      "time": "2026-12-20T19:16:10+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "55e5d9a7661751f9b8fba15b592f3e20",
+      "title": "گربه واقعی در مقابل گربه ماینکرفت",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4770,9 +4770,9 @@
     "55e5d9a7661751f9b8fba15b592f3e20": {
       "job_id": "55e5d9a7661751f9b8fba15b592f3e20",
       "title": "گربه واقعی در مقابل گربه ماینکرفت",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4785,9 +4785,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-20T19:16:00+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-20T19:16:10+00:00"
         }
       },
-      "updated_at": "2026-12-20T19:16:00+00:00"
+      "updated_at": "2026-12-20T19:16:10+00:00"
     }
   }
 }
