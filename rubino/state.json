@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T04:21:57+00:00",
+  "updated_at": "2026-12-20T04:22:06+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -5064,7 +5064,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "7120d8bb6b4150acb2949e12d254ccb9": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-20T04:18:51+00:00",
       "event_key": "7120d8bb6b4150acb2949e12d254ccb9",
       "account_id": "de74cf61db",
@@ -5073,7 +5073,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=TqXNPIVmrWU",
       "final_caption": "اسکلتون کیست؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-20T04:21:25+00:00",
+      "updated_at": "2026-12-20T04:22:06+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/TqXNPIVmrWU.mp4",
@@ -5122,7 +5122,13 @@
       "reservation_key": "topplayer_asli:TqXNPIVmrWU",
       "publish_response_at": "2026-12-20T04:21:42+00:00",
       "verification_last_check_epoch": 1797740517.910348,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b2757d545fc5c59f26b7e33",
+      "rubino_url": "https://rubika.ir/post/SaTFXHiPYf",
+      "verified_after_response": true,
+      "verified_at": "2026-12-20T04:22:06+00:00",
+      "verified_item_id": "6b2757d545fc5c59f26b7e33",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -6220,6 +6226,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/kgGpHwpJkg",
       "verified_at": "2026-12-20T03:18:27+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:TqXNPIVmrWU": {
+      "job_id": "7120d8bb6b4150acb2949e12d254ccb9",
+      "verified_item_id": "6b2757d545fc5c59f26b7e33",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/SaTFXHiPYf",
+      "verified_at": "2026-12-20T04:22:06+00:00"
+    },
+    "topplayer_asli:TqXNPIVmrWU": {
+      "job_id": "7120d8bb6b4150acb2949e12d254ccb9",
+      "verified_item_id": "6b2757d545fc5c59f26b7e33",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/SaTFXHiPYf",
+      "verified_at": "2026-12-20T04:22:06+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -7354,8 +7375,12 @@
       "title": "اسکلتون کیست؟!",
       "caption_hash": "ace50f97ca8a6287abef24ece9dac3e92ed139c6921039d6d4d8e9a668611eac",
       "sha256": "5f4c81558ff565ee4195e267327d0631b27dc3ad64f4a575218924fee4c3499e",
-      "status": "publishing",
-      "updated_at": "2026-12-20T04:21:25+00:00"
+      "status": "published",
+      "updated_at": "2026-12-20T04:22:06+00:00",
+      "verified_item_id": "6b2757d545fc5c59f26b7e33",
+      "rubino_url": "https://rubika.ir/post/SaTFXHiPYf",
+      "publish_mode": "post",
+      "verified_at": "2026-12-20T04:22:06+00:00"
     }
   },
   "applied_recovery_actions": [
