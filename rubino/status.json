@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T02:16:18+00:00",
+  "updated_at": "2026-12-20T03:15:38+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797713911",
-      "time": "2026-12-19T20:58:54+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-19 21:58 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797717511,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "4c80eac7524945b2855efa90e4c04530",
       "time": "2026-12-19T20:59:30+00:00",
@@ -1856,6 +1845,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797736536",
+      "time": "2026-12-20T03:15:38+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
