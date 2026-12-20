@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T09:41:38+00:00",
+  "updated_at": "2026-12-20T09:41:43+00:00",
   "events": [
-    {
-      "id": "progress:fc3e4c8929225b47abac3c4bd9ae6980:1:runflare_download:34",
-      "time": "2026-12-20T05:23:36+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 34%",
-      "job_id": "fc3e4c8929225b47abac3c4bd9ae6980",
-      "title": "اسکلتون بدراک؟!",
-      "stage": "runflare_download",
-      "percent": 34,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:fc3e4c8929225b47abac3c4bd9ae6980:1:runflare_download:38",
       "time": "2026-12-20T05:23:42+00:00",
@@ -1854,6 +1842,17 @@
       "verified_item_id": "6b27a29b8cd791f6976b7d77",
       "verification_method": "profile_feed",
       "job_id": "d29251ddb4b95e50b0fa7befc11c7ab0"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797759687",
+      "time": "2026-12-20T09:41:43+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-20 10:41 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797763287,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
