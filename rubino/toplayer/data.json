@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-20T09:45:38+00:00",
+  "updated_at": "2026-12-20T10:46:19+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -2108,6 +2108,32 @@
       "size_bytes": 19955482,
       "sha256": "fd54ef72e6663aa992665ab5520b17155b3178cb783f31c4ef581da1bac4de95",
       "job_id": "2d23062f441a5ae68fbd12aefd575d4d"
+    },
+    {
+      "youtube_id": "fxaufNIK6Zk",
+      "file": "downloads/rubino/toplayer/fxaufNIK6Zk.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/fxaufNIK6Zk.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/fxaufNIK6Zk.mp4",
+      "title": "هیچوقت ایکس ری نزن!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "هیچوقت ایکس ری نزن!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-20T10:46:19+00:00",
+      "upload_date": "20261026",
+      "upload_timestamp": 1793010621,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=fxaufNIK6Zk",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 30,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 20035803,
+      "sha256": "b54197dc8a6245095a2dc390be0a15868c8b56c1641f1948e96590527d1e2609",
+      "job_id": "52c3c3b03213534a944632ec299965fd"
     }
   ]
 }
