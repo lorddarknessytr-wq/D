@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T22:24:28+00:00",
+  "updated_at": "2026-12-20T22:24:33+00:00",
   "events": [
-    {
-      "id": "progress:62fc90bfd8ab5903b44fcd2410ad75a8:1:rubino_upload:100",
-      "time": "2026-12-20T16:04:06+00:00",
-      "type": "progress",
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-      "job_id": "62fc90bfd8ab5903b44fcd2410ad75a8",
-      "title": "فقط باید درو بسته نگه میداشتی!!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:62fc90bfd8ab5903b44fcd2410ad75a8:1:rubino_verify:0",
       "time": "2026-12-20T16:04:12+00:00",
@@ -1860,6 +1848,18 @@
       "title": "هیچوقت وارد خونه دارک نشید!",
       "stage": "runflare_download",
       "percent": 17,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:ca6ce327b87d58bbb49ba9ca93bed356:1:runflare_download:23",
+      "time": "2026-12-20T22:24:33+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 23%",
+      "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
+      "title": "هیچوقت وارد خونه دارک نشید!",
+      "stage": "runflare_download",
+      "percent": 23,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4782,18 +4782,18 @@
       "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
       "title": "هیچوقت وارد خونه دارک نشید!",
       "stage": "runflare_download",
-      "percent": 17,
-      "message": "دریافت فایل آماده از GitHub: 17%",
+      "percent": 23,
+      "message": "دریافت فایل آماده از GitHub: 23%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 17,
-          "message": "دریافت فایل آماده از GitHub: 17%",
-          "updated_at": "2026-12-20T22:24:28+00:00"
+          "percent": 23,
+          "message": "دریافت فایل آماده از GitHub: 23%",
+          "updated_at": "2026-12-20T22:24:33+00:00"
         }
       },
-      "updated_at": "2026-12-20T22:24:28+00:00"
+      "updated_at": "2026-12-20T22:24:33+00:00"
     }
   }
 }
