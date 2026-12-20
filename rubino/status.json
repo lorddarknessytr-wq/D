@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T12:50:48+00:00",
+  "updated_at": "2026-12-20T12:50:53+00:00",
   "events": [
-    {
-      "id": "b0aa73accdb35e16b6a18c237d10ccdd",
-      "time": "2026-12-20T07:33:48+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2784a9e4aa8a2a9d6b81a0 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "یوتیوبرای هاردکور ماینکرفت 😭",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/o72i5SOFMHE.mp4",
-      "rubino_url": "https://rubika.ir/post/tMXgKTAuCx",
-      "date": "2026-12-20T07:33:33+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=o72i5SOFMHE",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b2784a9e4aa8a2a9d6b81a0",
-      "youtube_id": "o72i5SOFMHE",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797755617,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b2784a9e4aa8a2a9d6b81a0",
-      "verification_method": "profile_feed",
-      "job_id": "30d1eab33002511da1b61292a61babb4"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797752017",
       "time": "2026-12-20T07:33:53+00:00",
@@ -1848,6 +1821,18 @@
       "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
       "stage": "runflare_download",
       "percent": 39,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:40f1a2b5ff4958c09b1753ab9d86d5e0:1:runflare_download:42",
+      "time": "2026-12-20T12:50:53+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 42%",
+      "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
+      "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
+      "stage": "runflare_download",
+      "percent": 42,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4770,18 +4755,18 @@
       "job_id": "40f1a2b5ff4958c09b1753ab9d86d5e0",
       "title": "اسکلتون خیلی ضعیفه ( بعیید!‌ )",
       "stage": "runflare_download",
-      "percent": 39,
-      "message": "دریافت فایل آماده از GitHub: 39%",
+      "percent": 42,
+      "message": "دریافت فایل آماده از GitHub: 42%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 39,
-          "message": "دریافت فایل آماده از GitHub: 39%",
-          "updated_at": "2026-12-20T12:50:48+00:00"
+          "percent": 42,
+          "message": "دریافت فایل آماده از GitHub: 42%",
+          "updated_at": "2026-12-20T12:50:53+00:00"
         }
       },
-      "updated_at": "2026-12-20T12:50:48+00:00"
+      "updated_at": "2026-12-20T12:50:53+00:00"
     }
   }
 }
