@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T05:05:14+00:00",
+  "updated_at": "2026-12-21T05:05:28+00:00",
   "events": [
-    {
-      "id": "progress:cb372d960a7153c981b41343a5d5d3a5:1:runflare_download:45",
-      "time": "2026-12-21T04:41:58+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 45%",
-      "job_id": "cb372d960a7153c981b41343a5d5d3a5",
-      "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
-      "stage": "runflare_download",
-      "percent": 45,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:cb372d960a7153c981b41343a5d5d3a5:1:runflare_download:49",
       "time": "2026-12-21T04:42:04+00:00",
@@ -1839,6 +1827,18 @@
       "job_id": "2bc643588350533c93ea1cefe45413c0",
       "title": "ماینکرفت برای بچه ها نیست💔 #shorts",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2bc643588350533c93ea1cefe45413c0:1:complete:100",
+      "time": "2026-12-21T05:05:28+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "2bc643588350533c93ea1cefe45413c0",
+      "title": "ماینکرفت برای بچه ها نیست💔 #shorts",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4761,9 +4761,9 @@
     "2bc643588350533c93ea1cefe45413c0": {
       "job_id": "2bc643588350533c93ea1cefe45413c0",
       "title": "ماینکرفت برای بچه ها نیست💔 #shorts",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4786,9 +4786,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-21T05:05:14+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-21T05:05:28+00:00"
         }
       },
-      "updated_at": "2026-12-21T05:05:14+00:00"
+      "updated_at": "2026-12-21T05:05:28+00:00"
     }
   }
 }
