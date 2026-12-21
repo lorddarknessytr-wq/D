@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T04:45:52+00:00",
+  "updated_at": "2026-12-21T04:48:07+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6713,7 +6713,14 @@
       "final_caption": "قانون: دارک همیشه برنده میشه!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-21T04:45:52+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/XjrbFtf2r1s.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/XjrbFtf2r1s.mp4",
+      "sha256": "dae1286a629225a936e72f54a9cfe4161c4b664f6fbceb05bfefe334a22a57cf",
+      "size_bytes": 21854585,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
