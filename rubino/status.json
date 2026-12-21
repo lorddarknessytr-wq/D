@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T11:22:44+00:00",
+  "updated_at": "2026-12-21T11:22:49+00:00",
   "events": [
-    {
-      "id": "progress:56f77d616ef05aa7aa19ce348f5ea1cc:1:runflare_download:41",
-      "time": "2026-12-21T09:01:20+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 41%",
-      "job_id": "56f77d616ef05aa7aa19ce348f5ea1cc",
-      "title": "هیچوقت تو ماه قرمز به کرفتینگ تیبل دست نزن!",
-      "stage": "runflare_download",
-      "percent": 41,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:56f77d616ef05aa7aa19ce348f5ea1cc:1:runflare_download:48",
       "time": "2026-12-21T09:01:26+00:00",
@@ -1844,6 +1832,18 @@
       "title": "واندرینگ تریدر وحشی شده!",
       "stage": "runflare_download",
       "percent": 70,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a1e0c9cf10b054f0b3a1a786bb2511a9:1:runflare_download:76",
+      "time": "2026-12-21T11:22:49+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 76%",
+      "job_id": "a1e0c9cf10b054f0b3a1a786bb2511a9",
+      "title": "واندرینگ تریدر وحشی شده!",
+      "stage": "runflare_download",
+      "percent": 76,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4756,18 +4756,18 @@
       "job_id": "a1e0c9cf10b054f0b3a1a786bb2511a9",
       "title": "واندرینگ تریدر وحشی شده!",
       "stage": "runflare_download",
-      "percent": 70,
-      "message": "دریافت فایل آماده از GitHub: 70%",
+      "percent": 76,
+      "message": "دریافت فایل آماده از GitHub: 76%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 70,
-          "message": "دریافت فایل آماده از GitHub: 70%",
-          "updated_at": "2026-12-21T11:22:44+00:00"
+          "percent": 76,
+          "message": "دریافت فایل آماده از GitHub: 76%",
+          "updated_at": "2026-12-21T11:22:49+00:00"
         }
       },
-      "updated_at": "2026-12-21T11:22:44+00:00"
+      "updated_at": "2026-12-21T11:22:49+00:00"
     }
   }
 }
