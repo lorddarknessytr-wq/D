@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T02:35:52+00:00",
+  "updated_at": "2026-12-21T02:35:57+00:00",
   "events": [
-    {
-      "id": "progress:cd952e320b005405b01bd6b03fd55c85:1:runflare_download:41",
-      "time": "2026-12-20T18:11:05+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 41%",
-      "job_id": "cd952e320b005405b01bd6b03fd55c85",
-      "title": "تورچ ها خیلی رو مخن!",
-      "stage": "runflare_download",
-      "percent": 41,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:cd952e320b005405b01bd6b03fd55c85:1:runflare_download:50",
       "time": "2026-12-20T18:11:12+00:00",
@@ -1854,6 +1842,18 @@
       "title": "دارک به بهترین قیمت استاکرو فروخت!",
       "stage": "runflare_download",
       "percent": 57,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:d94f9e99726e5181bf819565f912b392:1:runflare_download:60",
+      "time": "2026-12-21T02:35:57+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 60%",
+      "job_id": "d94f9e99726e5181bf819565f912b392",
+      "title": "دارک به بهترین قیمت استاکرو فروخت!",
+      "stage": "runflare_download",
+      "percent": 60,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4776,18 +4776,18 @@
       "job_id": "d94f9e99726e5181bf819565f912b392",
       "title": "دارک به بهترین قیمت استاکرو فروخت!",
       "stage": "runflare_download",
-      "percent": 57,
-      "message": "دریافت فایل آماده از GitHub: 57%",
+      "percent": 60,
+      "message": "دریافت فایل آماده از GitHub: 60%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 57,
-          "message": "دریافت فایل آماده از GitHub: 57%",
-          "updated_at": "2026-12-21T02:35:52+00:00"
+          "percent": 60,
+          "message": "دریافت فایل آماده از GitHub: 60%",
+          "updated_at": "2026-12-21T02:35:57+00:00"
         }
       },
-      "updated_at": "2026-12-21T02:35:52+00:00"
+      "updated_at": "2026-12-21T02:35:57+00:00"
     }
   }
 }
