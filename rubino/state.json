@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T02:33:56+00:00",
+  "updated_at": "2026-12-21T02:34:22+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6342,6 +6342,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "d94f9e99726e5181bf819565f912b392": {
+      "status": "downloading",
+      "created_at": "2026-12-21T02:34:21+00:00",
+      "event_key": "d94f9e99726e5181bf819565f912b392",
+      "account_id": "de74cf61db",
+      "youtube_id": "rCdhaEJDxms",
+      "title": "دارک به بهترین قیمت استاکرو فروخت!",
+      "youtube_url": "https://www.youtube.com/watch?v=rCdhaEJDxms",
+      "final_caption": "دارک به بهترین قیمت استاکرو فروخت!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-21T02:34:22+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
