@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:29:10+00:00",
+  "updated_at": "2026-12-21T04:29:15+00:00",
   "events": [
-    {
-      "id": "progress:ca6ce327b87d58bbb49ba9ca93bed356:1:runflare_download:28",
-      "time": "2026-12-20T22:24:38+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 28%",
-      "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
-      "title": "هیچوقت وارد خونه دارک نشید!",
-      "stage": "runflare_download",
-      "percent": 28,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:ca6ce327b87d58bbb49ba9ca93bed356:1:runflare_download:34",
       "time": "2026-12-20T22:24:43+00:00",
@@ -1836,6 +1824,18 @@
       "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
       "stage": "runflare_download",
       "percent": 94,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:c1692c17ce425514befa3adf2aacc2ab:1:runflare_download:97",
+      "time": "2026-12-21T04:29:15+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 97%",
+      "job_id": "c1692c17ce425514befa3adf2aacc2ab",
+      "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
+      "stage": "runflare_download",
+      "percent": 97,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4758,18 +4758,18 @@
       "job_id": "c1692c17ce425514befa3adf2aacc2ab",
       "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
       "stage": "runflare_download",
-      "percent": 94,
-      "message": "دریافت فایل آماده از GitHub: 94%",
+      "percent": 97,
+      "message": "دریافت فایل آماده از GitHub: 97%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 94,
-          "message": "دریافت فایل آماده از GitHub: 94%",
-          "updated_at": "2026-12-21T04:29:10+00:00"
+          "percent": 97,
+          "message": "دریافت فایل آماده از GitHub: 97%",
+          "updated_at": "2026-12-21T04:29:15+00:00"
         }
       },
-      "updated_at": "2026-12-21T04:29:10+00:00"
+      "updated_at": "2026-12-21T04:29:15+00:00"
     }
   }
 }
