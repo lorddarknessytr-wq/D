@@ -1,23 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T17:32:32+00:00",
+  "updated_at": "2026-12-21T17:32:50+00:00",
   "events": [
-    {
-      "id": "59cd81563b8c43cdadae24602319f9f2",
-      "time": "2026-12-21T11:10:59+00:00",
-      "type": "error",
-      "message": "❌ روبینو درخواست انتشار «اسکلتون احمق!» را صریحاً رد کرد (InvalidInput). هیچ انتشار تأییدشده‌ای پیدا نشد؛ برای اصلاح مشخصات، مورد را بررسی کن.",
-      "title": "اسکلتون احمق!",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/vvdc590qM2Y.mp4",
-      "youtube_url": "https://www.youtube.com/watch?v=vvdc590qM2Y",
-      "rubino": "@topplayer_asli",
-      "publish_mode": "post",
-      "job_id": "e5da32d3090259d2bc380ec8a9f0e68f",
-      "youtube_id": "vvdc590qM2Y",
-      "verification_status": "rejected",
-      "returned_id_is_verified": false,
-      "retry_blocked": false
-    },
     {
       "id": "progress:e5da32d3090259d2bc380ec8a9f0e68f:1:failed:100",
       "time": "2026-12-21T11:11:09+00:00",
@@ -1835,6 +1819,18 @@
       "job_id": "9230893032f858a29493315276c3bec9",
       "title": "ویلی دست از سر دارک بردار 😭",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9230893032f858a29493315276c3bec9:1:complete:100",
+      "time": "2026-12-21T17:32:50+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "9230893032f858a29493315276c3bec9",
+      "title": "ویلی دست از سر دارک بردار 😭",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4747,9 +4743,9 @@
     "9230893032f858a29493315276c3bec9": {
       "job_id": "9230893032f858a29493315276c3bec9",
       "title": "ویلی دست از سر دارک بردار 😭",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4772,9 +4768,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-21T17:32:32+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-21T17:32:50+00:00"
         }
       },
-      "updated_at": "2026-12-21T17:32:32+00:00"
+      "updated_at": "2026-12-21T17:32:50+00:00"
     }
   }
 }
