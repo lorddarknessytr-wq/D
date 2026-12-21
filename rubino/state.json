@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T04:43:35+00:00",
+  "updated_at": "2026-12-21T04:44:04+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 2,
@@ -6640,7 +6640,7 @@
       "counted_upload_page_key": "page:barbariio_yt"
     },
     "cb372d960a7153c981b41343a5d5d3a5": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-21T04:40:39+00:00",
       "event_key": "cb372d960a7153c981b41343a5d5d3a5",
       "account_id": "cc200492f7",
@@ -6649,7 +6649,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=g6H8nrYh2Q4",
       "final_caption": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-21T04:40:40+00:00",
+      "updated_at": "2026-12-21T04:44:04+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/g6H8nrYh2Q4.mp4",
@@ -6657,7 +6657,45 @@
       "sha256": "02652e27ba40ac5ea47c437181bc6798222f7551627679b4307bf45113f03007",
       "size_bytes": 29941733,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
+      "publish_mode": "post",
+      "profile_username": "@barbariio_yt",
+      "profile_id": "68374e473b775064471b1d08",
+      "preflight_post_ids": [
+        "68374e473b775064471b1d08",
+        "6b01aec0a67aa5e74fa7d94e",
+        "6b073218f3ed001bb09f5eec",
+        "6b0891bcbea20c7353dfbd0e",
+        "6b09623a0e34d5d00f8c825f",
+        "6b0fc192dc766cb64b70080e",
+        "6b0fc2e320a815ac7fb618ab",
+        "6b0fc3bb70a5f7a08372076e",
+        "6b105151de21bae3f05741d9",
+        "6b11da5ca67b389083d18afa",
+        "6b1329e4ec07fa6ec395d677",
+        "6b15658cddee4ae26943c607",
+        "6b15bca2f176cdfbb293ae4d",
+        "6b17a2400bb5a2614305ad42",
+        "6b18f751ee9aef09194740f7",
+        "6b1ac0cbd965cb04bf9e0f49",
+        "6b1dcf1d02e20af2a9b974a9",
+        "6b1dcfe561c99ae2a1c4652d",
+        "6b1dd0020f35f2f97dcab369",
+        "6b1ff11064ace4117ee30bd7",
+        "6b213b9da56e228b29a82476",
+        "6b21af91f912ff0521a1fb46",
+        "6b21b72890c5ce3e2070ee7e",
+        "6b28ab5d544a892edf6b80dc",
+        "6b28acdd1f9d36818b6b7ec4"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-21T04:44:04+00:00",
+      "publish_started_epoch": 1797828244.1466286,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-21T04:44:04+00:00",
+      "reservation_key": "barbariio_yt:g6H8nrYh2Q4"
     }
   },
   "channels": {},
@@ -9540,6 +9578,17 @@
       "rubino_url": "https://rubika.ir/post/iRwshHYHAE",
       "publish_mode": "post",
       "verified_at": "2026-12-21T04:37:16+00:00"
+    },
+    "barbariio_yt:g6H8nrYh2Q4": {
+      "job_id": "cb372d960a7153c981b41343a5d5d3a5",
+      "account_id": "cc200492f7",
+      "profile_username": "@barbariio_yt",
+      "youtube_id": "g6H8nrYh2Q4",
+      "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
+      "caption_hash": "aac9180970843a1625cdd468347df7850a72b5ffa9b686d6885afee76f1150d0",
+      "sha256": "02652e27ba40ac5ea47c437181bc6798222f7551627679b4307bf45113f03007",
+      "status": "publishing",
+      "updated_at": "2026-12-21T04:44:04+00:00"
     }
   },
   "applied_recovery_actions": [
