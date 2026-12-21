@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T03:42:33+00:00",
+  "updated_at": "2026-12-21T03:42:43+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6415,7 +6415,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "614b93a7f77c56c585ec24abe62da5f0": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-21T03:38:41+00:00",
       "event_key": "614b93a7f77c56c585ec24abe62da5f0",
       "account_id": "de74cf61db",
@@ -6424,7 +6424,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=58yPz-od2OE",
       "final_caption": "دارک از پس ویلی بر نمیاد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-21T03:41:51+00:00",
+      "updated_at": "2026-12-21T03:42:43+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/58yPz-od2OE.mp4",
@@ -6473,7 +6473,13 @@
       "reservation_key": "topplayer_asli:58yPz-od2OE",
       "publish_response_at": "2026-12-21T03:42:10+00:00",
       "verification_last_check_epoch": 1797824553.9537308,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b28a0121f9d36818b6b7eb7",
+      "rubino_url": "https://rubika.ir/post/SoixwgqltQ",
+      "verified_after_response": true,
+      "verified_at": "2026-12-21T03:42:43+00:00",
+      "verified_item_id": "6b28a0121f9d36818b6b7eb7",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -7856,6 +7862,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/WcAVvNennx",
       "verified_at": "2026-12-21T02:38:10+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:58yPz-od2OE": {
+      "job_id": "614b93a7f77c56c585ec24abe62da5f0",
+      "verified_item_id": "6b28a0121f9d36818b6b7eb7",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/SoixwgqltQ",
+      "verified_at": "2026-12-21T03:42:43+00:00"
+    },
+    "topplayer_asli:58yPz-od2OE": {
+      "job_id": "614b93a7f77c56c585ec24abe62da5f0",
+      "verified_item_id": "6b28a0121f9d36818b6b7eb7",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/SoixwgqltQ",
+      "verified_at": "2026-12-21T03:42:43+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -9275,8 +9296,12 @@
       "title": "دارک از پس ویلی بر نمیاد!",
       "caption_hash": "f975289aff2f2b3b55f3aa62488dbb1ac7df6ad97807a159fb4fab81c4a7db36",
       "sha256": "e93d59fa3600956249577914f2c489c15fb4adae97dc10990ebb050d7f416461",
-      "status": "publishing",
-      "updated_at": "2026-12-21T03:41:51+00:00"
+      "status": "published",
+      "updated_at": "2026-12-21T03:42:43+00:00",
+      "verified_item_id": "6b28a0121f9d36818b6b7eb7",
+      "rubino_url": "https://rubika.ir/post/SoixwgqltQ",
+      "publish_mode": "post",
+      "verified_at": "2026-12-21T03:42:43+00:00"
     }
   },
   "applied_recovery_actions": [
