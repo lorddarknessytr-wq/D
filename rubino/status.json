@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T14:26:58+00:00",
+  "updated_at": "2026-12-21T14:27:08+00:00",
   "events": [
-    {
-      "id": "progress:8c1a29ce49cd548181e09355e16cb92b:1:runflare_download:97",
-      "time": "2026-12-21T10:46:34+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 97%",
-      "job_id": "8c1a29ce49cd548181e09355e16cb92b",
-      "title": "منطق ماینکرفت عالیه😐✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 97,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8c1a29ce49cd548181e09355e16cb92b:1:runflare_download:99",
       "time": "2026-12-21T10:46:40+00:00",
@@ -1840,6 +1828,18 @@
       "title": "اسکلتون باهوش! ولی دارک باهوش تره 🤫",
       "stage": "runflare_download",
       "percent": 82,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:389029c1f5a65787868b5b27ec0a4826:1:runflare_download:88",
+      "time": "2026-12-21T14:27:08+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 88%",
+      "job_id": "389029c1f5a65787868b5b27ec0a4826",
+      "title": "اسکلتون باهوش! ولی دارک باهوش تره 🤫",
+      "stage": "runflare_download",
+      "percent": 88,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4752,18 +4752,18 @@
       "job_id": "389029c1f5a65787868b5b27ec0a4826",
       "title": "اسکلتون باهوش! ولی دارک باهوش تره 🤫",
       "stage": "runflare_download",
-      "percent": 82,
-      "message": "دریافت فایل آماده از GitHub: 82%",
+      "percent": 88,
+      "message": "دریافت فایل آماده از GitHub: 88%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 82,
-          "message": "دریافت فایل آماده از GitHub: 82%",
-          "updated_at": "2026-12-21T14:26:58+00:00"
+          "percent": 88,
+          "message": "دریافت فایل آماده از GitHub: 88%",
+          "updated_at": "2026-12-21T14:27:08+00:00"
         }
       },
-      "updated_at": "2026-12-21T14:26:58+00:00"
+      "updated_at": "2026-12-21T14:27:08+00:00"
     }
   }
 }
