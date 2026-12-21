@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:04:21+00:00",
+  "updated_at": "2026-12-21T10:04:29+00:00",
   "events": [
-    {
-      "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:rubino_verify:100",
-      "time": "2026-12-21T04:57:58+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "8bca6ddb481057b2b95bea54c697d2a8",
-      "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:complete:100",
       "time": "2026-12-21T04:58:13+00:00",
@@ -1869,6 +1857,18 @@
       "title": "مگس برگشته؟!",
       "stage": "runflare_download",
       "percent": 31,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:109401f966355822b08521360de461a5:1:runflare_download:47",
+      "time": "2026-12-21T10:04:29+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 47%",
+      "job_id": "109401f966355822b08521360de461a5",
+      "title": "مگس برگشته؟!",
+      "stage": "runflare_download",
+      "percent": 47,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4791,18 +4791,18 @@
       "job_id": "109401f966355822b08521360de461a5",
       "title": "مگس برگشته؟!",
       "stage": "runflare_download",
-      "percent": 31,
-      "message": "دریافت فایل آماده از GitHub: 31%",
+      "percent": 47,
+      "message": "دریافت فایل آماده از GitHub: 47%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 31,
-          "message": "دریافت فایل آماده از GitHub: 31%",
-          "updated_at": "2026-12-21T10:04:21+00:00"
+          "percent": 47,
+          "message": "دریافت فایل آماده از GitHub: 47%",
+          "updated_at": "2026-12-21T10:04:29+00:00"
         }
       },
-      "updated_at": "2026-12-21T10:04:21+00:00"
+      "updated_at": "2026-12-21T10:04:29+00:00"
     }
   }
 }
