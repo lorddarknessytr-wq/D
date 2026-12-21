@@ -1,23 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T20:35:14+00:00",
+  "updated_at": "2026-12-21T20:35:52+00:00",
   "events": [
-    {
-      "id": "c3845d4a120b4f47bbfce73aa7909e3a",
-      "time": "2026-12-21T11:19:05+00:00",
-      "type": "error",
-      "message": "❌ روبینو درخواست انتشار «اسکلتون احمق 2!» را صریحاً رد کرد (InvalidInput). هیچ انتشار تأییدشده‌ای پیدا نشد؛ برای اصلاح مشخصات، مورد را بررسی کن.",
-      "title": "اسکلتون احمق 2!",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/YAb6KSL-iL4.mp4",
-      "youtube_url": "https://www.youtube.com/watch?v=YAb6KSL-iL4",
-      "rubino": "@topplayer_asli",
-      "publish_mode": "post",
-      "job_id": "59c332ca549a59c0aa87d6199f86daa0",
-      "youtube_id": "YAb6KSL-iL4",
-      "verification_status": "rejected",
-      "returned_id_is_verified": false,
-      "retry_blocked": false
-    },
     {
       "id": "progress:59c332ca549a59c0aa87d6199f86daa0:1:failed:100",
       "time": "2026-12-21T11:19:15+00:00",
@@ -1845,6 +1829,22 @@
       "percent": 22,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "f74839209edb47d8876f4b908ff7fc8e",
+      "time": "2026-12-21T20:35:52+00:00",
+      "type": "error",
+      "message": "❌ روبینو درخواست انتشار «مگس واقعا احمقه!» را صریحاً رد کرد (InvalidInput). هیچ انتشار تأییدشده‌ای پیدا نشد؛ برای اصلاح مشخصات، مورد را بررسی کن.",
+      "title": "مگس واقعا احمقه!",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/1-CwU51PB1c.mp4",
+      "youtube_url": "https://www.youtube.com/watch?v=1-CwU51PB1c",
+      "rubino": "@topplayer_asli",
+      "publish_mode": "post",
+      "job_id": "424d84b8deb25855988b831c8225d37d",
+      "youtube_id": "1-CwU51PB1c",
+      "verification_status": "rejected",
+      "returned_id_is_verified": false,
+      "retry_blocked": false
     }
   ],
   "progress": {
