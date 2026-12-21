@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T02:38:10+00:00",
+  "updated_at": "2026-12-21T02:38:19+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6361,7 +6361,6 @@
       "sha256": "14b03955084249d2e7342b298eef6e17a76786c2cab9de4c7036ec3db65525e1",
       "size_bytes": 27530880,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "دارک به بهترین قیمت استاکرو فروخت!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -6408,7 +6407,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-21T02:38:10+00:00",
       "verified_item_id": "6b2890f7544a892edf6b80cf",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "056e92ef96455a55b6c30b9568c57339",
+      "completion_notified": false
     }
   },
   "channels": {},
