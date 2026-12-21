@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T03:38:48+00:00",
+  "updated_at": "2026-12-21T03:38:56+00:00",
   "events": [
-    {
-      "id": "progress:55e5d9a7661751f9b8fba15b592f3e20:1:runflare_download:20",
-      "time": "2026-12-20T19:14:10+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 20%",
-      "job_id": "55e5d9a7661751f9b8fba15b592f3e20",
-      "title": "گربه واقعی در مقابل گربه ماینکرفت",
-      "stage": "runflare_download",
-      "percent": 20,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:55e5d9a7661751f9b8fba15b592f3e20:1:runflare_download:27",
       "time": "2026-12-20T19:14:16+00:00",
@@ -1854,6 +1842,18 @@
       "title": "دارک از پس ویلی بر نمیاد!",
       "stage": "runflare_download",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:614b93a7f77c56c585ec24abe62da5f0:1:runflare_download:4",
+      "time": "2026-12-21T03:38:55+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 4%",
+      "job_id": "614b93a7f77c56c585ec24abe62da5f0",
+      "title": "دارک از پس ویلی بر نمیاد!",
+      "stage": "runflare_download",
+      "percent": 4,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4776,18 +4776,18 @@
       "job_id": "614b93a7f77c56c585ec24abe62da5f0",
       "title": "دارک از پس ویلی بر نمیاد!",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 4,
+      "message": "دریافت فایل آماده از GitHub: 4%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-21T03:38:48+00:00"
+          "percent": 4,
+          "message": "دریافت فایل آماده از GitHub: 4%",
+          "updated_at": "2026-12-21T03:38:55+00:00"
         }
       },
-      "updated_at": "2026-12-21T03:38:48+00:00"
+      "updated_at": "2026-12-21T03:38:55+00:00"
     }
   }
 }
