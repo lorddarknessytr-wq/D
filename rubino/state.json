@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T13:06:22+00:00",
+  "updated_at": "2026-12-21T13:06:27+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 1,
@@ -7612,7 +7612,7 @@
       "verified_item_id": "6b292408544a892edf6b8301",
       "verification_error": null,
       "completion_event_id": "e08791c5c13e549688976b4a83df97c7",
-      "completion_notified": false,
+      "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:barbariio_yt"
     }
