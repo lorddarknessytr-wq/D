@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-21T11:26:35+00:00",
+  "updated_at": "2026-12-21T14:31:51+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -2706,6 +2706,32 @@
       "size_bytes": 15344721,
       "sha256": "399ba166e96598f155ab3d1044c59c148b8ae933aad2e85a8c66a99dc37fa63e",
       "job_id": "389029c1f5a65787868b5b27ec0a4826"
+    },
+    {
+      "youtube_id": "_j-_eapllII",
+      "file": "downloads/rubino/toplayer/_j-_eapllII.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/_j-_eapllII.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/_j-_eapllII.mp4",
+      "title": "ویلی دست از سر دارک بردار 😭",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "ویلی دست از سر دارک بردار 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-21T14:31:51+00:00",
+      "upload_date": "20261126",
+      "upload_timestamp": 1795689033,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=_j-_eapllII",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 13,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 9152024,
+      "sha256": "5b22babf8bcf80bf628c79176504dfb7ea2f2dbe6a832257dba7b1551a1a4778",
+      "job_id": "9230893032f858a29493315276c3bec9"
     }
   ]
 }
