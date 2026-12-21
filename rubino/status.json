@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T11:25:08+00:00",
+  "updated_at": "2026-12-21T11:25:15+00:00",
   "events": [
-    {
-      "id": "progress:56f77d616ef05aa7aa19ce348f5ea1cc:1:rubino_upload:100",
-      "time": "2026-12-21T09:03:05+00:00",
-      "type": "progress",
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-      "job_id": "56f77d616ef05aa7aa19ce348f5ea1cc",
-      "title": "هیچوقت تو ماه قرمز به کرفتینگ تیبل دست نزن!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:56f77d616ef05aa7aa19ce348f5ea1cc:1:rubino_verify:0",
       "time": "2026-12-21T09:03:11+00:00",
@@ -1846,6 +1834,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "f181b73559b05ef9a719f558a83c26d1",
+      "time": "2026-12-21T11:25:15+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b290c60e4aa8a2a9d6b85d1 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
+      "title": "واندرینگ تریدر وحشی شده!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/vGFeFdXtWVs.mp4",
+      "rubino_url": "https://rubika.ir/post/DqWnQgigwp",
+      "date": "2026-12-21T11:24:57+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=vGFeFdXtWVs",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b290c60e4aa8a2a9d6b85d1",
+      "youtube_id": "vGFeFdXtWVs",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797855902,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b290c60e4aa8a2a9d6b85d1",
+      "verification_method": "profile_feed",
+      "job_id": "a1e0c9cf10b054f0b3a1a786bb2511a9"
     }
   ],
   "progress": {
