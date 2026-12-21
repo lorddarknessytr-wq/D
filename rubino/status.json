@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T14:25:30+00:00",
+  "updated_at": "2026-12-21T14:25:46+00:00",
   "events": [
-    {
-      "id": "progress:8c1a29ce49cd548181e09355e16cb92b:1:runflare_download:59",
-      "time": "2026-12-21T10:45:20+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 59%",
-      "job_id": "8c1a29ce49cd548181e09355e16cb92b",
-      "title": "منطق ماینکرفت عالیه😐✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 59,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8c1a29ce49cd548181e09355e16cb92b:1:runflare_download:62",
       "time": "2026-12-21T10:45:25+00:00",
@@ -1842,46 +1830,21 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:389029c1f5a65787868b5b27ec0a4826:1:runflare_download:0",
+      "time": "2026-12-21T14:25:46+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "389029c1f5a65787868b5b27ec0a4826",
+      "title": "اسکلتون باهوش! ولی دارک باهوش تره 🤫",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "977dc55372aa5ecc8eff4e8947f65f99": {
-      "job_id": "977dc55372aa5ecc8eff4e8947f65f99",
-      "title": "وریتی نباید میفهمید!",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 100,
-          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-          "updated_at": "2026-12-17T05:46:06+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-17T05:47:00+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-17T05:47:50+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-17T05:48:15+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-17T05:48:28+00:00"
-        }
-      },
-      "updated_at": "2026-12-17T05:48:28+00:00"
-    },
     "e568f1ae934253798f151e980bcc0ba9": {
       "job_id": "e568f1ae934253798f151e980bcc0ba9",
       "title": "بدردنخور ترین اطلاعات جهان!",
@@ -4784,6 +4747,23 @@
         }
       },
       "updated_at": "2026-12-21T13:06:07+00:00"
+    },
+    "389029c1f5a65787868b5b27ec0a4826": {
+      "job_id": "389029c1f5a65787868b5b27ec0a4826",
+      "title": "اسکلتون باهوش! ولی دارک باهوش تره 🤫",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-21T14:25:46+00:00"
+        }
+      },
+      "updated_at": "2026-12-21T14:25:46+00:00"
     }
   }
 }
