@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T05:52:14+00:00",
+  "updated_at": "2026-12-21T05:52:42+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6918,7 +6918,7 @@
       "counted_upload_page_key": "page:barbariio_yt"
     },
     "9e0616622f4f515e8add2d184ab8c560": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-21T05:49:55+00:00",
       "event_key": "9e0616622f4f515e8add2d184ab8c560",
       "account_id": "de74cf61db",
@@ -6927,7 +6927,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=VSDKhBdAhEk",
       "final_caption": "چرا ویلی همیشه دردسر درست میکنه؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-21T05:49:56+00:00",
+      "updated_at": "2026-12-21T05:52:42+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/VSDKhBdAhEk.mp4",
@@ -6935,7 +6935,45 @@
       "sha256": "ba697c853f369c071187ab194a4977fdf38c893c030c8f9fad0b5d511be79c1f",
       "size_bytes": 24185851,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "چرا ویلی همیشه دردسر درست میکنه؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b272b26c9bc314c856b7d42",
+        "6b273a10544a892edf6b7fde",
+        "6b2748e9544a892edf6b7fea",
+        "6b2757d545fc5c59f26b7e33",
+        "6b276700e4aa8a2a9d6b8157",
+        "6b2775d3e4aa8a2a9d6b8166",
+        "6b2784a9e4aa8a2a9d6b81a0",
+        "6b2793b3e4aa8a2a9d6b8231",
+        "6b27a29b8cd791f6976b7d77",
+        "6b27b19ce4aa8a2a9d6b82b2",
+        "6b27c08fe4aa8a2a9d6b82d0",
+        "6b27cfbae4aa8a2a9d6b82ea",
+        "6b27debb544a892edf6b80aa",
+        "6b27ed7f1f9d36818b6b7e98",
+        "6b27fc6fe4aa8a2a9d6b82fd",
+        "6b280bc2e4aa8a2a9d6b830c",
+        "6b281a98facb5c78ec6b7df4",
+        "6b28298b1f9d36818b6b7ea5",
+        "6b283875e4aa8a2a9d6b831d",
+        "6b28473645fc5c59f26b7eb1",
+        "6b285645e4aa8a2a9d6b8336",
+        "6b2890f7544a892edf6b80cf",
+        "6b28a0121f9d36818b6b7eb7",
+        "6b28afb5544a892edf6b80de"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-21T05:52:42+00:00",
+      "publish_started_epoch": 1797832362.5192943,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-21T05:52:42+00:00",
+      "reservation_key": "topplayer_asli:VSDKhBdAhEk"
     }
   },
   "channels": {},
@@ -9938,6 +9976,17 @@
       "rubino_url": "https://rubika.ir/post/HXngeUwuDH",
       "publish_mode": "post",
       "verified_at": "2026-12-21T05:05:08+00:00"
+    },
+    "topplayer_asli:VSDKhBdAhEk": {
+      "job_id": "9e0616622f4f515e8add2d184ab8c560",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "VSDKhBdAhEk",
+      "title": "چرا ویلی همیشه دردسر درست میکنه؟!",
+      "caption_hash": "956bf5ae4c196563bd9a6b211b5cf2161145812ce7f14927a0b69b2218fbee0d",
+      "sha256": "ba697c853f369c071187ab194a4977fdf38c893c030c8f9fad0b5d511be79c1f",
+      "status": "publishing",
+      "updated_at": "2026-12-21T05:52:42+00:00"
     }
   },
   "applied_recovery_actions": [
