@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T04:57:53+00:00",
+  "updated_at": "2026-12-21T04:58:03+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 3,
@@ -6800,7 +6800,6 @@
       "sha256": "8f6bcb80a3ae57ed2131429e8672bfece2a659c999e74aba2a32966ec0fbe23b",
       "size_bytes": 53094894,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
       "publish_mode": "post",
       "profile_username": "@barbariio_yt",
@@ -6847,7 +6846,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-21T04:57:53+00:00",
       "verified_item_id": "6b28b1b68cd791f6976b7d85",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "6f539f86aff05c889c54895abeab6e77",
+      "completion_notified": false
     }
   },
   "channels": {},
