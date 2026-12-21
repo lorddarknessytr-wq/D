@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T06:56:19+00:00",
+  "updated_at": "2026-12-21T06:56:28+00:00",
   "events": [
-    {
-      "id": "progress:0d9f98d417ac5d57b2ad23d6ff077b23:1:rubino_verify:0",
-      "time": "2026-12-21T04:49:04+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "0d9f98d417ac5d57b2ad23d6ff077b23",
-      "title": "قانون: دارک همیشه برنده میشه!",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:0d9f98d417ac5d57b2ad23d6ff077b23:1:rubino_verify:22",
       "time": "2026-12-21T04:49:16+00:00",
@@ -1851,6 +1839,18 @@
       "title": "کی این موجود قرمزو دعوت کرده خونه دارک 😭🥀",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:ec4833ee51aa5995b3c256c220723d62:1:rubino_upload:0",
+      "time": "2026-12-21T06:56:28+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "ec4833ee51aa5995b3c256c220723d62",
+      "title": "کی این موجود قرمزو دعوت کرده خونه دارک 😭🥀",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4772,9 +4772,9 @@
     "ec4833ee51aa5995b3c256c220723d62": {
       "job_id": "ec4833ee51aa5995b3c256c220723d62",
       "title": "کی این موجود قرمزو دعوت کرده خونه دارک 😭🥀",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4787,9 +4787,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-21T06:56:18+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-21T06:56:28+00:00"
         }
       },
-      "updated_at": "2026-12-21T06:56:18+00:00"
+      "updated_at": "2026-12-21T06:56:28+00:00"
     }
   }
 }
