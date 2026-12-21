@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T23:43:44+00:00",
+  "updated_at": "2026-12-21T23:43:55+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7875,7 +7875,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "cdc93d9ff35054bcb0850503f35bc1b5": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-21T23:40:49+00:00",
       "event_key": "cdc93d9ff35054bcb0850503f35bc1b5",
       "account_id": "de74cf61db",
@@ -7884,7 +7884,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=5Ft8SxVJ61I",
       "final_caption": "چوب نارنجی vs دارک\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-21T23:43:05+00:00",
+      "updated_at": "2026-12-21T23:43:55+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/5Ft8SxVJ61I.mp4",
@@ -7933,7 +7933,13 @@
       "reservation_key": "topplayer_asli:5Ft8SxVJ61I",
       "publish_response_at": "2026-12-21T23:43:21+00:00",
       "verification_last_check_epoch": 1797896624.2059276,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b29b999e4aa8a2a9d6b873b",
+      "rubino_url": "https://rubika.ir/post/CwGOairoHp",
+      "verified_after_response": true,
+      "verified_at": "2026-12-21T23:43:55+00:00",
+      "verified_item_id": "6b29b999e4aa8a2a9d6b873b",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -9586,6 +9592,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/GoBKycprZl",
       "verified_at": "2026-12-21T20:40:09+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:5Ft8SxVJ61I": {
+      "job_id": "cdc93d9ff35054bcb0850503f35bc1b5",
+      "verified_item_id": "6b29b999e4aa8a2a9d6b873b",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/CwGOairoHp",
+      "verified_at": "2026-12-21T23:43:55+00:00"
+    },
+    "topplayer_asli:5Ft8SxVJ61I": {
+      "job_id": "cdc93d9ff35054bcb0850503f35bc1b5",
+      "verified_item_id": "6b29b999e4aa8a2a9d6b873b",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/CwGOairoHp",
+      "verified_at": "2026-12-21T23:43:55+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -11314,8 +11335,12 @@
       "title": "چوب نارنجی vs دارک",
       "caption_hash": "eb8979e880616082796f1decf6e85ca310b2a8d6a6c9f9c1767576cca6060608",
       "sha256": "0eb55e80331fa2834c37e787bb7acd688db897322ae4b66975cae7f3a999321e",
-      "status": "publishing",
-      "updated_at": "2026-12-21T23:43:05+00:00"
+      "status": "published",
+      "updated_at": "2026-12-21T23:43:55+00:00",
+      "verified_item_id": "6b29b999e4aa8a2a9d6b873b",
+      "rubino_url": "https://rubika.ir/post/CwGOairoHp",
+      "publish_mode": "post",
+      "verified_at": "2026-12-21T23:43:55+00:00"
     }
   },
   "applied_recovery_actions": [
