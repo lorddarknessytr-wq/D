@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:45:07+00:00",
+  "updated_at": "2026-12-21T04:45:12+00:00",
   "events": [
-    {
-      "id": "progress:614b93a7f77c56c585ec24abe62da5f0:1:runflare_download:41",
-      "time": "2026-12-21T03:39:40+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 41%",
-      "job_id": "614b93a7f77c56c585ec24abe62da5f0",
-      "title": "دارک از پس ویلی بر نمیاد!",
-      "stage": "runflare_download",
-      "percent": 41,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:614b93a7f77c56c585ec24abe62da5f0:1:runflare_download:46",
       "time": "2026-12-21T03:39:46+00:00",
@@ -1846,6 +1834,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "ff246366a2585b6f977185324b0b1abb",
+      "time": "2026-12-21T04:45:12+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b28aea545fc5c59f26b7ebd قطعی شد. سهم این صفحه: 3/12 در 12 ساعت؛ باقی‌مانده: 9.",
+      "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
+      "rubino": "@barbariio_yt",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/g6H8nrYh2Q4.mp4",
+      "rubino_url": "https://rubika.ir/post/AKlenXJuTP",
+      "date": "2026-12-21T04:44:57+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=g6H8nrYh2Q4",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b28aea545fc5c59f26b7ebd",
+      "youtube_id": "g6H8nrYh2Q4",
+      "account_id": "cc200492f7",
+      "page_key": "page:barbariio_yt",
+      "successful_uploads_6h": 3,
+      "remaining_uploads_6h": 9,
+      "next_upload_slot_at": null,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b28aea545fc5c59f26b7ebd",
+      "verification_method": "profile_feed",
+      "job_id": "cb372d960a7153c981b41343a5d5d3a5"
     }
   ],
   "progress": {
