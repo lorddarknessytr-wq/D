@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:27:46+00:00",
+  "updated_at": "2026-12-21T04:27:52+00:00",
   "events": [
-    {
-      "id": "progress:7512a01c860a521784acfae9513daba7:1:rubino_upload:0",
-      "time": "2026-12-20T21:22:55+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "7512a01c860a521784acfae9513daba7",
-      "title": "شخصیت جدید!",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7512a01c860a521784acfae9513daba7:1:rubino_upload:100",
       "time": "2026-12-20T21:23:09+00:00",
@@ -1847,6 +1835,18 @@
       "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
       "stage": "runflare_download",
       "percent": 63,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:c1692c17ce425514befa3adf2aacc2ab:1:runflare_download:65",
+      "time": "2026-12-21T04:27:52+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 65%",
+      "job_id": "c1692c17ce425514befa3adf2aacc2ab",
+      "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
+      "stage": "runflare_download",
+      "percent": 65,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4769,18 +4769,18 @@
       "job_id": "c1692c17ce425514befa3adf2aacc2ab",
       "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
       "stage": "runflare_download",
-      "percent": 63,
-      "message": "دریافت فایل آماده از GitHub: 63%",
+      "percent": 65,
+      "message": "دریافت فایل آماده از GitHub: 65%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 63,
-          "message": "دریافت فایل آماده از GitHub: 63%",
-          "updated_at": "2026-12-21T04:27:46+00:00"
+          "percent": 65,
+          "message": "دریافت فایل آماده از GitHub: 65%",
+          "updated_at": "2026-12-21T04:27:52+00:00"
         }
       },
-      "updated_at": "2026-12-21T04:27:46+00:00"
+      "updated_at": "2026-12-21T04:27:52+00:00"
     }
   }
 }
