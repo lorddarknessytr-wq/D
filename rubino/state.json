@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T04:49:59+00:00",
+  "updated_at": "2026-12-21T04:50:04+00:00",
   "paused": false,
   "pause_reason": null,
-  "batch_count": 1,
+  "batch_count": 3,
   "upload_timestamps": [
     1797371718.57401,
     1797373174.732645,
@@ -6651,7 +6651,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=g6H8nrYh2Q4",
       "final_caption": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-21T04:44:47+00:00",
+      "updated_at": "2026-12-21T04:50:04+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/g6H8nrYh2Q4.mp4",
