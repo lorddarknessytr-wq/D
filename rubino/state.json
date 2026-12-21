@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T11:11:03+00:00",
+  "updated_at": "2026-12-21T11:16:16+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7402,6 +7402,19 @@
       "verification_last_check_epoch": 1797851441.153066,
       "error": "روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"خطا\"}",
       "publish_rejected": true
+    },
+    "59c332ca549a59c0aa87d6199f86daa0": {
+      "status": "downloading",
+      "created_at": "2026-12-21T11:16:15+00:00",
+      "event_key": "59c332ca549a59c0aa87d6199f86daa0",
+      "account_id": "de74cf61db",
+      "youtube_id": "YAb6KSL-iL4",
+      "title": "اسکلتون احمق 2!",
+      "youtube_url": "https://www.youtube.com/watch?v=YAb6KSL-iL4",
+      "final_caption": "اسکلتون احمق 2!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-21T11:16:16+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
