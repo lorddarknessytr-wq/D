@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T11:24:23+00:00",
+  "updated_at": "2026-12-21T11:24:28+00:00",
   "events": [
-    {
-      "id": "progress:56f77d616ef05aa7aa19ce348f5ea1cc:1:rubino_preflight:0",
-      "time": "2026-12-21T09:02:22+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "56f77d616ef05aa7aa19ce348f5ea1cc",
-      "title": "هیچوقت تو ماه قرمز به کرفتینگ تیبل دست نزن!",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:56f77d616ef05aa7aa19ce348f5ea1cc:1:rubino_preflight:40",
       "time": "2026-12-21T09:02:34+00:00",
@@ -1844,6 +1832,18 @@
       "title": "واندرینگ تریدر وحشی شده!",
       "stage": "rubino_upload",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a1e0c9cf10b054f0b3a1a786bb2511a9:1:rubino_verify:0",
+      "time": "2026-12-21T11:24:28+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "a1e0c9cf10b054f0b3a1a786bb2511a9",
+      "title": "واندرینگ تریدر وحشی شده!",
+      "stage": "rubino_verify",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4755,9 +4755,9 @@
     "a1e0c9cf10b054f0b3a1a786bb2511a9": {
       "job_id": "a1e0c9cf10b054f0b3a1a786bb2511a9",
       "title": "واندرینگ تریدر وحشی شده!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4775,9 +4775,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-21T11:24:22+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-21T11:24:28+00:00"
         }
       },
-      "updated_at": "2026-12-21T11:24:22+00:00"
+      "updated_at": "2026-12-21T11:24:28+00:00"
     }
   }
 }
