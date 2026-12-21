@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T11:18:44+00:00",
+  "updated_at": "2026-12-21T11:18:59+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7404,7 +7404,7 @@
       "publish_rejected": true
     },
     "59c332ca549a59c0aa87d6199f86daa0": {
-      "status": "publishing",
+      "status": "failed",
       "created_at": "2026-12-21T11:16:15+00:00",
       "event_key": "59c332ca549a59c0aa87d6199f86daa0",
       "account_id": "de74cf61db",
@@ -7413,7 +7413,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=YAb6KSL-iL4",
       "final_caption": "اسکلتون احمق 2!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-21T11:18:02+00:00",
+      "updated_at": "2026-12-21T11:18:59+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/YAb6KSL-iL4.mp4",
@@ -7463,7 +7463,9 @@
       "publish_error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"خطا\"}",
       "publish_traceback": "Traceback (most recent call last):\n  File \"/app/rubino_bridge.py\", line 1227, in _publish\n    result = self.rubino.add_post(\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 212, in wrapper\n    return _run_sync(coro)\n           ^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 150, in _run_sync\n    return _sync_loop.run(coro)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 67, in run\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 456, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/app/maxrubika/rubino/add_post.py\", line 228, in add_post\n    return await self.request(\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/rubino/request.py\", line 130, in request\n    raise_exception(result.get('status_det'), result)\n  File \"/app/maxrubika/rubino/exceptions.py\", line 124, in raise_exception\n    raise exc_class(result)\nmaxrubika.rubino.exceptions.InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"خطا\"}\n",
       "publish_response_at": "2026-12-21T11:18:22+00:00",
-      "verification_last_check_epoch": 1797851924.763107
+      "verification_last_check_epoch": 1797851924.763107,
+      "error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"خطا\"}",
+      "publish_rejected": true
     }
   },
   "channels": {},
@@ -10668,8 +10670,10 @@
       "title": "اسکلتون احمق 2!",
       "caption_hash": "00fc8a9feb010531a193557671abedd1eac42d801a33b8ebba6f6eaa1a507266",
       "sha256": "c1938afb9939318cbfdf917a24af21ddef9f7a84b570ec91947377cd8988d15b",
-      "status": "publishing",
-      "updated_at": "2026-12-21T11:18:02+00:00"
+      "status": "rejected",
+      "updated_at": "2026-12-21T11:18:59+00:00",
+      "rejected_at": "2026-12-21T11:18:59+00:00",
+      "error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"خطا\"}"
     }
   },
   "applied_recovery_actions": [
