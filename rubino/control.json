@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:48:18+00:00",
+  "updated_at": "2026-12-21T04:50:07+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -4635,7 +4635,10 @@
       "post_format": "Reels",
       "publish_mode": "post",
       "upload_date": "",
-      "created_at": "2026-12-20T11:53:57+00:00"
+      "created_at": "2026-12-20T11:53:57+00:00",
+      "prepare_attempts": 1,
+      "retry_after": 1797828652,
+      "prepare_error": "RuntimeError: آرشیو در مخزن D ثبت نشد؛ Runflare نباید فایل را مصرف کند. پس از ۸ تلاش، Push انجام نشد؛ هیچ Force Push انجام نشده است. جزئیات: To https://github.com/lorddarknessytr-wq/D\n ! [rejected]            main -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/lorddarknessytr-wq/D'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another repository pushing to\nhint: the same ref. If you want to integrate the remote changes, use\nhint: 'git pull' before pushing again.\nhint: See the 'Note about fast-forwards' in 'git push --help' for details.\n"
     },
     {
       "id": "2bc643588350533c93ea1cefe45413c0",

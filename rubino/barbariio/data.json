@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "barbariio",
-  "updated_at": "2026-12-21T04:40:24+00:00",
+  "updated_at": "2026-12-21T04:48:56+00:00",
   "videos": [
     {
       "youtube_id": "a_ubfDu-kEg",
@@ -182,6 +182,32 @@
       "size_bytes": 29941733,
       "sha256": "02652e27ba40ac5ea47c437181bc6798222f7551627679b4307bf45113f03007",
       "job_id": "cb372d960a7153c981b41343a5d5d3a5"
+    },
+    {
+      "youtube_id": "SSkXNPKKcGY",
+      "file": "downloads/rubino/barbariio/SSkXNPKKcGY.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/SSkXNPKKcGY.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/SSkXNPKKcGY.mp4",
+      "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
+      "caption": "",
+      "final_caption": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-21T04:48:56+00:00",
+      "upload_date": "20261220",
+      "upload_timestamp": 1797767557,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=SSkXNPKKcGY",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 76,
+      "youtube_channel_title": "Barbari",
+      "channel_handle": "@Barbariio",
+      "size_bytes": 53094894,
+      "sha256": "8f6bcb80a3ae57ed2131429e8672bfece2a659c999e74aba2a32966ec0fbe23b",
+      "job_id": "8bca6ddb481057b2b95bea54c697d2a8"
     }
   ]
 }
