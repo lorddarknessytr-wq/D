@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T09:00:33+00:00",
+  "updated_at": "2026-12-21T09:00:48+00:00",
   "events": [
-    {
-      "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:runflare_download:53",
-      "time": "2026-12-21T04:54:13+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 53%",
-      "job_id": "8bca6ddb481057b2b95bea54c697d2a8",
-      "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 53,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:runflare_download:55",
       "time": "2026-12-21T04:54:18+00:00",
@@ -1860,46 +1848,21 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:56f77d616ef05aa7aa19ce348f5ea1cc:1:runflare_download:0",
+      "time": "2026-12-21T09:00:47+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "56f77d616ef05aa7aa19ce348f5ea1cc",
+      "title": "هیچوقت تو ماه قرمز به کرفتینگ تیبل دست نزن!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "b3eca55dbb265ae8b0017dadaf9ae87f": {
-      "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f",
-      "title": "خونه دارک غیر قابل وروده!!",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 2,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 100,
-          "message": "✅ فایل آماده از cache پایدار بازیابی شد؛ دانلود مجدد لازم نیست.",
-          "updated_at": "2026-12-16T22:09:37+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-16T22:09:56+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-16T22:10:23+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-16T22:10:46+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-16T22:10:58+00:00"
-        }
-      },
-      "updated_at": "2026-12-16T22:10:58+00:00"
-    },
     "09ff9edb92c75849bc82971b9aafba09": {
       "job_id": "09ff9edb92c75849bc82971b9aafba09",
       "title": "مگس نباید این کارو میکرد!",
@@ -4812,6 +4775,23 @@
         }
       },
       "updated_at": "2026-12-21T08:00:17+00:00"
+    },
+    "56f77d616ef05aa7aa19ce348f5ea1cc": {
+      "job_id": "56f77d616ef05aa7aa19ce348f5ea1cc",
+      "title": "هیچوقت تو ماه قرمز به کرفتینگ تیبل دست نزن!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-21T09:00:47+00:00"
+        }
+      },
+      "updated_at": "2026-12-21T09:00:47+00:00"
     }
   }
 }
