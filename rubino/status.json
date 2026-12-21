@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T11:09:39+00:00",
+  "updated_at": "2026-12-21T11:09:53+00:00",
   "events": [
-    {
-      "id": "progress:ec4833ee51aa5995b3c256c220723d62:1:rubino_preflight:100",
-      "time": "2026-12-21T06:56:18+00:00",
-      "type": "progress",
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-      "job_id": "ec4833ee51aa5995b3c256c220723d62",
-      "title": "کی این موجود قرمزو دعوت کرده خونه دارک 😭🥀",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:ec4833ee51aa5995b3c256c220723d62:1:rubino_upload:0",
       "time": "2026-12-21T06:56:28+00:00",
@@ -1858,6 +1846,18 @@
       "title": "اسکلتون احمق!",
       "stage": "rubino_preflight",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e5da32d3090259d2bc380ec8a9f0e68f:1:rubino_preflight:40",
+      "time": "2026-12-21T11:09:53+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "e5da32d3090259d2bc380ec8a9f0e68f",
+      "title": "اسکلتون احمق!",
+      "stage": "rubino_preflight",
+      "percent": 40,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4780,8 +4780,8 @@
       "job_id": "e5da32d3090259d2bc380ec8a9f0e68f",
       "title": "اسکلتون احمق!",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4791,12 +4791,12 @@
           "updated_at": "2026-12-21T11:09:28+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-21T11:09:39+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-21T11:09:53+00:00"
         }
       },
-      "updated_at": "2026-12-21T11:09:39+00:00"
+      "updated_at": "2026-12-21T11:09:53+00:00"
     }
   }
 }
