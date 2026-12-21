@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:04:08+00:00",
+  "updated_at": "2026-12-21T10:04:15+00:00",
   "events": [
-    {
-      "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:rubino_verify:0",
-      "time": "2026-12-21T04:57:37+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "8bca6ddb481057b2b95bea54c697d2a8",
-      "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:rubino_verify:22",
       "time": "2026-12-21T04:57:49+00:00",
@@ -1869,6 +1857,18 @@
       "title": "مگس برگشته؟!",
       "stage": "runflare_download",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:109401f966355822b08521360de461a5:1:runflare_download:15",
+      "time": "2026-12-21T10:04:15+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 15%",
+      "job_id": "109401f966355822b08521360de461a5",
+      "title": "مگس برگشته؟!",
+      "stage": "runflare_download",
+      "percent": 15,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4791,18 +4791,18 @@
       "job_id": "109401f966355822b08521360de461a5",
       "title": "مگس برگشته؟!",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 15,
+      "message": "دریافت فایل آماده از GitHub: 15%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-21T10:04:08+00:00"
+          "percent": 15,
+          "message": "دریافت فایل آماده از GitHub: 15%",
+          "updated_at": "2026-12-21T10:04:15+00:00"
         }
       },
-      "updated_at": "2026-12-21T10:04:08+00:00"
+      "updated_at": "2026-12-21T10:04:15+00:00"
     }
   }
 }
