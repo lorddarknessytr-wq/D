@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T07:57:31+00:00",
+  "updated_at": "2026-12-21T07:57:47+00:00",
   "events": [
-    {
-      "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:runflare_download:5",
-      "time": "2026-12-21T04:51:57+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 5%",
-      "job_id": "8bca6ddb481057b2b95bea54c697d2a8",
-      "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 5,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:runflare_download:7",
       "time": "2026-12-21T04:52:03+00:00",
@@ -1849,46 +1837,21 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:7a4175f9d5e45af38f05a606f42392cd:1:runflare_download:0",
+      "time": "2026-12-21T07:57:47+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "7a4175f9d5e45af38f05a606f42392cd",
+      "title": "قانون جدید: هیچوقت خونه دارکو خراب نکن!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "07d877b1f8795cfea41388210f4be472": {
-      "job_id": "07d877b1f8795cfea41388210f4be472",
-      "title": "مگس ایده ندهههههههههههه!!",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 100,
-          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-          "updated_at": "2026-12-16T21:01:41+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-16T21:02:12+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-16T21:02:46+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-16T21:03:29+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-16T21:03:46+00:00"
-        }
-      },
-      "updated_at": "2026-12-16T21:03:46+00:00"
-    },
     "b3eca55dbb265ae8b0017dadaf9ae87f": {
       "job_id": "b3eca55dbb265ae8b0017dadaf9ae87f",
       "title": "خونه دارک غیر قابل وروده!!",
@@ -4801,6 +4764,23 @@
         }
       },
       "updated_at": "2026-12-21T06:57:25+00:00"
+    },
+    "7a4175f9d5e45af38f05a606f42392cd": {
+      "job_id": "7a4175f9d5e45af38f05a606f42392cd",
+      "title": "قانون جدید: هیچوقت خونه دارکو خراب نکن!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-21T07:57:47+00:00"
+        }
+      },
+      "updated_at": "2026-12-21T07:57:47+00:00"
     }
   }
 }
