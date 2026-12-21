@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T05:51:52+00:00",
+  "updated_at": "2026-12-21T05:51:57+00:00",
   "events": [
-    {
-      "id": "progress:cb372d960a7153c981b41343a5d5d3a5:1:rubino_verify:22",
-      "time": "2026-12-21T04:44:44+00:00",
-      "type": "progress",
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-      "job_id": "cb372d960a7153c981b41343a5d5d3a5",
-      "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:cb372d960a7153c981b41343a5d5d3a5:1:rubino_verify:100",
       "time": "2026-12-21T04:44:53+00:00",
@@ -1851,6 +1839,18 @@
       "title": "چرا ویلی همیشه دردسر درست میکنه؟!",
       "stage": "runflare_download",
       "percent": 86,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9e0616622f4f515e8add2d184ab8c560:1:runflare_download:91",
+      "time": "2026-12-21T05:51:57+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 91%",
+      "job_id": "9e0616622f4f515e8add2d184ab8c560",
+      "title": "چرا ویلی همیشه دردسر درست میکنه؟!",
+      "stage": "runflare_download",
+      "percent": 91,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4773,18 +4773,18 @@
       "job_id": "9e0616622f4f515e8add2d184ab8c560",
       "title": "چرا ویلی همیشه دردسر درست میکنه؟!",
       "stage": "runflare_download",
-      "percent": 86,
-      "message": "دریافت فایل آماده از GitHub: 86%",
+      "percent": 91,
+      "message": "دریافت فایل آماده از GitHub: 91%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 86,
-          "message": "دریافت فایل آماده از GitHub: 86%",
-          "updated_at": "2026-12-21T05:51:52+00:00"
+          "percent": 91,
+          "message": "دریافت فایل آماده از GitHub: 91%",
+          "updated_at": "2026-12-21T05:51:57+00:00"
         }
       },
-      "updated_at": "2026-12-21T05:51:52+00:00"
+      "updated_at": "2026-12-21T05:51:57+00:00"
     }
   }
 }
