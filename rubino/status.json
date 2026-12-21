@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T23:44:21+00:00",
+  "updated_at": "2026-12-21T23:44:27+00:00",
   "events": [
-    {
-      "id": "progress:e976fcd6552754999c994b4b42f9fbd6:1:runflare_download:55",
-      "time": "2026-12-21T13:02:58+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 55%",
-      "job_id": "e976fcd6552754999c994b4b42f9fbd6",
-      "title": "دروغه یا حقیقت؟😂✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 55,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e976fcd6552754999c994b4b42f9fbd6:1:runflare_download:59",
       "time": "2026-12-21T13:03:04+00:00",
@@ -1860,6 +1848,17 @@
       "verified_item_id": "6b29b999e4aa8a2a9d6b873b",
       "verification_method": "profile_feed",
       "job_id": "cdc93d9ff35054bcb0850503f35bc1b5"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797896649",
+      "time": "2026-12-21T23:44:27+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-22 02:44 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797907449,
+      "window_seconds": 10800,
+      "window_limit": 1
     }
   ],
   "progress": {
