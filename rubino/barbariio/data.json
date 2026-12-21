@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "barbariio",
-  "updated_at": "2026-12-21T05:01:50+00:00",
+  "updated_at": "2026-12-21T10:42:13+00:00",
   "videos": [
     {
       "youtube_id": "a_ubfDu-kEg",
@@ -234,6 +234,32 @@
       "size_bytes": 12711686,
       "sha256": "1babe9b9bf55ef4a613d1b37ec84696485808cbe3bd553f98be5223a419c581a",
       "job_id": "2bc643588350533c93ea1cefe45413c0"
+    },
+    {
+      "youtube_id": "3f36P_1KBtU",
+      "file": "downloads/rubino/barbariio/3f36P_1KBtU.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/3f36P_1KBtU.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/3f36P_1KBtU.mp4",
+      "title": "منطق ماینکرفت عالیه😐✅ #shorts",
+      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "منطق ماینکرفت عالیه😐✅ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-21T10:42:13+00:00",
+      "upload_date": "20261221",
+      "upload_timestamp": 1797849021,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=3f36P_1KBtU",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 57,
+      "youtube_channel_title": "Barbari",
+      "channel_handle": "@Barbariio",
+      "size_bytes": 35461043,
+      "sha256": "16e41fb7958f62688757bfd4db398f3d9c86623f5c51af4b302d050aae200621",
+      "job_id": "8c1a29ce49cd548181e09355e16cb92b"
     }
   ]
 }
