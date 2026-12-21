@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:29:52+00:00",
+  "updated_at": "2026-12-21T04:30:01+00:00",
   "events": [
-    {
-      "id": "progress:ca6ce327b87d58bbb49ba9ca93bed356:1:runflare_download:57",
-      "time": "2026-12-20T22:25:05+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 57%",
-      "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
-      "title": "هیچوقت وارد خونه دارک نشید!",
-      "stage": "runflare_download",
-      "percent": 57,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:ca6ce327b87d58bbb49ba9ca93bed356:1:runflare_download:63",
       "time": "2026-12-20T22:25:10+00:00",
@@ -1836,6 +1824,18 @@
       "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:c1692c17ce425514befa3adf2aacc2ab:1:rubino_upload:0",
+      "time": "2026-12-21T04:30:01+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "c1692c17ce425514befa3adf2aacc2ab",
+      "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4757,9 +4757,9 @@
     "c1692c17ce425514befa3adf2aacc2ab": {
       "job_id": "c1692c17ce425514befa3adf2aacc2ab",
       "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4772,9 +4772,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-21T04:29:51+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-21T04:30:01+00:00"
         }
       },
-      "updated_at": "2026-12-21T04:29:51+00:00"
+      "updated_at": "2026-12-21T04:30:01+00:00"
     }
   }
 }
