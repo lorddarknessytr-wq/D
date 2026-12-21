@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T11:21:56+00:00",
+  "updated_at": "2026-12-21T11:22:03+00:00",
   "events": [
-    {
-      "id": "88d93ff9469040f9a93cd46efb1c6033",
-      "time": "2026-12-21T08:01:04+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-21 09:00 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797843611,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797843632",
       "time": "2026-12-21T09:00:33+00:00",
@@ -1841,6 +1828,18 @@
       "title": "واندرینگ تریدر وحشی شده!",
       "stage": "runflare_download",
       "percent": 19,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a1e0c9cf10b054f0b3a1a786bb2511a9:1:runflare_download:25",
+      "time": "2026-12-21T11:22:03+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 25%",
+      "job_id": "a1e0c9cf10b054f0b3a1a786bb2511a9",
+      "title": "واندرینگ تریدر وحشی شده!",
+      "stage": "runflare_download",
+      "percent": 25,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4753,18 +4752,18 @@
       "job_id": "a1e0c9cf10b054f0b3a1a786bb2511a9",
       "title": "واندرینگ تریدر وحشی شده!",
       "stage": "runflare_download",
-      "percent": 19,
-      "message": "دریافت فایل آماده از GitHub: 19%",
+      "percent": 25,
+      "message": "دریافت فایل آماده از GitHub: 25%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 19,
-          "message": "دریافت فایل آماده از GitHub: 19%",
-          "updated_at": "2026-12-21T11:21:56+00:00"
+          "percent": 25,
+          "message": "دریافت فایل آماده از GitHub: 25%",
+          "updated_at": "2026-12-21T11:22:03+00:00"
         }
       },
-      "updated_at": "2026-12-21T11:21:56+00:00"
+      "updated_at": "2026-12-21T11:22:03+00:00"
     }
   }
 }
