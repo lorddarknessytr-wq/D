@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T05:04:01+00:00",
+  "updated_at": "2026-12-21T05:04:27+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 4,
@@ -6855,7 +6855,7 @@
       "counted_upload_page_key": "page:barbariio_yt"
     },
     "2bc643588350533c93ea1cefe45413c0": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-21T05:02:15+00:00",
       "event_key": "2bc643588350533c93ea1cefe45413c0",
       "account_id": "cc200492f7",
@@ -6864,7 +6864,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=vm6AjnoHYAc",
       "final_caption": "ماینکرفت برای بچه ها نیست💔 #shorts",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-21T05:02:16+00:00",
+      "updated_at": "2026-12-21T05:04:27+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/vm6AjnoHYAc.mp4",
@@ -6872,7 +6872,45 @@
       "sha256": "1babe9b9bf55ef4a613d1b37ec84696485808cbe3bd553f98be5223a419c581a",
       "size_bytes": 12711686,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "ماینکرفت برای بچه ها نیست💔 #shorts",
+      "publish_mode": "post",
+      "profile_username": "@barbariio_yt",
+      "profile_id": "68374e473b775064471b1d08",
+      "preflight_post_ids": [
+        "68374e473b775064471b1d08",
+        "6b0891bcbea20c7353dfbd0e",
+        "6b09623a0e34d5d00f8c825f",
+        "6b0fc192dc766cb64b70080e",
+        "6b0fc2e320a815ac7fb618ab",
+        "6b0fc3bb70a5f7a08372076e",
+        "6b105151de21bae3f05741d9",
+        "6b11da5ca67b389083d18afa",
+        "6b1329e4ec07fa6ec395d677",
+        "6b15658cddee4ae26943c607",
+        "6b15bca2f176cdfbb293ae4d",
+        "6b17a2400bb5a2614305ad42",
+        "6b18f751ee9aef09194740f7",
+        "6b1ac0cbd965cb04bf9e0f49",
+        "6b1dcf1d02e20af2a9b974a9",
+        "6b1dcfe561c99ae2a1c4652d",
+        "6b1dd0020f35f2f97dcab369",
+        "6b1ff11064ace4117ee30bd7",
+        "6b213b9da56e228b29a82476",
+        "6b21af91f912ff0521a1fb46",
+        "6b21b72890c5ce3e2070ee7e",
+        "6b28ab5d544a892edf6b80dc",
+        "6b28acdd1f9d36818b6b7ec4",
+        "6b28aea545fc5c59f26b7ebd",
+        "6b28b1b68cd791f6976b7d85"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-21T05:04:27+00:00",
+      "publish_started_epoch": 1797829467.2587917,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-21T05:04:27+00:00",
+      "reservation_key": "barbariio_yt:vm6AjnoHYAc"
     }
   },
   "channels": {},
@@ -9845,6 +9883,17 @@
       "rubino_url": "https://rubika.ir/post/QYPJeDmjnu",
       "publish_mode": "post",
       "verified_at": "2026-12-21T04:57:53+00:00"
+    },
+    "barbariio_yt:vm6AjnoHYAc": {
+      "job_id": "2bc643588350533c93ea1cefe45413c0",
+      "account_id": "cc200492f7",
+      "profile_username": "@barbariio_yt",
+      "youtube_id": "vm6AjnoHYAc",
+      "title": "ماینکرفت برای بچه ها نیست💔 #shorts",
+      "caption_hash": "5e3ce195ba97a7aaebf76f6be1b2838e42398971d3566a9481c596547605e250",
+      "sha256": "1babe9b9bf55ef4a613d1b37ec84696485808cbe3bd553f98be5223a419c581a",
+      "status": "publishing",
+      "updated_at": "2026-12-21T05:04:27+00:00"
     }
   },
   "applied_recovery_actions": [
