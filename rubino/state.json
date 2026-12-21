@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T10:48:09+00:00",
+  "updated_at": "2026-12-21T10:48:19+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 5,
@@ -7295,7 +7295,6 @@
       "sha256": "16e41fb7958f62688757bfd4db398f3d9c86623f5c51af4b302d050aae200621",
       "size_bytes": 35461043,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "منطق ماینکرفت عالیه😐✅ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@barbariio_yt",
@@ -7342,7 +7341,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-21T10:48:09+00:00",
       "verified_item_id": "6b2903cce4aa8a2a9d6b855d",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "74b1ef505fbb596b884450862ad7daf8",
+      "completion_notified": false
     }
   },
   "channels": {},
