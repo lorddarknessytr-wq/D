@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T23:43:27+00:00",
+  "updated_at": "2026-12-21T23:43:32+00:00",
   "events": [
-    {
-      "id": "progress:e976fcd6552754999c994b4b42f9fbd6:1:runflare_download:38",
-      "time": "2026-12-21T13:02:31+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 38%",
-      "job_id": "e976fcd6552754999c994b4b42f9fbd6",
-      "title": "دروغه یا حقیقت؟😂✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 38,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e976fcd6552754999c994b4b42f9fbd6:1:runflare_download:41",
       "time": "2026-12-21T13:02:36+00:00",
@@ -1843,6 +1831,18 @@
       "title": "چوب نارنجی vs دارک",
       "stage": "rubino_upload",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cdc93d9ff35054bcb0850503f35bc1b5:1:rubino_verify:0",
+      "time": "2026-12-21T23:43:32+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "cdc93d9ff35054bcb0850503f35bc1b5",
+      "title": "چوب نارنجی vs دارک",
+      "stage": "rubino_verify",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4749,9 +4749,9 @@
     "cdc93d9ff35054bcb0850503f35bc1b5": {
       "job_id": "cdc93d9ff35054bcb0850503f35bc1b5",
       "title": "چوب نارنجی vs دارک",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4769,9 +4769,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-21T23:43:27+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-21T23:43:32+00:00"
         }
       },
-      "updated_at": "2026-12-21T23:43:27+00:00"
+      "updated_at": "2026-12-21T23:43:32+00:00"
     }
   }
 }
