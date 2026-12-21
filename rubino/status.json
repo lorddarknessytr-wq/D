@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:31:31+00:00",
+  "updated_at": "2026-12-21T04:34:42+00:00",
   "events": [
-    {
-      "id": "progress:ca6ce327b87d58bbb49ba9ca93bed356:1:runflare_download:98",
-      "time": "2026-12-20T22:25:43+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 98%",
-      "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
-      "title": "هیچوقت وارد خونه دارک نشید!",
-      "stage": "runflare_download",
-      "percent": 98,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:ca6ce327b87d58bbb49ba9ca93bed356:1:runflare_download:99",
       "time": "2026-12-20T22:25:49+00:00",
@@ -1853,46 +1841,21 @@
       "verified_item_id": "6b28ab5d544a892edf6b80dc",
       "verification_method": "profile_feed",
       "job_id": "c1692c17ce425514befa3adf2aacc2ab"
+    },
+    {
+      "id": "progress:b95a4993d2635e78848561a707a918e7:1:runflare_download:0",
+      "time": "2026-12-21T04:34:42+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "b95a4993d2635e78848561a707a918e7",
+      "title": "جملات سنگین ماینکرفت💔 #shorts",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "a1c8953c41c95d26a1ea3386121e3bc8": {
-      "job_id": "a1c8953c41c95d26a1ea3386121e3bc8",
-      "title": "مگس از کوزه آزاد شد!",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-16T13:14:54+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-16T13:15:22+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-16T13:15:55+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-16T13:16:19+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-16T13:16:31+00:00"
-        }
-      },
-      "updated_at": "2026-12-16T13:16:31+00:00"
-    },
     "7b4c6ca0c0a85ff1a3f07334116fa6c6": {
       "job_id": "7b4c6ca0c0a85ff1a3f07334116fa6c6",
       "title": "دارک داستان تعریف کرد؟!",
@@ -4805,6 +4768,23 @@
         }
       },
       "updated_at": "2026-12-21T04:31:25+00:00"
+    },
+    "b95a4993d2635e78848561a707a918e7": {
+      "job_id": "b95a4993d2635e78848561a707a918e7",
+      "title": "جملات سنگین ماینکرفت💔 #shorts",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-21T04:34:42+00:00"
+        }
+      },
+      "updated_at": "2026-12-21T04:34:42+00:00"
     }
   }
 }
