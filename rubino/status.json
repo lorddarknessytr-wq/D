@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:48:31+00:00",
+  "updated_at": "2026-12-21T10:48:37+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797832423",
-      "time": "2026-12-21T05:54:00+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-21 06:53 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797836023,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "9f50c05c3df647f3a6ce5e254d3c3633",
       "time": "2026-12-21T05:54:57+00:00",
@@ -1845,6 +1834,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "74b1ef505fbb596b884450862ad7daf8",
+      "time": "2026-12-21T10:48:37+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2903cce4aa8a2a9d6b855d قطعی شد. سهم این صفحه: 6/12 در 12 ساعت؛ باقی‌مانده: 6.",
+      "title": "منطق ماینکرفت عالیه😐✅ #shorts",
+      "rubino": "@barbariio_yt",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/3f36P_1KBtU.mp4",
+      "rubino_url": "https://rubika.ir/post/VOjJJyhuwV",
+      "date": "2026-12-21T10:48:19+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=3f36P_1KBtU",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b2903cce4aa8a2a9d6b855d",
+      "youtube_id": "3f36P_1KBtU",
+      "account_id": "cc200492f7",
+      "page_key": "page:barbariio_yt",
+      "successful_uploads_6h": 6,
+      "remaining_uploads_6h": 6,
+      "next_upload_slot_at": null,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b2903cce4aa8a2a9d6b855d",
+      "verification_method": "profile_feed",
+      "job_id": "8c1a29ce49cd548181e09355e16cb92b"
     }
   ],
   "progress": {
