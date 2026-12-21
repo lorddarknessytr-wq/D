@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:47:53+00:00",
+  "updated_at": "2026-12-21T04:48:03+00:00",
   "events": [
-    {
-      "id": "76e079ee08c2534ca83a2644bfe2b629",
-      "time": "2026-12-21T03:43:08+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b28a0121f9d36818b6b7eb7 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "دارک از پس ویلی بر نمیاد!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/58yPz-od2OE.mp4",
-      "rubino_url": "https://rubika.ir/post/SoixwgqltQ",
-      "date": "2026-12-21T03:42:53+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=58yPz-od2OE",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b28a0121f9d36818b6b7eb7",
-      "youtube_id": "58yPz-od2OE",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797828177,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b28a0121f9d36818b6b7eb7",
-      "verification_method": "profile_feed",
-      "job_id": "614b93a7f77c56c585ec24abe62da5f0"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797824577",
       "time": "2026-12-21T03:43:13+00:00",
@@ -1855,6 +1828,18 @@
       "title": "قانون: دارک همیشه برنده میشه!",
       "stage": "runflare_download",
       "percent": 99,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:0d9f98d417ac5d57b2ad23d6ff077b23:1:runflare_download:100",
+      "time": "2026-12-21T04:48:03+00:00",
+      "type": "progress",
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "job_id": "0d9f98d417ac5d57b2ad23d6ff077b23",
+      "title": "قانون: دارک همیشه برنده میشه!",
+      "stage": "runflare_download",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4777,18 +4762,18 @@
       "job_id": "0d9f98d417ac5d57b2ad23d6ff077b23",
       "title": "قانون: دارک همیشه برنده میشه!",
       "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "percent": 100,
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-21T04:47:53+00:00"
+          "percent": 100,
+          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+          "updated_at": "2026-12-21T04:48:03+00:00"
         }
       },
-      "updated_at": "2026-12-21T04:47:53+00:00"
+      "updated_at": "2026-12-21T04:48:03+00:00"
     }
   }
 }
