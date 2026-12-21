@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T07:59:56+00:00",
+  "updated_at": "2026-12-21T08:00:07+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7076,7 +7076,6 @@
       "sha256": "8a3e4ee15b6bfd1ebd01cfc4a8f4e938dc0c13154fd42d8fa702d55e21bee358",
       "size_bytes": 8661461,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "قانون جدید: هیچوقت خونه دارکو خراب نکن!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -7123,7 +7122,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-21T07:59:56+00:00",
       "verified_item_id": "6b28dc601f9d36818b6b7ef3",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "e436d8ece6785eae850767e746c39145",
+      "completion_notified": false
     }
   },
   "channels": {},
