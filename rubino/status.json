@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T11:21:50+00:00",
+  "updated_at": "2026-12-21T11:21:56+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797840011",
-      "time": "2026-12-21T08:00:28+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-21 09:00 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797843611,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "88d93ff9469040f9a93cd46efb1c6033",
       "time": "2026-12-21T08:01:04+00:00",
@@ -1840,6 +1829,18 @@
       "title": "واندرینگ تریدر وحشی شده!",
       "stage": "runflare_download",
       "percent": 12,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a1e0c9cf10b054f0b3a1a786bb2511a9:1:runflare_download:19",
+      "time": "2026-12-21T11:21:56+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 19%",
+      "job_id": "a1e0c9cf10b054f0b3a1a786bb2511a9",
+      "title": "واندرینگ تریدر وحشی شده!",
+      "stage": "runflare_download",
+      "percent": 19,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4752,18 +4753,18 @@
       "job_id": "a1e0c9cf10b054f0b3a1a786bb2511a9",
       "title": "واندرینگ تریدر وحشی شده!",
       "stage": "runflare_download",
-      "percent": 12,
-      "message": "دریافت فایل آماده از GitHub: 12%",
+      "percent": 19,
+      "message": "دریافت فایل آماده از GitHub: 19%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 12,
-          "message": "دریافت فایل آماده از GitHub: 12%",
-          "updated_at": "2026-12-21T11:21:50+00:00"
+          "percent": 19,
+          "message": "دریافت فایل آماده از GitHub: 19%",
+          "updated_at": "2026-12-21T11:21:56+00:00"
         }
       },
-      "updated_at": "2026-12-21T11:21:50+00:00"
+      "updated_at": "2026-12-21T11:21:56+00:00"
     }
   }
 }
