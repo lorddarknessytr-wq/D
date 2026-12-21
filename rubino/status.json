@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T13:06:07+00:00",
+  "updated_at": "2026-12-21T13:06:12+00:00",
   "events": [
-    {
-      "id": "progress:8c1a29ce49cd548181e09355e16cb92b:1:runflare_download:47",
-      "time": "2026-12-21T10:44:58+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 47%",
-      "job_id": "8c1a29ce49cd548181e09355e16cb92b",
-      "title": "منطق ماینکرفت عالیه😐✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 47,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8c1a29ce49cd548181e09355e16cb92b:1:runflare_download:50",
       "time": "2026-12-21T10:45:03+00:00",
@@ -1831,6 +1819,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "e08791c5c13e549688976b4a83df97c7",
+      "time": "2026-12-21T13:06:12+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b292408544a892edf6b8301 قطعی شد. سهم این صفحه: 1/1 در 2 ساعت؛ باقی‌مانده: 0.",
+      "title": "دروغه یا حقیقت؟😂✅ #shorts",
+      "rubino": "@barbariio_yt",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/wqt89y6tZjc.mp4",
+      "rubino_url": "https://rubika.ir/post/RFLDgLTgCX",
+      "date": "2026-12-21T13:05:53+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=wqt89y6tZjc",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b292408544a892edf6b8301",
+      "youtube_id": "wqt89y6tZjc",
+      "account_id": "cc200492f7",
+      "page_key": "page:barbariio_yt",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797865558,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b292408544a892edf6b8301",
+      "verification_method": "profile_feed",
+      "job_id": "e976fcd6552754999c994b4b42f9fbd6"
     }
   ],
   "progress": {
