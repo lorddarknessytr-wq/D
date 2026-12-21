@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T11:35:15+00:00",
+  "updated_at": "2026-12-21T12:48:43+00:00",
   "events": [
-    {
-      "id": "b439a926b9e651cba12c08d6141215c3",
-      "time": "2026-12-21T09:03:54+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b28eb438cd791f6976b7d8e قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "هیچوقت تو ماه قرمز به کرفتینگ تیبل دست نزن!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/pGdiacLXVY4.mp4",
-      "rubino_url": "https://rubika.ir/post/ieDpCPhzQg",
-      "date": "2026-12-21T09:03:38+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=pGdiacLXVY4",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b28eb438cd791f6976b7d8e",
-      "youtube_id": "pGdiacLXVY4",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797847423,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b28eb438cd791f6976b7d8e",
-      "verification_method": "profile_feed",
-      "job_id": "56f77d616ef05aa7aa19ce348f5ea1cc"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797843823",
       "time": "2026-12-21T09:03:59+00:00",
@@ -1861,6 +1834,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 10800
+    },
+    {
+      "id": "quota-resumed-page:barbariio_yt-1797857321",
+      "time": "2026-12-21T12:48:43+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @barbariio_yt آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@barbariio_yt",
+      "page_key": "page:barbariio_yt"
     }
   ],
   "progress": {
