@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-21T17:33:58+00:00",
+  "updated_at": "2026-12-21T20:37:32+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -2758,6 +2758,32 @@
       "size_bytes": 7111566,
       "sha256": "e5c0560d1f496433b22bdd6307cde53c08b06ba27fecea9b86d0249ec6de5771",
       "job_id": "424d84b8deb25855988b831c8225d37d"
+    },
+    {
+      "youtube_id": "xZHc3XTF-q8",
+      "file": "downloads/rubino/toplayer/xZHc3XTF-q8.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/xZHc3XTF-q8.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/xZHc3XTF-q8.mp4",
+      "title": "خونه دارک مرغ دونی شده!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "خونه دارک مرغ دونی شده!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-21T20:37:32+00:00",
+      "upload_date": "20261128",
+      "upload_timestamp": 1795861836,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=xZHc3XTF-q8",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 10,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 7370673,
+      "sha256": "e79fc3d2ee75fcb8a4835eca7a2332543efabb23f98ef2081c3b51bb814a29b2",
+      "job_id": "11d96fdf84bf513e8351821d6cb3e003"
     }
   ]
 }
