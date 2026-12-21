@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T13:05:43+00:00",
+  "updated_at": "2026-12-21T13:05:53+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7557,7 +7557,6 @@
       "sha256": "468c6d442433daf76b8f81e73c70bcd15e1d5099c2a2ee760fa702d00735a52a",
       "size_bytes": 30105779,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "دروغه یا حقیقت؟😂✅ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@barbariio_yt",
@@ -7604,7 +7603,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-21T13:05:43+00:00",
       "verified_item_id": "6b292408544a892edf6b8301",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "e08791c5c13e549688976b4a83df97c7",
+      "completion_notified": false
     }
   },
   "channels": {},
