@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T17:31:12+00:00",
+  "updated_at": "2026-12-21T17:31:25+00:00",
   "events": [
-    {
-      "id": "progress:e5da32d3090259d2bc380ec8a9f0e68f:1:rubino_preflight:0",
-      "time": "2026-12-21T11:09:39+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "e5da32d3090259d2bc380ec8a9f0e68f",
-      "title": "اسکلتون احمق!",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e5da32d3090259d2bc380ec8a9f0e68f:1:rubino_preflight:40",
       "time": "2026-12-21T11:09:53+00:00",
@@ -1836,6 +1824,18 @@
       "title": "ویلی دست از سر دارک بردار 😭",
       "stage": "rubino_preflight",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9230893032f858a29493315276c3bec9:1:rubino_preflight:40",
+      "time": "2026-12-21T17:31:25+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "9230893032f858a29493315276c3bec9",
+      "title": "ویلی دست از سر دارک بردار 😭",
+      "stage": "rubino_preflight",
+      "percent": 40,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4748,8 +4748,8 @@
       "job_id": "9230893032f858a29493315276c3bec9",
       "title": "ویلی دست از سر دارک بردار 😭",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4759,12 +4759,12 @@
           "updated_at": "2026-12-21T17:31:00+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-21T17:31:11+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-21T17:31:25+00:00"
         }
       },
-      "updated_at": "2026-12-21T17:31:11+00:00"
+      "updated_at": "2026-12-21T17:31:25+00:00"
     }
   }
 }
