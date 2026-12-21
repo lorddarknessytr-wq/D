@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T02:34:52+00:00",
+  "updated_at": "2026-12-21T02:34:58+00:00",
   "events": [
-    {
-      "id": "progress:bc9e9cd3d20e5f719d60f9bc8a137305:2:rubino_verify:100",
-      "time": "2026-12-20T17:10:02+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "bc9e9cd3d20e5f719d60f9bc8a137305",
-      "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 2,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:bc9e9cd3d20e5f719d60f9bc8a137305:2:complete:100",
       "time": "2026-12-20T17:10:17+00:00",
@@ -1865,6 +1853,18 @@
       "title": "دارک به بهترین قیمت استاکرو فروخت!",
       "stage": "runflare_download",
       "percent": 15,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:d94f9e99726e5181bf819565f912b392:1:runflare_download:19",
+      "time": "2026-12-21T02:34:58+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 19%",
+      "job_id": "d94f9e99726e5181bf819565f912b392",
+      "title": "دارک به بهترین قیمت استاکرو فروخت!",
+      "stage": "runflare_download",
+      "percent": 19,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4787,18 +4787,18 @@
       "job_id": "d94f9e99726e5181bf819565f912b392",
       "title": "دارک به بهترین قیمت استاکرو فروخت!",
       "stage": "runflare_download",
-      "percent": 15,
-      "message": "دریافت فایل آماده از GitHub: 15%",
+      "percent": 19,
+      "message": "دریافت فایل آماده از GitHub: 19%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 15,
-          "message": "دریافت فایل آماده از GitHub: 15%",
-          "updated_at": "2026-12-21T02:34:52+00:00"
+          "percent": 19,
+          "message": "دریافت فایل آماده از GitHub: 19%",
+          "updated_at": "2026-12-21T02:34:58+00:00"
         }
       },
-      "updated_at": "2026-12-21T02:34:52+00:00"
+      "updated_at": "2026-12-21T02:34:58+00:00"
     }
   }
 }
