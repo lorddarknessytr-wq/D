@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T06:57:00+00:00",
+  "updated_at": "2026-12-21T06:57:10+00:00",
   "events": [
-    {
-      "id": "6cd0b2ed989e5df2b0a833227cc4474a",
-      "time": "2026-12-21T04:49:45+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b28afb5544a892edf6b80de قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "قانون: دارک همیشه برنده میشه!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/XjrbFtf2r1s.mp4",
-      "rubino_url": "https://rubika.ir/post/eYujYZpqwS",
-      "date": "2026-12-21T04:49:29+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=XjrbFtf2r1s",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b28afb5544a892edf6b80de",
-      "youtube_id": "XjrbFtf2r1s",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797832174,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b28afb5544a892edf6b80de",
-      "verification_method": "profile_feed",
-      "job_id": "0d9f98d417ac5d57b2ad23d6ff077b23"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797828574",
       "time": "2026-12-21T04:49:51+00:00",
@@ -1851,6 +1824,18 @@
       "title": "کی این موجود قرمزو دعوت کرده خونه دارک 😭🥀",
       "stage": "rubino_verify",
       "percent": 22,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:ec4833ee51aa5995b3c256c220723d62:1:rubino_verify:100",
+      "time": "2026-12-21T06:57:10+00:00",
+      "type": "progress",
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "job_id": "ec4833ee51aa5995b3c256c220723d62",
+      "title": "کی این موجود قرمزو دعوت کرده خونه دارک 😭🥀",
+      "stage": "rubino_verify",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4773,8 +4758,8 @@
       "job_id": "ec4833ee51aa5995b3c256c220723d62",
       "title": "کی این موجود قرمزو دعوت کرده خونه دارک 😭🥀",
       "stage": "rubino_verify",
-      "percent": 22,
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+      "percent": 100,
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4794,12 +4779,12 @@
           "updated_at": "2026-12-21T06:56:43+00:00"
         },
         "rubino_verify": {
-          "percent": 22,
-          "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-          "updated_at": "2026-12-21T06:57:00+00:00"
+          "percent": 100,
+          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+          "updated_at": "2026-12-21T06:57:10+00:00"
         }
       },
-      "updated_at": "2026-12-21T06:57:00+00:00"
+      "updated_at": "2026-12-21T06:57:10+00:00"
     }
   }
 }
