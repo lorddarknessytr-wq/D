@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:30:32+00:00",
+  "updated_at": "2026-12-21T04:31:01+00:00",
   "events": [
-    {
-      "id": "progress:ca6ce327b87d58bbb49ba9ca93bed356:1:runflare_download:75",
-      "time": "2026-12-20T22:25:21+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 75%",
-      "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
-      "title": "هیچوقت وارد خونه دارک نشید!",
-      "stage": "runflare_download",
-      "percent": 75,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:ca6ce327b87d58bbb49ba9ca93bed356:1:runflare_download:80",
       "time": "2026-12-20T22:25:27+00:00",
@@ -1836,6 +1824,18 @@
       "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
       "stage": "rubino_verify",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:c1692c17ce425514befa3adf2aacc2ab:1:rubino_verify:22",
+      "time": "2026-12-21T04:31:01+00:00",
+      "type": "progress",
+      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+      "job_id": "c1692c17ce425514befa3adf2aacc2ab",
+      "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
+      "stage": "rubino_verify",
+      "percent": 22,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4758,8 +4758,8 @@
       "job_id": "c1692c17ce425514befa3adf2aacc2ab",
       "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
       "stage": "rubino_verify",
-      "percent": 0,
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "percent": 22,
+      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4779,12 +4779,12 @@
           "updated_at": "2026-12-21T04:30:27+00:00"
         },
         "rubino_verify": {
-          "percent": 0,
-          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-          "updated_at": "2026-12-21T04:30:32+00:00"
+          "percent": 22,
+          "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+          "updated_at": "2026-12-21T04:31:01+00:00"
         }
       },
-      "updated_at": "2026-12-21T04:30:32+00:00"
+      "updated_at": "2026-12-21T04:31:01+00:00"
     }
   }
 }
