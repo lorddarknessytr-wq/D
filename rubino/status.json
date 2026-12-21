@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T02:38:16+00:00",
+  "updated_at": "2026-12-21T02:38:30+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797790407",
-      "time": "2026-12-20T18:13:43+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-20 19:13 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797794007,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "f7b0f5e93d74436e88e7f010a0b7e079",
       "time": "2026-12-20T18:14:18+00:00",
@@ -1838,6 +1827,18 @@
       "job_id": "d94f9e99726e5181bf819565f912b392",
       "title": "دارک به بهترین قیمت استاکرو فروخت!",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:d94f9e99726e5181bf819565f912b392:1:complete:100",
+      "time": "2026-12-21T02:38:30+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "d94f9e99726e5181bf819565f912b392",
+      "title": "دارک به بهترین قیمت استاکرو فروخت!",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4760,9 +4761,9 @@
     "d94f9e99726e5181bf819565f912b392": {
       "job_id": "d94f9e99726e5181bf819565f912b392",
       "title": "دارک به بهترین قیمت استاکرو فروخت!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4785,9 +4786,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-21T02:38:16+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-21T02:38:30+00:00"
         }
       },
-      "updated_at": "2026-12-21T02:38:16+00:00"
+      "updated_at": "2026-12-21T02:38:30+00:00"
     }
   }
 }
