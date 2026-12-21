@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T06:56:54+00:00",
+  "updated_at": "2026-12-21T06:57:04+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6989,7 +6989,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "ec4833ee51aa5995b3c256c220723d62": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-21T06:54:04+00:00",
       "event_key": "ec4833ee51aa5995b3c256c220723d62",
       "account_id": "de74cf61db",
@@ -6998,7 +6998,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=osY1KnkMiwc",
       "final_caption": "کی این موجود قرمزو دعوت کرده خونه دارک 😭🥀\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-21T06:56:23+00:00",
+      "updated_at": "2026-12-21T06:57:04+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/osY1KnkMiwc.mp4",
@@ -7047,7 +7047,13 @@
       "reservation_key": "topplayer_asli:osY1KnkMiwc",
       "publish_response_at": "2026-12-21T06:56:37+00:00",
       "verification_last_check_epoch": 1797836214.7255886,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b28cda5544a892edf6b80fb",
+      "rubino_url": "https://rubika.ir/post/wqxtznpuNi",
+      "verified_after_response": true,
+      "verified_at": "2026-12-21T06:57:04+00:00",
+      "verified_item_id": "6b28cda5544a892edf6b80fb",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -8550,6 +8556,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/VyljvWbibt",
       "verified_at": "2026-12-21T05:53:28+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:osY1KnkMiwc": {
+      "job_id": "ec4833ee51aa5995b3c256c220723d62",
+      "verified_item_id": "6b28cda5544a892edf6b80fb",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/wqxtznpuNi",
+      "verified_at": "2026-12-21T06:57:04+00:00"
+    },
+    "topplayer_asli:osY1KnkMiwc": {
+      "job_id": "ec4833ee51aa5995b3c256c220723d62",
+      "verified_item_id": "6b28cda5544a892edf6b80fb",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/wqxtznpuNi",
+      "verified_at": "2026-12-21T06:57:04+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -10089,8 +10110,12 @@
       "title": "کی این موجود قرمزو دعوت کرده خونه دارک 😭🥀",
       "caption_hash": "c03a7b189213194f37a389b90a7807a1bb22735c6b253dafa5e4a0c0e0e83e0f",
       "sha256": "9d678c6ea33f12241b4d01ea4e6e26854ffceae48a046a2b6e8064091f1e544f",
-      "status": "publishing",
-      "updated_at": "2026-12-21T06:56:23+00:00"
+      "status": "published",
+      "updated_at": "2026-12-21T06:57:04+00:00",
+      "verified_item_id": "6b28cda5544a892edf6b80fb",
+      "rubino_url": "https://rubika.ir/post/wqxtznpuNi",
+      "publish_mode": "post",
+      "verified_at": "2026-12-21T06:57:04+00:00"
     }
   },
   "applied_recovery_actions": [
