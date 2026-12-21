@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T05:02:16+00:00",
+  "updated_at": "2026-12-21T05:04:01+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 4,
@@ -6865,7 +6865,14 @@
       "final_caption": "ماینکرفت برای بچه ها نیست💔 #shorts",
       "rubino_page_key": "page:barbariio_yt",
       "updated_at": "2026-12-21T05:02:16+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/vm6AjnoHYAc.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/vm6AjnoHYAc.mp4",
+      "sha256": "1babe9b9bf55ef4a613d1b37ec84696485808cbe3bd553f98be5223a419c581a",
+      "size_bytes": 12711686,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
