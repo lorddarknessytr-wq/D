@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T05:05:08+00:00",
+  "updated_at": "2026-12-21T05:05:18+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 4,
@@ -6872,7 +6872,6 @@
       "sha256": "1babe9b9bf55ef4a613d1b37ec84696485808cbe3bd553f98be5223a419c581a",
       "size_bytes": 12711686,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "ماینکرفت برای بچه ها نیست💔 #shorts",
       "publish_mode": "post",
       "profile_username": "@barbariio_yt",
@@ -6919,7 +6918,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-21T05:05:08+00:00",
       "verified_item_id": "6b28b3691f9d36818b6b7ecc",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "c7ced1a0b238532fb8a0603fd3ed7f7b",
+      "completion_notified": false
     }
   },
   "channels": {},
