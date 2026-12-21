@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T04:31:05+00:00",
+  "updated_at": "2026-12-21T04:31:15+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6512,7 +6512,6 @@
       "sha256": "6875d1c5727ed525a522fb1d1b8973e0bfd1d8ac3080e22ba710e1e999281680",
       "size_bytes": 49699154,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
       "publish_mode": "post",
       "profile_username": "@barbariio_yt",
@@ -6559,7 +6558,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-21T04:31:05+00:00",
       "verified_item_id": "6b28ab5d544a892edf6b80dc",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "24c8fe2887a150b5a2856653d9397841",
+      "completion_notified": false
     }
   },
   "channels": {},
