@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T11:16:16+00:00",
+  "updated_at": "2026-12-21T11:17:30+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7414,7 +7414,14 @@
       "final_caption": "اسکلتون احمق 2!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-21T11:16:16+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/YAb6KSL-iL4.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/YAb6KSL-iL4.mp4",
+      "sha256": "c1938afb9939318cbfdf917a24af21ddef9f7a84b570ec91947377cd8988d15b",
+      "size_bytes": 10152323,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
