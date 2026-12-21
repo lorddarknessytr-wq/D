@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-21T05:54:39+00:00",
+  "updated_at": "2026-12-21T07:01:10+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -2524,6 +2524,32 @@
       "size_bytes": 12544642,
       "sha256": "9d678c6ea33f12241b4d01ea4e6e26854ffceae48a046a2b6e8064091f1e544f",
       "job_id": "ec4833ee51aa5995b3c256c220723d62"
+    },
+    {
+      "youtube_id": "za6gDRLGNUA",
+      "file": "downloads/rubino/toplayer/za6gDRLGNUA.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/za6gDRLGNUA.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/za6gDRLGNUA.mp4",
+      "title": "قانون جدید: هیچوقت خونه دارکو خراب نکن!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "قانون جدید: هیچوقت خونه دارکو خراب نکن!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-21T07:01:10+00:00",
+      "upload_date": "20261119",
+      "upload_timestamp": 1795084236,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=za6gDRLGNUA",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 15,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 8661461,
+      "sha256": "8a3e4ee15b6bfd1ebd01cfc4a8f4e938dc0c13154fd42d8fa702d55e21bee358",
+      "job_id": "7a4175f9d5e45af38f05a606f42392cd"
     }
   ]
 }
