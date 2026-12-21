@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:07:40+00:00",
+  "updated_at": "2026-12-21T10:42:57+00:00",
   "events": [
-    {
-      "id": "progress:2bc643588350533c93ea1cefe45413c0:1:rubino_preflight:0",
-      "time": "2026-12-21T05:04:07+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "2bc643588350533c93ea1cefe45413c0",
-      "title": "ماینکرفت برای بچه ها نیست💔 #shorts",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2bc643588350533c93ea1cefe45413c0:1:rubino_preflight:40",
       "time": "2026-12-21T05:04:16+00:00",
@@ -1871,46 +1859,21 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "progress:8c1a29ce49cd548181e09355e16cb92b:1:runflare_download:0",
+      "time": "2026-12-21T10:42:57+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "8c1a29ce49cd548181e09355e16cb92b",
+      "title": "منطق ماینکرفت عالیه😐✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "a10b318a57ec5d7c8bf503ca5dc12dab": {
-      "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab",
-      "title": "وریتی vs دارک",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 100,
-          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-          "updated_at": "2026-12-17T00:19:00+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-17T00:19:33+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-17T00:20:31+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-17T00:21:16+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-17T00:21:28+00:00"
-        }
-      },
-      "updated_at": "2026-12-17T00:21:28+00:00"
-    },
     "2b9bbed808ac5e97be46914d4f2aa0c9": {
       "job_id": "2b9bbed808ac5e97be46914d4f2aa0c9",
       "title": "این ویدیو دارای شخصیتی کلفت است!",
@@ -4823,6 +4786,23 @@
         }
       },
       "updated_at": "2026-12-21T10:06:52+00:00"
+    },
+    "8c1a29ce49cd548181e09355e16cb92b": {
+      "job_id": "8c1a29ce49cd548181e09355e16cb92b",
+      "title": "منطق ماینکرفت عالیه😐✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-21T10:42:57+00:00"
+        }
+      },
+      "updated_at": "2026-12-21T10:42:57+00:00"
     }
   }
 }
