@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:35:45+00:00",
+  "updated_at": "2026-12-21T04:35:51+00:00",
   "events": [
-    {
-      "id": "1274e2e32a8f51f7a108727ae3ddd5cb",
-      "time": "2026-12-20T22:28:18+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b285645e4aa8a2a9d6b8336 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "هیچوقت وارد خونه دارک نشید!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/lyL930BAyQ8.mp4",
-      "rubino_url": "https://rubika.ir/post/cMTlKAcntQ",
-      "date": "2026-12-20T22:28:03+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=lyL930BAyQ8",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b285645e4aa8a2a9d6b8336",
-      "youtube_id": "lyL930BAyQ8",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797809288,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b285645e4aa8a2a9d6b8336",
-      "verification_method": "profile_feed",
-      "job_id": "ca6ce327b87d58bbb49ba9ca93bed356"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797805688",
       "time": "2026-12-20T22:28:23+00:00",
@@ -1851,6 +1824,18 @@
       "title": "جملات سنگین ماینکرفت💔 #shorts",
       "stage": "runflare_download",
       "percent": 88,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b95a4993d2635e78848561a707a918e7:1:runflare_download:96",
+      "time": "2026-12-21T04:35:51+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 96%",
+      "job_id": "b95a4993d2635e78848561a707a918e7",
+      "title": "جملات سنگین ماینکرفت💔 #shorts",
+      "stage": "runflare_download",
+      "percent": 96,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4773,18 +4758,18 @@
       "job_id": "b95a4993d2635e78848561a707a918e7",
       "title": "جملات سنگین ماینکرفت💔 #shorts",
       "stage": "runflare_download",
-      "percent": 88,
-      "message": "دریافت فایل آماده از GitHub: 88%",
+      "percent": 96,
+      "message": "دریافت فایل آماده از GitHub: 96%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 88,
-          "message": "دریافت فایل آماده از GitHub: 88%",
-          "updated_at": "2026-12-21T04:35:45+00:00"
+          "percent": 96,
+          "message": "دریافت فایل آماده از GitHub: 96%",
+          "updated_at": "2026-12-21T04:35:51+00:00"
         }
       },
-      "updated_at": "2026-12-21T04:35:45+00:00"
+      "updated_at": "2026-12-21T04:35:51+00:00"
     }
   }
 }
