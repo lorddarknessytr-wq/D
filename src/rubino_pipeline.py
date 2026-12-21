@@ -1808,7 +1808,6 @@ def _pending_account_ids(control: dict[str, Any], remote_state: dict[str, Any]) 
 
 def _pick_round_robin(due_jobs: list[dict[str, Any]]) -> dict[str, Any] | None:
     """Alternate between Rubino pages: serve the page after the one served last."""
-    global _LAST_SERVED_ACCOUNT
     if not due_jobs:
         return None
     order: list[str] = []
@@ -1820,34 +1819,29 @@ def _pick_round_robin(due_jobs: list[dict[str, Any]]) -> dict[str, Any] | None:
         k = order.index(_LAST_SERVED_ACCOUNT)
         order = order[k + 1:] + order[:k + 1]
     chosen = order[0]
-    _LAST_SERVED_ACCOUNT = chosen
     return next(item for item in due_jobs if str(item.get("account_id") or "") == chosen)
 
 
-def _has_pending_runflare_upload(
-    control: dict[str, Any], remote_state: dict[str, Any]
-) -> bool:
-    """Return True until every prepared upload reaches a terminal Runflare state.
+def _mark_account_served(account_id: str) -> None:
+    """Called only when preparation of a job really starts, so repeated picks never skew the turn order."""
+    global _LAST_SERVED_ACCOUNT
+    _LAST_SERVED_ACCOUNT = str(account_id or "")
 
-    Missing or temporarily unreadable remote state is deliberately treated as
-    pending; otherwise a network hiccup could cause the GitHub worker to queue
-    several large videos while Runflare is still processing the first one.
-    """
-    remote_jobs = remote_state.get("jobs") if isinstance(remote_state.get("jobs"), dict) else {}
-    pending_recovery_jobs = _pending_owner_recovery_jobs(control, remote_state)
+
+def _has_pending_runflare_upload(control: dict[str, Any], remote_state: dict[str, Any]) -> bool:
+    """True only when preparation is blocked COMPLETELY: some page has an upload waiting AND no other
+    page has a queued video that could start. Pages never block each other (works even with an
+    older dispatch loop that still calls this function as a global gate)."""
+    pending_accounts = _pending_account_ids(control, remote_state)
+    if not pending_accounts:
+        return False
+    now = int(time.time())
     for job in control.get("jobs", []):
-        if not isinstance(job, dict) or job.get("status") not in {"ready", "unknown"}:
-            continue
-        job_id = str(job.get("id") or "")
-        if job_id in pending_recovery_jobs:
-            return True
-        state_item = remote_jobs.get(job_id)
-        remote_status = state_item.get("status") if isinstance(state_item, dict) else None
-        if remote_status not in {"published", "failed"}:
-            if job.get("status") == "unknown" and _is_stale_unknown(job, state_item):
-                continue  # do not let one unresolved job freeze the whole queue
-            return True
-    return False
+        if (isinstance(job, dict) and job.get("status") == "queued"
+                and int(job.get("retry_after") or 0) <= now
+                and str(job.get("account_id") or "") not in pending_accounts):
+            return False
+    return True
 
 
 async def _sync_completed_and_find_work(bot: Any) -> tuple[dict[str, Any], dict[str, Any], dict[str, Any] | None]:

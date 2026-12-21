@@ -580,13 +580,15 @@ async def _resilient_rubino_dispatch_loop(bot: Any) -> None:
             now_mono = time.monotonic()
             if signature != last_signature or now_mono - last_heartbeat >= 90:
                 LOG.info(
-                    "Rubino Actions heartbeat: jobs=%s statuses=%s enabled_channels=%s remote_paused=%s next_job=%s",
+                    "Rubino Actions heartbeat [build 2026-12-21-A]: jobs=%s statuses=%s enabled_channels=%s remote_paused=%s next_job=%s",
                     len(jobs), status_counts, enabled_channels, bool(remote_state.get("paused")),
                     (next_job or {}).get("id") if next_job else "none; scanning channel uploads/RSS",
                 )
                 last_signature = signature
                 last_heartbeat = now_mono
-            if remote_state.get("paused") or pipeline._has_pending_runflare_upload(control, remote_state):
+            # Only a global Runflare pause stops preparation. A page that is waiting for its upload slot
+            # (quota) must NOT block other pages: the picker already skips pages with a pending upload.
+            if remote_state.get("paused"):
                 await asyncio.sleep(pipeline.PIPELINE_POLL_SECONDS)
                 continue
 
@@ -596,6 +598,7 @@ async def _resilient_rubino_dispatch_loop(bot: Any) -> None:
                     LOG.error("Queued Rubino job has no id; skipping malformed entry")
                     await asyncio.sleep(pipeline.PIPELINE_POLL_SECONDS)
                     continue
+                pipeline._mark_account_served(str(next_job.get("account_id") or ""))
                 attempts = int(next_job.get("prepare_attempts") or 0) + 1
                 try:
                     prepared = await asyncio.to_thread(pipeline._prepare_job, dict(next_job))

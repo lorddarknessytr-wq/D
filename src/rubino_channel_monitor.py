@@ -359,11 +359,7 @@ def _install_scan_while_pending(pipeline) -> None:
         result = await original(bot)
         try:
             control, remote_state, _next_job = result
-            if (
-                isinstance(remote_state, dict)
-                and not remote_state.get("paused")
-                and pipeline._has_pending_runflare_upload(control, remote_state)
-            ):
+            if isinstance(remote_state, dict) and not remote_state.get("paused"):
                 # The actual per-channel cursor enforces SCAN_SECONDS=300.
                 # Queue discovery is safe here; file preparation remains blocked.
                 await pipeline._prepare_next_channel_job(bot, control)
