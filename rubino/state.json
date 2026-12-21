@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T05:04:59+00:00",
+  "updated_at": "2026-12-21T05:05:08+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 4,
@@ -6855,7 +6855,7 @@
       "counted_upload_page_key": "page:barbariio_yt"
     },
     "2bc643588350533c93ea1cefe45413c0": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-21T05:02:15+00:00",
       "event_key": "2bc643588350533c93ea1cefe45413c0",
       "account_id": "cc200492f7",
@@ -6864,7 +6864,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=vm6AjnoHYAc",
       "final_caption": "ماینکرفت برای بچه ها نیست💔 #shorts",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-21T05:04:27+00:00",
+      "updated_at": "2026-12-21T05:05:08+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/vm6AjnoHYAc.mp4",
@@ -6913,7 +6913,13 @@
       "reservation_key": "barbariio_yt:vm6AjnoHYAc",
       "publish_response_at": "2026-12-21T05:04:41+00:00",
       "verification_last_check_epoch": 1797829499.1529195,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b28b3691f9d36818b6b7ecc",
+      "rubino_url": "https://rubika.ir/post/HXngeUwuDH",
+      "verified_after_response": true,
+      "verified_at": "2026-12-21T05:05:08+00:00",
+      "verified_item_id": "6b28b3691f9d36818b6b7ecc",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -8386,6 +8392,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/QYPJeDmjnu",
       "verified_at": "2026-12-21T04:57:53+00:00",
+      "page_key": "page:barbariio_yt"
+    },
+    "cc200492f7:vm6AjnoHYAc": {
+      "job_id": "2bc643588350533c93ea1cefe45413c0",
+      "verified_item_id": "6b28b3691f9d36818b6b7ecc",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/HXngeUwuDH",
+      "verified_at": "2026-12-21T05:05:08+00:00"
+    },
+    "barbariio_yt:vm6AjnoHYAc": {
+      "job_id": "2bc643588350533c93ea1cefe45413c0",
+      "verified_item_id": "6b28b3691f9d36818b6b7ecc",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/HXngeUwuDH",
+      "verified_at": "2026-12-21T05:05:08+00:00",
       "page_key": "page:barbariio_yt"
     }
   },
@@ -9895,8 +9916,12 @@
       "title": "ماینکرفت برای بچه ها نیست💔 #shorts",
       "caption_hash": "5e3ce195ba97a7aaebf76f6be1b2838e42398971d3566a9481c596547605e250",
       "sha256": "1babe9b9bf55ef4a613d1b37ec84696485808cbe3bd553f98be5223a419c581a",
-      "status": "publishing",
-      "updated_at": "2026-12-21T05:04:27+00:00"
+      "status": "published",
+      "updated_at": "2026-12-21T05:05:08+00:00",
+      "verified_item_id": "6b28b3691f9d36818b6b7ecc",
+      "rubino_url": "https://rubika.ir/post/HXngeUwuDH",
+      "publish_mode": "post",
+      "verified_at": "2026-12-21T05:05:08+00:00"
     }
   },
   "applied_recovery_actions": [
