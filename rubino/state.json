@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T04:40:34+00:00",
+  "updated_at": "2026-12-21T04:40:40+00:00",
   "paused": false,
   "pause_reason": null,
-  "batch_count": 1,
+  "batch_count": 2,
   "upload_timestamps": [
     1797371718.57401,
     1797373174.732645,
@@ -6638,6 +6638,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:barbariio_yt"
+    },
+    "cb372d960a7153c981b41343a5d5d3a5": {
+      "status": "downloading",
+      "created_at": "2026-12-21T04:40:39+00:00",
+      "event_key": "cb372d960a7153c981b41343a5d5d3a5",
+      "account_id": "cc200492f7",
+      "youtube_id": "g6H8nrYh2Q4",
+      "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
+      "youtube_url": "https://www.youtube.com/watch?v=g6H8nrYh2Q4",
+      "final_caption": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
+      "rubino_page_key": "page:barbariio_yt",
+      "updated_at": "2026-12-21T04:40:40+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
