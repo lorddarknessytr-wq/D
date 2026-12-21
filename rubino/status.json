@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T20:40:16+00:00",
+  "updated_at": "2026-12-21T20:40:31+00:00",
   "events": [
-    {
-      "id": "progress:a1e0c9cf10b054f0b3a1a786bb2511a9:1:runflare_download:99",
-      "time": "2026-12-21T11:23:14+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 99%",
-      "job_id": "a1e0c9cf10b054f0b3a1a786bb2511a9",
-      "title": "واندرینگ تریدر وحشی شده!",
-      "stage": "runflare_download",
-      "percent": 99,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a1e0c9cf10b054f0b3a1a786bb2511a9:1:runflare_download:100",
       "time": "2026-12-21T11:23:20+00:00",
@@ -1842,6 +1830,18 @@
       "job_id": "11d96fdf84bf513e8351821d6cb3e003",
       "title": "خونه دارک مرغ دونی شده!",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:11d96fdf84bf513e8351821d6cb3e003:1:complete:100",
+      "time": "2026-12-21T20:40:31+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "11d96fdf84bf513e8351821d6cb3e003",
+      "title": "خونه دارک مرغ دونی شده!",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4749,9 +4749,9 @@
     "11d96fdf84bf513e8351821d6cb3e003": {
       "job_id": "11d96fdf84bf513e8351821d6cb3e003",
       "title": "خونه دارک مرغ دونی شده!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4774,9 +4774,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-21T20:40:16+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-21T20:40:31+00:00"
         }
       },
-      "updated_at": "2026-12-21T20:40:16+00:00"
+      "updated_at": "2026-12-21T20:40:31+00:00"
     }
   }
 }
