@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T23:43:55+00:00",
+  "updated_at": "2026-12-21T23:44:04+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7892,7 +7892,6 @@
       "sha256": "0eb55e80331fa2834c37e787bb7acd688db897322ae4b66975cae7f3a999321e",
       "size_bytes": 17945477,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "چوب نارنجی vs دارک\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -7939,7 +7938,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-21T23:43:55+00:00",
       "verified_item_id": "6b29b999e4aa8a2a9d6b873b",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "2a8ae5edc22c50c09edfa5885717a60c",
+      "completion_notified": false
     }
   },
   "channels": {},
