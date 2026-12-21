@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T05:52:38+00:00",
+  "updated_at": "2026-12-21T05:52:48+00:00",
   "events": [
-    {
-      "id": "progress:0d9f98d417ac5d57b2ad23d6ff077b23:1:runflare_download:4",
-      "time": "2026-12-21T04:46:06+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 4%",
-      "job_id": "0d9f98d417ac5d57b2ad23d6ff077b23",
-      "title": "قانون: دارک همیشه برنده میشه!",
-      "stage": "runflare_download",
-      "percent": 4,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:0d9f98d417ac5d57b2ad23d6ff077b23:1:runflare_download:9",
       "time": "2026-12-21T04:46:11+00:00",
@@ -1840,6 +1828,18 @@
       "title": "چرا ویلی همیشه دردسر درست میکنه؟!",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9e0616622f4f515e8add2d184ab8c560:1:rubino_upload:0",
+      "time": "2026-12-21T05:52:48+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "9e0616622f4f515e8add2d184ab8c560",
+      "title": "چرا ویلی همیشه دردسر درست میکنه؟!",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4761,9 +4761,9 @@
     "9e0616622f4f515e8add2d184ab8c560": {
       "job_id": "9e0616622f4f515e8add2d184ab8c560",
       "title": "چرا ویلی همیشه دردسر درست میکنه؟!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4776,9 +4776,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-21T05:52:38+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-21T05:52:48+00:00"
         }
       },
-      "updated_at": "2026-12-21T05:52:38+00:00"
+      "updated_at": "2026-12-21T05:52:48+00:00"
     }
   }
 }
