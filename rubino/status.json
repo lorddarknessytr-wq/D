@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:48:15+00:00",
+  "updated_at": "2026-12-21T10:48:31+00:00",
   "events": [
-    {
-      "id": "0f12a5549cf852e4bea2b99c8bf428e1",
-      "time": "2026-12-21T05:53:54+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b28bebdfacb5c78ec6b7e07 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "چرا ویلی همیشه دردسر درست میکنه؟!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/VSDKhBdAhEk.mp4",
-      "rubino_url": "https://rubika.ir/post/VyljvWbibt",
-      "date": "2026-12-21T05:53:38+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=VSDKhBdAhEk",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b28bebdfacb5c78ec6b7e07",
-      "youtube_id": "VSDKhBdAhEk",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797836023,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b28bebdfacb5c78ec6b7e07",
-      "verification_method": "profile_feed",
-      "job_id": "9e0616622f4f515e8add2d184ab8c560"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797832423",
       "time": "2026-12-21T05:54:00+00:00",
@@ -1857,6 +1830,18 @@
       "job_id": "8c1a29ce49cd548181e09355e16cb92b",
       "title": "منطق ماینکرفت عالیه😐✅ #shorts",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:8c1a29ce49cd548181e09355e16cb92b:1:complete:100",
+      "time": "2026-12-21T10:48:31+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "8c1a29ce49cd548181e09355e16cb92b",
+      "title": "منطق ماینکرفت عالیه😐✅ #shorts",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4779,9 +4764,9 @@
     "8c1a29ce49cd548181e09355e16cb92b": {
       "job_id": "8c1a29ce49cd548181e09355e16cb92b",
       "title": "منطق ماینکرفت عالیه😐✅ #shorts",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4804,9 +4789,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-21T10:48:15+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-21T10:48:31+00:00"
         }
       },
-      "updated_at": "2026-12-21T10:48:15+00:00"
+      "updated_at": "2026-12-21T10:48:31+00:00"
     }
   }
 }
