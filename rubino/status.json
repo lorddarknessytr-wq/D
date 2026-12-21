@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T03:42:49+00:00",
+  "updated_at": "2026-12-21T03:43:03+00:00",
   "events": [
-    {
-      "id": "progress:b13418f10ed35713a28ea28f148ce605:1:runflare_download:33",
-      "time": "2026-12-20T20:18:14+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 33%",
-      "job_id": "b13418f10ed35713a28ea28f148ce605",
-      "title": "هیچوقت با دایمند های دارک چیزی نساز!",
-      "stage": "runflare_download",
-      "percent": 33,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:b13418f10ed35713a28ea28f148ce605:1:runflare_download:41",
       "time": "2026-12-20T20:18:20+00:00",
@@ -1842,6 +1830,18 @@
       "job_id": "614b93a7f77c56c585ec24abe62da5f0",
       "title": "دارک از پس ویلی بر نمیاد!",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:614b93a7f77c56c585ec24abe62da5f0:1:complete:100",
+      "time": "2026-12-21T03:43:03+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "614b93a7f77c56c585ec24abe62da5f0",
+      "title": "دارک از پس ویلی بر نمیاد!",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4764,9 +4764,9 @@
     "614b93a7f77c56c585ec24abe62da5f0": {
       "job_id": "614b93a7f77c56c585ec24abe62da5f0",
       "title": "دارک از پس ویلی بر نمیاد!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4789,9 +4789,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-21T03:42:49+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-21T03:43:03+00:00"
         }
       },
-      "updated_at": "2026-12-21T03:42:49+00:00"
+      "updated_at": "2026-12-21T03:43:03+00:00"
     }
   }
 }
