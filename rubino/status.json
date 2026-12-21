@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T20:40:31+00:00",
+  "updated_at": "2026-12-21T20:40:37+00:00",
   "events": [
-    {
-      "id": "progress:a1e0c9cf10b054f0b3a1a786bb2511a9:1:runflare_download:100",
-      "time": "2026-12-21T11:23:20+00:00",
-      "type": "progress",
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-      "job_id": "a1e0c9cf10b054f0b3a1a786bb2511a9",
-      "title": "واندرینگ تریدر وحشی شده!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a1e0c9cf10b054f0b3a1a786bb2511a9:1:rubino_preflight:0",
       "time": "2026-12-21T11:23:31+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "6ff827bdd8025061a897cc3fb21046fe",
+      "time": "2026-12-21T20:40:37+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b298e8ce4aa8a2a9d6b872e قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
+      "title": "خونه دارک مرغ دونی شده!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/xZHc3XTF-q8.mp4",
+      "rubino_url": "https://rubika.ir/post/GoBKycprZl",
+      "date": "2026-12-21T20:40:20+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=xZHc3XTF-q8",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b298e8ce4aa8a2a9d6b872e",
+      "youtube_id": "xZHc3XTF-q8",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797896425,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b298e8ce4aa8a2a9d6b872e",
+      "verification_method": "profile_feed",
+      "job_id": "11d96fdf84bf513e8351821d6cb3e003"
     }
   ],
   "progress": {
