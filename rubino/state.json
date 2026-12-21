@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T04:44:47+00:00",
+  "updated_at": "2026-12-21T04:44:57+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 2,
@@ -6657,7 +6657,6 @@
       "sha256": "02652e27ba40ac5ea47c437181bc6798222f7551627679b4307bf45113f03007",
       "size_bytes": 29941733,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
       "publish_mode": "post",
       "profile_username": "@barbariio_yt",
@@ -6704,7 +6703,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-21T04:44:47+00:00",
       "verified_item_id": "6b28aea545fc5c59f26b7ebd",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "ff246366a2585b6f977185324b0b1abb",
+      "completion_notified": false
     }
   },
   "channels": {},
