@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "barbariio",
-  "updated_at": "2026-12-21T04:48:56+00:00",
+  "updated_at": "2026-12-21T05:01:50+00:00",
   "videos": [
     {
       "youtube_id": "a_ubfDu-kEg",
@@ -208,6 +208,32 @@
       "size_bytes": 53094894,
       "sha256": "8f6bcb80a3ae57ed2131429e8672bfece2a659c999e74aba2a32966ec0fbe23b",
       "job_id": "8bca6ddb481057b2b95bea54c697d2a8"
+    },
+    {
+      "youtube_id": "vm6AjnoHYAc",
+      "file": "downloads/rubino/barbariio/vm6AjnoHYAc.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/vm6AjnoHYAc.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/vm6AjnoHYAc.mp4",
+      "title": "ماینکرفت برای بچه ها نیست💔 #shorts",
+      "caption": "",
+      "final_caption": "ماینکرفت برای بچه ها نیست💔 #shorts",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-21T05:01:50+00:00",
+      "upload_date": "20261220",
+      "upload_timestamp": 1797769737,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=vm6AjnoHYAc",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 23,
+      "youtube_channel_title": "Barbari",
+      "channel_handle": "@Barbariio",
+      "size_bytes": 12711686,
+      "sha256": "1babe9b9bf55ef4a613d1b37ec84696485808cbe3bd553f98be5223a419c581a",
+      "job_id": "2bc643588350533c93ea1cefe45413c0"
     }
   ]
 }
