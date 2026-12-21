@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T20:38:28+00:00",
+  "updated_at": "2026-12-21T20:38:33+00:00",
   "events": [
-    {
-      "id": "progress:a1e0c9cf10b054f0b3a1a786bb2511a9:1:runflare_download:25",
-      "time": "2026-12-21T11:22:03+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 25%",
-      "job_id": "a1e0c9cf10b054f0b3a1a786bb2511a9",
-      "title": "واندرینگ تریدر وحشی شده!",
-      "stage": "runflare_download",
-      "percent": 25,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a1e0c9cf10b054f0b3a1a786bb2511a9:1:runflare_download:31",
       "time": "2026-12-21T11:22:09+00:00",
@@ -1843,6 +1831,18 @@
       "title": "خونه دارک مرغ دونی شده!",
       "stage": "runflare_download",
       "percent": 42,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:11d96fdf84bf513e8351821d6cb3e003:1:runflare_download:56",
+      "time": "2026-12-21T20:38:33+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 56%",
+      "job_id": "11d96fdf84bf513e8351821d6cb3e003",
+      "title": "خونه دارک مرغ دونی شده!",
+      "stage": "runflare_download",
+      "percent": 56,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4750,18 +4750,18 @@
       "job_id": "11d96fdf84bf513e8351821d6cb3e003",
       "title": "خونه دارک مرغ دونی شده!",
       "stage": "runflare_download",
-      "percent": 42,
-      "message": "دریافت فایل آماده از GitHub: 42%",
+      "percent": 56,
+      "message": "دریافت فایل آماده از GitHub: 56%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 42,
-          "message": "دریافت فایل آماده از GitHub: 42%",
-          "updated_at": "2026-12-21T20:38:28+00:00"
+          "percent": 56,
+          "message": "دریافت فایل آماده از GitHub: 56%",
+          "updated_at": "2026-12-21T20:38:33+00:00"
         }
       },
-      "updated_at": "2026-12-21T20:38:28+00:00"
+      "updated_at": "2026-12-21T20:38:33+00:00"
     }
   }
 }
