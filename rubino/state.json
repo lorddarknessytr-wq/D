@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T13:01:07+00:00",
+  "updated_at": "2026-12-21T13:01:15+00:00",
   "paused": false,
   "pause_reason": null,
-  "batch_count": 1,
+  "batch_count": 0,
   "upload_timestamps": [
     1797380040.9198775,
     1797380515.3130372,
@@ -7538,6 +7538,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "e976fcd6552754999c994b4b42f9fbd6": {
+      "status": "downloading",
+      "created_at": "2026-12-21T13:01:13+00:00",
+      "event_key": "e976fcd6552754999c994b4b42f9fbd6",
+      "account_id": "cc200492f7",
+      "youtube_id": "wqt89y6tZjc",
+      "title": "دروغه یا حقیقت؟😂✅ #shorts",
+      "youtube_url": "https://www.youtube.com/watch?v=wqt89y6tZjc",
+      "final_caption": "دروغه یا حقیقت؟😂✅ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:barbariio_yt",
+      "updated_at": "2026-12-21T13:01:15+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
