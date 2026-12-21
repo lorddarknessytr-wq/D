@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-21T02:39:05+00:00",
+  "updated_at": "2026-12-21T03:46:07+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -2446,6 +2446,32 @@
       "size_bytes": 22492497,
       "sha256": "e93d59fa3600956249577914f2c489c15fb4adae97dc10990ebb050d7f416461",
       "job_id": "614b93a7f77c56c585ec24abe62da5f0"
+    },
+    {
+      "youtube_id": "XjrbFtf2r1s",
+      "file": "downloads/rubino/toplayer/XjrbFtf2r1s.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/XjrbFtf2r1s.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/XjrbFtf2r1s.mp4",
+      "title": "قانون: دارک همیشه برنده میشه!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "قانون: دارک همیشه برنده میشه!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-21T03:46:07+00:00",
+      "upload_date": "20261116",
+      "upload_timestamp": 1794825011,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=XjrbFtf2r1s",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 31,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 21854585,
+      "sha256": "dae1286a629225a936e72f54a9cfe4161c4b664f6fbceb05bfefe334a22a57cf",
+      "job_id": "0d9f98d417ac5d57b2ad23d6ff077b23"
     }
   ]
 }
