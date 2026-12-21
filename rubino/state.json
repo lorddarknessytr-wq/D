@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T09:02:44+00:00",
+  "updated_at": "2026-12-21T09:02:59+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7184,7 +7184,8 @@
       "verification_checks": 0,
       "verification_last_check": null,
       "preflight_completed_at": "2026-12-21T09:02:44+00:00",
-      "reservation_key": "topplayer_asli:pGdiacLXVY4"
+      "reservation_key": "topplayer_asli:pGdiacLXVY4",
+      "publish_response_at": "2026-12-21T09:02:59+00:00"
     }
   },
   "channels": {},
