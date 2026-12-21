@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T17:30:54+00:00",
+  "updated_at": "2026-12-21T17:31:00+00:00",
   "events": [
-    {
-      "id": "progress:e5da32d3090259d2bc380ec8a9f0e68f:1:runflare_download:99",
-      "time": "2026-12-21T11:09:22+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 99%",
-      "job_id": "e5da32d3090259d2bc380ec8a9f0e68f",
-      "title": "اسکلتون احمق!",
-      "stage": "runflare_download",
-      "percent": 99,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e5da32d3090259d2bc380ec8a9f0e68f:1:runflare_download:100",
       "time": "2026-12-21T11:09:28+00:00",
@@ -1836,6 +1824,18 @@
       "title": "ویلی دست از سر دارک بردار 😭",
       "stage": "runflare_download",
       "percent": 99,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9230893032f858a29493315276c3bec9:1:runflare_download:100",
+      "time": "2026-12-21T17:31:00+00:00",
+      "type": "progress",
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "job_id": "9230893032f858a29493315276c3bec9",
+      "title": "ویلی دست از سر دارک بردار 😭",
+      "stage": "runflare_download",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4748,18 +4748,18 @@
       "job_id": "9230893032f858a29493315276c3bec9",
       "title": "ویلی دست از سر دارک بردار 😭",
       "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "percent": 100,
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-21T17:30:54+00:00"
+          "percent": 100,
+          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+          "updated_at": "2026-12-21T17:31:00+00:00"
         }
       },
-      "updated_at": "2026-12-21T17:30:54+00:00"
+      "updated_at": "2026-12-21T17:31:00+00:00"
     }
   }
 }
