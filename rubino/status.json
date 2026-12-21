@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T02:38:06+00:00",
+  "updated_at": "2026-12-21T02:38:16+00:00",
   "events": [
-    {
-      "id": "623828d832b35304b3648c480dcb2fe5",
-      "time": "2026-12-20T18:13:38+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b281a98facb5c78ec6b7df4 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "تورچ ها خیلی رو مخن!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/ODwFgB2-M6k.mp4",
-      "rubino_url": "https://rubika.ir/post/EFvdEUlSMb",
-      "date": "2026-12-20T18:13:22+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=ODwFgB2-M6k",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b281a98facb5c78ec6b7df4",
-      "youtube_id": "ODwFgB2-M6k",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797794007,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b281a98facb5c78ec6b7df4",
-      "verification_method": "profile_feed",
-      "job_id": "cd952e320b005405b01bd6b03fd55c85"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797790407",
       "time": "2026-12-20T18:13:43+00:00",
@@ -1854,6 +1827,18 @@
       "title": "دارک به بهترین قیمت استاکرو فروخت!",
       "stage": "rubino_verify",
       "percent": 22,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:d94f9e99726e5181bf819565f912b392:1:rubino_verify:100",
+      "time": "2026-12-21T02:38:16+00:00",
+      "type": "progress",
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "job_id": "d94f9e99726e5181bf819565f912b392",
+      "title": "دارک به بهترین قیمت استاکرو فروخت!",
+      "stage": "rubino_verify",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4776,8 +4761,8 @@
       "job_id": "d94f9e99726e5181bf819565f912b392",
       "title": "دارک به بهترین قیمت استاکرو فروخت!",
       "stage": "rubino_verify",
-      "percent": 22,
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+      "percent": 100,
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4797,12 +4782,12 @@
           "updated_at": "2026-12-21T02:37:49+00:00"
         },
         "rubino_verify": {
-          "percent": 22,
-          "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-          "updated_at": "2026-12-21T02:38:06+00:00"
+          "percent": 100,
+          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+          "updated_at": "2026-12-21T02:38:16+00:00"
         }
       },
-      "updated_at": "2026-12-21T02:38:06+00:00"
+      "updated_at": "2026-12-21T02:38:16+00:00"
     }
   }
 }
