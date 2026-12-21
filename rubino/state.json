@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T05:53:18+00:00",
+  "updated_at": "2026-12-21T05:53:28+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6918,7 +6918,7 @@
       "counted_upload_page_key": "page:barbariio_yt"
     },
     "9e0616622f4f515e8add2d184ab8c560": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-21T05:49:55+00:00",
       "event_key": "9e0616622f4f515e8add2d184ab8c560",
       "account_id": "de74cf61db",
@@ -6927,7 +6927,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=VSDKhBdAhEk",
       "final_caption": "چرا ویلی همیشه دردسر درست میکنه؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-21T05:52:42+00:00",
+      "updated_at": "2026-12-21T05:53:28+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/VSDKhBdAhEk.mp4",
@@ -6976,7 +6976,13 @@
       "reservation_key": "topplayer_asli:VSDKhBdAhEk",
       "publish_response_at": "2026-12-21T05:53:01+00:00",
       "verification_last_check_epoch": 1797832398.5161235,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b28bebdfacb5c78ec6b7e07",
+      "rubino_url": "https://rubika.ir/post/VyljvWbibt",
+      "verified_after_response": true,
+      "verified_at": "2026-12-21T05:53:28+00:00",
+      "verified_item_id": "6b28bebdfacb5c78ec6b7e07",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -8465,6 +8471,21 @@
       "rubino_url": "https://rubika.ir/post/HXngeUwuDH",
       "verified_at": "2026-12-21T05:05:08+00:00",
       "page_key": "page:barbariio_yt"
+    },
+    "de74cf61db:VSDKhBdAhEk": {
+      "job_id": "9e0616622f4f515e8add2d184ab8c560",
+      "verified_item_id": "6b28bebdfacb5c78ec6b7e07",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/VyljvWbibt",
+      "verified_at": "2026-12-21T05:53:28+00:00"
+    },
+    "topplayer_asli:VSDKhBdAhEk": {
+      "job_id": "9e0616622f4f515e8add2d184ab8c560",
+      "verified_item_id": "6b28bebdfacb5c78ec6b7e07",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/VyljvWbibt",
+      "verified_at": "2026-12-21T05:53:28+00:00",
+      "page_key": "page:topplayer_asli"
     }
   },
   "caption_duplicates": {},
@@ -9988,8 +10009,12 @@
       "title": "چرا ویلی همیشه دردسر درست میکنه؟!",
       "caption_hash": "956bf5ae4c196563bd9a6b211b5cf2161145812ce7f14927a0b69b2218fbee0d",
       "sha256": "ba697c853f369c071187ab194a4977fdf38c893c030c8f9fad0b5d511be79c1f",
-      "status": "publishing",
-      "updated_at": "2026-12-21T05:52:42+00:00"
+      "status": "published",
+      "updated_at": "2026-12-21T05:53:28+00:00",
+      "verified_item_id": "6b28bebdfacb5c78ec6b7e07",
+      "rubino_url": "https://rubika.ir/post/VyljvWbibt",
+      "publish_mode": "post",
+      "verified_at": "2026-12-21T05:53:28+00:00"
     }
   },
   "applied_recovery_actions": [
