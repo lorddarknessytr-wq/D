@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T17:32:56+00:00",
+  "updated_at": "2026-12-21T17:33:04+00:00",
   "events": [
-    {
-      "id": "progress:59c332ca549a59c0aa87d6199f86daa0:1:runflare_download:0",
-      "time": "2026-12-21T11:16:22+00:00",
-      "type": "progress",
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-      "job_id": "59c332ca549a59c0aa87d6199f86daa0",
-      "title": "اسکلتون احمق 2!",
-      "stage": "runflare_download",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:59c332ca549a59c0aa87d6199f86daa0:1:runflare_download:10",
       "time": "2026-12-21T11:16:30+00:00",
@@ -1849,6 +1837,17 @@
       "verified_item_id": "6b29628be4aa8a2a9d6b871e",
       "verification_method": "profile_feed",
       "job_id": "9230893032f858a29493315276c3bec9"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797874362",
+      "time": "2026-12-21T17:33:04+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-21 20:32 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797885162,
+      "window_seconds": 10800,
+      "window_limit": 1
     }
   ],
   "progress": {
