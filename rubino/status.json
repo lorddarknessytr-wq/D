@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T13:01:29+00:00",
+  "updated_at": "2026-12-21T13:01:36+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797847426",
-      "time": "2026-12-21T10:03:48+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:109401f966355822b08521360de461a5:1:runflare_download:0",
       "time": "2026-12-21T10:04:08+00:00",
@@ -1840,6 +1832,18 @@
       "title": "دروغه یا حقیقت؟😂✅ #shorts",
       "stage": "runflare_download",
       "percent": 3,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e976fcd6552754999c994b4b42f9fbd6:1:runflare_download:6",
+      "time": "2026-12-21T13:01:36+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 6%",
+      "job_id": "e976fcd6552754999c994b4b42f9fbd6",
+      "title": "دروغه یا حقیقت؟😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 6,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4752,18 +4756,18 @@
       "job_id": "e976fcd6552754999c994b4b42f9fbd6",
       "title": "دروغه یا حقیقت؟😂✅ #shorts",
       "stage": "runflare_download",
-      "percent": 3,
-      "message": "دریافت فایل آماده از GitHub: 3%",
+      "percent": 6,
+      "message": "دریافت فایل آماده از GitHub: 6%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 3,
-          "message": "دریافت فایل آماده از GitHub: 3%",
-          "updated_at": "2026-12-21T13:01:28+00:00"
+          "percent": 6,
+          "message": "دریافت فایل آماده از GitHub: 6%",
+          "updated_at": "2026-12-21T13:01:36+00:00"
         }
       },
-      "updated_at": "2026-12-21T13:01:28+00:00"
+      "updated_at": "2026-12-21T13:01:36+00:00"
     }
   }
 }
