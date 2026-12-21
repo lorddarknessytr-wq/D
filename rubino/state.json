@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T10:05:02+00:00",
+  "updated_at": "2026-12-21T10:05:35+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7199,7 +7199,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "109401f966355822b08521360de461a5": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-21T10:03:58+00:00",
       "event_key": "109401f966355822b08521360de461a5",
       "account_id": "de74cf61db",
@@ -7208,7 +7208,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=9s-BYbmppDU",
       "final_caption": "مگس برگشته؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-21T10:04:02+00:00",
+      "updated_at": "2026-12-21T10:05:35+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/9s-BYbmppDU.mp4",
@@ -7216,7 +7216,45 @@
       "sha256": "a0353b1e3d86805023ee44467d808dae8cfa6dfbc42adfc5fab7e25757508a4c",
       "size_bytes": 6597349,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "مگس برگشته؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b276700e4aa8a2a9d6b8157",
+        "6b2775d3e4aa8a2a9d6b8166",
+        "6b2784a9e4aa8a2a9d6b81a0",
+        "6b2793b3e4aa8a2a9d6b8231",
+        "6b27a29b8cd791f6976b7d77",
+        "6b27b19ce4aa8a2a9d6b82b2",
+        "6b27c08fe4aa8a2a9d6b82d0",
+        "6b27cfbae4aa8a2a9d6b82ea",
+        "6b27debb544a892edf6b80aa",
+        "6b27ed7f1f9d36818b6b7e98",
+        "6b27fc6fe4aa8a2a9d6b82fd",
+        "6b280bc2e4aa8a2a9d6b830c",
+        "6b281a98facb5c78ec6b7df4",
+        "6b28298b1f9d36818b6b7ea5",
+        "6b283875e4aa8a2a9d6b831d",
+        "6b28473645fc5c59f26b7eb1",
+        "6b285645e4aa8a2a9d6b8336",
+        "6b2890f7544a892edf6b80cf",
+        "6b28a0121f9d36818b6b7eb7",
+        "6b28afb5544a892edf6b80de",
+        "6b28bebdfacb5c78ec6b7e07",
+        "6b28cda5544a892edf6b80fb",
+        "6b28dc601f9d36818b6b7ef3",
+        "6b28eb438cd791f6976b7d8e"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-21T10:05:35+00:00",
+      "publish_started_epoch": 1797847535.0889578,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-21T10:05:35+00:00",
+      "reservation_key": "topplayer_asli:9s-BYbmppDU"
     }
   },
   "channels": {},
@@ -10339,6 +10377,17 @@
       "rubino_url": "https://rubika.ir/post/ieDpCPhzQg",
       "publish_mode": "post",
       "verified_at": "2026-12-21T09:03:27+00:00"
+    },
+    "topplayer_asli:9s-BYbmppDU": {
+      "job_id": "109401f966355822b08521360de461a5",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "9s-BYbmppDU",
+      "title": "مگس برگشته؟!",
+      "caption_hash": "acfaec5cbce0105bcfe90b401af76f9dc927a1f8fab7f646c822bc0b555562ce",
+      "sha256": "a0353b1e3d86805023ee44467d808dae8cfa6dfbc42adfc5fab7e25757508a4c",
+      "status": "publishing",
+      "updated_at": "2026-12-21T10:05:35+00:00"
     }
   },
   "applied_recovery_actions": [
