@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T14:29:07+00:00",
+  "updated_at": "2026-12-21T14:29:24+00:00",
   "events": [
-    {
-      "id": "74b1ef505fbb596b884450862ad7daf8",
-      "time": "2026-12-21T10:48:37+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2903cce4aa8a2a9d6b855d قطعی شد. سهم این صفحه: 6/12 در 12 ساعت؛ باقی‌مانده: 6.",
-      "title": "منطق ماینکرفت عالیه😐✅ #shorts",
-      "rubino": "@barbariio_yt",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/3f36P_1KBtU.mp4",
-      "rubino_url": "https://rubika.ir/post/VOjJJyhuwV",
-      "date": "2026-12-21T10:48:19+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=3f36P_1KBtU",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b2903cce4aa8a2a9d6b855d",
-      "youtube_id": "3f36P_1KBtU",
-      "account_id": "cc200492f7",
-      "page_key": "page:barbariio_yt",
-      "successful_uploads_6h": 6,
-      "remaining_uploads_6h": 6,
-      "next_upload_slot_at": null,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b2903cce4aa8a2a9d6b855d",
-      "verification_method": "profile_feed",
-      "job_id": "8c1a29ce49cd548181e09355e16cb92b"
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797851212",
       "time": "2026-12-21T11:06:54+00:00",
@@ -1839,6 +1812,18 @@
       "job_id": "389029c1f5a65787868b5b27ec0a4826",
       "title": "اسکلتون باهوش! ولی دارک باهوش تره 🤫",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:389029c1f5a65787868b5b27ec0a4826:1:complete:100",
+      "time": "2026-12-21T14:29:24+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "389029c1f5a65787868b5b27ec0a4826",
+      "title": "اسکلتون باهوش! ولی دارک باهوش تره 🤫",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4751,9 +4736,9 @@
     "389029c1f5a65787868b5b27ec0a4826": {
       "job_id": "389029c1f5a65787868b5b27ec0a4826",
       "title": "اسکلتون باهوش! ولی دارک باهوش تره 🤫",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4776,9 +4761,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-21T14:29:07+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-21T14:29:24+00:00"
         }
       },
-      "updated_at": "2026-12-21T14:29:07+00:00"
+      "updated_at": "2026-12-21T14:29:24+00:00"
     }
   }
 }
