@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T04:37:16+00:00",
+  "updated_at": "2026-12-21T04:37:25+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 1,
@@ -6585,7 +6585,6 @@
       "sha256": "6c71f55bdadd65420d6a237c3564002006d5d844bda171aa00d18f8bb6aec785",
       "size_bytes": 13007638,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "جملات سنگین ماینکرفت💔 #shorts",
       "publish_mode": "post",
       "profile_username": "@barbariio_yt",
@@ -6632,7 +6631,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-21T04:37:16+00:00",
       "verified_item_id": "6b28acdd1f9d36818b6b7ec4",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "9fbf0cd243c257c393e892a16dea532d",
+      "completion_notified": false
     }
   },
   "channels": {},
