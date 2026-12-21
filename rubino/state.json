@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T17:32:25+00:00",
+  "updated_at": "2026-12-21T17:32:36+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7688,7 +7688,6 @@
       "sha256": "5b22babf8bcf80bf628c79176504dfb7ea2f2dbe6a832257dba7b1551a1a4778",
       "size_bytes": 9152024,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "ویلی دست از سر دارک بردار 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -7735,7 +7734,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-21T17:32:25+00:00",
       "verified_item_id": "6b29628be4aa8a2a9d6b871e",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "a518be0894755a77aa887868f22a341b",
+      "completion_notified": false
     }
   },
   "channels": {},
