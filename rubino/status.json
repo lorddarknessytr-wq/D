@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T20:33:34+00:00",
+  "updated_at": "2026-12-21T20:33:40+00:00",
   "events": [
-    {
-      "id": "progress:59c332ca549a59c0aa87d6199f86daa0:1:runflare_download:82",
-      "time": "2026-12-21T11:17:09+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 82%",
-      "job_id": "59c332ca549a59c0aa87d6199f86daa0",
-      "title": "اسکلتون احمق 2!",
-      "stage": "runflare_download",
-      "percent": 82,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:59c332ca549a59c0aa87d6199f86daa0:1:runflare_download:92",
       "time": "2026-12-21T11:17:15+00:00",
@@ -1843,6 +1831,18 @@
       "title": "مگس واقعا احمقه!",
       "stage": "runflare_download",
       "percent": 58,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:424d84b8deb25855988b831c8225d37d:1:runflare_download:73",
+      "time": "2026-12-21T20:33:40+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 73%",
+      "job_id": "424d84b8deb25855988b831c8225d37d",
+      "title": "مگس واقعا احمقه!",
+      "stage": "runflare_download",
+      "percent": 73,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4755,18 +4755,18 @@
       "job_id": "424d84b8deb25855988b831c8225d37d",
       "title": "مگس واقعا احمقه!",
       "stage": "runflare_download",
-      "percent": 58,
-      "message": "دریافت فایل آماده از GitHub: 58%",
+      "percent": 73,
+      "message": "دریافت فایل آماده از GitHub: 73%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 58,
-          "message": "دریافت فایل آماده از GitHub: 58%",
-          "updated_at": "2026-12-21T20:33:34+00:00"
+          "percent": 73,
+          "message": "دریافت فایل آماده از GitHub: 73%",
+          "updated_at": "2026-12-21T20:33:40+00:00"
         }
       },
-      "updated_at": "2026-12-21T20:33:34+00:00"
+      "updated_at": "2026-12-21T20:33:40+00:00"
     }
   }
 }
