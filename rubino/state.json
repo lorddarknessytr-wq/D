@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T20:40:09+00:00",
+  "updated_at": "2026-12-21T20:40:20+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7822,7 +7822,6 @@
       "sha256": "e79fc3d2ee75fcb8a4835eca7a2332543efabb23f98ef2081c3b51bb814a29b2",
       "size_bytes": 7370673,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "خونه دارک مرغ دونی شده!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -7869,7 +7868,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-21T20:40:09+00:00",
       "verified_item_id": "6b298e8ce4aa8a2a9d6b872e",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "6ff827bdd8025061a897cc3fb21046fe",
+      "completion_notified": false
     }
   },
   "channels": {},
