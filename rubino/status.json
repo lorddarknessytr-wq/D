@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:45:12+00:00",
+  "updated_at": "2026-12-21T04:45:43+00:00",
   "events": [
-    {
-      "id": "progress:614b93a7f77c56c585ec24abe62da5f0:1:runflare_download:46",
-      "time": "2026-12-21T03:39:46+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 46%",
-      "job_id": "614b93a7f77c56c585ec24abe62da5f0",
-      "title": "دارک از پس ویلی بر نمیاد!",
-      "stage": "runflare_download",
-      "percent": 46,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:614b93a7f77c56c585ec24abe62da5f0:1:runflare_download:51",
       "time": "2026-12-21T03:39:51+00:00",
@@ -1861,6 +1849,14 @@
       "verified_item_id": "6b28aea545fc5c59f26b7ebd",
       "verification_method": "profile_feed",
       "job_id": "cb372d960a7153c981b41343a5d5d3a5"
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1797828341",
+      "time": "2026-12-21T04:45:43+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
