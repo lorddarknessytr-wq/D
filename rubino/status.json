@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:42:42+00:00",
+  "updated_at": "2026-12-21T04:42:48+00:00",
   "events": [
-    {
-      "id": "progress:d94f9e99726e5181bf819565f912b392:1:rubino_upload:100",
-      "time": "2026-12-21T02:37:49+00:00",
-      "type": "progress",
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-      "job_id": "d94f9e99726e5181bf819565f912b392",
-      "title": "دارک به بهترین قیمت استاکرو فروخت!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:d94f9e99726e5181bf819565f912b392:1:rubino_verify:0",
       "time": "2026-12-21T02:37:54+00:00",
@@ -1855,6 +1843,18 @@
       "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
       "stage": "runflare_download",
       "percent": 73,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cb372d960a7153c981b41343a5d5d3a5:1:runflare_download:77",
+      "time": "2026-12-21T04:42:48+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 77%",
+      "job_id": "cb372d960a7153c981b41343a5d5d3a5",
+      "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
+      "stage": "runflare_download",
+      "percent": 77,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4777,18 +4777,18 @@
       "job_id": "cb372d960a7153c981b41343a5d5d3a5",
       "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
       "stage": "runflare_download",
-      "percent": 73,
-      "message": "دریافت فایل آماده از GitHub: 73%",
+      "percent": 77,
+      "message": "دریافت فایل آماده از GitHub: 77%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 73,
-          "message": "دریافت فایل آماده از GitHub: 73%",
-          "updated_at": "2026-12-21T04:42:42+00:00"
+          "percent": 77,
+          "message": "دریافت فایل آماده از GitHub: 77%",
+          "updated_at": "2026-12-21T04:42:48+00:00"
         }
       },
-      "updated_at": "2026-12-21T04:42:42+00:00"
+      "updated_at": "2026-12-21T04:42:48+00:00"
     }
   }
 }
