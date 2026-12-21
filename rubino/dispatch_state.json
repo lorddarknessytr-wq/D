@@ -1143,10 +1143,18 @@
       "last_video_timestamp": 1797724800,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797849596,
+      "last_successful_scan": 1797849607,
       "startup_scan_boot_id": "b5978583e57b42e99da1a7712793acff",
       "seed_recovery_version": 3,
       "recent_videos": [
+        {
+          "id": "3f36P_1KBtU",
+          "title": "منطق ماینکرفت عالیه😐✅#shorts",
+          "upload_date": "",
+          "timestamp": null,
+          "url": "https://www.youtube.com/watch?v=3f36P_1KBtU",
+          "job_id": "8c1a29ce49cd548181e09355e16cb92b"
+        },
         {
           "id": "vm6AjnoHYAc",
           "title": "ماینکرفت برای بچه ها نیست💔#shorts",
@@ -1200,5 +1208,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-21T10:40:05+00:00"
+  "updated_at": "2026-12-21T10:40:07+00:00"
 }
