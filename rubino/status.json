@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T17:32:02+00:00",
+  "updated_at": "2026-12-21T17:32:08+00:00",
   "events": [
-    {
-      "id": "progress:e5da32d3090259d2bc380ec8a9f0e68f:1:rubino_upload:90",
-      "time": "2026-12-21T11:10:29+00:00",
-      "type": "progress",
-      "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"خطا\"}",
-      "job_id": "e5da32d3090259d2bc380ec8a9f0e68f",
-      "title": "اسکلتون احمق!",
-      "stage": "rubino_upload",
-      "percent": 90,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e5da32d3090259d2bc380ec8a9f0e68f:1:rubino_verify:0",
       "time": "2026-12-21T11:10:35+00:00",
@@ -1836,6 +1824,18 @@
       "title": "ویلی دست از سر دارک بردار 😭",
       "stage": "rubino_upload",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9230893032f858a29493315276c3bec9:1:rubino_verify:0",
+      "time": "2026-12-21T17:32:08+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "9230893032f858a29493315276c3bec9",
+      "title": "ویلی دست از سر دارک بردار 😭",
+      "stage": "rubino_verify",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4747,9 +4747,9 @@
     "9230893032f858a29493315276c3bec9": {
       "job_id": "9230893032f858a29493315276c3bec9",
       "title": "ویلی دست از سر دارک بردار 😭",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4767,9 +4767,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-21T17:32:02+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-21T17:32:08+00:00"
         }
       },
-      "updated_at": "2026-12-21T17:32:02+00:00"
+      "updated_at": "2026-12-21T17:32:08+00:00"
     }
   }
 }
