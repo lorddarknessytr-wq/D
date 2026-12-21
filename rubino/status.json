@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T23:41:27+00:00",
+  "updated_at": "2026-12-21T23:41:32+00:00",
   "events": [
-    {
-      "id": "f181b73559b05ef9a719f558a83c26d1",
-      "time": "2026-12-21T11:25:15+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b290c60e4aa8a2a9d6b85d1 قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "واندرینگ تریدر وحشی شده!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/vGFeFdXtWVs.mp4",
-      "rubino_url": "https://rubika.ir/post/DqWnQgigwp",
-      "date": "2026-12-21T11:24:57+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=vGFeFdXtWVs",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b290c60e4aa8a2a9d6b85d1",
-      "youtube_id": "vGFeFdXtWVs",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797855902,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b290c60e4aa8a2a9d6b85d1",
-      "verification_method": "profile_feed",
-      "job_id": "a1e0c9cf10b054f0b3a1a786bb2511a9"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797852302",
       "time": "2026-12-21T11:25:21+00:00",
@@ -1854,6 +1827,18 @@
       "title": "چوب نارنجی vs دارک",
       "stage": "runflare_download",
       "percent": 29,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cdc93d9ff35054bcb0850503f35bc1b5:1:runflare_download:35",
+      "time": "2026-12-21T23:41:32+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 35%",
+      "job_id": "cdc93d9ff35054bcb0850503f35bc1b5",
+      "title": "چوب نارنجی vs دارک",
+      "stage": "runflare_download",
+      "percent": 35,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4761,18 +4746,18 @@
       "job_id": "cdc93d9ff35054bcb0850503f35bc1b5",
       "title": "چوب نارنجی vs دارک",
       "stage": "runflare_download",
-      "percent": 29,
-      "message": "دریافت فایل آماده از GitHub: 29%",
+      "percent": 35,
+      "message": "دریافت فایل آماده از GitHub: 35%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 29,
-          "message": "دریافت فایل آماده از GitHub: 29%",
-          "updated_at": "2026-12-21T23:41:27+00:00"
+          "percent": 35,
+          "message": "دریافت فایل آماده از GitHub: 35%",
+          "updated_at": "2026-12-21T23:41:32+00:00"
         }
       },
-      "updated_at": "2026-12-21T23:41:27+00:00"
+      "updated_at": "2026-12-21T23:41:32+00:00"
     }
   }
 }
