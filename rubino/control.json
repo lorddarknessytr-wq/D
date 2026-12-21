@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:50:09+00:00",
+  "updated_at": "2026-12-21T11:16:01+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -3842,7 +3842,7 @@
       "attempt": 1,
       "type": "upload_video",
       "source": "youtube_channel",
-      "status": "ready",
+      "status": "failed",
       "account_id": "de74cf61db",
       "youtube_url": "https://www.youtube.com/watch?v=vvdc590qM2Y",
       "youtube_id": "vvdc590qM2Y",
@@ -3869,7 +3869,9 @@
       "video_duration": 20,
       "is_long": false,
       "prepared_at": "2026-12-21T10:08:31+00:00",
-      "prepare_attempts": 1
+      "prepare_attempts": 1,
+      "error": "روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"خطا\"}",
+      "failed_at": "2026-12-21T11:16:01+00:00"
     },
     {
       "id": "59c332ca549a59c0aa87d6199f86daa0",
