@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T23:41:43+00:00",
+  "updated_at": "2026-12-21T23:41:48+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:barbariio_yt-1797850104",
-      "time": "2026-12-21T11:34:33+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @barbariio_yt: سقف 1/1 انتشار موفق در 2 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-21 12:48 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@barbariio_yt",
-      "page_key": "page:barbariio_yt",
-      "pause_until": 1797857304,
-      "window_seconds": 7200,
-      "window_limit": 1
-    },
     {
       "id": "5ea0deed49be403aac73e05f67c04b18",
       "time": "2026-12-21T11:35:15+00:00",
@@ -1839,6 +1828,18 @@
       "title": "چوب نارنجی vs دارک",
       "stage": "runflare_download",
       "percent": 46,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cdc93d9ff35054bcb0850503f35bc1b5:1:runflare_download:52",
+      "time": "2026-12-21T23:41:48+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 52%",
+      "job_id": "cdc93d9ff35054bcb0850503f35bc1b5",
+      "title": "چوب نارنجی vs دارک",
+      "stage": "runflare_download",
+      "percent": 52,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4746,18 +4747,18 @@
       "job_id": "cdc93d9ff35054bcb0850503f35bc1b5",
       "title": "چوب نارنجی vs دارک",
       "stage": "runflare_download",
-      "percent": 46,
-      "message": "دریافت فایل آماده از GitHub: 46%",
+      "percent": 52,
+      "message": "دریافت فایل آماده از GitHub: 52%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 46,
-          "message": "دریافت فایل آماده از GitHub: 46%",
-          "updated_at": "2026-12-21T23:41:43+00:00"
+          "percent": 52,
+          "message": "دریافت فایل آماده از GitHub: 52%",
+          "updated_at": "2026-12-21T23:41:48+00:00"
         }
       },
-      "updated_at": "2026-12-21T23:41:43+00:00"
+      "updated_at": "2026-12-21T23:41:48+00:00"
     }
   }
 }
