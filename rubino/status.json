@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T23:41:10+00:00",
+  "updated_at": "2026-12-21T23:41:15+00:00",
   "events": [
-    {
-      "id": "progress:a1e0c9cf10b054f0b3a1a786bb2511a9:1:rubino_verify:22",
-      "time": "2026-12-21T11:24:42+00:00",
-      "type": "progress",
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-      "job_id": "a1e0c9cf10b054f0b3a1a786bb2511a9",
-      "title": "واندرینگ تریدر وحشی شده!",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a1e0c9cf10b054f0b3a1a786bb2511a9:1:rubino_verify:100",
       "time": "2026-12-21T11:24:53+00:00",
@@ -1854,6 +1842,18 @@
       "title": "چوب نارنجی vs دارک",
       "stage": "runflare_download",
       "percent": 11,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cdc93d9ff35054bcb0850503f35bc1b5:1:runflare_download:17",
+      "time": "2026-12-21T23:41:15+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 17%",
+      "job_id": "cdc93d9ff35054bcb0850503f35bc1b5",
+      "title": "چوب نارنجی vs دارک",
+      "stage": "runflare_download",
+      "percent": 17,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4761,18 +4761,18 @@
       "job_id": "cdc93d9ff35054bcb0850503f35bc1b5",
       "title": "چوب نارنجی vs دارک",
       "stage": "runflare_download",
-      "percent": 11,
-      "message": "دریافت فایل آماده از GitHub: 11%",
+      "percent": 17,
+      "message": "دریافت فایل آماده از GitHub: 17%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 11,
-          "message": "دریافت فایل آماده از GitHub: 11%",
-          "updated_at": "2026-12-21T23:41:10+00:00"
+          "percent": 17,
+          "message": "دریافت فایل آماده از GitHub: 17%",
+          "updated_at": "2026-12-21T23:41:15+00:00"
         }
       },
-      "updated_at": "2026-12-21T23:41:10+00:00"
+      "updated_at": "2026-12-21T23:41:15+00:00"
     }
   }
 }
