@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:43:25+00:00",
+  "updated_at": "2026-12-21T04:43:31+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1797824311",
-      "time": "2026-12-21T03:38:33+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:614b93a7f77c56c585ec24abe62da5f0:1:runflare_download:0",
       "time": "2026-12-21T03:38:48+00:00",
@@ -1840,6 +1832,18 @@
       "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
       "stage": "runflare_download",
       "percent": 99,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cb372d960a7153c981b41343a5d5d3a5:1:runflare_download:100",
+      "time": "2026-12-21T04:43:31+00:00",
+      "type": "progress",
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "job_id": "cb372d960a7153c981b41343a5d5d3a5",
+      "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
+      "stage": "runflare_download",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4762,18 +4766,18 @@
       "job_id": "cb372d960a7153c981b41343a5d5d3a5",
       "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
       "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "percent": 100,
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-21T04:43:25+00:00"
+          "percent": 100,
+          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+          "updated_at": "2026-12-21T04:43:31+00:00"
         }
       },
-      "updated_at": "2026-12-21T04:43:25+00:00"
+      "updated_at": "2026-12-21T04:43:31+00:00"
     }
   }
 }
