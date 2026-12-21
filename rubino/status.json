@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T20:39:52+00:00",
+  "updated_at": "2026-12-21T20:40:05+00:00",
   "events": [
-    {
-      "id": "progress:a1e0c9cf10b054f0b3a1a786bb2511a9:1:runflare_download:89",
-      "time": "2026-12-21T11:23:03+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 89%",
-      "job_id": "a1e0c9cf10b054f0b3a1a786bb2511a9",
-      "title": "واندرینگ تریدر وحشی شده!",
-      "stage": "runflare_download",
-      "percent": 89,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:a1e0c9cf10b054f0b3a1a786bb2511a9:1:runflare_download:95",
       "time": "2026-12-21T11:23:08+00:00",
@@ -1843,6 +1831,18 @@
       "title": "خونه دارک مرغ دونی شده!",
       "stage": "rubino_verify",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:11d96fdf84bf513e8351821d6cb3e003:1:rubino_verify:22",
+      "time": "2026-12-21T20:40:05+00:00",
+      "type": "progress",
+      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+      "job_id": "11d96fdf84bf513e8351821d6cb3e003",
+      "title": "خونه دارک مرغ دونی شده!",
+      "stage": "rubino_verify",
+      "percent": 22,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4750,8 +4750,8 @@
       "job_id": "11d96fdf84bf513e8351821d6cb3e003",
       "title": "خونه دارک مرغ دونی شده!",
       "stage": "rubino_verify",
-      "percent": 0,
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "percent": 22,
+      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4771,12 +4771,12 @@
           "updated_at": "2026-12-21T20:39:46+00:00"
         },
         "rubino_verify": {
-          "percent": 0,
-          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-          "updated_at": "2026-12-21T20:39:52+00:00"
+          "percent": 22,
+          "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+          "updated_at": "2026-12-21T20:40:05+00:00"
         }
       },
-      "updated_at": "2026-12-21T20:39:52+00:00"
+      "updated_at": "2026-12-21T20:40:05+00:00"
     }
   }
 }
