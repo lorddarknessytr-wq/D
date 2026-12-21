@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T05:04:23+00:00",
+  "updated_at": "2026-12-21T05:04:33+00:00",
   "events": [
-    {
-      "id": "progress:cb372d960a7153c981b41343a5d5d3a5:1:runflare_download:28",
-      "time": "2026-12-21T04:41:32+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 28%",
-      "job_id": "cb372d960a7153c981b41343a5d5d3a5",
-      "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
-      "stage": "runflare_download",
-      "percent": 28,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:cb372d960a7153c981b41343a5d5d3a5:1:runflare_download:31",
       "time": "2026-12-21T04:41:37+00:00",
@@ -1840,6 +1828,18 @@
       "title": "ماینکرفت برای بچه ها نیست💔 #shorts",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2bc643588350533c93ea1cefe45413c0:1:rubino_upload:0",
+      "time": "2026-12-21T05:04:33+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "2bc643588350533c93ea1cefe45413c0",
+      "title": "ماینکرفت برای بچه ها نیست💔 #shorts",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4761,9 +4761,9 @@
     "2bc643588350533c93ea1cefe45413c0": {
       "job_id": "2bc643588350533c93ea1cefe45413c0",
       "title": "ماینکرفت برای بچه ها نیست💔 #shorts",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4776,9 +4776,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-21T05:04:23+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-21T05:04:33+00:00"
         }
       },
-      "updated_at": "2026-12-21T05:04:23+00:00"
+      "updated_at": "2026-12-21T05:04:33+00:00"
     }
   }
 }
