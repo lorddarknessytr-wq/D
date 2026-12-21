@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T04:37:05+00:00",
+  "updated_at": "2026-12-21T04:37:16+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 1,
@@ -6568,7 +6568,7 @@
       "counted_upload_page_key": "page:barbariio_yt"
     },
     "b95a4993d2635e78848561a707a918e7": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-21T04:34:36+00:00",
       "event_key": "b95a4993d2635e78848561a707a918e7",
       "account_id": "cc200492f7",
@@ -6577,7 +6577,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=6DI2teG4qdQ",
       "final_caption": "جملات سنگین ماینکرفت💔 #shorts",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-21T04:36:32+00:00",
+      "updated_at": "2026-12-21T04:37:16+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/6DI2teG4qdQ.mp4",
@@ -6626,7 +6626,13 @@
       "reservation_key": "barbariio_yt:6DI2teG4qdQ",
       "publish_response_at": "2026-12-21T04:36:46+00:00",
       "verification_last_check_epoch": 1797827825.759904,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b28acdd1f9d36818b6b7ec4",
+      "rubino_url": "https://rubika.ir/post/iRwshHYHAE",
+      "verified_after_response": true,
+      "verified_at": "2026-12-21T04:37:16+00:00",
+      "verified_item_id": "6b28acdd1f9d36818b6b7ec4",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -8039,6 +8045,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/AfZDtnKJfd",
       "verified_at": "2026-12-21T04:31:05+00:00",
+      "page_key": "page:barbariio_yt"
+    },
+    "cc200492f7:6DI2teG4qdQ": {
+      "job_id": "b95a4993d2635e78848561a707a918e7",
+      "verified_item_id": "6b28acdd1f9d36818b6b7ec4",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/iRwshHYHAE",
+      "verified_at": "2026-12-21T04:37:16+00:00"
+    },
+    "barbariio_yt:6DI2teG4qdQ": {
+      "job_id": "b95a4993d2635e78848561a707a918e7",
+      "verified_item_id": "6b28acdd1f9d36818b6b7ec4",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/iRwshHYHAE",
+      "verified_at": "2026-12-21T04:37:16+00:00",
       "page_key": "page:barbariio_yt"
     }
   },
@@ -9488,8 +9509,12 @@
       "title": "جملات سنگین ماینکرفت💔 #shorts",
       "caption_hash": "4d2b05f456f99e7c13e9991708b86df0ccedeca1567089ba32c2d63508b75a62",
       "sha256": "6c71f55bdadd65420d6a237c3564002006d5d844bda171aa00d18f8bb6aec785",
-      "status": "publishing",
-      "updated_at": "2026-12-21T04:36:32+00:00"
+      "status": "published",
+      "updated_at": "2026-12-21T04:37:16+00:00",
+      "verified_item_id": "6b28acdd1f9d36818b6b7ec4",
+      "rubino_url": "https://rubika.ir/post/iRwshHYHAE",
+      "publish_mode": "post",
+      "verified_at": "2026-12-21T04:37:16+00:00"
     }
   },
   "applied_recovery_actions": [
