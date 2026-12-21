@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T11:23:53+00:00",
+  "updated_at": "2026-12-21T11:24:06+00:00",
   "events": [
-    {
-      "id": "progress:56f77d616ef05aa7aa19ce348f5ea1cc:1:runflare_download:99",
-      "time": "2026-12-21T09:02:06+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 99%",
-      "job_id": "56f77d616ef05aa7aa19ce348f5ea1cc",
-      "title": "هیچوقت تو ماه قرمز به کرفتینگ تیبل دست نزن!",
-      "stage": "runflare_download",
-      "percent": 99,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:56f77d616ef05aa7aa19ce348f5ea1cc:1:runflare_download:100",
       "time": "2026-12-21T09:02:12+00:00",
@@ -1844,6 +1832,18 @@
       "title": "واندرینگ تریدر وحشی شده!",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:a1e0c9cf10b054f0b3a1a786bb2511a9:1:rubino_upload:0",
+      "time": "2026-12-21T11:24:06+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "a1e0c9cf10b054f0b3a1a786bb2511a9",
+      "title": "واندرینگ تریدر وحشی شده!",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4755,9 +4755,9 @@
     "a1e0c9cf10b054f0b3a1a786bb2511a9": {
       "job_id": "a1e0c9cf10b054f0b3a1a786bb2511a9",
       "title": "واندرینگ تریدر وحشی شده!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4770,9 +4770,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-21T11:23:52+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-21T11:24:06+00:00"
         }
       },
-      "updated_at": "2026-12-21T11:23:52+00:00"
+      "updated_at": "2026-12-21T11:24:06+00:00"
     }
   }
 }
