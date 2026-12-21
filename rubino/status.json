@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:26:16+00:00",
+  "updated_at": "2026-12-21T04:26:21+00:00",
   "events": [
-    {
-      "id": "abb545087ef6531d88fb8980a3377a64",
-      "time": "2026-12-20T20:21:06+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b283875e4aa8a2a9d6b831d قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "هیچوقت با دایمند های دارک چیزی نساز!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/rBBiVAxlMY8.mp4",
-      "rubino_url": "https://rubika.ir/post/QFffBVgUDK",
-      "date": "2026-12-20T20:20:49+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=rBBiVAxlMY8",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b283875e4aa8a2a9d6b831d",
-      "youtube_id": "rBBiVAxlMY8",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797801654,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b283875e4aa8a2a9d6b831d",
-      "verification_method": "profile_feed",
-      "job_id": "b13418f10ed35713a28ea28f148ce605"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797798054",
       "time": "2026-12-20T20:21:11+00:00",
@@ -1858,6 +1831,18 @@
       "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
       "stage": "runflare_download",
       "percent": 29,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:c1692c17ce425514befa3adf2aacc2ab:1:runflare_download:31",
+      "time": "2026-12-21T04:26:21+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 31%",
+      "job_id": "c1692c17ce425514befa3adf2aacc2ab",
+      "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
+      "stage": "runflare_download",
+      "percent": 31,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4780,18 +4765,18 @@
       "job_id": "c1692c17ce425514befa3adf2aacc2ab",
       "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
       "stage": "runflare_download",
-      "percent": 29,
-      "message": "دریافت فایل آماده از GitHub: 29%",
+      "percent": 31,
+      "message": "دریافت فایل آماده از GitHub: 31%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 29,
-          "message": "دریافت فایل آماده از GitHub: 29%",
-          "updated_at": "2026-12-21T04:26:16+00:00"
+          "percent": 31,
+          "message": "دریافت فایل آماده از GitHub: 31%",
+          "updated_at": "2026-12-21T04:26:21+00:00"
         }
       },
-      "updated_at": "2026-12-21T04:26:16+00:00"
+      "updated_at": "2026-12-21T04:26:21+00:00"
     }
   }
 }
