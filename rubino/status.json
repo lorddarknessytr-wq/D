@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:44:40+00:00",
+  "updated_at": "2026-12-21T10:44:46+00:00",
   "events": [
-    {
-      "id": "progress:9e0616622f4f515e8add2d184ab8c560:1:runflare_download:13",
-      "time": "2026-12-21T05:50:21+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 13%",
-      "job_id": "9e0616622f4f515e8add2d184ab8c560",
-      "title": "چرا ویلی همیشه دردسر درست میکنه؟!",
-      "stage": "runflare_download",
-      "percent": 13,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9e0616622f4f515e8add2d184ab8c560:1:runflare_download:17",
       "time": "2026-12-21T05:50:27+00:00",
@@ -1858,6 +1846,18 @@
       "title": "منطق ماینکرفت عالیه😐✅ #shorts",
       "stage": "runflare_download",
       "percent": 38,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:8c1a29ce49cd548181e09355e16cb92b:1:runflare_download:41",
+      "time": "2026-12-21T10:44:46+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 41%",
+      "job_id": "8c1a29ce49cd548181e09355e16cb92b",
+      "title": "منطق ماینکرفت عالیه😐✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 41,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4780,18 +4780,18 @@
       "job_id": "8c1a29ce49cd548181e09355e16cb92b",
       "title": "منطق ماینکرفت عالیه😐✅ #shorts",
       "stage": "runflare_download",
-      "percent": 38,
-      "message": "دریافت فایل آماده از GitHub: 38%",
+      "percent": 41,
+      "message": "دریافت فایل آماده از GitHub: 41%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 38,
-          "message": "دریافت فایل آماده از GitHub: 38%",
-          "updated_at": "2026-12-21T10:44:40+00:00"
+          "percent": 41,
+          "message": "دریافت فایل آماده از GitHub: 41%",
+          "updated_at": "2026-12-21T10:44:46+00:00"
         }
       },
-      "updated_at": "2026-12-21T10:44:40+00:00"
+      "updated_at": "2026-12-21T10:44:46+00:00"
     }
   }
 }
