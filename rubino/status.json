@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T05:03:06+00:00",
+  "updated_at": "2026-12-21T05:03:11+00:00",
   "events": [
-    {
-      "id": "9fbf0cd243c257c393e892a16dea532d",
-      "time": "2026-12-21T04:37:45+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b28acdd1f9d36818b6b7ec4 قطعی شد. سهم این صفحه: 2/12 در 12 ساعت؛ باقی‌مانده: 10.",
-      "title": "جملات سنگین ماینکرفت💔 #shorts",
-      "rubino": "@barbariio_yt",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/6DI2teG4qdQ.mp4",
-      "rubino_url": "https://rubika.ir/post/iRwshHYHAE",
-      "date": "2026-12-21T04:37:25+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=6DI2teG4qdQ",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b28acdd1f9d36818b6b7ec4",
-      "youtube_id": "6DI2teG4qdQ",
-      "account_id": "cc200492f7",
-      "page_key": "page:barbariio_yt",
-      "successful_uploads_6h": 2,
-      "remaining_uploads_6h": 10,
-      "next_upload_slot_at": null,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b28acdd1f9d36818b6b7ec4",
-      "verification_method": "profile_feed",
-      "job_id": "b95a4993d2635e78848561a707a918e7"
-    },
     {
       "id": "progress:cb372d960a7153c981b41343a5d5d3a5:1:runflare_download:0",
       "time": "2026-12-21T04:40:46+00:00",
@@ -1855,6 +1828,18 @@
       "title": "ماینکرفت برای بچه ها نیست💔 #shorts",
       "stage": "runflare_download",
       "percent": 65,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:2bc643588350533c93ea1cefe45413c0:1:runflare_download:74",
+      "time": "2026-12-21T05:03:11+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 74%",
+      "job_id": "2bc643588350533c93ea1cefe45413c0",
+      "title": "ماینکرفت برای بچه ها نیست💔 #shorts",
+      "stage": "runflare_download",
+      "percent": 74,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4777,18 +4762,18 @@
       "job_id": "2bc643588350533c93ea1cefe45413c0",
       "title": "ماینکرفت برای بچه ها نیست💔 #shorts",
       "stage": "runflare_download",
-      "percent": 65,
-      "message": "دریافت فایل آماده از GitHub: 65%",
+      "percent": 74,
+      "message": "دریافت فایل آماده از GitHub: 74%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 65,
-          "message": "دریافت فایل آماده از GitHub: 65%",
-          "updated_at": "2026-12-21T05:03:06+00:00"
+          "percent": 74,
+          "message": "دریافت فایل آماده از GitHub: 74%",
+          "updated_at": "2026-12-21T05:03:11+00:00"
         }
       },
-      "updated_at": "2026-12-21T05:03:06+00:00"
+      "updated_at": "2026-12-21T05:03:11+00:00"
     }
   }
 }
