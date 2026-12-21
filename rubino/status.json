@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T02:38:41+00:00",
+  "updated_at": "2026-12-21T02:39:17+00:00",
   "events": [
-    {
-      "id": "progress:55e5d9a7661751f9b8fba15b592f3e20:1:runflare_download:0",
-      "time": "2026-12-20T19:13:51+00:00",
-      "type": "progress",
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-      "job_id": "55e5d9a7661751f9b8fba15b592f3e20",
-      "title": "گربه واقعی در مقابل گربه ماینکرفت",
-      "stage": "runflare_download",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:55e5d9a7661751f9b8fba15b592f3e20:1:runflare_download:6",
       "time": "2026-12-20T19:13:59+00:00",
@@ -1859,6 +1847,19 @@
       "pause_until": 1797824304,
       "window_seconds": 3600,
       "window_limit": 1
+    },
+    {
+      "id": "984ebf020020439f8fba4a8f82b4501f",
+      "time": "2026-12-21T02:39:16+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-21 03:38 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797824304,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 3600
     }
   ],
   "progress": {
