@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:36:37+00:00",
+  "updated_at": "2026-12-21T04:36:51+00:00",
   "events": [
-    {
-      "id": "progress:d94f9e99726e5181bf819565f912b392:1:runflare_download:11",
-      "time": "2026-12-21T02:34:47+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 11%",
-      "job_id": "d94f9e99726e5181bf819565f912b392",
-      "title": "دارک به بهترین قیمت استاکرو فروخت!",
-      "stage": "runflare_download",
-      "percent": 11,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:d94f9e99726e5181bf819565f912b392:1:runflare_download:15",
       "time": "2026-12-21T02:34:52+00:00",
@@ -1840,6 +1828,18 @@
       "title": "جملات سنگین ماینکرفت💔 #shorts",
       "stage": "rubino_upload",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b95a4993d2635e78848561a707a918e7:1:rubino_upload:100",
+      "time": "2026-12-21T04:36:51+00:00",
+      "type": "progress",
+      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "job_id": "b95a4993d2635e78848561a707a918e7",
+      "title": "جملات سنگین ماینکرفت💔 #shorts",
+      "stage": "rubino_upload",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4762,8 +4762,8 @@
       "job_id": "b95a4993d2635e78848561a707a918e7",
       "title": "جملات سنگین ماینکرفت💔 #shorts",
       "stage": "rubino_upload",
-      "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "percent": 100,
+      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4778,12 +4778,12 @@
           "updated_at": "2026-12-21T04:36:28+00:00"
         },
         "rubino_upload": {
-          "percent": 0,
-          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-          "updated_at": "2026-12-21T04:36:37+00:00"
+          "percent": 100,
+          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+          "updated_at": "2026-12-21T04:36:51+00:00"
         }
       },
-      "updated_at": "2026-12-21T04:36:37+00:00"
+      "updated_at": "2026-12-21T04:36:51+00:00"
     }
   }
 }
