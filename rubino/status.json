@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T20:32:55+00:00",
+  "updated_at": "2026-12-21T20:33:11+00:00",
   "events": [
-    {
-      "id": "progress:59c332ca549a59c0aa87d6199f86daa0:1:runflare_download:30",
-      "time": "2026-12-21T11:16:41+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 30%",
-      "job_id": "59c332ca549a59c0aa87d6199f86daa0",
-      "title": "اسکلتون احمق 2!",
-      "stage": "runflare_download",
-      "percent": 30,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:59c332ca549a59c0aa87d6199f86daa0:1:runflare_download:41",
       "time": "2026-12-21T11:16:47+00:00",
@@ -1845,46 +1833,21 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:424d84b8deb25855988b831c8225d37d:1:runflare_download:0",
+      "time": "2026-12-21T20:33:10+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "424d84b8deb25855988b831c8225d37d",
+      "title": "مگس واقعا احمقه!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "9dc847e768ef5548bc59929976744831": {
-      "job_id": "9dc847e768ef5548bc59929976744831",
-      "title": "شغل جدید مگس!",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 100,
-          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-          "updated_at": "2026-12-17T07:55:24+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-17T07:55:51+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-17T07:56:15+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-17T07:56:40+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-17T07:56:54+00:00"
-        }
-      },
-      "updated_at": "2026-12-17T07:56:54+00:00"
-    },
     "4bf2524921e85dd0800bf25276e2c371": {
       "job_id": "4bf2524921e85dd0800bf25276e2c371",
       "title": "مگس دیگه مثل قبل نمیشه 😭",
@@ -4787,6 +4750,23 @@
         }
       },
       "updated_at": "2026-12-21T17:32:50+00:00"
+    },
+    "424d84b8deb25855988b831c8225d37d": {
+      "job_id": "424d84b8deb25855988b831c8225d37d",
+      "title": "مگس واقعا احمقه!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-21T20:33:10+00:00"
+        }
+      },
+      "updated_at": "2026-12-21T20:33:10+00:00"
     }
   }
 }
