@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:46:49+00:00",
+  "updated_at": "2026-12-21T04:46:55+00:00",
   "events": [
-    {
-      "id": "progress:614b93a7f77c56c585ec24abe62da5f0:1:runflare_download:97",
-      "time": "2026-12-21T03:40:51+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 97%",
-      "job_id": "614b93a7f77c56c585ec24abe62da5f0",
-      "title": "دارک از پس ویلی بر نمیاد!",
-      "stage": "runflare_download",
-      "percent": 97,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:614b93a7f77c56c585ec24abe62da5f0:1:runflare_download:99",
       "time": "2026-12-21T03:40:56+00:00",
@@ -1855,6 +1843,18 @@
       "title": "قانون: دارک همیشه برنده میشه!",
       "stage": "runflare_download",
       "percent": 43,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:0d9f98d417ac5d57b2ad23d6ff077b23:1:runflare_download:47",
+      "time": "2026-12-21T04:46:54+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 47%",
+      "job_id": "0d9f98d417ac5d57b2ad23d6ff077b23",
+      "title": "قانون: دارک همیشه برنده میشه!",
+      "stage": "runflare_download",
+      "percent": 47,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4777,18 +4777,18 @@
       "job_id": "0d9f98d417ac5d57b2ad23d6ff077b23",
       "title": "قانون: دارک همیشه برنده میشه!",
       "stage": "runflare_download",
-      "percent": 43,
-      "message": "دریافت فایل آماده از GitHub: 43%",
+      "percent": 47,
+      "message": "دریافت فایل آماده از GitHub: 47%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 43,
-          "message": "دریافت فایل آماده از GitHub: 43%",
-          "updated_at": "2026-12-21T04:46:49+00:00"
+          "percent": 47,
+          "message": "دریافت فایل آماده از GitHub: 47%",
+          "updated_at": "2026-12-21T04:46:54+00:00"
         }
       },
-      "updated_at": "2026-12-21T04:46:49+00:00"
+      "updated_at": "2026-12-21T04:46:54+00:00"
     }
   }
 }
