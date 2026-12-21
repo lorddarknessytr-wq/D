@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T13:03:27+00:00",
+  "updated_at": "2026-12-21T13:03:34+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1797847606",
-      "time": "2026-12-21T10:07:03+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-21 11:06 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797851206,
-      "window_seconds": 3600,
-      "window_limit": 1
-    },
     {
       "id": "f028f7e9fc4a4a1e86f0cb1a1704f09b",
       "time": "2026-12-21T10:07:40+00:00",
@@ -1829,6 +1818,18 @@
       "title": "دروغه یا حقیقت؟😂✅ #shorts",
       "stage": "runflare_download",
       "percent": 73,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e976fcd6552754999c994b4b42f9fbd6:1:runflare_download:76",
+      "time": "2026-12-21T13:03:34+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 76%",
+      "job_id": "e976fcd6552754999c994b4b42f9fbd6",
+      "title": "دروغه یا حقیقت؟😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 76,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4741,18 +4742,18 @@
       "job_id": "e976fcd6552754999c994b4b42f9fbd6",
       "title": "دروغه یا حقیقت؟😂✅ #shorts",
       "stage": "runflare_download",
-      "percent": 73,
-      "message": "دریافت فایل آماده از GitHub: 73%",
+      "percent": 76,
+      "message": "دریافت فایل آماده از GitHub: 76%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 73,
-          "message": "دریافت فایل آماده از GitHub: 73%",
-          "updated_at": "2026-12-21T13:03:27+00:00"
+          "percent": 76,
+          "message": "دریافت فایل آماده از GitHub: 76%",
+          "updated_at": "2026-12-21T13:03:34+00:00"
         }
       },
-      "updated_at": "2026-12-21T13:03:27+00:00"
+      "updated_at": "2026-12-21T13:03:34+00:00"
     }
   }
 }
