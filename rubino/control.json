@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T11:34:41+00:00",
+  "updated_at": "2026-12-21T12:59:15+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -4880,6 +4880,25 @@
       "prepare_attempts": 1,
       "published_at": "2026-12-21T10:49:43+00:00",
       "publish_notified": true
+    },
+    {
+      "id": "e976fcd6552754999c994b4b42f9fbd6",
+      "attempt": 1,
+      "type": "upload_video",
+      "source": "youtube_channel",
+      "status": "queued",
+      "account_id": "cc200492f7",
+      "youtube_url": "https://www.youtube.com/watch?v=wqt89y6tZjc",
+      "youtube_id": "wqt89y6tZjc",
+      "title": "دروغه یا حقیقت؟😂✅#shorts",
+      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "channel_slug": "barbariio",
+      "channel_handle": "@Barbariio",
+      "quality": 1920,
+      "post_format": "Reels",
+      "publish_mode": "post",
+      "upload_date": "",
+      "created_at": "2026-12-21T12:59:15+00:00"
     }
   ],
   "resume_token": "d42c1dbad6464646b4ff850e3ba585f2",
