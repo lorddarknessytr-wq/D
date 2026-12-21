@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T20:37:55+00:00",
+  "updated_at": "2026-12-21T20:38:54+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7815,7 +7815,14 @@
       "final_caption": "خونه دارک مرغ دونی شده!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-21T20:37:55+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/xZHc3XTF-q8.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/xZHc3XTF-q8.mp4",
+      "sha256": "e79fc3d2ee75fcb8a4835eca7a2332543efabb23f98ef2081c3b51bb814a29b2",
+      "size_bytes": 7370673,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
