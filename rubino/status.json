@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:49:45+00:00",
+  "updated_at": "2026-12-21T04:49:51+00:00",
   "events": [
-    {
-      "id": "progress:c1692c17ce425514befa3adf2aacc2ab:1:runflare_download:16",
-      "time": "2026-12-21T04:25:39+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 16%",
-      "job_id": "c1692c17ce425514befa3adf2aacc2ab",
-      "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
-      "stage": "runflare_download",
-      "percent": 16,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:c1692c17ce425514befa3adf2aacc2ab:1:runflare_download:18",
       "time": "2026-12-21T04:25:44+00:00",
@@ -1857,6 +1845,17 @@
       "verified_item_id": "6b28afb5544a892edf6b80de",
       "verification_method": "profile_feed",
       "job_id": "0d9f98d417ac5d57b2ad23d6ff077b23"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797828574",
+      "time": "2026-12-21T04:49:51+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-21 05:49 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797832174,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
