@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T20:34:22+00:00",
+  "updated_at": "2026-12-21T20:34:28+00:00",
   "events": [
-    {
-      "id": "progress:59c332ca549a59c0aa87d6199f86daa0:1:rubino_preflight:100",
-      "time": "2026-12-21T11:17:58+00:00",
-      "type": "progress",
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-      "job_id": "59c332ca549a59c0aa87d6199f86daa0",
-      "title": "اسکلتون احمق 2!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:59c332ca549a59c0aa87d6199f86daa0:1:rubino_upload:0",
       "time": "2026-12-21T11:18:08+00:00",
@@ -1843,6 +1831,18 @@
       "title": "مگس واقعا احمقه!",
       "stage": "rubino_preflight",
       "percent": 40,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:424d84b8deb25855988b831c8225d37d:1:rubino_preflight:100",
+      "time": "2026-12-21T20:34:28+00:00",
+      "type": "progress",
+      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "job_id": "424d84b8deb25855988b831c8225d37d",
+      "title": "مگس واقعا احمقه!",
+      "stage": "rubino_preflight",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4755,8 +4755,8 @@
       "job_id": "424d84b8deb25855988b831c8225d37d",
       "title": "مگس واقعا احمقه!",
       "stage": "rubino_preflight",
-      "percent": 40,
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "percent": 100,
+      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4766,12 +4766,12 @@
           "updated_at": "2026-12-21T20:33:57+00:00"
         },
         "rubino_preflight": {
-          "percent": 40,
-          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-          "updated_at": "2026-12-21T20:34:22+00:00"
+          "percent": 100,
+          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+          "updated_at": "2026-12-21T20:34:28+00:00"
         }
       },
-      "updated_at": "2026-12-21T20:34:22+00:00"
+      "updated_at": "2026-12-21T20:34:28+00:00"
     }
   }
 }
