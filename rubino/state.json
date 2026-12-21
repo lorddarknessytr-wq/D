@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T11:17:30+00:00",
+  "updated_at": "2026-12-21T11:18:02+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7404,7 +7404,7 @@
       "publish_rejected": true
     },
     "59c332ca549a59c0aa87d6199f86daa0": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-21T11:16:15+00:00",
       "event_key": "59c332ca549a59c0aa87d6199f86daa0",
       "account_id": "de74cf61db",
@@ -7413,7 +7413,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=YAb6KSL-iL4",
       "final_caption": "اسکلتون احمق 2!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-21T11:16:16+00:00",
+      "updated_at": "2026-12-21T11:18:02+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/YAb6KSL-iL4.mp4",
@@ -7421,7 +7421,45 @@
       "sha256": "c1938afb9939318cbfdf917a24af21ddef9f7a84b570ec91947377cd8988d15b",
       "size_bytes": 10152323,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "اسکلتون احمق 2!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b2775d3e4aa8a2a9d6b8166",
+        "6b2784a9e4aa8a2a9d6b81a0",
+        "6b2793b3e4aa8a2a9d6b8231",
+        "6b27a29b8cd791f6976b7d77",
+        "6b27b19ce4aa8a2a9d6b82b2",
+        "6b27c08fe4aa8a2a9d6b82d0",
+        "6b27cfbae4aa8a2a9d6b82ea",
+        "6b27debb544a892edf6b80aa",
+        "6b27ed7f1f9d36818b6b7e98",
+        "6b27fc6fe4aa8a2a9d6b82fd",
+        "6b280bc2e4aa8a2a9d6b830c",
+        "6b281a98facb5c78ec6b7df4",
+        "6b28298b1f9d36818b6b7ea5",
+        "6b283875e4aa8a2a9d6b831d",
+        "6b28473645fc5c59f26b7eb1",
+        "6b285645e4aa8a2a9d6b8336",
+        "6b2890f7544a892edf6b80cf",
+        "6b28a0121f9d36818b6b7eb7",
+        "6b28afb5544a892edf6b80de",
+        "6b28bebdfacb5c78ec6b7e07",
+        "6b28cda5544a892edf6b80fb",
+        "6b28dc601f9d36818b6b7ef3",
+        "6b28eb438cd791f6976b7d8e",
+        "6b28fa00544a892edf6b81db"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-21T11:18:02+00:00",
+      "publish_started_epoch": 1797851882.7280476,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-21T11:18:02+00:00",
+      "reservation_key": "topplayer_asli:YAb6KSL-iL4"
     }
   },
   "channels": {},
@@ -10617,6 +10655,17 @@
       "updated_at": "2026-12-21T11:10:53+00:00",
       "rejected_at": "2026-12-21T11:10:53+00:00",
       "error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"خطا\"}"
+    },
+    "topplayer_asli:YAb6KSL-iL4": {
+      "job_id": "59c332ca549a59c0aa87d6199f86daa0",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "YAb6KSL-iL4",
+      "title": "اسکلتون احمق 2!",
+      "caption_hash": "00fc8a9feb010531a193557671abedd1eac42d801a33b8ebba6f6eaa1a507266",
+      "sha256": "c1938afb9939318cbfdf917a24af21ddef9f7a84b570ec91947377cd8988d15b",
+      "status": "publishing",
+      "updated_at": "2026-12-21T11:18:02+00:00"
     }
   },
   "applied_recovery_actions": [
