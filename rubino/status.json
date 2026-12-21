@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T23:44:15+00:00",
+  "updated_at": "2026-12-21T23:44:21+00:00",
   "events": [
-    {
-      "id": "progress:e976fcd6552754999c994b4b42f9fbd6:1:runflare_download:52",
-      "time": "2026-12-21T13:02:53+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 52%",
-      "job_id": "e976fcd6552754999c994b4b42f9fbd6",
-      "title": "دروغه یا حقیقت؟😂✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 52,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e976fcd6552754999c994b4b42f9fbd6:1:runflare_download:55",
       "time": "2026-12-21T13:02:58+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "2a8ae5edc22c50c09edfa5885717a60c",
+      "time": "2026-12-21T23:44:21+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b29b999e4aa8a2a9d6b873b قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
+      "title": "چوب نارنجی vs دارک",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/5Ft8SxVJ61I.mp4",
+      "rubino_url": "https://rubika.ir/post/CwGOairoHp",
+      "date": "2026-12-21T23:44:04+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=5Ft8SxVJ61I",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b29b999e4aa8a2a9d6b873b",
+      "youtube_id": "5Ft8SxVJ61I",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797907449,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b29b999e4aa8a2a9d6b873b",
+      "verification_method": "profile_feed",
+      "job_id": "cdc93d9ff35054bcb0850503f35bc1b5"
     }
   ],
   "progress": {
