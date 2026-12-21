@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-21T02:34:13+00:00",
+  "updated_at": "2026-12-21T02:39:05+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -2420,6 +2420,32 @@
       "size_bytes": 27530880,
       "sha256": "14b03955084249d2e7342b298eef6e17a76786c2cab9de4c7036ec3db65525e1",
       "job_id": "d94f9e99726e5181bf819565f912b392"
+    },
+    {
+      "youtube_id": "58yPz-od2OE",
+      "file": "downloads/rubino/toplayer/58yPz-od2OE.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/58yPz-od2OE.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/58yPz-od2OE.mp4",
+      "title": "دارک از پس ویلی بر نمیاد!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "دارک از پس ویلی بر نمیاد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-21T02:39:05+00:00",
+      "upload_date": "20261115",
+      "upload_timestamp": 1794738630,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=58yPz-od2OE",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 35,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 22492497,
+      "sha256": "e93d59fa3600956249577914f2c489c15fb4adae97dc10990ebb050d7f416461",
+      "job_id": "614b93a7f77c56c585ec24abe62da5f0"
     }
   ]
 }
