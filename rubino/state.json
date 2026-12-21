@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T11:19:09+00:00",
+  "updated_at": "2026-12-21T11:21:30+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7466,6 +7466,19 @@
       "verification_last_check_epoch": 1797851924.763107,
       "error": "روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"خطا\"}",
       "publish_rejected": true
+    },
+    "a1e0c9cf10b054f0b3a1a786bb2511a9": {
+      "status": "downloading",
+      "created_at": "2026-12-21T11:21:29+00:00",
+      "event_key": "a1e0c9cf10b054f0b3a1a786bb2511a9",
+      "account_id": "de74cf61db",
+      "youtube_id": "vGFeFdXtWVs",
+      "title": "واندرینگ تریدر وحشی شده!",
+      "youtube_url": "https://www.youtube.com/watch?v=vGFeFdXtWVs",
+      "final_caption": "واندرینگ تریدر وحشی شده!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-21T11:21:30+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
