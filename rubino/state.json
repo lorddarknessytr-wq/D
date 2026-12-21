@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T04:38:45+00:00",
+  "updated_at": "2026-12-21T04:38:50+00:00",
   "paused": false,
   "pause_reason": null,
-  "batch_count": 1,
+  "batch_count": 2,
   "upload_timestamps": [
     1797371718.57401,
     1797373174.732645,
@@ -6579,7 +6579,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=6DI2teG4qdQ",
       "final_caption": "جملات سنگین ماینکرفت💔 #shorts",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-21T04:38:20+00:00",
+      "updated_at": "2026-12-21T04:38:50+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/6DI2teG4qdQ.mp4",
