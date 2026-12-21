@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:04:58+00:00",
+  "updated_at": "2026-12-21T10:05:09+00:00",
   "events": [
-    {
-      "id": "progress:2bc643588350533c93ea1cefe45413c0:1:runflare_download:24",
-      "time": "2026-12-21T05:02:39+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 24%",
-      "job_id": "2bc643588350533c93ea1cefe45413c0",
-      "title": "ماینکرفت برای بچه ها نیست💔 #shorts",
-      "stage": "runflare_download",
-      "percent": 24,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2bc643588350533c93ea1cefe45413c0:1:runflare_download:32",
       "time": "2026-12-21T05:02:45+00:00",
@@ -1854,6 +1842,18 @@
       "title": "مگس برگشته؟!",
       "stage": "runflare_download",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:109401f966355822b08521360de461a5:1:rubino_preflight:0",
+      "time": "2026-12-21T10:05:09+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "109401f966355822b08521360de461a5",
+      "title": "مگس برگشته؟!",
+      "stage": "rubino_preflight",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4775,9 +4775,9 @@
     "109401f966355822b08521360de461a5": {
       "job_id": "109401f966355822b08521360de461a5",
       "title": "مگس برگشته؟!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4785,9 +4785,14 @@
           "percent": 100,
           "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
           "updated_at": "2026-12-21T10:04:58+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-21T10:05:09+00:00"
         }
       },
-      "updated_at": "2026-12-21T10:04:58+00:00"
+      "updated_at": "2026-12-21T10:05:09+00:00"
     }
   }
 }
