@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T13:03:34+00:00",
+  "updated_at": "2026-12-21T13:03:40+00:00",
   "events": [
-    {
-      "id": "f028f7e9fc4a4a1e86f0cb1a1704f09b",
-      "time": "2026-12-21T10:07:40+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-21 11:06 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797851206,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "progress:8c1a29ce49cd548181e09355e16cb92b:1:runflare_download:0",
       "time": "2026-12-21T10:42:57+00:00",
@@ -1830,6 +1817,18 @@
       "title": "دروغه یا حقیقت؟😂✅ #shorts",
       "stage": "runflare_download",
       "percent": 76,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e976fcd6552754999c994b4b42f9fbd6:1:runflare_download:80",
+      "time": "2026-12-21T13:03:40+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 80%",
+      "job_id": "e976fcd6552754999c994b4b42f9fbd6",
+      "title": "دروغه یا حقیقت؟😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 80,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4742,18 +4741,18 @@
       "job_id": "e976fcd6552754999c994b4b42f9fbd6",
       "title": "دروغه یا حقیقت؟😂✅ #shorts",
       "stage": "runflare_download",
-      "percent": 76,
-      "message": "دریافت فایل آماده از GitHub: 76%",
+      "percent": 80,
+      "message": "دریافت فایل آماده از GitHub: 80%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 76,
-          "message": "دریافت فایل آماده از GitHub: 76%",
-          "updated_at": "2026-12-21T13:03:34+00:00"
+          "percent": 80,
+          "message": "دریافت فایل آماده از GitHub: 80%",
+          "updated_at": "2026-12-21T13:03:40+00:00"
         }
       },
-      "updated_at": "2026-12-21T13:03:34+00:00"
+      "updated_at": "2026-12-21T13:03:40+00:00"
     }
   }
 }
