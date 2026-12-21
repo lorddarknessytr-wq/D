@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:56:07+00:00",
+  "updated_at": "2026-12-21T04:56:12+00:00",
   "events": [
-    {
-      "id": "progress:b95a4993d2635e78848561a707a918e7:1:runflare_download:8",
-      "time": "2026-12-21T04:34:50+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 8%",
-      "job_id": "b95a4993d2635e78848561a707a918e7",
-      "title": "جملات سنگین ماینکرفت💔 #shorts",
-      "stage": "runflare_download",
-      "percent": 8,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:b95a4993d2635e78848561a707a918e7:1:runflare_download:16",
       "time": "2026-12-21T04:34:55+00:00",
@@ -1840,6 +1828,18 @@
       "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
       "stage": "runflare_download",
       "percent": 94,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:runflare_download:96",
+      "time": "2026-12-21T04:56:12+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 96%",
+      "job_id": "8bca6ddb481057b2b95bea54c697d2a8",
+      "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 96,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4762,18 +4762,18 @@
       "job_id": "8bca6ddb481057b2b95bea54c697d2a8",
       "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
       "stage": "runflare_download",
-      "percent": 94,
-      "message": "دریافت فایل آماده از GitHub: 94%",
+      "percent": 96,
+      "message": "دریافت فایل آماده از GitHub: 96%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 94,
-          "message": "دریافت فایل آماده از GitHub: 94%",
-          "updated_at": "2026-12-21T04:56:07+00:00"
+          "percent": 96,
+          "message": "دریافت فایل آماده از GitHub: 96%",
+          "updated_at": "2026-12-21T04:56:12+00:00"
         }
       },
-      "updated_at": "2026-12-21T04:56:07+00:00"
+      "updated_at": "2026-12-21T04:56:12+00:00"
     }
   }
 }
