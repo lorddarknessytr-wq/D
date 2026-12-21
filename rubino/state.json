@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T04:36:32+00:00",
+  "updated_at": "2026-12-21T04:36:46+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 1,
@@ -6623,7 +6623,8 @@
       "verification_checks": 0,
       "verification_last_check": null,
       "preflight_completed_at": "2026-12-21T04:36:32+00:00",
-      "reservation_key": "barbariio_yt:6DI2teG4qdQ"
+      "reservation_key": "barbariio_yt:6DI2teG4qdQ",
+      "publish_response_at": "2026-12-21T04:36:46+00:00"
     }
   },
   "channels": {},
