@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "barbariio",
-  "updated_at": "2026-12-21T10:42:13+00:00",
+  "updated_at": "2026-12-21T13:00:58+00:00",
   "videos": [
     {
       "youtube_id": "a_ubfDu-kEg",
@@ -260,6 +260,32 @@
       "size_bytes": 35461043,
       "sha256": "16e41fb7958f62688757bfd4db398f3d9c86623f5c51af4b302d050aae200621",
       "job_id": "8c1a29ce49cd548181e09355e16cb92b"
+    },
+    {
+      "youtube_id": "wqt89y6tZjc",
+      "file": "downloads/rubino/barbariio/wqt89y6tZjc.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/wqt89y6tZjc.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/wqt89y6tZjc.mp4",
+      "title": "دروغه یا حقیقت؟😂✅ #shorts",
+      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "دروغه یا حقیقت؟😂✅ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-21T13:00:58+00:00",
+      "upload_date": "20261221",
+      "upload_timestamp": 1797857854,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=wqt89y6tZjc",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 52,
+      "youtube_channel_title": "Barbari",
+      "channel_handle": "@Barbariio",
+      "size_bytes": 30105779,
+      "sha256": "468c6d442433daf76b8f81e73c70bcd15e1d5099c2a2ee760fa702d00735a52a",
+      "job_id": "e976fcd6552754999c994b4b42f9fbd6"
     }
   ]
 }
