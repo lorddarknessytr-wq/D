@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T04:24:38+00:00",
+  "updated_at": "2026-12-21T04:29:26+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6505,7 +6505,14 @@
       "final_caption": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
       "rubino_page_key": "page:barbariio_yt",
       "updated_at": "2026-12-21T04:24:38+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/r5rw_q3NLuU.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/r5rw_q3NLuU.mp4",
+      "sha256": "6875d1c5727ed525a522fb1d1b8973e0bfd1d8ac3080e22ba710e1e999281680",
+      "size_bytes": 49699154,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
