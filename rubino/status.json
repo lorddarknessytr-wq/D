@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:55:29+00:00",
+  "updated_at": "2026-12-21T04:55:35+00:00",
   "events": [
-    {
-      "id": "progress:c1692c17ce425514befa3adf2aacc2ab:1:rubino_upload:100",
-      "time": "2026-12-21T04:30:27+00:00",
-      "type": "progress",
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-      "job_id": "c1692c17ce425514befa3adf2aacc2ab",
-      "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:c1692c17ce425514befa3adf2aacc2ab:1:rubino_verify:0",
       "time": "2026-12-21T04:30:32+00:00",
@@ -1855,6 +1843,18 @@
       "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
       "stage": "runflare_download",
       "percent": 80,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:runflare_download:82",
+      "time": "2026-12-21T04:55:34+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 82%",
+      "job_id": "8bca6ddb481057b2b95bea54c697d2a8",
+      "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 82,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4777,18 +4777,18 @@
       "job_id": "8bca6ddb481057b2b95bea54c697d2a8",
       "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
       "stage": "runflare_download",
-      "percent": 80,
-      "message": "دریافت فایل آماده از GitHub: 80%",
+      "percent": 82,
+      "message": "دریافت فایل آماده از GitHub: 82%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 80,
-          "message": "دریافت فایل آماده از GitHub: 80%",
-          "updated_at": "2026-12-21T04:55:29+00:00"
+          "percent": 82,
+          "message": "دریافت فایل آماده از GitHub: 82%",
+          "updated_at": "2026-12-21T04:55:34+00:00"
         }
       },
-      "updated_at": "2026-12-21T04:55:29+00:00"
+      "updated_at": "2026-12-21T04:55:34+00:00"
     }
   }
 }
