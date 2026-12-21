@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T20:35:57+00:00",
+  "updated_at": "2026-12-21T20:37:55+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7803,6 +7803,19 @@
       "verification_last_check_epoch": 1797885307.668191,
       "error": "روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"خطا\"}",
       "publish_rejected": true
+    },
+    "11d96fdf84bf513e8351821d6cb3e003": {
+      "status": "downloading",
+      "created_at": "2026-12-21T20:37:55+00:00",
+      "event_key": "11d96fdf84bf513e8351821d6cb3e003",
+      "account_id": "de74cf61db",
+      "youtube_id": "xZHc3XTF-q8",
+      "title": "خونه دارک مرغ دونی شده!",
+      "youtube_url": "https://www.youtube.com/watch?v=xZHc3XTF-q8",
+      "final_caption": "خونه دارک مرغ دونی شده!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-21T20:37:55+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
