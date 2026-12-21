@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T02:38:00+00:00",
+  "updated_at": "2026-12-21T02:38:10+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6344,7 +6344,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "d94f9e99726e5181bf819565f912b392": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-21T02:34:21+00:00",
       "event_key": "d94f9e99726e5181bf819565f912b392",
       "account_id": "de74cf61db",
@@ -6353,7 +6353,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=rCdhaEJDxms",
       "final_caption": "دارک به بهترین قیمت استاکرو فروخت!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-21T02:37:25+00:00",
+      "updated_at": "2026-12-21T02:38:10+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/rCdhaEJDxms.mp4",
@@ -6402,7 +6402,13 @@
       "reservation_key": "topplayer_asli:rCdhaEJDxms",
       "publish_response_at": "2026-12-21T02:37:43+00:00",
       "verification_last_check_epoch": 1797820680.4340785,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b2890f7544a892edf6b80cf",
+      "rubino_url": "https://rubika.ir/post/WcAVvNennx",
+      "verified_after_response": true,
+      "verified_at": "2026-12-21T02:38:10+00:00",
+      "verified_item_id": "6b2890f7544a892edf6b80cf",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -7770,6 +7776,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/cMTlKAcntQ",
       "verified_at": "2026-12-20T22:27:54+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:rCdhaEJDxms": {
+      "job_id": "d94f9e99726e5181bf819565f912b392",
+      "verified_item_id": "6b2890f7544a892edf6b80cf",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/WcAVvNennx",
+      "verified_at": "2026-12-21T02:38:10+00:00"
+    },
+    "topplayer_asli:rCdhaEJDxms": {
+      "job_id": "d94f9e99726e5181bf819565f912b392",
+      "verified_item_id": "6b2890f7544a892edf6b80cf",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/WcAVvNennx",
+      "verified_at": "2026-12-21T02:38:10+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -9174,8 +9195,12 @@
       "title": "دارک به بهترین قیمت استاکرو فروخت!",
       "caption_hash": "52ac6f3d35677f55ebf3bc17300e3afacb754c0ee2614de72f5fe4e12938539d",
       "sha256": "14b03955084249d2e7342b298eef6e17a76786c2cab9de4c7036ec3db65525e1",
-      "status": "publishing",
-      "updated_at": "2026-12-21T02:37:25+00:00"
+      "status": "published",
+      "updated_at": "2026-12-21T02:38:10+00:00",
+      "verified_item_id": "6b2890f7544a892edf6b80cf",
+      "rubino_url": "https://rubika.ir/post/WcAVvNennx",
+      "publish_mode": "post",
+      "verified_at": "2026-12-21T02:38:10+00:00"
     }
   },
   "applied_recovery_actions": [
