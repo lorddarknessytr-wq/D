@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T09:03:23+00:00",
+  "updated_at": "2026-12-21T09:03:34+00:00",
   "events": [
-    {
-      "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:runflare_download:99",
-      "time": "2026-12-21T04:56:22+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 99%",
-      "job_id": "8bca6ddb481057b2b95bea54c697d2a8",
-      "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 99,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:runflare_download:100",
       "time": "2026-12-21T04:56:28+00:00",
@@ -1858,6 +1846,18 @@
       "title": "هیچوقت تو ماه قرمز به کرفتینگ تیبل دست نزن!",
       "stage": "rubino_verify",
       "percent": 22,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:56f77d616ef05aa7aa19ce348f5ea1cc:1:rubino_verify:100",
+      "time": "2026-12-21T09:03:34+00:00",
+      "type": "progress",
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "job_id": "56f77d616ef05aa7aa19ce348f5ea1cc",
+      "title": "هیچوقت تو ماه قرمز به کرفتینگ تیبل دست نزن!",
+      "stage": "rubino_verify",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4780,8 +4780,8 @@
       "job_id": "56f77d616ef05aa7aa19ce348f5ea1cc",
       "title": "هیچوقت تو ماه قرمز به کرفتینگ تیبل دست نزن!",
       "stage": "rubino_verify",
-      "percent": 22,
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+      "percent": 100,
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4801,12 +4801,12 @@
           "updated_at": "2026-12-21T09:03:05+00:00"
         },
         "rubino_verify": {
-          "percent": 22,
-          "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-          "updated_at": "2026-12-21T09:03:23+00:00"
+          "percent": 100,
+          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+          "updated_at": "2026-12-21T09:03:34+00:00"
         }
       },
-      "updated_at": "2026-12-21T09:03:23+00:00"
+      "updated_at": "2026-12-21T09:03:34+00:00"
     }
   }
 }
