@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T05:52:08+00:00",
+  "updated_at": "2026-12-21T05:52:20+00:00",
   "events": [
-    {
-      "id": "ff246366a2585b6f977185324b0b1abb",
-      "time": "2026-12-21T04:45:12+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b28aea545fc5c59f26b7ebd قطعی شد. سهم این صفحه: 3/12 در 12 ساعت؛ باقی‌مانده: 9.",
-      "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
-      "rubino": "@barbariio_yt",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/g6H8nrYh2Q4.mp4",
-      "rubino_url": "https://rubika.ir/post/AKlenXJuTP",
-      "date": "2026-12-21T04:44:57+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=g6H8nrYh2Q4",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b28aea545fc5c59f26b7ebd",
-      "youtube_id": "g6H8nrYh2Q4",
-      "account_id": "cc200492f7",
-      "page_key": "page:barbariio_yt",
-      "successful_uploads_6h": 3,
-      "remaining_uploads_6h": 9,
-      "next_upload_slot_at": null,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b28aea545fc5c59f26b7ebd",
-      "verification_method": "profile_feed",
-      "job_id": "cb372d960a7153c981b41343a5d5d3a5"
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797828341",
       "time": "2026-12-21T04:45:43+00:00",
@@ -1851,6 +1824,18 @@
       "title": "چرا ویلی همیشه دردسر درست میکنه؟!",
       "stage": "runflare_download",
       "percent": 99,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9e0616622f4f515e8add2d184ab8c560:1:rubino_preflight:0",
+      "time": "2026-12-21T05:52:20+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "9e0616622f4f515e8add2d184ab8c560",
+      "title": "چرا ویلی همیشه دردسر درست میکنه؟!",
+      "stage": "rubino_preflight",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4772,9 +4757,9 @@
     "9e0616622f4f515e8add2d184ab8c560": {
       "job_id": "9e0616622f4f515e8add2d184ab8c560",
       "title": "چرا ویلی همیشه دردسر درست میکنه؟!",
-      "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4782,9 +4767,14 @@
           "percent": 99,
           "message": "دریافت فایل آماده از GitHub: 99%",
           "updated_at": "2026-12-21T05:52:08+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-21T05:52:20+00:00"
         }
       },
-      "updated_at": "2026-12-21T05:52:08+00:00"
+      "updated_at": "2026-12-21T05:52:20+00:00"
     }
   }
 }
