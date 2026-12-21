@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T11:34:12+00:00",
+  "updated_at": "2026-12-21T11:34:27+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -20,7 +20,7 @@
         "publish_mode": "post",
         "channel_post_mode": "reply",
         "window_limit": 1,
-        "window_hours": 3
+        "window_hours": 2
       },
       "channels": [
         {
