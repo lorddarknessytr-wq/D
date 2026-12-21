@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T05:53:54+00:00",
+  "updated_at": "2026-12-21T05:54:00+00:00",
   "events": [
-    {
-      "id": "progress:0d9f98d417ac5d57b2ad23d6ff077b23:1:runflare_download:38",
-      "time": "2026-12-21T04:46:44+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 38%",
-      "job_id": "0d9f98d417ac5d57b2ad23d6ff077b23",
-      "title": "قانون: دارک همیشه برنده میشه!",
-      "stage": "runflare_download",
-      "percent": 38,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:0d9f98d417ac5d57b2ad23d6ff077b23:1:runflare_download:43",
       "time": "2026-12-21T04:46:49+00:00",
@@ -1857,6 +1845,17 @@
       "verified_item_id": "6b28bebdfacb5c78ec6b7e07",
       "verification_method": "profile_feed",
       "job_id": "9e0616622f4f515e8add2d184ab8c560"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797832423",
+      "time": "2026-12-21T05:54:00+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-21 06:53 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797836023,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
