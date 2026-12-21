@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T20:38:54+00:00",
+  "updated_at": "2026-12-21T20:39:26+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7805,7 +7805,7 @@
       "publish_rejected": true
     },
     "11d96fdf84bf513e8351821d6cb3e003": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-21T20:37:55+00:00",
       "event_key": "11d96fdf84bf513e8351821d6cb3e003",
       "account_id": "de74cf61db",
@@ -7814,7 +7814,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=xZHc3XTF-q8",
       "final_caption": "خونه دارک مرغ دونی شده!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-21T20:37:55+00:00",
+      "updated_at": "2026-12-21T20:39:26+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/xZHc3XTF-q8.mp4",
@@ -7822,7 +7822,45 @@
       "sha256": "e79fc3d2ee75fcb8a4835eca7a2332543efabb23f98ef2081c3b51bb814a29b2",
       "size_bytes": 7370673,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "خونه دارک مرغ دونی شده!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b27a29b8cd791f6976b7d77",
+        "6b27b19ce4aa8a2a9d6b82b2",
+        "6b27c08fe4aa8a2a9d6b82d0",
+        "6b27cfbae4aa8a2a9d6b82ea",
+        "6b27debb544a892edf6b80aa",
+        "6b27ed7f1f9d36818b6b7e98",
+        "6b27fc6fe4aa8a2a9d6b82fd",
+        "6b280bc2e4aa8a2a9d6b830c",
+        "6b281a98facb5c78ec6b7df4",
+        "6b28298b1f9d36818b6b7ea5",
+        "6b283875e4aa8a2a9d6b831d",
+        "6b28473645fc5c59f26b7eb1",
+        "6b285645e4aa8a2a9d6b8336",
+        "6b2890f7544a892edf6b80cf",
+        "6b28a0121f9d36818b6b7eb7",
+        "6b28afb5544a892edf6b80de",
+        "6b28bebdfacb5c78ec6b7e07",
+        "6b28cda5544a892edf6b80fb",
+        "6b28dc601f9d36818b6b7ef3",
+        "6b28eb438cd791f6976b7d8e",
+        "6b28fa00544a892edf6b81db",
+        "6b290c60e4aa8a2a9d6b85d1",
+        "6b29378ae4aa8a2a9d6b8703",
+        "6b29628be4aa8a2a9d6b871e"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-21T20:39:26+00:00",
+      "publish_started_epoch": 1797885566.5972705,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-21T20:39:26+00:00",
+      "reservation_key": "topplayer_asli:xZHc3XTF-q8"
     }
   },
   "channels": {},
@@ -11164,6 +11202,17 @@
       "updated_at": "2026-12-21T20:35:20+00:00",
       "rejected_at": "2026-12-21T20:35:20+00:00",
       "error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"خطا\"}"
+    },
+    "topplayer_asli:xZHc3XTF-q8": {
+      "job_id": "11d96fdf84bf513e8351821d6cb3e003",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "xZHc3XTF-q8",
+      "title": "خونه دارک مرغ دونی شده!",
+      "caption_hash": "94b82c3ee27c1a78c34a0db680c33845ee4523d042c1748c9cf50edf45c39069",
+      "sha256": "e79fc3d2ee75fcb8a4835eca7a2332543efabb23f98ef2081c3b51bb814a29b2",
+      "status": "publishing",
+      "updated_at": "2026-12-21T20:39:26+00:00"
     }
   },
   "applied_recovery_actions": [
