@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T02:35:04+00:00",
+  "updated_at": "2026-12-21T02:35:09+00:00",
   "events": [
-    {
-      "id": "22f18673d88850209b3e0adf584e21ab",
-      "time": "2026-12-20T17:10:22+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b280bc2e4aa8a2a9d6b830c قطعی شد. سهم این صفحه: 1/1 در 1 ساعت؛ باقی‌مانده: 0.",
-      "title": "قانون اول: هیچوقت با دارک شوخی نکن!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Zud73VO0WWY.mp4",
-      "rubino_url": "https://rubika.ir/post/BpvuNECfsE",
-      "date": "2026-12-20T17:10:07+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=Zud73VO0WWY",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b280bc2e4aa8a2a9d6b830c",
-      "youtube_id": "Zud73VO0WWY",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797790211,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b280bc2e4aa8a2a9d6b830c",
-      "verification_method": "profile_feed",
-      "job_id": "bc9e9cd3d20e5f719d60f9bc8a137305"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797786611",
       "time": "2026-12-20T17:10:28+00:00",
@@ -1865,6 +1838,18 @@
       "title": "دارک به بهترین قیمت استاکرو فروخت!",
       "stage": "runflare_download",
       "percent": 22,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:d94f9e99726e5181bf819565f912b392:1:runflare_download:26",
+      "time": "2026-12-21T02:35:09+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 26%",
+      "job_id": "d94f9e99726e5181bf819565f912b392",
+      "title": "دارک به بهترین قیمت استاکرو فروخت!",
+      "stage": "runflare_download",
+      "percent": 26,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4787,18 +4772,18 @@
       "job_id": "d94f9e99726e5181bf819565f912b392",
       "title": "دارک به بهترین قیمت استاکرو فروخت!",
       "stage": "runflare_download",
-      "percent": 22,
-      "message": "دریافت فایل آماده از GitHub: 22%",
+      "percent": 26,
+      "message": "دریافت فایل آماده از GitHub: 26%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 22,
-          "message": "دریافت فایل آماده از GitHub: 22%",
-          "updated_at": "2026-12-21T02:35:04+00:00"
+          "percent": 26,
+          "message": "دریافت فایل آماده از GitHub: 26%",
+          "updated_at": "2026-12-21T02:35:09+00:00"
         }
       },
-      "updated_at": "2026-12-21T02:35:04+00:00"
+      "updated_at": "2026-12-21T02:35:09+00:00"
     }
   }
 }
