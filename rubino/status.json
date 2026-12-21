@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T07:58:10+00:00",
+  "updated_at": "2026-12-21T07:58:16+00:00",
   "events": [
-    {
-      "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:runflare_download:15",
-      "time": "2026-12-21T04:52:25+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 15%",
-      "job_id": "8bca6ddb481057b2b95bea54c697d2a8",
-      "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 15,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:runflare_download:17",
       "time": "2026-12-21T04:52:30+00:00",
@@ -1847,6 +1835,18 @@
       "title": "قانون جدید: هیچوقت خونه دارکو خراب نکن!",
       "stage": "runflare_download",
       "percent": 48,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7a4175f9d5e45af38f05a606f42392cd:1:runflare_download:60",
+      "time": "2026-12-21T07:58:16+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 60%",
+      "job_id": "7a4175f9d5e45af38f05a606f42392cd",
+      "title": "قانون جدید: هیچوقت خونه دارکو خراب نکن!",
+      "stage": "runflare_download",
+      "percent": 60,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4769,18 +4769,18 @@
       "job_id": "7a4175f9d5e45af38f05a606f42392cd",
       "title": "قانون جدید: هیچوقت خونه دارکو خراب نکن!",
       "stage": "runflare_download",
-      "percent": 48,
-      "message": "دریافت فایل آماده از GitHub: 48%",
+      "percent": 60,
+      "message": "دریافت فایل آماده از GitHub: 60%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 48,
-          "message": "دریافت فایل آماده از GitHub: 48%",
-          "updated_at": "2026-12-21T07:58:10+00:00"
+          "percent": 60,
+          "message": "دریافت فایل آماده از GitHub: 60%",
+          "updated_at": "2026-12-21T07:58:16+00:00"
         }
       },
-      "updated_at": "2026-12-21T07:58:10+00:00"
+      "updated_at": "2026-12-21T07:58:16+00:00"
     }
   }
 }
