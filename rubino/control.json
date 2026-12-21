@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T05:54:14+00:00",
+  "updated_at": "2026-12-21T05:54:43+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -3698,7 +3698,7 @@
       "attempt": 1,
       "type": "upload_video",
       "source": "youtube_channel",
-      "status": "queued",
+      "status": "ready",
       "account_id": "de74cf61db",
       "youtube_url": "https://www.youtube.com/watch?v=osY1KnkMiwc",
       "youtube_id": "osY1KnkMiwc",
@@ -3710,7 +3710,22 @@
       "post_format": "Reels",
       "publish_mode": "post",
       "upload_date": "",
-      "created_at": "2026-12-15T22:18:05+00:00"
+      "created_at": "2026-12-15T22:18:05+00:00",
+      "description": "",
+      "final_caption": "کی این موجود قرمزو دعوت کرده خونه دارک 😭🥀\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "file_name": "osY1KnkMiwc.mp4",
+      "file_path": "downloads/rubino/toplayer/osY1KnkMiwc.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/osY1KnkMiwc.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/osY1KnkMiwc.mp4",
+      "sha256": "9d678c6ea33f12241b4d01ea4e6e26854ffceae48a046a2b6e8064091f1e544f",
+      "size_bytes": 12544642,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 18,
+      "is_long": false,
+      "prepared_at": "2026-12-21T05:54:43+00:00",
+      "prepare_attempts": 1
     },
     {
       "id": "7a4175f9d5e45af38f05a606f42392cd",
