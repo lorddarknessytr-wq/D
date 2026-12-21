@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:37:40+00:00",
+  "updated_at": "2026-12-21T04:37:46+00:00",
   "events": [
-    {
-      "id": "progress:d94f9e99726e5181bf819565f912b392:1:runflare_download:30",
-      "time": "2026-12-21T02:35:14+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 30%",
-      "job_id": "d94f9e99726e5181bf819565f912b392",
-      "title": "دارک به بهترین قیمت استاکرو فروخت!",
-      "stage": "runflare_download",
-      "percent": 30,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:d94f9e99726e5181bf819565f912b392:1:runflare_download:34",
       "time": "2026-12-21T02:35:20+00:00",
@@ -1842,6 +1830,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "9fbf0cd243c257c393e892a16dea532d",
+      "time": "2026-12-21T04:37:45+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b28acdd1f9d36818b6b7ec4 قطعی شد. سهم این صفحه: 2/12 در 12 ساعت؛ باقی‌مانده: 10.",
+      "title": "جملات سنگین ماینکرفت💔 #shorts",
+      "rubino": "@barbariio_yt",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/6DI2teG4qdQ.mp4",
+      "rubino_url": "https://rubika.ir/post/iRwshHYHAE",
+      "date": "2026-12-21T04:37:25+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=6DI2teG4qdQ",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b28acdd1f9d36818b6b7ec4",
+      "youtube_id": "6DI2teG4qdQ",
+      "account_id": "cc200492f7",
+      "page_key": "page:barbariio_yt",
+      "successful_uploads_6h": 2,
+      "remaining_uploads_6h": 10,
+      "next_upload_slot_at": null,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b28acdd1f9d36818b6b7ec4",
+      "verification_method": "profile_feed",
+      "job_id": "b95a4993d2635e78848561a707a918e7"
     }
   ],
   "progress": {
