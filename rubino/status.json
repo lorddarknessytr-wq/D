@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:50:31+00:00",
+  "updated_at": "2026-12-21T04:51:38+00:00",
   "events": [
-    {
-      "id": "progress:c1692c17ce425514befa3adf2aacc2ab:1:runflare_download:21",
-      "time": "2026-12-21T04:25:50+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 21%",
-      "job_id": "c1692c17ce425514befa3adf2aacc2ab",
-      "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
-      "stage": "runflare_download",
-      "percent": 21,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:c1692c17ce425514befa3adf2aacc2ab:1:runflare_download:23",
       "time": "2026-12-21T04:25:56+00:00",
@@ -1857,46 +1845,21 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:runflare_download:0",
+      "time": "2026-12-21T04:51:38+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "8bca6ddb481057b2b95bea54c697d2a8",
+      "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "0a170412341f5b309cb75e0be5842390": {
-      "job_id": "0a170412341f5b309cb75e0be5842390",
-      "title": "باید سریع این کارو انجام بدی!",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-16T16:28:20+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-16T16:28:47+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-16T16:29:16+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-16T16:29:40+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-16T16:29:52+00:00"
-        }
-      },
-      "updated_at": "2026-12-16T16:29:52+00:00"
-    },
     "5ecf39836f5a5da7b22685d9486b3ca6": {
       "job_id": "5ecf39836f5a5da7b22685d9486b3ca6",
       "title": "مگس چرا یهو نابغه شد!",
@@ -4809,6 +4772,23 @@
         }
       },
       "updated_at": "2026-12-21T04:49:39+00:00"
+    },
+    "8bca6ddb481057b2b95bea54c697d2a8": {
+      "job_id": "8bca6ddb481057b2b95bea54c697d2a8",
+      "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-21T04:51:38+00:00"
+        }
+      },
+      "updated_at": "2026-12-21T04:51:38+00:00"
     }
   }
 }
