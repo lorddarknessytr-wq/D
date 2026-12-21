@@ -1143,10 +1143,18 @@
       "last_video_timestamp": 1797724800,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1797857934,
+      "last_successful_scan": 1797857959,
       "startup_scan_boot_id": "b5978583e57b42e99da1a7712793acff",
       "seed_recovery_version": 3,
       "recent_videos": [
+        {
+          "id": "wqt89y6tZjc",
+          "title": "دروغه یا حقیقت؟😂✅#shorts",
+          "upload_date": "",
+          "timestamp": null,
+          "url": "https://www.youtube.com/watch?v=wqt89y6tZjc",
+          "job_id": "e976fcd6552754999c994b4b42f9fbd6"
+        },
         {
           "id": "3f36P_1KBtU",
           "title": "منطق ماینکرفت عالیه😐✅#shorts",
@@ -1208,5 +1216,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-21T12:59:17+00:00"
+  "updated_at": "2026-12-21T12:59:39+00:00"
 }
