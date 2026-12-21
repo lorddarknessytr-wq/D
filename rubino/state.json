@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T03:41:05+00:00",
+  "updated_at": "2026-12-21T03:41:51+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6415,7 +6415,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "614b93a7f77c56c585ec24abe62da5f0": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-21T03:38:41+00:00",
       "event_key": "614b93a7f77c56c585ec24abe62da5f0",
       "account_id": "de74cf61db",
@@ -6424,7 +6424,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=58yPz-od2OE",
       "final_caption": "دارک از پس ویلی بر نمیاد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-21T03:38:42+00:00",
+      "updated_at": "2026-12-21T03:41:51+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/58yPz-od2OE.mp4",
@@ -6432,7 +6432,45 @@
       "sha256": "e93d59fa3600956249577914f2c489c15fb4adae97dc10990ebb050d7f416461",
       "size_bytes": 22492497,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "دارک از پس ویلی بر نمیاد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b270d7745fc5c59f26b7e27",
+        "6b271c6e544a892edf6b7fd3",
+        "6b272b26c9bc314c856b7d42",
+        "6b273a10544a892edf6b7fde",
+        "6b2748e9544a892edf6b7fea",
+        "6b2757d545fc5c59f26b7e33",
+        "6b276700e4aa8a2a9d6b8157",
+        "6b2775d3e4aa8a2a9d6b8166",
+        "6b2784a9e4aa8a2a9d6b81a0",
+        "6b2793b3e4aa8a2a9d6b8231",
+        "6b27a29b8cd791f6976b7d77",
+        "6b27b19ce4aa8a2a9d6b82b2",
+        "6b27c08fe4aa8a2a9d6b82d0",
+        "6b27cfbae4aa8a2a9d6b82ea",
+        "6b27debb544a892edf6b80aa",
+        "6b27ed7f1f9d36818b6b7e98",
+        "6b27fc6fe4aa8a2a9d6b82fd",
+        "6b280bc2e4aa8a2a9d6b830c",
+        "6b281a98facb5c78ec6b7df4",
+        "6b28298b1f9d36818b6b7ea5",
+        "6b283875e4aa8a2a9d6b831d",
+        "6b28473645fc5c59f26b7eb1",
+        "6b285645e4aa8a2a9d6b8336",
+        "6b2890f7544a892edf6b80cf"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-21T03:41:51+00:00",
+      "publish_started_epoch": 1797824511.2644906,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-21T03:41:51+00:00",
+      "reservation_key": "topplayer_asli:58yPz-od2OE"
     }
   },
   "channels": {},
@@ -9225,6 +9263,17 @@
       "rubino_url": "https://rubika.ir/post/WcAVvNennx",
       "publish_mode": "post",
       "verified_at": "2026-12-21T02:38:10+00:00"
+    },
+    "topplayer_asli:58yPz-od2OE": {
+      "job_id": "614b93a7f77c56c585ec24abe62da5f0",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "58yPz-od2OE",
+      "title": "دارک از پس ویلی بر نمیاد!",
+      "caption_hash": "f975289aff2f2b3b55f3aa62488dbb1ac7df6ad97807a159fb4fab81c4a7db36",
+      "sha256": "e93d59fa3600956249577914f2c489c15fb4adae97dc10990ebb050d7f416461",
+      "status": "publishing",
+      "updated_at": "2026-12-21T03:41:51+00:00"
     }
   },
   "applied_recovery_actions": [
