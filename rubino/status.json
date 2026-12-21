@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:42:04+00:00",
+  "updated_at": "2026-12-21T04:42:10+00:00",
   "events": [
-    {
-      "id": "progress:d94f9e99726e5181bf819565f912b392:1:runflare_download:91",
-      "time": "2026-12-21T02:36:40+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 91%",
-      "job_id": "d94f9e99726e5181bf819565f912b392",
-      "title": "دارک به بهترین قیمت استاکرو فروخت!",
-      "stage": "runflare_download",
-      "percent": 91,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:d94f9e99726e5181bf819565f912b392:1:runflare_download:95",
       "time": "2026-12-21T02:36:45+00:00",
@@ -1855,6 +1843,18 @@
       "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
       "stage": "runflare_download",
       "percent": 49,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cb372d960a7153c981b41343a5d5d3a5:1:runflare_download:52",
+      "time": "2026-12-21T04:42:10+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 52%",
+      "job_id": "cb372d960a7153c981b41343a5d5d3a5",
+      "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
+      "stage": "runflare_download",
+      "percent": 52,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4777,18 +4777,18 @@
       "job_id": "cb372d960a7153c981b41343a5d5d3a5",
       "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
       "stage": "runflare_download",
-      "percent": 49,
-      "message": "دریافت فایل آماده از GitHub: 49%",
+      "percent": 52,
+      "message": "دریافت فایل آماده از GitHub: 52%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 49,
-          "message": "دریافت فایل آماده از GitHub: 49%",
-          "updated_at": "2026-12-21T04:42:04+00:00"
+          "percent": 52,
+          "message": "دریافت فایل آماده از GitHub: 52%",
+          "updated_at": "2026-12-21T04:42:10+00:00"
         }
       },
-      "updated_at": "2026-12-21T04:42:04+00:00"
+      "updated_at": "2026-12-21T04:42:10+00:00"
     }
   }
 }
