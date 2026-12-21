@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:35:28+00:00",
+  "updated_at": "2026-12-21T04:35:34+00:00",
   "events": [
-    {
-      "id": "progress:ca6ce327b87d58bbb49ba9ca93bed356:1:rubino_verify:22",
-      "time": "2026-12-20T22:27:50+00:00",
-      "type": "progress",
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-      "job_id": "ca6ce327b87d58bbb49ba9ca93bed356",
-      "title": "هیچوقت وارد خونه دارک نشید!",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:ca6ce327b87d58bbb49ba9ca93bed356:1:rubino_verify:100",
       "time": "2026-12-20T22:28:00+00:00",
@@ -1851,6 +1839,18 @@
       "title": "جملات سنگین ماینکرفت💔 #shorts",
       "stage": "runflare_download",
       "percent": 64,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b95a4993d2635e78848561a707a918e7:1:runflare_download:72",
+      "time": "2026-12-21T04:35:34+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 72%",
+      "job_id": "b95a4993d2635e78848561a707a918e7",
+      "title": "جملات سنگین ماینکرفت💔 #shorts",
+      "stage": "runflare_download",
+      "percent": 72,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4773,18 +4773,18 @@
       "job_id": "b95a4993d2635e78848561a707a918e7",
       "title": "جملات سنگین ماینکرفت💔 #shorts",
       "stage": "runflare_download",
-      "percent": 64,
-      "message": "دریافت فایل آماده از GitHub: 64%",
+      "percent": 72,
+      "message": "دریافت فایل آماده از GitHub: 72%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 64,
-          "message": "دریافت فایل آماده از GitHub: 64%",
-          "updated_at": "2026-12-21T04:35:28+00:00"
+          "percent": 72,
+          "message": "دریافت فایل آماده از GitHub: 72%",
+          "updated_at": "2026-12-21T04:35:34+00:00"
         }
       },
-      "updated_at": "2026-12-21T04:35:28+00:00"
+      "updated_at": "2026-12-21T04:35:34+00:00"
     }
   }
 }
