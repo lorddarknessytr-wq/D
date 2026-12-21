@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T23:42:56+00:00",
+  "updated_at": "2026-12-21T23:43:02+00:00",
   "events": [
-    {
-      "id": "progress:e976fcd6552754999c994b4b42f9fbd6:1:runflare_download:27",
-      "time": "2026-12-21T13:02:14+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 27%",
-      "job_id": "e976fcd6552754999c994b4b42f9fbd6",
-      "title": "دروغه یا حقیقت؟😂✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 27,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e976fcd6552754999c994b4b42f9fbd6:1:runflare_download:31",
       "time": "2026-12-21T13:02:20+00:00",
@@ -1843,6 +1831,18 @@
       "title": "چوب نارنجی vs دارک",
       "stage": "rubino_preflight",
       "percent": 40,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cdc93d9ff35054bcb0850503f35bc1b5:1:rubino_preflight:100",
+      "time": "2026-12-21T23:43:02+00:00",
+      "type": "progress",
+      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "job_id": "cdc93d9ff35054bcb0850503f35bc1b5",
+      "title": "چوب نارنجی vs دارک",
+      "stage": "rubino_preflight",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4750,8 +4750,8 @@
       "job_id": "cdc93d9ff35054bcb0850503f35bc1b5",
       "title": "چوب نارنجی vs دارک",
       "stage": "rubino_preflight",
-      "percent": 40,
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "percent": 100,
+      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4761,12 +4761,12 @@
           "updated_at": "2026-12-21T23:42:32+00:00"
         },
         "rubino_preflight": {
-          "percent": 40,
-          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-          "updated_at": "2026-12-21T23:42:56+00:00"
+          "percent": 100,
+          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+          "updated_at": "2026-12-21T23:43:02+00:00"
         }
       },
-      "updated_at": "2026-12-21T23:42:56+00:00"
+      "updated_at": "2026-12-21T23:43:02+00:00"
     }
   }
 }
