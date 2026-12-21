@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-21T07:01:10+00:00",
+  "updated_at": "2026-12-21T08:02:19+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -2550,6 +2550,32 @@
       "size_bytes": 8661461,
       "sha256": "8a3e4ee15b6bfd1ebd01cfc4a8f4e938dc0c13154fd42d8fa702d55e21bee358",
       "job_id": "7a4175f9d5e45af38f05a606f42392cd"
+    },
+    {
+      "youtube_id": "pGdiacLXVY4",
+      "file": "downloads/rubino/toplayer/pGdiacLXVY4.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/pGdiacLXVY4.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/pGdiacLXVY4.mp4",
+      "title": "هیچوقت تو ماه قرمز به کرفتینگ تیبل دست نزن!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "هیچوقت تو ماه قرمز به کرفتینگ تیبل دست نزن!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-21T08:02:19+00:00",
+      "upload_date": "20261120",
+      "upload_timestamp": 1795170637,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=pGdiacLXVY4",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 23,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 15103234,
+      "sha256": "501c35f86e98b1107dc6a26ce8f483aefad4d65409fb47fde5bf1e8b20f8ac76",
+      "job_id": "56f77d616ef05aa7aa19ce348f5ea1cc"
     }
   ]
 }
