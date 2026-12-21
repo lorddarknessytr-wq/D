@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T07:59:46+00:00",
+  "updated_at": "2026-12-21T07:59:56+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7059,7 +7059,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "7a4175f9d5e45af38f05a606f42392cd": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-21T07:57:39+00:00",
       "event_key": "7a4175f9d5e45af38f05a606f42392cd",
       "account_id": "de74cf61db",
@@ -7068,7 +7068,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=za6gDRLGNUA",
       "final_caption": "قانون جدید: هیچوقت خونه دارکو خراب نکن!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-21T07:59:15+00:00",
+      "updated_at": "2026-12-21T07:59:56+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/za6gDRLGNUA.mp4",
@@ -7117,7 +7117,13 @@
       "reservation_key": "topplayer_asli:za6gDRLGNUA",
       "publish_response_at": "2026-12-21T07:59:29+00:00",
       "verification_last_check_epoch": 1797839986.8140516,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b28dc601f9d36818b6b7ef3",
+      "rubino_url": "https://rubika.ir/post/qTASYwRDJU",
+      "verified_after_response": true,
+      "verified_at": "2026-12-21T07:59:56+00:00",
+      "verified_item_id": "6b28dc601f9d36818b6b7ef3",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -8635,6 +8641,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/wqxtznpuNi",
       "verified_at": "2026-12-21T06:57:04+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:za6gDRLGNUA": {
+      "job_id": "7a4175f9d5e45af38f05a606f42392cd",
+      "verified_item_id": "6b28dc601f9d36818b6b7ef3",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/qTASYwRDJU",
+      "verified_at": "2026-12-21T07:59:56+00:00"
+    },
+    "topplayer_asli:za6gDRLGNUA": {
+      "job_id": "7a4175f9d5e45af38f05a606f42392cd",
+      "verified_item_id": "6b28dc601f9d36818b6b7ef3",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/qTASYwRDJU",
+      "verified_at": "2026-12-21T07:59:56+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -10189,8 +10210,12 @@
       "title": "قانون جدید: هیچوقت خونه دارکو خراب نکن!",
       "caption_hash": "95e58db8f4b036f24e2d9891ffc9d6bb89a63e995cf00d939afc3969b6c6650e",
       "sha256": "8a3e4ee15b6bfd1ebd01cfc4a8f4e938dc0c13154fd42d8fa702d55e21bee358",
-      "status": "publishing",
-      "updated_at": "2026-12-21T07:59:15+00:00"
+      "status": "published",
+      "updated_at": "2026-12-21T07:59:56+00:00",
+      "verified_item_id": "6b28dc601f9d36818b6b7ef3",
+      "rubino_url": "https://rubika.ir/post/qTASYwRDJU",
+      "publish_mode": "post",
+      "verified_at": "2026-12-21T07:59:56+00:00"
     }
   },
   "applied_recovery_actions": [
