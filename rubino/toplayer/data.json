@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-20T21:24:39+00:00",
+  "updated_at": "2026-12-21T02:34:13+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -2394,6 +2394,32 @@
       "size_bytes": 18157628,
       "sha256": "c712bb515e4532041459774add4690bbfc027c169f62c61104a30d3ca939d74a",
       "job_id": "ca6ce327b87d58bbb49ba9ca93bed356"
+    },
+    {
+      "youtube_id": "rCdhaEJDxms",
+      "file": "downloads/rubino/toplayer/rCdhaEJDxms.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/rCdhaEJDxms.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/rCdhaEJDxms.mp4",
+      "title": "دارک به بهترین قیمت استاکرو فروخت!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "دارک به بهترین قیمت استاکرو فروخت!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-21T02:34:13+00:00",
+      "upload_date": "20261114",
+      "upload_timestamp": 1794652204,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=rCdhaEJDxms",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 39,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 27530880,
+      "sha256": "14b03955084249d2e7342b298eef6e17a76786c2cab9de4c7036ec3db65525e1",
+      "job_id": "d94f9e99726e5181bf819565f912b392"
     }
   ]
 }
