@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T06:57:04+00:00",
+  "updated_at": "2026-12-21T06:57:14+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7006,7 +7006,6 @@
       "sha256": "9d678c6ea33f12241b4d01ea4e6e26854ffceae48a046a2b6e8064091f1e544f",
       "size_bytes": 12544642,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "کی این موجود قرمزو دعوت کرده خونه دارک 😭🥀\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -7053,7 +7052,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-21T06:57:04+00:00",
       "verified_item_id": "6b28cda5544a892edf6b80fb",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "4252cf96faaf5ea8b9a9ffcba9df28c5",
+      "completion_notified": false
     }
   },
   "channels": {},
