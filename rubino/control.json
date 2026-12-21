@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T20:43:02+00:00",
+  "updated_at": "2026-12-21T20:43:17+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -4096,7 +4096,7 @@
       "attempt": 1,
       "type": "upload_video",
       "source": "youtube_channel",
-      "status": "queued",
+      "status": "ready",
       "account_id": "de74cf61db",
       "youtube_url": "https://www.youtube.com/watch?v=5Ft8SxVJ61I",
       "youtube_id": "5Ft8SxVJ61I",
@@ -4108,7 +4108,22 @@
       "post_format": "Reels",
       "publish_mode": "post",
       "upload_date": "",
-      "created_at": "2026-12-15T22:18:05+00:00"
+      "created_at": "2026-12-15T22:18:05+00:00",
+      "description": "",
+      "final_caption": "چوب نارنجی vs دارک\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "file_name": "5Ft8SxVJ61I.mp4",
+      "file_path": "downloads/rubino/toplayer/5Ft8SxVJ61I.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/5Ft8SxVJ61I.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/5Ft8SxVJ61I.mp4",
+      "sha256": "0eb55e80331fa2834c37e787bb7acd688db897322ae4b66975cae7f3a999321e",
+      "size_bytes": 17945477,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 26,
+      "is_long": false,
+      "prepared_at": "2026-12-21T20:43:17+00:00",
+      "prepare_attempts": 1
     },
     {
       "id": "cf87da9864555ef2ba6578aed4b3a6f9",
