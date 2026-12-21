@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T11:25:57+00:00",
+  "updated_at": "2026-12-21T11:34:33+00:00",
   "events": [
-    {
-      "id": "progress:56f77d616ef05aa7aa19ce348f5ea1cc:1:rubino_verify:100",
-      "time": "2026-12-21T09:03:34+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "56f77d616ef05aa7aa19ce348f5ea1cc",
-      "title": "هیچوقت تو ماه قرمز به کرفتینگ تیبل دست نزن!",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:56f77d616ef05aa7aa19ce348f5ea1cc:1:complete:100",
       "time": "2026-12-21T09:03:48+00:00",
@@ -1861,6 +1849,17 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "quota-paused-page:barbariio_yt-1797850104",
+      "time": "2026-12-21T11:34:33+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @barbariio_yt: سقف 1/1 انتشار موفق در 2 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-21 12:48 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@barbariio_yt",
+      "page_key": "page:barbariio_yt",
+      "pause_until": 1797857304,
+      "window_seconds": 7200,
+      "window_limit": 1
     }
   ],
   "progress": {
