@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:03:48+00:00",
+  "updated_at": "2026-12-21T10:04:08+00:00",
   "events": [
-    {
-      "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:rubino_upload:100",
-      "time": "2026-12-21T04:57:32+00:00",
-      "type": "progress",
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-      "job_id": "8bca6ddb481057b2b95bea54c697d2a8",
-      "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:rubino_verify:0",
       "time": "2026-12-21T04:57:37+00:00",
@@ -1871,46 +1859,21 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:109401f966355822b08521360de461a5:1:runflare_download:0",
+      "time": "2026-12-21T10:04:08+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "109401f966355822b08521360de461a5",
+      "title": "مگس برگشته؟!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "09ff9edb92c75849bc82971b9aafba09": {
-      "job_id": "09ff9edb92c75849bc82971b9aafba09",
-      "title": "مگس نباید این کارو میکرد!",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 100,
-          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-          "updated_at": "2026-12-16T23:13:37+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-16T23:14:06+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-16T23:14:37+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-16T23:15:01+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-16T23:15:39+00:00"
-        }
-      },
-      "updated_at": "2026-12-16T23:15:39+00:00"
-    },
     "a10b318a57ec5d7c8bf503ca5dc12dab": {
       "job_id": "a10b318a57ec5d7c8bf503ca5dc12dab",
       "title": "وریتی vs دارک",
@@ -4823,6 +4786,23 @@
         }
       },
       "updated_at": "2026-12-21T09:03:48+00:00"
+    },
+    "109401f966355822b08521360de461a5": {
+      "job_id": "109401f966355822b08521360de461a5",
+      "title": "مگس برگشته؟!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-21T10:04:08+00:00"
+        }
+      },
+      "updated_at": "2026-12-21T10:04:08+00:00"
     }
   }
 }
