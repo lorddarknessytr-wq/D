@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:48:13+00:00",
+  "updated_at": "2026-12-21T04:48:26+00:00",
   "events": [
-    {
-      "id": "e425a8544d064ee39686f47ba8f7e24f",
-      "time": "2026-12-21T03:43:49+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-21 04:42 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797828177,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 3600
-    },
     {
       "id": "progress:c1692c17ce425514befa3adf2aacc2ab:1:runflare_download:0",
       "time": "2026-12-21T04:24:48+00:00",
@@ -1841,6 +1828,18 @@
       "title": "قانون: دارک همیشه برنده میشه!",
       "stage": "rubino_preflight",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:0d9f98d417ac5d57b2ad23d6ff077b23:1:rubino_preflight:40",
+      "time": "2026-12-21T04:48:26+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "0d9f98d417ac5d57b2ad23d6ff077b23",
+      "title": "قانون: دارک همیشه برنده میشه!",
+      "stage": "rubino_preflight",
+      "percent": 40,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4763,8 +4762,8 @@
       "job_id": "0d9f98d417ac5d57b2ad23d6ff077b23",
       "title": "قانون: دارک همیشه برنده میشه!",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4774,12 +4773,12 @@
           "updated_at": "2026-12-21T04:48:03+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-21T04:48:13+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-21T04:48:26+00:00"
         }
       },
-      "updated_at": "2026-12-21T04:48:13+00:00"
+      "updated_at": "2026-12-21T04:48:26+00:00"
     }
   }
 }
