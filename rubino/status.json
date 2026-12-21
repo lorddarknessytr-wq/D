@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T03:43:49+00:00",
+  "updated_at": "2026-12-21T04:24:49+00:00",
   "events": [
-    {
-      "id": "progress:b13418f10ed35713a28ea28f148ce605:1:runflare_download:67",
-      "time": "2026-12-20T20:18:37+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 67%",
-      "job_id": "b13418f10ed35713a28ea28f148ce605",
-      "title": "هیچوقت با دایمند های دارک چیزی نساز!",
-      "stage": "runflare_download",
-      "percent": 67,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:b13418f10ed35713a28ea28f148ce605:1:runflare_download:75",
       "time": "2026-12-20T20:18:42+00:00",
@@ -1860,46 +1848,21 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 3600
+    },
+    {
+      "id": "progress:c1692c17ce425514befa3adf2aacc2ab:1:runflare_download:0",
+      "time": "2026-12-21T04:24:48+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "c1692c17ce425514befa3adf2aacc2ab",
+      "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "88c7d953aeae590bb71d14e3fe5aa836": {
-      "job_id": "88c7d953aeae590bb71d14e3fe5aa836",
-      "title": "مگس باز داستان غم انگیز گفت!",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-16T12:09:36+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-16T12:10:05+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-16T12:11:12+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-16T12:11:37+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-16T12:11:49+00:00"
-        }
-      },
-      "updated_at": "2026-12-16T12:11:49+00:00"
-    },
     "a1c8953c41c95d26a1ea3386121e3bc8": {
       "job_id": "a1c8953c41c95d26a1ea3386121e3bc8",
       "title": "مگس از کوزه آزاد شد!",
@@ -4812,6 +4775,23 @@
         }
       },
       "updated_at": "2026-12-21T03:43:03+00:00"
+    },
+    "c1692c17ce425514befa3adf2aacc2ab": {
+      "job_id": "c1692c17ce425514befa3adf2aacc2ab",
+      "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-21T04:24:48+00:00"
+        }
+      },
+      "updated_at": "2026-12-21T04:24:48+00:00"
     }
   }
 }
