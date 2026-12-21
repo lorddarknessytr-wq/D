@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T04:51:27+00:00",
+  "updated_at": "2026-12-21T04:51:32+00:00",
   "paused": false,
   "pause_reason": null,
-  "batch_count": 1,
+  "batch_count": 3,
   "upload_timestamps": [
     1797371718.57401,
     1797373174.732645,
@@ -6781,6 +6781,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "8bca6ddb481057b2b95bea54c697d2a8": {
+      "status": "downloading",
+      "created_at": "2026-12-21T04:51:31+00:00",
+      "event_key": "8bca6ddb481057b2b95bea54c697d2a8",
+      "account_id": "cc200492f7",
+      "youtube_id": "SSkXNPKKcGY",
+      "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
+      "youtube_url": "https://www.youtube.com/watch?v=SSkXNPKKcGY",
+      "final_caption": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
+      "rubino_page_key": "page:barbariio_yt",
+      "updated_at": "2026-12-21T04:51:32+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
