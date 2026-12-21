@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:06:57+00:00",
+  "updated_at": "2026-12-21T10:07:03+00:00",
   "events": [
-    {
-      "id": "progress:2bc643588350533c93ea1cefe45413c0:1:runflare_download:99",
-      "time": "2026-12-21T05:03:32+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 99%",
-      "job_id": "2bc643588350533c93ea1cefe45413c0",
-      "title": "ماینکرفت برای بچه ها نیست💔 #shorts",
-      "stage": "runflare_download",
-      "percent": 99,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2bc643588350533c93ea1cefe45413c0:1:runflare_download:100",
       "time": "2026-12-21T05:03:37+00:00",
@@ -1871,6 +1859,17 @@
       "verified_item_id": "6b28fa00544a892edf6b81db",
       "verification_method": "profile_feed",
       "job_id": "109401f966355822b08521360de461a5"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1797847606",
+      "time": "2026-12-21T10:07:03+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 1 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-21 11:06 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797851206,
+      "window_seconds": 3600,
+      "window_limit": 1
     }
   ],
   "progress": {
