@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T09:03:27+00:00",
+  "updated_at": "2026-12-21T09:03:38+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7146,7 +7146,6 @@
       "sha256": "501c35f86e98b1107dc6a26ce8f483aefad4d65409fb47fde5bf1e8b20f8ac76",
       "size_bytes": 15103234,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "هیچوقت تو ماه قرمز به کرفتینگ تیبل دست نزن!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -7193,7 +7192,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-21T09:03:27+00:00",
       "verified_item_id": "6b28eb438cd791f6976b7d8e",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "b439a926b9e651cba12c08d6141215c3",
+      "completion_notified": false
     }
   },
   "channels": {},
