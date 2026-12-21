@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T10:04:02+00:00",
+  "updated_at": "2026-12-21T10:05:02+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7209,7 +7209,14 @@
       "final_caption": "مگس برگشته؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-21T10:04:02+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/9s-BYbmppDU.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/9s-BYbmppDU.mp4",
+      "sha256": "a0353b1e3d86805023ee44467d808dae8cfa6dfbc42adfc5fab7e25757508a4c",
+      "size_bytes": 6597349,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
