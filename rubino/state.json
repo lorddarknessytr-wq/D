@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T10:06:31+00:00",
+  "updated_at": "2026-12-21T10:06:42+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7216,7 +7216,6 @@
       "sha256": "a0353b1e3d86805023ee44467d808dae8cfa6dfbc42adfc5fab7e25757508a4c",
       "size_bytes": 6597349,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "مگس برگشته؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -7263,7 +7262,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-21T10:06:31+00:00",
       "verified_item_id": "6b28fa00544a892edf6b81db",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "6d9e7b60b9d25d5ba6996b707548aa6e",
+      "completion_notified": false
     }
   },
   "channels": {},
