@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T09:01:20+00:00",
+  "updated_at": "2026-12-21T09:01:26+00:00",
   "events": [
-    {
-      "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:runflare_download:67",
-      "time": "2026-12-21T04:54:52+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 67%",
-      "job_id": "8bca6ddb481057b2b95bea54c697d2a8",
-      "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 67,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:runflare_download:69",
       "time": "2026-12-21T04:54:57+00:00",
@@ -1858,6 +1846,18 @@
       "title": "هیچوقت تو ماه قرمز به کرفتینگ تیبل دست نزن!",
       "stage": "runflare_download",
       "percent": 41,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:56f77d616ef05aa7aa19ce348f5ea1cc:1:runflare_download:48",
+      "time": "2026-12-21T09:01:26+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 48%",
+      "job_id": "56f77d616ef05aa7aa19ce348f5ea1cc",
+      "title": "هیچوقت تو ماه قرمز به کرفتینگ تیبل دست نزن!",
+      "stage": "runflare_download",
+      "percent": 48,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4780,18 +4780,18 @@
       "job_id": "56f77d616ef05aa7aa19ce348f5ea1cc",
       "title": "هیچوقت تو ماه قرمز به کرفتینگ تیبل دست نزن!",
       "stage": "runflare_download",
-      "percent": 41,
-      "message": "دریافت فایل آماده از GitHub: 41%",
+      "percent": 48,
+      "message": "دریافت فایل آماده از GitHub: 48%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 41,
-          "message": "دریافت فایل آماده از GitHub: 41%",
-          "updated_at": "2026-12-21T09:01:20+00:00"
+          "percent": 48,
+          "message": "دریافت فایل آماده از GitHub: 48%",
+          "updated_at": "2026-12-21T09:01:26+00:00"
         }
       },
-      "updated_at": "2026-12-21T09:01:20+00:00"
+      "updated_at": "2026-12-21T09:01:26+00:00"
     }
   }
 }
