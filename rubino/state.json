@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T04:44:38+00:00",
+  "updated_at": "2026-12-21T04:44:47+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 2,
@@ -6640,7 +6640,7 @@
       "counted_upload_page_key": "page:barbariio_yt"
     },
     "cb372d960a7153c981b41343a5d5d3a5": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-21T04:40:39+00:00",
       "event_key": "cb372d960a7153c981b41343a5d5d3a5",
       "account_id": "cc200492f7",
@@ -6649,7 +6649,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=g6H8nrYh2Q4",
       "final_caption": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-21T04:44:04+00:00",
+      "updated_at": "2026-12-21T04:44:47+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/g6H8nrYh2Q4.mp4",
@@ -6698,7 +6698,13 @@
       "reservation_key": "barbariio_yt:g6H8nrYh2Q4",
       "publish_response_at": "2026-12-21T04:44:21+00:00",
       "verification_last_check_epoch": 1797828278.6756263,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b28aea545fc5c59f26b7ebd",
+      "rubino_url": "https://rubika.ir/post/AKlenXJuTP",
+      "verified_after_response": true,
+      "verified_at": "2026-12-21T04:44:47+00:00",
+      "verified_item_id": "6b28aea545fc5c59f26b7ebd",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -8126,6 +8132,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/iRwshHYHAE",
       "verified_at": "2026-12-21T04:37:16+00:00",
+      "page_key": "page:barbariio_yt"
+    },
+    "cc200492f7:g6H8nrYh2Q4": {
+      "job_id": "cb372d960a7153c981b41343a5d5d3a5",
+      "verified_item_id": "6b28aea545fc5c59f26b7ebd",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/AKlenXJuTP",
+      "verified_at": "2026-12-21T04:44:47+00:00"
+    },
+    "barbariio_yt:g6H8nrYh2Q4": {
+      "job_id": "cb372d960a7153c981b41343a5d5d3a5",
+      "verified_item_id": "6b28aea545fc5c59f26b7ebd",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/AKlenXJuTP",
+      "verified_at": "2026-12-21T04:44:47+00:00",
       "page_key": "page:barbariio_yt"
     }
   },
@@ -9590,8 +9611,12 @@
       "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
       "caption_hash": "aac9180970843a1625cdd468347df7850a72b5ffa9b686d6885afee76f1150d0",
       "sha256": "02652e27ba40ac5ea47c437181bc6798222f7551627679b4307bf45113f03007",
-      "status": "publishing",
-      "updated_at": "2026-12-21T04:44:04+00:00"
+      "status": "published",
+      "updated_at": "2026-12-21T04:44:47+00:00",
+      "verified_item_id": "6b28aea545fc5c59f26b7ebd",
+      "rubino_url": "https://rubika.ir/post/AKlenXJuTP",
+      "publish_mode": "post",
+      "verified_at": "2026-12-21T04:44:47+00:00"
     }
   },
   "applied_recovery_actions": [
