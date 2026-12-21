@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:04:35+00:00",
+  "updated_at": "2026-12-21T10:04:40+00:00",
   "events": [
-    {
-      "id": "6f539f86aff05c889c54895abeab6e77",
-      "time": "2026-12-21T04:58:18+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b28b1b68cd791f6976b7d85 قطعی شد. سهم این صفحه: 4/12 در 12 ساعت؛ باقی‌مانده: 8.",
-      "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
-      "rubino": "@barbariio_yt",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/SSkXNPKKcGY.mp4",
-      "rubino_url": "https://rubika.ir/post/QYPJeDmjnu",
-      "date": "2026-12-21T04:58:03+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=SSkXNPKKcGY",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b28b1b68cd791f6976b7d85",
-      "youtube_id": "SSkXNPKKcGY",
-      "account_id": "cc200492f7",
-      "page_key": "page:barbariio_yt",
-      "successful_uploads_6h": 4,
-      "remaining_uploads_6h": 8,
-      "next_upload_slot_at": null,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b28b1b68cd791f6976b7d85",
-      "verification_method": "profile_feed",
-      "job_id": "8bca6ddb481057b2b95bea54c697d2a8"
-    },
     {
       "id": "progress:2bc643588350533c93ea1cefe45413c0:1:runflare_download:0",
       "time": "2026-12-21T05:02:22+00:00",
@@ -1869,6 +1842,18 @@
       "title": "مگس برگشته؟!",
       "stage": "runflare_download",
       "percent": 63,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:109401f966355822b08521360de461a5:1:runflare_download:79",
+      "time": "2026-12-21T10:04:40+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 79%",
+      "job_id": "109401f966355822b08521360de461a5",
+      "title": "مگس برگشته؟!",
+      "stage": "runflare_download",
+      "percent": 79,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4791,18 +4776,18 @@
       "job_id": "109401f966355822b08521360de461a5",
       "title": "مگس برگشته؟!",
       "stage": "runflare_download",
-      "percent": 63,
-      "message": "دریافت فایل آماده از GitHub: 63%",
+      "percent": 79,
+      "message": "دریافت فایل آماده از GitHub: 79%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 63,
-          "message": "دریافت فایل آماده از GitHub: 63%",
-          "updated_at": "2026-12-21T10:04:34+00:00"
+          "percent": 79,
+          "message": "دریافت فایل آماده از GitHub: 79%",
+          "updated_at": "2026-12-21T10:04:40+00:00"
         }
       },
-      "updated_at": "2026-12-21T10:04:34+00:00"
+      "updated_at": "2026-12-21T10:04:40+00:00"
     }
   }
 }
