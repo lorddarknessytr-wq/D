@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T13:06:18+00:00",
+  "updated_at": "2026-12-21T13:06:58+00:00",
   "events": [
-    {
-      "id": "progress:8c1a29ce49cd548181e09355e16cb92b:1:runflare_download:53",
-      "time": "2026-12-21T10:45:08+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 53%",
-      "job_id": "8c1a29ce49cd548181e09355e16cb92b",
-      "title": "منطق ماینکرفت عالیه😐✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 53,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8c1a29ce49cd548181e09355e16cb92b:1:runflare_download:56",
       "time": "2026-12-21T10:45:14+00:00",
@@ -1845,6 +1833,19 @@
       "pause_until": 1797865558,
       "window_seconds": 7200,
       "window_limit": 1
+    },
+    {
+      "id": "0b41aae0be804463adaaa3daaad3ac95",
+      "time": "2026-12-21T13:06:58+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @barbariio_yt: 1/1 انتشار موفق در 2 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-21 15:05 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@barbariio_yt",
+      "page_key": "page:barbariio_yt",
+      "pause_until": 1797865558,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 7200
     }
   ],
   "progress": {
