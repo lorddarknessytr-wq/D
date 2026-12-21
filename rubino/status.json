@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T13:03:09+00:00",
+  "updated_at": "2026-12-21T13:03:15+00:00",
   "events": [
-    {
-      "id": "progress:109401f966355822b08521360de461a5:1:rubino_verify:100",
-      "time": "2026-12-21T10:06:37+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "109401f966355822b08521360de461a5",
-      "title": "مگس برگشته؟!",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:109401f966355822b08521360de461a5:1:complete:100",
       "time": "2026-12-21T10:06:52+00:00",
@@ -1844,6 +1832,18 @@
       "title": "دروغه یا حقیقت؟😂✅ #shorts",
       "stage": "runflare_download",
       "percent": 62,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:e976fcd6552754999c994b4b42f9fbd6:1:runflare_download:66",
+      "time": "2026-12-21T13:03:15+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 66%",
+      "job_id": "e976fcd6552754999c994b4b42f9fbd6",
+      "title": "دروغه یا حقیقت؟😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 66,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4756,18 +4756,18 @@
       "job_id": "e976fcd6552754999c994b4b42f9fbd6",
       "title": "دروغه یا حقیقت؟😂✅ #shorts",
       "stage": "runflare_download",
-      "percent": 62,
-      "message": "دریافت فایل آماده از GitHub: 62%",
+      "percent": 66,
+      "message": "دریافت فایل آماده از GitHub: 66%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 62,
-          "message": "دریافت فایل آماده از GitHub: 62%",
-          "updated_at": "2026-12-21T13:03:09+00:00"
+          "percent": 66,
+          "message": "دریافت فایل آماده از GitHub: 66%",
+          "updated_at": "2026-12-21T13:03:15+00:00"
         }
       },
-      "updated_at": "2026-12-21T13:03:09+00:00"
+      "updated_at": "2026-12-21T13:03:15+00:00"
     }
   }
 }
