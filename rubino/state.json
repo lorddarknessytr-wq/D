@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T04:30:55+00:00",
+  "updated_at": "2026-12-21T04:31:05+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6495,7 +6495,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "c1692c17ce425514befa3adf2aacc2ab": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-21T04:24:37+00:00",
       "event_key": "c1692c17ce425514befa3adf2aacc2ab",
       "account_id": "cc200492f7",
@@ -6504,7 +6504,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=r5rw_q3NLuU",
       "final_caption": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-21T04:29:55+00:00",
+      "updated_at": "2026-12-21T04:31:05+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/r5rw_q3NLuU.mp4",
@@ -6553,7 +6553,13 @@
       "reservation_key": "barbariio_yt:r5rw_q3NLuU",
       "publish_response_at": "2026-12-21T04:30:21+00:00",
       "verification_last_check_epoch": 1797827455.6708467,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b28ab5d544a892edf6b80dc",
+      "rubino_url": "https://rubika.ir/post/AfZDtnKJfd",
+      "verified_after_response": true,
+      "verified_at": "2026-12-21T04:31:05+00:00",
+      "verified_item_id": "6b28ab5d544a892edf6b80dc",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -7952,6 +7958,21 @@
       "rubino_url": "https://rubika.ir/post/SoixwgqltQ",
       "verified_at": "2026-12-21T03:42:43+00:00",
       "page_key": "page:topplayer_asli"
+    },
+    "cc200492f7:r5rw_q3NLuU": {
+      "job_id": "c1692c17ce425514befa3adf2aacc2ab",
+      "verified_item_id": "6b28ab5d544a892edf6b80dc",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/AfZDtnKJfd",
+      "verified_at": "2026-12-21T04:31:05+00:00"
+    },
+    "barbariio_yt:r5rw_q3NLuU": {
+      "job_id": "c1692c17ce425514befa3adf2aacc2ab",
+      "verified_item_id": "6b28ab5d544a892edf6b80dc",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/AfZDtnKJfd",
+      "verified_at": "2026-12-21T04:31:05+00:00",
+      "page_key": "page:barbariio_yt"
     }
   },
   "caption_duplicates": {},
@@ -9385,8 +9406,12 @@
       "title": "ماینکرفت ولی هر بلاک رو یک بار میتونم ماین کنم😂❌ #shorts",
       "caption_hash": "562993822cf5acf05933436c715d7c84991f89546cdf86a989540775a062bb64",
       "sha256": "6875d1c5727ed525a522fb1d1b8973e0bfd1d8ac3080e22ba710e1e999281680",
-      "status": "publishing",
-      "updated_at": "2026-12-21T04:29:55+00:00"
+      "status": "published",
+      "updated_at": "2026-12-21T04:31:05+00:00",
+      "verified_item_id": "6b28ab5d544a892edf6b80dc",
+      "rubino_url": "https://rubika.ir/post/AfZDtnKJfd",
+      "publish_mode": "post",
+      "verified_at": "2026-12-21T04:31:05+00:00"
     }
   },
   "applied_recovery_actions": [
