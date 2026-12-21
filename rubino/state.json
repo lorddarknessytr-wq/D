@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T04:49:10+00:00",
+  "updated_at": "2026-12-21T04:49:19+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -6703,7 +6703,7 @@
       "counted_upload_page_key": "page:barbariio_yt"
     },
     "0d9f98d417ac5d57b2ad23d6ff077b23": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-21T04:45:51+00:00",
       "event_key": "0d9f98d417ac5d57b2ad23d6ff077b23",
       "account_id": "de74cf61db",
@@ -6712,7 +6712,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=XjrbFtf2r1s",
       "final_caption": "قانون: دارک همیشه برنده میشه!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-21T04:48:36+00:00",
+      "updated_at": "2026-12-21T04:49:19+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/XjrbFtf2r1s.mp4",
@@ -6761,7 +6761,13 @@
       "reservation_key": "topplayer_asli:XjrbFtf2r1s",
       "publish_response_at": "2026-12-21T04:48:53+00:00",
       "verification_last_check_epoch": 1797828550.2255263,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b28afb5544a892edf6b80de",
+      "rubino_url": "https://rubika.ir/post/eYujYZpqwS",
+      "verified_after_response": true,
+      "verified_at": "2026-12-21T04:49:19+00:00",
+      "verified_item_id": "6b28afb5544a892edf6b80de",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -8205,6 +8211,21 @@
       "rubino_url": "https://rubika.ir/post/AKlenXJuTP",
       "verified_at": "2026-12-21T04:44:47+00:00",
       "page_key": "page:barbariio_yt"
+    },
+    "de74cf61db:XjrbFtf2r1s": {
+      "job_id": "0d9f98d417ac5d57b2ad23d6ff077b23",
+      "verified_item_id": "6b28afb5544a892edf6b80de",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/eYujYZpqwS",
+      "verified_at": "2026-12-21T04:49:19+00:00"
+    },
+    "topplayer_asli:XjrbFtf2r1s": {
+      "job_id": "0d9f98d417ac5d57b2ad23d6ff077b23",
+      "verified_item_id": "6b28afb5544a892edf6b80de",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/eYujYZpqwS",
+      "verified_at": "2026-12-21T04:49:19+00:00",
+      "page_key": "page:topplayer_asli"
     }
   },
   "caption_duplicates": {},
@@ -9683,8 +9704,12 @@
       "title": "قانون: دارک همیشه برنده میشه!",
       "caption_hash": "6b6a69dedbe80ba9075459af789e902a4e79544bce351e84fc030edd92b3bb0a",
       "sha256": "dae1286a629225a936e72f54a9cfe4161c4b664f6fbceb05bfefe334a22a57cf",
-      "status": "publishing",
-      "updated_at": "2026-12-21T04:48:36+00:00"
+      "status": "published",
+      "updated_at": "2026-12-21T04:49:19+00:00",
+      "verified_item_id": "6b28afb5544a892edf6b80de",
+      "rubino_url": "https://rubika.ir/post/eYujYZpqwS",
+      "publish_mode": "post",
+      "verified_at": "2026-12-21T04:49:19+00:00"
     }
   },
   "applied_recovery_actions": [
