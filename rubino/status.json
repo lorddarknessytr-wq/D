@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:06:27+00:00",
+  "updated_at": "2026-12-21T10:06:37+00:00",
   "events": [
-    {
-      "id": "progress:2bc643588350533c93ea1cefe45413c0:1:runflare_download:82",
-      "time": "2026-12-21T05:03:16+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 82%",
-      "job_id": "2bc643588350533c93ea1cefe45413c0",
-      "title": "ماینکرفت برای بچه ها نیست💔 #shorts",
-      "stage": "runflare_download",
-      "percent": 82,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:2bc643588350533c93ea1cefe45413c0:1:runflare_download:90",
       "time": "2026-12-21T05:03:21+00:00",
@@ -1854,6 +1842,18 @@
       "title": "مگس برگشته؟!",
       "stage": "rubino_verify",
       "percent": 22,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:109401f966355822b08521360de461a5:1:rubino_verify:100",
+      "time": "2026-12-21T10:06:37+00:00",
+      "type": "progress",
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "job_id": "109401f966355822b08521360de461a5",
+      "title": "مگس برگشته؟!",
+      "stage": "rubino_verify",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4776,8 +4776,8 @@
       "job_id": "109401f966355822b08521360de461a5",
       "title": "مگس برگشته؟!",
       "stage": "rubino_verify",
-      "percent": 22,
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
+      "percent": 100,
+      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4797,12 +4797,12 @@
           "updated_at": "2026-12-21T10:06:01+00:00"
         },
         "rubino_verify": {
-          "percent": 22,
-          "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-          "updated_at": "2026-12-21T10:06:27+00:00"
+          "percent": 100,
+          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+          "updated_at": "2026-12-21T10:06:37+00:00"
         }
       },
-      "updated_at": "2026-12-21T10:06:27+00:00"
+      "updated_at": "2026-12-21T10:06:37+00:00"
     }
   }
 }
