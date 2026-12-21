@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T05:49:47+00:00",
+  "updated_at": "2026-12-21T05:50:02+00:00",
   "events": [
-    {
-      "id": "progress:cb372d960a7153c981b41343a5d5d3a5:1:runflare_download:56",
-      "time": "2026-12-21T04:42:15+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 56%",
-      "job_id": "cb372d960a7153c981b41343a5d5d3a5",
-      "title": "از چه ارتفاعی زنده میمونی؟😂💀 #shorts",
-      "stage": "runflare_download",
-      "percent": 56,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:cb372d960a7153c981b41343a5d5d3a5:1:runflare_download:59",
       "time": "2026-12-21T04:42:20+00:00",
@@ -1853,46 +1841,21 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:9e0616622f4f515e8add2d184ab8c560:1:runflare_download:0",
+      "time": "2026-12-21T05:50:02+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "9e0616622f4f515e8add2d184ab8c560",
+      "title": "چرا ویلی همیشه دردسر درست میکنه؟!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "5232518689db5f9f8ca3b8cbd9550fa0": {
-      "job_id": "5232518689db5f9f8ca3b8cbd9550fa0",
-      "title": "معما برای مگس و دارک",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-16T18:50:08+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-16T18:50:37+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-16T18:51:14+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-16T18:51:45+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-16T18:51:58+00:00"
-        }
-      },
-      "updated_at": "2026-12-16T18:51:58+00:00"
-    },
     "ef7150eb38ad5b07a802facad62f7c6a": {
       "job_id": "ef7150eb38ad5b07a802facad62f7c6a",
       "title": "کار همه موجودات تمومه!",
@@ -4805,6 +4768,23 @@
         }
       },
       "updated_at": "2026-12-21T05:05:28+00:00"
+    },
+    "9e0616622f4f515e8add2d184ab8c560": {
+      "job_id": "9e0616622f4f515e8add2d184ab8c560",
+      "title": "چرا ویلی همیشه دردسر درست میکنه؟!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-21T05:50:02+00:00"
+        }
+      },
+      "updated_at": "2026-12-21T05:50:02+00:00"
     }
   }
 }
