@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T08:00:28+00:00",
+  "updated_at": "2026-12-21T08:01:04+00:00",
   "events": [
-    {
-      "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:runflare_download:49",
-      "time": "2026-12-21T04:54:02+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 49%",
-      "job_id": "8bca6ddb481057b2b95bea54c697d2a8",
-      "title": "ماینکرفت ولی من میتونم اعضای بدن ماب هارو بدزدم😂✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 49,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8bca6ddb481057b2b95bea54c697d2a8:1:runflare_download:51",
       "time": "2026-12-21T04:54:08+00:00",
@@ -1863,6 +1851,19 @@
       "pause_until": 1797843611,
       "window_seconds": 3600,
       "window_limit": 1
+    },
+    {
+      "id": "88d93ff9469040f9a93cd46efb1c6033",
+      "time": "2026-12-21T08:01:04+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 1 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-21 09:00 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797843611,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 3600
     }
   ],
   "progress": {
