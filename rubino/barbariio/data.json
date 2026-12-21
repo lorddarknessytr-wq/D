@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "barbariio",
-  "updated_at": "2026-12-21T04:23:58+00:00",
+  "updated_at": "2026-12-21T04:34:19+00:00",
   "videos": [
     {
       "youtube_id": "a_ubfDu-kEg",
@@ -130,6 +130,32 @@
       "size_bytes": 49699154,
       "sha256": "6875d1c5727ed525a522fb1d1b8973e0bfd1d8ac3080e22ba710e1e999281680",
       "job_id": "c1692c17ce425514befa3adf2aacc2ab"
+    },
+    {
+      "youtube_id": "6DI2teG4qdQ",
+      "file": "downloads/rubino/barbariio/6DI2teG4qdQ.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/6DI2teG4qdQ.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/6DI2teG4qdQ.mp4",
+      "title": "جملات سنگین ماینکرفت💔 #shorts",
+      "caption": "",
+      "final_caption": "جملات سنگین ماینکرفت💔 #shorts",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-21T04:34:19+00:00",
+      "upload_date": "20261219",
+      "upload_timestamp": 1797676209,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=6DI2teG4qdQ",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 23,
+      "youtube_channel_title": "Barbari",
+      "channel_handle": "@Barbariio",
+      "size_bytes": 13007638,
+      "sha256": "6c71f55bdadd65420d6a237c3564002006d5d844bda171aa00d18f8bb6aec785",
+      "job_id": "b95a4993d2635e78848561a707a918e7"
     }
   ]
 }
