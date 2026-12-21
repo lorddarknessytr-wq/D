@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T06:54:36+00:00",
+  "updated_at": "2026-12-21T06:54:41+00:00",
   "events": [
-    {
-      "id": "progress:0d9f98d417ac5d57b2ad23d6ff077b23:1:runflare_download:76",
-      "time": "2026-12-21T04:47:27+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 76%",
-      "job_id": "0d9f98d417ac5d57b2ad23d6ff077b23",
-      "title": "قانون: دارک همیشه برنده میشه!",
-      "stage": "runflare_download",
-      "percent": 76,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:0d9f98d417ac5d57b2ad23d6ff077b23:1:runflare_download:81",
       "time": "2026-12-21T04:47:32+00:00",
@@ -1851,6 +1839,18 @@
       "title": "کی این موجود قرمزو دعوت کرده خونه دارک 😭🥀",
       "stage": "runflare_download",
       "percent": 33,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:ec4833ee51aa5995b3c256c220723d62:1:runflare_download:41",
+      "time": "2026-12-21T06:54:41+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 41%",
+      "job_id": "ec4833ee51aa5995b3c256c220723d62",
+      "title": "کی این موجود قرمزو دعوت کرده خونه دارک 😭🥀",
+      "stage": "runflare_download",
+      "percent": 41,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4773,18 +4773,18 @@
       "job_id": "ec4833ee51aa5995b3c256c220723d62",
       "title": "کی این موجود قرمزو دعوت کرده خونه دارک 😭🥀",
       "stage": "runflare_download",
-      "percent": 33,
-      "message": "دریافت فایل آماده از GitHub: 33%",
+      "percent": 41,
+      "message": "دریافت فایل آماده از GitHub: 41%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 33,
-          "message": "دریافت فایل آماده از GitHub: 33%",
-          "updated_at": "2026-12-21T06:54:36+00:00"
+          "percent": 41,
+          "message": "دریافت فایل آماده از GitHub: 41%",
+          "updated_at": "2026-12-21T06:54:41+00:00"
         }
       },
-      "updated_at": "2026-12-21T06:54:36+00:00"
+      "updated_at": "2026-12-21T06:54:41+00:00"
     }
   }
 }
