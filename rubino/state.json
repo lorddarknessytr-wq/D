@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T05:50:14+00:00",
+  "updated_at": "2026-12-22T05:50:25+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8015,7 +8015,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "7ce5c4c31c1356eca0e51f8efadf2cd8": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-22T05:48:02+00:00",
       "event_key": "7ce5c4c31c1356eca0e51f8efadf2cd8",
       "account_id": "de74cf61db",
@@ -8024,7 +8024,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=i_Kde3HaNhI",
       "final_caption": "وقتی ی اسپانر تو ماینکرفت پیدا میکنی 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-22T05:49:42+00:00",
+      "updated_at": "2026-12-22T05:50:25+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/i_Kde3HaNhI.mp4",
@@ -8073,7 +8073,13 @@
       "reservation_key": "topplayer_asli:i_Kde3HaNhI",
       "publish_response_at": "2026-12-22T05:49:57+00:00",
       "verification_last_check_epoch": 1797918614.8477354,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b2a0f85e4aa8a2a9d6b874a",
+      "rubino_url": "https://rubika.ir/post/skPkOwIoYQ",
+      "verified_after_response": true,
+      "verified_at": "2026-12-22T05:50:25+00:00",
+      "verified_item_id": "6b2a0f85e4aa8a2a9d6b874a",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -9756,6 +9762,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/FUIxLqWIJR",
       "verified_at": "2026-12-22T02:47:27+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:i_Kde3HaNhI": {
+      "job_id": "7ce5c4c31c1356eca0e51f8efadf2cd8",
+      "verified_item_id": "6b2a0f85e4aa8a2a9d6b874a",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/skPkOwIoYQ",
+      "verified_at": "2026-12-22T05:50:25+00:00"
+    },
+    "topplayer_asli:i_Kde3HaNhI": {
+      "job_id": "7ce5c4c31c1356eca0e51f8efadf2cd8",
+      "verified_item_id": "6b2a0f85e4aa8a2a9d6b874a",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/skPkOwIoYQ",
+      "verified_at": "2026-12-22T05:50:25+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -11514,8 +11535,12 @@
       "title": "وقتی ی اسپانر تو ماینکرفت پیدا میکنی 😭",
       "caption_hash": "34daca9f8df9e5f494297c33a771215b71e5a15b190ce9e72a337baab4702096",
       "sha256": "1cb2276d4c9b4e10aacbfde66b0958fc8ea50348bdf9e20721f24d488e7f3814",
-      "status": "publishing",
-      "updated_at": "2026-12-22T05:49:42+00:00"
+      "status": "published",
+      "updated_at": "2026-12-22T05:50:25+00:00",
+      "verified_item_id": "6b2a0f85e4aa8a2a9d6b874a",
+      "rubino_url": "https://rubika.ir/post/skPkOwIoYQ",
+      "publish_mode": "post",
+      "verified_at": "2026-12-22T05:50:25+00:00"
     }
   },
   "applied_recovery_actions": [
