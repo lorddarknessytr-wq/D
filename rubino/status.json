@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T05:48:16+00:00",
+  "updated_at": "2026-12-22T05:48:22+00:00",
   "events": [
-    {
-      "id": "progress:389029c1f5a65787868b5b27ec0a4826:1:runflare_download:47",
-      "time": "2026-12-21T14:26:29+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 47%",
-      "job_id": "389029c1f5a65787868b5b27ec0a4826",
-      "title": "اسکلتون باهوش! ولی دارک باهوش تره 🤫",
-      "stage": "runflare_download",
-      "percent": 47,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:389029c1f5a65787868b5b27ec0a4826:1:runflare_download:54",
       "time": "2026-12-21T14:26:34+00:00",
@@ -1854,6 +1842,18 @@
       "title": "وقتی ی اسپانر تو ماینکرفت پیدا میکنی 😭",
       "stage": "runflare_download",
       "percent": 10,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7ce5c4c31c1356eca0e51f8efadf2cd8:1:runflare_download:20",
+      "time": "2026-12-22T05:48:22+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 20%",
+      "job_id": "7ce5c4c31c1356eca0e51f8efadf2cd8",
+      "title": "وقتی ی اسپانر تو ماینکرفت پیدا میکنی 😭",
+      "stage": "runflare_download",
+      "percent": 20,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4761,18 +4761,18 @@
       "job_id": "7ce5c4c31c1356eca0e51f8efadf2cd8",
       "title": "وقتی ی اسپانر تو ماینکرفت پیدا میکنی 😭",
       "stage": "runflare_download",
-      "percent": 10,
-      "message": "دریافت فایل آماده از GitHub: 10%",
+      "percent": 20,
+      "message": "دریافت فایل آماده از GitHub: 20%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 10,
-          "message": "دریافت فایل آماده از GitHub: 10%",
-          "updated_at": "2026-12-22T05:48:16+00:00"
+          "percent": 20,
+          "message": "دریافت فایل آماده از GitHub: 20%",
+          "updated_at": "2026-12-22T05:48:22+00:00"
         }
       },
-      "updated_at": "2026-12-22T05:48:16+00:00"
+      "updated_at": "2026-12-22T05:48:22+00:00"
     }
   }
 }
