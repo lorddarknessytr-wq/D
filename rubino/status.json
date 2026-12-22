@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T02:47:33+00:00",
+  "updated_at": "2026-12-22T02:47:48+00:00",
   "events": [
-    {
-      "id": "progress:389029c1f5a65787868b5b27ec0a4826:1:runflare_download:0",
-      "time": "2026-12-21T14:25:46+00:00",
-      "type": "progress",
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-      "job_id": "389029c1f5a65787868b5b27ec0a4826",
-      "title": "اسکلتون باهوش! ولی دارک باهوش تره 🤫",
-      "stage": "runflare_download",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:389029c1f5a65787868b5b27ec0a4826:1:runflare_download:6",
       "time": "2026-12-21T14:25:53+00:00",
@@ -1842,6 +1830,18 @@
       "job_id": "cf87da9864555ef2ba6578aed4b3a6f9",
       "title": "مگس رو نجات بدید!",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:cf87da9864555ef2ba6578aed4b3a6f9:1:complete:100",
+      "time": "2026-12-22T02:47:48+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "cf87da9864555ef2ba6578aed4b3a6f9",
+      "title": "مگس رو نجات بدید!",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4749,9 +4749,9 @@
     "cf87da9864555ef2ba6578aed4b3a6f9": {
       "job_id": "cf87da9864555ef2ba6578aed4b3a6f9",
       "title": "مگس رو نجات بدید!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4774,9 +4774,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-22T02:47:33+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-22T02:47:48+00:00"
         }
       },
-      "updated_at": "2026-12-22T02:47:33+00:00"
+      "updated_at": "2026-12-22T02:47:48+00:00"
     }
   }
 }
