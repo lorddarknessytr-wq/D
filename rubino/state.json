@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T05:49:42+00:00",
+  "updated_at": "2026-12-22T05:49:57+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8070,7 +8070,8 @@
       "verification_checks": 0,
       "verification_last_check": null,
       "preflight_completed_at": "2026-12-22T05:49:42+00:00",
-      "reservation_key": "topplayer_asli:i_Kde3HaNhI"
+      "reservation_key": "topplayer_asli:i_Kde3HaNhI",
+      "publish_response_at": "2026-12-22T05:49:57+00:00"
     }
   },
   "channels": {},
