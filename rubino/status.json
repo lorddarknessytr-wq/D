@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T05:50:31+00:00",
+  "updated_at": "2026-12-22T05:50:46+00:00",
   "events": [
-    {
-      "id": "progress:389029c1f5a65787868b5b27ec0a4826:1:complete:100",
-      "time": "2026-12-21T14:29:24+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "389029c1f5a65787868b5b27ec0a4826",
-      "title": "اسکلتون باهوش! ولی دارک باهوش تره 🤫",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "2d230cd102b658d4b28a3f88ab40dc76",
       "time": "2026-12-21T14:29:30+00:00",
@@ -1853,6 +1841,18 @@
       "job_id": "7ce5c4c31c1356eca0e51f8efadf2cd8",
       "title": "وقتی ی اسپانر تو ماینکرفت پیدا میکنی 😭",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7ce5c4c31c1356eca0e51f8efadf2cd8:1:complete:100",
+      "time": "2026-12-22T05:50:46+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "7ce5c4c31c1356eca0e51f8efadf2cd8",
+      "title": "وقتی ی اسپانر تو ماینکرفت پیدا میکنی 😭",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4760,9 +4760,9 @@
     "7ce5c4c31c1356eca0e51f8efadf2cd8": {
       "job_id": "7ce5c4c31c1356eca0e51f8efadf2cd8",
       "title": "وقتی ی اسپانر تو ماینکرفت پیدا میکنی 😭",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4785,9 +4785,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-22T05:50:31+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-22T05:50:46+00:00"
         }
       },
-      "updated_at": "2026-12-22T05:50:31+00:00"
+      "updated_at": "2026-12-22T05:50:46+00:00"
     }
   }
 }
