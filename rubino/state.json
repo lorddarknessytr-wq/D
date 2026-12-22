@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T02:46:14+00:00",
+  "updated_at": "2026-12-22T02:46:43+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7945,7 +7945,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "cf87da9864555ef2ba6578aed4b3a6f9": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-22T02:44:29+00:00",
       "event_key": "cf87da9864555ef2ba6578aed4b3a6f9",
       "account_id": "de74cf61db",
@@ -7954,7 +7954,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=2KJTe3NP5PQ",
       "final_caption": "مگس رو نجات بدید!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-22T02:44:30+00:00",
+      "updated_at": "2026-12-22T02:46:43+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/2KJTe3NP5PQ.mp4",
@@ -7962,7 +7962,45 @@
       "sha256": "c539ae7b57c796aceb2fa134ccaaa9e691ac56094bf37036cd904271ba06035f",
       "size_bytes": 16829943,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "مگس رو نجات بدید!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b27c08fe4aa8a2a9d6b82d0",
+        "6b27cfbae4aa8a2a9d6b82ea",
+        "6b27debb544a892edf6b80aa",
+        "6b27ed7f1f9d36818b6b7e98",
+        "6b27fc6fe4aa8a2a9d6b82fd",
+        "6b280bc2e4aa8a2a9d6b830c",
+        "6b281a98facb5c78ec6b7df4",
+        "6b28298b1f9d36818b6b7ea5",
+        "6b283875e4aa8a2a9d6b831d",
+        "6b28473645fc5c59f26b7eb1",
+        "6b285645e4aa8a2a9d6b8336",
+        "6b2890f7544a892edf6b80cf",
+        "6b28a0121f9d36818b6b7eb7",
+        "6b28afb5544a892edf6b80de",
+        "6b28bebdfacb5c78ec6b7e07",
+        "6b28cda5544a892edf6b80fb",
+        "6b28dc601f9d36818b6b7ef3",
+        "6b28eb438cd791f6976b7d8e",
+        "6b28fa00544a892edf6b81db",
+        "6b290c60e4aa8a2a9d6b85d1",
+        "6b29378ae4aa8a2a9d6b8703",
+        "6b29628be4aa8a2a9d6b871e",
+        "6b298e8ce4aa8a2a9d6b872e",
+        "6b29b999e4aa8a2a9d6b873b"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-22T02:46:43+00:00",
+      "publish_started_epoch": 1797907603.7677135,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-22T02:46:43+00:00",
+      "reservation_key": "topplayer_asli:2KJTe3NP5PQ"
     }
   },
   "channels": {},
@@ -11364,6 +11402,17 @@
       "rubino_url": "https://rubika.ir/post/CwGOairoHp",
       "publish_mode": "post",
       "verified_at": "2026-12-21T23:43:55+00:00"
+    },
+    "topplayer_asli:2KJTe3NP5PQ": {
+      "job_id": "cf87da9864555ef2ba6578aed4b3a6f9",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "2KJTe3NP5PQ",
+      "title": "مگس رو نجات بدید!",
+      "caption_hash": "dbc819174725cc13b90e4f11f852ccaac06ed8621fddd1e9d7c7bfad881a0ee0",
+      "sha256": "c539ae7b57c796aceb2fa134ccaaa9e691ac56094bf37036cd904271ba06035f",
+      "status": "publishing",
+      "updated_at": "2026-12-22T02:46:43+00:00"
     }
   },
   "applied_recovery_actions": [
