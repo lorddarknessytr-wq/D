@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T02:47:27+00:00",
+  "updated_at": "2026-12-22T02:47:37+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7962,7 +7962,6 @@
       "sha256": "c539ae7b57c796aceb2fa134ccaaa9e691ac56094bf37036cd904271ba06035f",
       "size_bytes": 16829943,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "مگس رو نجات بدید!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -8009,7 +8008,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-22T02:47:27+00:00",
       "verified_item_id": "6b29e4a31f9d36818b6b7fd0",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "67e42c010a0350b09f1de0a6e767bb9d",
+      "completion_notified": false
     }
   },
   "channels": {},
