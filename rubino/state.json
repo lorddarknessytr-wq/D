@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T05:50:25+00:00",
+  "updated_at": "2026-12-22T05:50:35+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8032,7 +8032,6 @@
       "sha256": "1cb2276d4c9b4e10aacbfde66b0958fc8ea50348bdf9e20721f24d488e7f3814",
       "size_bytes": 10211091,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "وقتی ی اسپانر تو ماینکرفت پیدا میکنی 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -8079,7 +8078,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-22T05:50:25+00:00",
       "verified_item_id": "6b2a0f85e4aa8a2a9d6b874a",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "1d41f065449b5ce1b69740a5d2994409",
+      "completion_notified": false
     }
   },
   "channels": {},
