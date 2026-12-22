@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T02:44:20+00:00",
+  "updated_at": "2026-12-22T02:44:36+00:00",
   "events": [
-    {
-      "id": "progress:e976fcd6552754999c994b4b42f9fbd6:1:runflare_download:66",
-      "time": "2026-12-21T13:03:15+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 66%",
-      "job_id": "e976fcd6552754999c994b4b42f9fbd6",
-      "title": "دروغه یا حقیقت؟😂✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 66,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:e976fcd6552754999c994b4b42f9fbd6:1:runflare_download:69",
       "time": "2026-12-21T13:03:21+00:00",
@@ -1856,46 +1844,21 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:cf87da9864555ef2ba6578aed4b3a6f9:1:runflare_download:0",
+      "time": "2026-12-22T02:44:36+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "cf87da9864555ef2ba6578aed4b3a6f9",
+      "title": "مگس رو نجات بدید!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "479c82b06ae555d8bbf669287d13efe7": {
-      "job_id": "479c82b06ae555d8bbf669287d13efe7",
-      "title": "دارک ترین ویدیو تاریخ!",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 100,
-          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-          "updated_at": "2026-12-17T15:36:51+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-17T15:37:20+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-17T15:37:53+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-17T15:38:18+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-17T15:38:31+00:00"
-        }
-      },
-      "updated_at": "2026-12-17T15:38:31+00:00"
-    },
     "effefd642bcb556990945b908b4cfae0": {
       "job_id": "effefd642bcb556990945b908b4cfae0",
       "title": "مگس عاشقشه!",
@@ -4793,6 +4756,23 @@
         }
       },
       "updated_at": "2026-12-21T23:44:15+00:00"
+    },
+    "cf87da9864555ef2ba6578aed4b3a6f9": {
+      "job_id": "cf87da9864555ef2ba6578aed4b3a6f9",
+      "title": "مگس رو نجات بدید!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-22T02:44:36+00:00"
+        }
+      },
+      "updated_at": "2026-12-22T02:44:36+00:00"
     }
   }
 }
