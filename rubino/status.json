@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T23:32:41+00:00",
+  "updated_at": "2026-12-22T23:47:52+00:00",
   "events": [
-    {
-      "id": "83551b85cacb43d6bf54b76ae64a66a5",
-      "time": "2026-12-21T20:41:20+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 3 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-21 23:40 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1797896425,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 10800
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1797896439",
       "time": "2026-12-21T23:40:41+00:00",
@@ -1579,6 +1566,14 @@
     {
       "id": "ac8c5d8ce9b346baa3caf5aab6722b21",
       "time": "2026-12-22T23:32:41+00:00",
+      "type": "warning",
+      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
+      "job_id": "42fbf6842bf85315a898fb0f885443a4",
+      "title": "مگس نمیتونه تحمل کنه!"
+    },
+    {
+      "id": "aa27b9fe36ab4af28056d547d8219de4",
+      "time": "2026-12-22T23:47:52+00:00",
       "type": "warning",
       "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
       "job_id": "42fbf6842bf85315a898fb0f885443a4",
