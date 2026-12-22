@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T02:48:00+00:00",
+  "updated_at": "2026-12-22T02:48:37+00:00",
   "events": [
-    {
-      "id": "progress:389029c1f5a65787868b5b27ec0a4826:1:runflare_download:20",
-      "time": "2026-12-21T14:26:04+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 20%",
-      "job_id": "389029c1f5a65787868b5b27ec0a4826",
-      "title": "اسکلتون باهوش! ولی دارک باهوش تره 🤫",
-      "stage": "runflare_download",
-      "percent": 20,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:389029c1f5a65787868b5b27ec0a4826:1:runflare_download:27",
       "time": "2026-12-21T14:26:11+00:00",
@@ -1859,6 +1847,19 @@
       "pause_until": 1797918462,
       "window_seconds": 10800,
       "window_limit": 1
+    },
+    {
+      "id": "aaa7f0dcb9504ec8a294eb7b3e42fcee",
+      "time": "2026-12-22T02:48:36+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 3 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-22 05:47 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1797918462,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 10800
     }
   ],
   "progress": {
