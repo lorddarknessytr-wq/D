@@ -1,23 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T18:14:03+00:00",
+  "updated_at": "2026-12-22T18:29:04+00:00",
   "events": [
-    {
-      "id": "f74839209edb47d8876f4b908ff7fc8e",
-      "time": "2026-12-21T20:35:52+00:00",
-      "type": "error",
-      "message": "❌ روبینو درخواست انتشار «مگس واقعا احمقه!» را صریحاً رد کرد (InvalidInput). هیچ انتشار تأییدشده‌ای پیدا نشد؛ برای اصلاح مشخصات، مورد را بررسی کن.",
-      "title": "مگس واقعا احمقه!",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/1-CwU51PB1c.mp4",
-      "youtube_url": "https://www.youtube.com/watch?v=1-CwU51PB1c",
-      "rubino": "@topplayer_asli",
-      "publish_mode": "post",
-      "job_id": "424d84b8deb25855988b831c8225d37d",
-      "youtube_id": "1-CwU51PB1c",
-      "verification_status": "rejected",
-      "returned_id_is_verified": false,
-      "retry_blocked": false
-    },
     {
       "id": "progress:424d84b8deb25855988b831c8225d37d:1:failed:100",
       "time": "2026-12-21T20:36:03+00:00",
@@ -1681,6 +1665,14 @@
     {
       "id": "a9ce683ba4e14ca5bb4778ad36e4cc20",
       "time": "2026-12-22T18:14:02+00:00",
+      "type": "warning",
+      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
+      "job_id": "42fbf6842bf85315a898fb0f885443a4",
+      "title": "مگس نمیتونه تحمل کنه!"
+    },
+    {
+      "id": "99beb89a7ed44358a741c945e6b07821",
+      "time": "2026-12-22T18:29:04+00:00",
       "type": "warning",
       "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
       "job_id": "42fbf6842bf85315a898fb0f885443a4",
