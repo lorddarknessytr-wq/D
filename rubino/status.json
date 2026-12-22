@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T02:47:48+00:00",
+  "updated_at": "2026-12-22T02:47:54+00:00",
   "events": [
-    {
-      "id": "progress:389029c1f5a65787868b5b27ec0a4826:1:runflare_download:6",
-      "time": "2026-12-21T14:25:53+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 6%",
-      "job_id": "389029c1f5a65787868b5b27ec0a4826",
-      "title": "اسکلتون باهوش! ولی دارک باهوش تره 🤫",
-      "stage": "runflare_download",
-      "percent": 6,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:389029c1f5a65787868b5b27ec0a4826:1:runflare_download:13",
       "time": "2026-12-21T14:25:59+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "67e42c010a0350b09f1de0a6e767bb9d",
+      "time": "2026-12-22T02:47:54+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b29e4a31f9d36818b6b7fd0 قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
+      "title": "مگس رو نجات بدید!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/2KJTe3NP5PQ.mp4",
+      "rubino_url": "https://rubika.ir/post/FUIxLqWIJR",
+      "date": "2026-12-22T02:47:37+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=2KJTe3NP5PQ",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b29e4a31f9d36818b6b7fd0",
+      "youtube_id": "2KJTe3NP5PQ",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1797918462,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b29e4a31f9d36818b6b7fd0",
+      "verification_method": "profile_feed",
+      "job_id": "cf87da9864555ef2ba6578aed4b3a6f9"
     }
   ],
   "progress": {
