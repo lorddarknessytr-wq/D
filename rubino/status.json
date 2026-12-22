@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T05:49:38+00:00",
+  "updated_at": "2026-12-22T05:49:49+00:00",
   "events": [
-    {
-      "id": "progress:389029c1f5a65787868b5b27ec0a4826:1:rubino_upload:0",
-      "time": "2026-12-21T14:28:12+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "389029c1f5a65787868b5b27ec0a4826",
-      "title": "اسکلتون باهوش! ولی دارک باهوش تره 🤫",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:389029c1f5a65787868b5b27ec0a4826:1:rubino_upload:100",
       "time": "2026-12-21T14:28:34+00:00",
@@ -1854,6 +1842,18 @@
       "title": "وقتی ی اسپانر تو ماینکرفت پیدا میکنی 😭",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7ce5c4c31c1356eca0e51f8efadf2cd8:1:rubino_upload:0",
+      "time": "2026-12-22T05:49:49+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "7ce5c4c31c1356eca0e51f8efadf2cd8",
+      "title": "وقتی ی اسپانر تو ماینکرفت پیدا میکنی 😭",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4760,9 +4760,9 @@
     "7ce5c4c31c1356eca0e51f8efadf2cd8": {
       "job_id": "7ce5c4c31c1356eca0e51f8efadf2cd8",
       "title": "وقتی ی اسپانر تو ماینکرفت پیدا میکنی 😭",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4775,9 +4775,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-22T05:49:38+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-22T05:49:49+00:00"
         }
       },
-      "updated_at": "2026-12-22T05:49:38+00:00"
+      "updated_at": "2026-12-22T05:49:49+00:00"
     }
   }
 }
