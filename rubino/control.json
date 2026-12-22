@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T05:51:03+00:00",
+  "updated_at": "2026-12-22T05:51:13+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -4204,7 +4204,7 @@
       "attempt": 1,
       "type": "upload_video",
       "source": "youtube_channel",
-      "status": "queued",
+      "status": "ready",
       "account_id": "de74cf61db",
       "youtube_url": "https://www.youtube.com/watch?v=Hjsu4frM1M0",
       "youtube_id": "Hjsu4frM1M0",
@@ -4216,7 +4216,22 @@
       "post_format": "Reels",
       "publish_mode": "post",
       "upload_date": "",
-      "created_at": "2026-12-15T22:18:05+00:00"
+      "created_at": "2026-12-15T22:18:05+00:00",
+      "description": "",
+      "final_caption": "مگس نمیتونه تحمل کنه!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "file_name": "Hjsu4frM1M0.mp4",
+      "file_path": "downloads/rubino/toplayer/Hjsu4frM1M0.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/Hjsu4frM1M0.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Hjsu4frM1M0.mp4",
+      "sha256": "17a22a7edf759af6c7e7ec764b73048c6c936aa44f3f9d7dd5b08c4c7fd9dcc9",
+      "size_bytes": 9895807,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 13,
+      "is_long": false,
+      "prepared_at": "2026-12-22T05:51:13+00:00",
+      "prepare_attempts": 1
     },
     {
       "id": "16acdf31c2f151b6977251af49b6baf7",
