@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T23:02:23+00:00",
+  "updated_at": "2026-12-22T23:17:33+00:00",
   "events": [
-    {
-      "id": "6ff827bdd8025061a897cc3fb21046fe",
-      "time": "2026-12-21T20:40:37+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b298e8ce4aa8a2a9d6b872e قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
-      "title": "خونه دارک مرغ دونی شده!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/xZHc3XTF-q8.mp4",
-      "rubino_url": "https://rubika.ir/post/GoBKycprZl",
-      "date": "2026-12-21T20:40:20+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=xZHc3XTF-q8",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b298e8ce4aa8a2a9d6b872e",
-      "youtube_id": "xZHc3XTF-q8",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797896425,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b298e8ce4aa8a2a9d6b872e",
-      "verification_method": "profile_feed",
-      "job_id": "11d96fdf84bf513e8351821d6cb3e003"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797885625",
       "time": "2026-12-21T20:40:44+00:00",
@@ -1601,6 +1574,14 @@
     {
       "id": "62dca93be96e4c81bf2ca9c32df0a77d",
       "time": "2026-12-22T23:02:23+00:00",
+      "type": "warning",
+      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
+      "job_id": "42fbf6842bf85315a898fb0f885443a4",
+      "title": "مگس نمیتونه تحمل کنه!"
+    },
+    {
+      "id": "d1717740afdf422391127b0e437bbd45",
+      "time": "2026-12-22T23:17:33+00:00",
       "type": "warning",
       "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
       "job_id": "42fbf6842bf85315a898fb0f885443a4",
