@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T19:29:56+00:00",
+  "updated_at": "2026-12-22T19:44:56+00:00",
   "events": [
-    {
-      "id": "progress:11d96fdf84bf513e8351821d6cb3e003:1:runflare_download:42",
-      "time": "2026-12-21T20:38:28+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 42%",
-      "job_id": "11d96fdf84bf513e8351821d6cb3e003",
-      "title": "خونه دارک مرغ دونی شده!",
-      "stage": "runflare_download",
-      "percent": 42,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:11d96fdf84bf513e8351821d6cb3e003:1:runflare_download:56",
       "time": "2026-12-21T20:38:33+00:00",
@@ -1657,6 +1645,14 @@
     {
       "id": "1f7a2e303ca04bfd94d330d48b53b475",
       "time": "2026-12-22T19:29:56+00:00",
+      "type": "warning",
+      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
+      "job_id": "42fbf6842bf85315a898fb0f885443a4",
+      "title": "مگس نمیتونه تحمل کنه!"
+    },
+    {
+      "id": "be1153f6cc1440048637fe58c0dd8f16",
+      "time": "2026-12-22T19:44:56+00:00",
       "type": "warning",
       "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
       "job_id": "42fbf6842bf85315a898fb0f885443a4",
