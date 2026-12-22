@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T05:47:58+00:00",
+  "updated_at": "2026-12-22T05:48:03+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8013,6 +8013,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "7ce5c4c31c1356eca0e51f8efadf2cd8": {
+      "status": "downloading",
+      "created_at": "2026-12-22T05:48:02+00:00",
+      "event_key": "7ce5c4c31c1356eca0e51f8efadf2cd8",
+      "account_id": "de74cf61db",
+      "youtube_id": "i_Kde3HaNhI",
+      "title": "وقتی ی اسپانر تو ماینکرفت پیدا میکنی 😭",
+      "youtube_url": "https://www.youtube.com/watch?v=i_Kde3HaNhI",
+      "final_caption": "وقتی ی اسپانر تو ماینکرفت پیدا میکنی 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-22T05:48:03+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
