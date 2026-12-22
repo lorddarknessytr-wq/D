@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T02:47:42+00:00",
+  "updated_at": "2026-12-22T02:48:04+00:00",
   "paused": false,
   "pause_reason": null,
-  "batch_count": 0,
+  "batch_count": 1,
   "upload_timestamps": [
     1797383148.0434713,
     1797387053.207811,
@@ -114,7 +114,13 @@
       1797907662.0352979
     ]
   },
-  "paused_accounts": {},
+  "paused_accounts": {
+    "page:topplayer_asli": {
+      "pause_until": 1797918462,
+      "count": 1,
+      "updated_at": "2026-12-22T02:48:04+00:00"
+    }
+  },
   "pause_until": null,
   "pause_reason_code": null,
   "resume_token": "d42c1dbad6464646b4ff850e3ba585f2",
