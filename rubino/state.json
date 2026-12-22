@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T02:47:17+00:00",
+  "updated_at": "2026-12-22T02:47:27+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -7945,7 +7945,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "cf87da9864555ef2ba6578aed4b3a6f9": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-22T02:44:29+00:00",
       "event_key": "cf87da9864555ef2ba6578aed4b3a6f9",
       "account_id": "de74cf61db",
@@ -7954,7 +7954,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=2KJTe3NP5PQ",
       "final_caption": "مگس رو نجات بدید!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-22T02:46:43+00:00",
+      "updated_at": "2026-12-22T02:47:27+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/2KJTe3NP5PQ.mp4",
@@ -8003,7 +8003,13 @@
       "reservation_key": "topplayer_asli:2KJTe3NP5PQ",
       "publish_response_at": "2026-12-22T02:46:59+00:00",
       "verification_last_check_epoch": 1797907637.1479175,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b29e4a31f9d36818b6b7fd0",
+      "rubino_url": "https://rubika.ir/post/FUIxLqWIJR",
+      "verified_after_response": true,
+      "verified_at": "2026-12-22T02:47:27+00:00",
+      "verified_item_id": "6b29e4a31f9d36818b6b7fd0",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -9671,6 +9677,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/CwGOairoHp",
       "verified_at": "2026-12-21T23:43:55+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:2KJTe3NP5PQ": {
+      "job_id": "cf87da9864555ef2ba6578aed4b3a6f9",
+      "verified_item_id": "6b29e4a31f9d36818b6b7fd0",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/FUIxLqWIJR",
+      "verified_at": "2026-12-22T02:47:27+00:00"
+    },
+    "topplayer_asli:2KJTe3NP5PQ": {
+      "job_id": "cf87da9864555ef2ba6578aed4b3a6f9",
+      "verified_item_id": "6b29e4a31f9d36818b6b7fd0",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/FUIxLqWIJR",
+      "verified_at": "2026-12-22T02:47:27+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -11414,8 +11435,12 @@
       "title": "مگس رو نجات بدید!",
       "caption_hash": "dbc819174725cc13b90e4f11f852ccaac06ed8621fddd1e9d7c7bfad881a0ee0",
       "sha256": "c539ae7b57c796aceb2fa134ccaaa9e691ac56094bf37036cd904271ba06035f",
-      "status": "publishing",
-      "updated_at": "2026-12-22T02:46:43+00:00"
+      "status": "published",
+      "updated_at": "2026-12-22T02:47:27+00:00",
+      "verified_item_id": "6b29e4a31f9d36818b6b7fd0",
+      "rubino_url": "https://rubika.ir/post/FUIxLqWIJR",
+      "publish_mode": "post",
+      "verified_at": "2026-12-22T02:47:27+00:00"
     }
   },
   "applied_recovery_actions": [
