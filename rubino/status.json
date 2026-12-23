@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T10:24:37+00:00",
+  "updated_at": "2026-12-23T10:39:57+00:00",
   "events": [
-    {
-      "id": "progress:cf87da9864555ef2ba6578aed4b3a6f9:1:runflare_download:62",
-      "time": "2026-12-22T02:45:34+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 62%",
-      "job_id": "cf87da9864555ef2ba6578aed4b3a6f9",
-      "title": "مگس رو نجات بدید!",
-      "stage": "runflare_download",
-      "percent": 62,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:cf87da9864555ef2ba6578aed4b3a6f9:1:runflare_download:68",
       "time": "2026-12-22T02:45:40+00:00",
@@ -1399,6 +1387,14 @@
     {
       "id": "c1e6159c9cd643beba142f6f1b599b4c",
       "time": "2026-12-23T10:24:37+00:00",
+      "type": "warning",
+      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
+      "job_id": "42fbf6842bf85315a898fb0f885443a4",
+      "title": "مگس نمیتونه تحمل کنه!"
+    },
+    {
+      "id": "a1e704dd09d54465b061f1bbb9dab723",
+      "time": "2026-12-23T10:39:57+00:00",
       "type": "warning",
       "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
       "job_id": "42fbf6842bf85315a898fb0f885443a4",
