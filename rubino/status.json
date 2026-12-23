@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T01:03:33+00:00",
+  "updated_at": "2026-12-23T01:18:41+00:00",
   "events": [
-    {
-      "id": "progress:cdc93d9ff35054bcb0850503f35bc1b5:1:runflare_download:23",
-      "time": "2026-12-21T23:41:21+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 23%",
-      "job_id": "cdc93d9ff35054bcb0850503f35bc1b5",
-      "title": "چوب نارنجی vs دارک",
-      "stage": "runflare_download",
-      "percent": 23,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:cdc93d9ff35054bcb0850503f35bc1b5:1:runflare_download:29",
       "time": "2026-12-21T23:41:27+00:00",
@@ -1558,6 +1546,14 @@
     {
       "id": "b225e07e8f88417d8e388f63db642d66",
       "time": "2026-12-23T01:03:33+00:00",
+      "type": "warning",
+      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
+      "job_id": "42fbf6842bf85315a898fb0f885443a4",
+      "title": "مگس نمیتونه تحمل کنه!"
+    },
+    {
+      "id": "25397c1e78394ac8b99cd1384c696e5b",
+      "time": "2026-12-23T01:18:40+00:00",
       "type": "warning",
       "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
       "job_id": "42fbf6842bf85315a898fb0f885443a4",
