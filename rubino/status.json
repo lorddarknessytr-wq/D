@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T19:17:16+00:00",
+  "updated_at": "2026-12-23T19:32:28+00:00",
   "events": [
-    {
-      "id": "progress:7ce5c4c31c1356eca0e51f8efadf2cd8:1:rubino_upload:0",
-      "time": "2026-12-22T05:49:49+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "7ce5c4c31c1356eca0e51f8efadf2cd8",
-      "title": "وقتی ی اسپانر تو ماینکرفت پیدا میکنی 😭",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7ce5c4c31c1356eca0e51f8efadf2cd8:1:rubino_upload:100",
       "time": "2026-12-22T05:50:03+00:00",
@@ -1248,6 +1236,14 @@
     {
       "id": "b319dc5eff32471eb4aa08393a6ac2bd",
       "time": "2026-12-23T19:17:16+00:00",
+      "type": "warning",
+      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
+      "job_id": "42fbf6842bf85315a898fb0f885443a4",
+      "title": "مگس نمیتونه تحمل کنه!"
+    },
+    {
+      "id": "e312c073d329472bbf57a19b13561d50",
+      "time": "2026-12-23T19:32:28+00:00",
       "type": "warning",
       "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
       "job_id": "42fbf6842bf85315a898fb0f885443a4",
