@@ -11,7 +11,7 @@
       "seed_upload_timestamp_video_id": "HI5sw_MYh1o",
       "needs_manual_recovery": true,
       "last_error": "نقطهٔ شروع در فهرست پیدا نشد، یا ترتیب فهرست با RSS/زمان دقیق قابل‌تأیید نبود؛ برای جلوگیری از جاافتادن ویدیو یا انتشار ویدیوی قدیمی، صف و cursor تغییر داده نشد.",
-      "last_successful_scan": 1798001291,
+      "last_successful_scan": 1798001590,
       "startup_scan_boot_id": "936a05ec2abe4da191cf6e67080add56",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1216,5 +1216,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-23T04:53:08+00:00"
+  "updated_at": "2026-12-23T04:53:10+00:00"
 }
