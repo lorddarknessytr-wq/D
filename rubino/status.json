@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T14:28:19+00:00",
+  "updated_at": "2026-12-23T14:43:36+00:00",
   "events": [
-    {
-      "id": "67e42c010a0350b09f1de0a6e767bb9d",
-      "time": "2026-12-22T02:47:54+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b29e4a31f9d36818b6b7fd0 قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
-      "title": "مگس رو نجات بدید!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/2KJTe3NP5PQ.mp4",
-      "rubino_url": "https://rubika.ir/post/FUIxLqWIJR",
-      "date": "2026-12-22T02:47:37+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=2KJTe3NP5PQ",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b29e4a31f9d36818b6b7fd0",
-      "youtube_id": "2KJTe3NP5PQ",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797918462,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b29e4a31f9d36818b6b7fd0",
-      "verification_method": "profile_feed",
-      "job_id": "cf87da9864555ef2ba6578aed4b3a6f9"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797907662",
       "time": "2026-12-22T02:47:59+00:00",
@@ -1335,6 +1308,14 @@
     {
       "id": "8aff33edeb3c4b9dbe63209e01c97eab",
       "time": "2026-12-23T14:28:19+00:00",
+      "type": "warning",
+      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
+      "job_id": "42fbf6842bf85315a898fb0f885443a4",
+      "title": "مگس نمیتونه تحمل کنه!"
+    },
+    {
+      "id": "9464fdc32d5546db83d6629b5b5c3402",
+      "time": "2026-12-23T14:43:36+00:00",
       "type": "warning",
       "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
       "job_id": "42fbf6842bf85315a898fb0f885443a4",
