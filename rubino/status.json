@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T20:48:13+00:00",
+  "updated_at": "2026-12-23T21:03:22+00:00",
   "events": [
-    {
-      "id": "1d41f065449b5ce1b69740a5d2994409",
-      "time": "2026-12-22T05:50:51+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b2a0f85e4aa8a2a9d6b874a قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
-      "title": "وقتی ی اسپانر تو ماینکرفت پیدا میکنی 😭",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/i_Kde3HaNhI.mp4",
-      "rubino_url": "https://rubika.ir/post/skPkOwIoYQ",
-      "date": "2026-12-22T05:50:35+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=i_Kde3HaNhI",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b2a0f85e4aa8a2a9d6b874a",
-      "youtube_id": "i_Kde3HaNhI",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1797929439,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b2a0f85e4aa8a2a9d6b874a",
-      "verification_method": "profile_feed",
-      "job_id": "7ce5c4c31c1356eca0e51f8efadf2cd8"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1797918639",
       "time": "2026-12-22T05:50:56+00:00",
@@ -1224,6 +1197,14 @@
     {
       "id": "88aab1ed81f3454d9f7b15b82b4d28ab",
       "time": "2026-12-23T20:48:13+00:00",
+      "type": "warning",
+      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
+      "job_id": "42fbf6842bf85315a898fb0f885443a4",
+      "title": "مگس نمیتونه تحمل کنه!"
+    },
+    {
+      "id": "f0e2aeee12fc46a6a29b1e201650e2ea",
+      "time": "2026-12-23T21:03:22+00:00",
       "type": "warning",
       "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
       "job_id": "42fbf6842bf85315a898fb0f885443a4",
