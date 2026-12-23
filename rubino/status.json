@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T16:33:30+00:00",
+  "updated_at": "2026-12-23T16:44:59+00:00",
   "events": [
-    {
-      "id": "progress:7ce5c4c31c1356eca0e51f8efadf2cd8:1:runflare_download:41",
-      "time": "2026-12-22T05:48:32+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 41%",
-      "job_id": "7ce5c4c31c1356eca0e51f8efadf2cd8",
-      "title": "وقتی ی اسپانر تو ماینکرفت پیدا میکنی 😭",
-      "stage": "runflare_download",
-      "percent": 41,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:7ce5c4c31c1356eca0e51f8efadf2cd8:1:runflare_download:51",
       "time": "2026-12-22T05:48:37+00:00",
@@ -1292,6 +1280,14 @@
     {
       "id": "28f10b4df99b4060a425473db2747e76",
       "time": "2026-12-23T16:33:30+00:00",
+      "type": "warning",
+      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
+      "job_id": "42fbf6842bf85315a898fb0f885443a4",
+      "title": "مگس نمیتونه تحمل کنه!"
+    },
+    {
+      "id": "b2a000e035d54b77bf7b4fce7f09ba5e",
+      "time": "2026-12-23T16:44:59+00:00",
       "type": "warning",
       "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
       "job_id": "42fbf6842bf85315a898fb0f885443a4",
