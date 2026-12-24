@@ -1143,7 +1143,7 @@
       "last_video_timestamp": 1797724800,
       "needs_manual_recovery": true,
       "last_error": "نقطهٔ شروع در فهرست پیدا نشد، یا ترتیب فهرست با RSS/زمان دقیق قابل‌تأیید نبود؛ برای جلوگیری از جاافتادن ویدیو یا انتشار ویدیوی قدیمی، صف و cursor تغییر داده نشد.",
-      "last_successful_scan": 1798086387,
+      "last_successful_scan": 1798086705,
       "startup_scan_boot_id": "a1507cdf75244f4c8102870ece2ba1a8",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1216,5 +1216,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-24T04:31:43+00:00"
+  "updated_at": "2026-12-24T04:31:45+00:00"
 }
