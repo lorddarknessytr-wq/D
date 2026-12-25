@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T11:11:44+00:00",
+  "updated_at": "2026-12-25T11:16:21+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -5076,8 +5076,8 @@
       "publish_mode": "post",
       "upload_date": "",
       "created_at": "2026-12-25T11:09:50+00:00",
-      "prepare_attempts": 1,
-      "retry_after": 1798197284,
+      "prepare_attempts": 2,
+      "retry_after": 1798197741,
       "prepare_error": "YouTubeAccessRestrictedError: YouTube returned thumbnails but no actual media stream (HTTP 403/PO-token/IP restriction). ERROR: [youtube] mZAz2-PNkew: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U | [youtube] mZAz2-PNkew: Unable to download API page: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>) | [youtube] mZAz2-PNkew: Unable to download API page: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>) | [youtube] mZAz2-PNkew: Unable to download API page: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>) | ERROR: [youtube] mZAz2-PNkew: Failed to extract any player response; please report this issue on  h"
     }
   ],
