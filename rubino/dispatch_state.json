@@ -11,7 +11,7 @@
       "seed_upload_timestamp_video_id": "HI5sw_MYh1o",
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1798195043,
+      "last_successful_scan": 1798195044,
       "startup_scan_boot_id": "a592a0db796b4f4c8629d292986b3f4f",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1143,10 +1143,18 @@
       "last_video_timestamp": 1798156800,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1798195038,
+      "last_successful_scan": 1798195044,
       "startup_scan_boot_id": "a592a0db796b4f4c8629d292986b3f4f",
       "seed_recovery_version": 3,
       "recent_videos": [
+        {
+          "id": "_k91nDvDS4A",
+          "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌#shorts",
+          "upload_date": "",
+          "timestamp": null,
+          "url": "https://www.youtube.com/watch?v=_k91nDvDS4A",
+          "job_id": "96fff590f62455a996564305129d1ff0"
+        },
         {
           "id": "wqt89y6tZjc",
           "title": "دروغه یا حقیقت؟😂✅#shorts",
@@ -1216,5 +1224,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-25T10:37:23+00:00"
+  "updated_at": "2026-12-25T10:37:24+00:00"
 }
