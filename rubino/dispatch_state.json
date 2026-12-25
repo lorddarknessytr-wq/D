@@ -1137,14 +1137,7 @@
       "seed_video_id": "GX77Pgq3YPI",
       "last_scan": 1798194729,
       "warned_seed_missing": false,
-      "pending_videos": [
-        {
-          "id": "_k91nDvDS4A",
-          "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌#shorts",
-          "upload_date": "20261225",
-          "timestamp": null
-        }
-      ],
+      "pending_videos": [],
       "seed_upload_timestamp": 1797335101,
       "seed_upload_timestamp_video_id": "GX77Pgq3YPI",
       "last_video_timestamp": 1798156800,
@@ -1223,5 +1216,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-25T10:32:09+00:00"
+  "updated_at": "2026-12-25T10:32:12+00:00"
 }
