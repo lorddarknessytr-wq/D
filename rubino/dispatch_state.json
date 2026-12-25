@@ -1143,10 +1143,18 @@
       "last_video_timestamp": 1798156800,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1798196932,
+      "last_successful_scan": 1798196993,
       "startup_scan_boot_id": "a592a0db796b4f4c8629d292986b3f4f",
       "seed_recovery_version": 3,
       "recent_videos": [
+        {
+          "id": "mZAz2-PNkew",
+          "title": "من راجب ماینکرفت حرف نمیزنم💔#shorts",
+          "upload_date": "",
+          "timestamp": null,
+          "url": "https://www.youtube.com/watch?v=mZAz2-PNkew",
+          "job_id": "3b76278de015507db431cfe1ad52473d"
+        },
         {
           "id": "_k91nDvDS4A",
           "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌#shorts",
@@ -1224,5 +1232,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-25T11:09:51+00:00"
+  "updated_at": "2026-12-25T11:09:53+00:00"
 }
