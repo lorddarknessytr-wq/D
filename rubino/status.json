@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T22:15:18+00:00",
+  "updated_at": "2026-12-26T22:15:32+00:00",
   "events": [
-    {
-      "id": "42bdf31ac8a74379a5f4d88c528e4f14",
-      "time": "2026-12-25T23:55:15+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "42fbf6842bf85315a898fb0f885443a4",
-      "title": "مگس نمیتونه تحمل کنه!"
-    },
     {
       "id": "9b4bd674b29d4a8e82e6f6b5d59db619",
       "time": "2026-12-26T00:10:24+00:00",
@@ -1251,6 +1243,18 @@
       "title": "مگس نمیتونه تحمل کنه!",
       "stage": "rubino_preflight",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "caption_preflight"
+    },
+    {
+      "id": "progress:42fbf6842bf85315a898fb0f885443a4:1:rubino_preflight:40",
+      "time": "2026-12-26T22:15:32+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "42fbf6842bf85315a898fb0f885443a4",
+      "title": "مگس نمیتونه تحمل کنه!",
+      "stage": "rubino_preflight",
+      "percent": 40,
       "attempt": 1,
       "retry_from": "caption_preflight"
     }
@@ -4158,8 +4162,8 @@
       "job_id": "42fbf6842bf85315a898fb0f885443a4",
       "title": "مگس نمیتونه تحمل کنه!",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "caption_preflight",
       "stages": {
@@ -4169,12 +4173,12 @@
           "updated_at": "2026-12-26T22:15:08+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-26T22:15:18+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-26T22:15:32+00:00"
         }
       },
-      "updated_at": "2026-12-26T22:15:18+00:00"
+      "updated_at": "2026-12-26T22:15:32+00:00"
     }
   }
 }
