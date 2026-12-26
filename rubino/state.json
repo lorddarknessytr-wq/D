@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T22:23:07+00:00",
+  "updated_at": "2026-12-26T22:23:17+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8173,7 +8173,6 @@
       "youtube_id": "Su-0hOtTFl0",
       "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
       "youtube_url": "https://www.youtube.com/watch?v=Su-0hOtTFl0",
-      "retry_stage": "rubino_preflight",
       "caption_preflight_attempts": 49,
       "retry_after": 1798323341,
       "updated_at": "2026-12-26T22:23:07+00:00",
@@ -8233,7 +8232,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-26T22:23:07+00:00",
       "verified_item_id": "6b303e313665701b35c7ede0",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "2e8708b74a7c5e0aacb8f91335505561",
+      "completion_notified": false
     }
   },
   "channels": {},
