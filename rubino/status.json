@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T22:17:51+00:00",
+  "updated_at": "2026-12-26T22:17:57+00:00",
   "events": [
-    {
-      "id": "5a22d2a2e6f24cbb84b58c98204fb1a3",
-      "time": "2026-12-26T03:57:48+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "42fbf6842bf85315a898fb0f885443a4",
-      "title": "مگس نمیتونه تحمل کنه!"
-    },
     {
       "id": "093f6aa022db41a7892fe9df7c5336bb",
       "time": "2026-12-26T04:12:57+00:00",
@@ -1329,6 +1321,18 @@
       "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
       "stage": "runflare_download",
       "percent": 11,
+      "attempt": 1,
+      "retry_from": "caption_preflight"
+    },
+    {
+      "id": "progress:61a3ec9528b75ba5874e4d06cf96dbc3:1:runflare_download:13",
+      "time": "2026-12-26T22:17:56+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 13%",
+      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
+      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
+      "stage": "runflare_download",
+      "percent": 13,
       "attempt": 1,
       "retry_from": "caption_preflight"
     }
@@ -4236,18 +4240,18 @@
       "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
       "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
       "stage": "runflare_download",
-      "percent": 11,
-      "message": "دریافت فایل آماده از GitHub: 11%",
+      "percent": 13,
+      "message": "دریافت فایل آماده از GitHub: 13%",
       "attempt": 1,
       "retry_from": "caption_preflight",
       "stages": {
         "runflare_download": {
-          "percent": 11,
-          "message": "دریافت فایل آماده از GitHub: 11%",
-          "updated_at": "2026-12-26T22:17:51+00:00"
+          "percent": 13,
+          "message": "دریافت فایل آماده از GitHub: 13%",
+          "updated_at": "2026-12-26T22:17:56+00:00"
         }
       },
-      "updated_at": "2026-12-26T22:17:51+00:00"
+      "updated_at": "2026-12-26T22:17:56+00:00"
     }
   }
 }
