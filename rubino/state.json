@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T22:13:58+00:00",
+  "updated_at": "2026-12-26T22:15:12+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8092,14 +8092,20 @@
       "youtube_id": "Hjsu4frM1M0",
       "title": "مگس نمیتونه تحمل کنه!",
       "youtube_url": "https://www.youtube.com/watch?v=Hjsu4frM1M0",
-      "retry_stage": "caption_preflight",
+      "retry_stage": "rubino_preflight",
       "caption_preflight_attempts": 435,
       "retry_after": 1798323223,
       "updated_at": "2026-12-26T22:13:58+00:00",
       "error": "خواندن کپشن‌های صفحه روبینو برای بررسی تکراری‌بودن ناموفق بود؛ دانلود و انتشار شروع نشد.",
       "final_caption": "مگس نمیتونه تحمل کنه!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/Hjsu4frM1M0.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Hjsu4frM1M0.mp4",
+      "sha256": "17a22a7edf759af6c7e7ec764b73048c6c936aa44f3f9d7dd5b08c4c7fd9dcc9",
+      "size_bytes": 9895807,
+      "quality": 1920
     },
     "61a3ec9528b75ba5874e4d06cf96dbc3": {
       "status": "queued",
