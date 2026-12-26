@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T22:22:57+00:00",
+  "updated_at": "2026-12-26T22:23:07+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8166,7 +8166,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "61a3ec9528b75ba5874e4d06cf96dbc3": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-26T10:33:48+00:00",
       "event_key": "61a3ec9528b75ba5874e4d06cf96dbc3",
       "account_id": "cc200492f7",
@@ -8176,7 +8176,7 @@
       "retry_stage": "rubino_preflight",
       "caption_preflight_attempts": 49,
       "retry_after": 1798323341,
-      "updated_at": "2026-12-26T22:22:07+00:00",
+      "updated_at": "2026-12-26T22:23:07+00:00",
       "error": "خواندن کپشن‌های صفحه روبینو برای بررسی تکراری‌بودن ناموفق بود؛ دانلود و انتشار شروع نشد.",
       "final_caption": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
@@ -8227,7 +8227,13 @@
       "reservation_key": "barbariio_yt:Su-0hOtTFl0",
       "publish_response_at": "2026-12-26T22:22:41+00:00",
       "verification_last_check_epoch": 1798323777.8798964,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b303e313665701b35c7ede0",
+      "rubino_url": "https://rubika.ir/post/wbIPAIEcMu",
+      "verified_after_response": true,
+      "verified_at": "2026-12-26T22:23:07+00:00",
+      "verified_item_id": "6b303e313665701b35c7ede0",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -9941,6 +9947,21 @@
       "rubino_url": "https://rubika.ir/post/BIHvIoLpWV",
       "verified_at": "2026-12-26T22:16:22+00:00",
       "page_key": "page:topplayer_asli"
+    },
+    "cc200492f7:Su-0hOtTFl0": {
+      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
+      "verified_item_id": "6b303e313665701b35c7ede0",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/wbIPAIEcMu",
+      "verified_at": "2026-12-26T22:23:07+00:00"
+    },
+    "barbariio_yt:Su-0hOtTFl0": {
+      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
+      "verified_item_id": "6b303e313665701b35c7ede0",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/wbIPAIEcMu",
+      "verified_at": "2026-12-26T22:23:07+00:00",
+      "page_key": "page:barbariio_yt"
     }
   },
   "caption_duplicates": {},
@@ -11728,8 +11749,12 @@
       "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
       "caption_hash": "725eef6e13591259f7669ced9ad781547b6bc02a99bfebfc76ee884eb9187230",
       "sha256": "213adac34fe8e79af0e75b3c4643940a554966152d0f8bd3157212b5b1a4bfa2",
-      "status": "publishing",
-      "updated_at": "2026-12-26T22:22:07+00:00"
+      "status": "published",
+      "updated_at": "2026-12-26T22:23:07+00:00",
+      "verified_item_id": "6b303e313665701b35c7ede0",
+      "rubino_url": "https://rubika.ir/post/wbIPAIEcMu",
+      "publish_mode": "post",
+      "verified_at": "2026-12-26T22:23:07+00:00"
     }
   },
   "applied_recovery_actions": [
