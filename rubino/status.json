@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T22:20:58+00:00",
+  "updated_at": "2026-12-26T22:21:04+00:00",
   "events": [
-    {
-      "id": "bda5f8d9160d483d8ccea6d3eb6ddd56",
-      "time": "2026-12-26T11:05:03+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @barbariio_yt ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
-      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts"
-    },
     {
       "id": "a8bc671189a84814bb05427872a60a8a",
       "time": "2026-12-26T11:17:42+00:00",
@@ -1465,6 +1457,18 @@
       "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
       "stage": "runflare_download",
       "percent": 86,
+      "attempt": 1,
+      "retry_from": "caption_preflight"
+    },
+    {
+      "id": "progress:61a3ec9528b75ba5874e4d06cf96dbc3:1:runflare_download:88",
+      "time": "2026-12-26T22:21:03+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 88%",
+      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
+      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
+      "stage": "runflare_download",
+      "percent": 88,
       "attempt": 1,
       "retry_from": "caption_preflight"
     }
@@ -4372,18 +4376,18 @@
       "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
       "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
       "stage": "runflare_download",
-      "percent": 86,
-      "message": "دریافت فایل آماده از GitHub: 86%",
+      "percent": 88,
+      "message": "دریافت فایل آماده از GitHub: 88%",
       "attempt": 1,
       "retry_from": "caption_preflight",
       "stages": {
         "runflare_download": {
-          "percent": 86,
-          "message": "دریافت فایل آماده از GitHub: 86%",
-          "updated_at": "2026-12-26T22:20:58+00:00"
+          "percent": 88,
+          "message": "دریافت فایل آماده از GitHub: 88%",
+          "updated_at": "2026-12-26T22:21:03+00:00"
         }
       },
-      "updated_at": "2026-12-26T22:20:58+00:00"
+      "updated_at": "2026-12-26T22:21:03+00:00"
     }
   }
 }
