@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T22:23:13+00:00",
+  "updated_at": "2026-12-26T22:23:28+00:00",
   "events": [
-    {
-      "id": "be62c2a9d9d0403292d88bda13e5bdaf",
-      "time": "2026-12-26T12:51:52+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @barbariio_yt ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
-      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts"
-    },
     {
       "id": "88352583171f4e459976501bed32b4d6",
       "time": "2026-12-26T13:04:53+00:00",
@@ -1523,6 +1515,18 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "caption_preflight"
+    },
+    {
+      "id": "progress:61a3ec9528b75ba5874e4d06cf96dbc3:1:complete:100",
+      "time": "2026-12-26T22:23:28+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
+      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
+      "stage": "complete",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -4427,11 +4431,11 @@
     "61a3ec9528b75ba5874e4d06cf96dbc3": {
       "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
       "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
-      "retry_from": "caption_preflight",
+      "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
           "percent": 99,
@@ -4452,9 +4456,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-26T22:23:13+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-26T22:23:28+00:00"
         }
       },
-      "updated_at": "2026-12-26T22:23:13+00:00"
+      "updated_at": "2026-12-26T22:23:28+00:00"
     }
   }
 }
