@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T22:16:22+00:00",
+  "updated_at": "2026-12-26T22:16:32+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8092,7 +8092,6 @@
       "youtube_id": "Hjsu4frM1M0",
       "title": "مگس نمیتونه تحمل کنه!",
       "youtube_url": "https://www.youtube.com/watch?v=Hjsu4frM1M0",
-      "retry_stage": "rubino_preflight",
       "caption_preflight_attempts": 435,
       "retry_after": 1798323223,
       "updated_at": "2026-12-26T22:16:22+00:00",
@@ -8152,7 +8151,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-26T22:16:22+00:00",
       "verified_item_id": "6b303c9bd28324b97fef07b2",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "3f6ec279c8da5fa69e80bdf366e9d92f",
+      "completion_notified": false
     },
     "61a3ec9528b75ba5874e4d06cf96dbc3": {
       "status": "queued",
