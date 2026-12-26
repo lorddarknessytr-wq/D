@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T22:17:16+00:00",
+  "updated_at": "2026-12-26T22:21:38+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8173,14 +8173,20 @@
       "youtube_id": "Su-0hOtTFl0",
       "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
       "youtube_url": "https://www.youtube.com/watch?v=Su-0hOtTFl0",
-      "retry_stage": "caption_preflight",
+      "retry_stage": "rubino_preflight",
       "caption_preflight_attempts": 49,
       "retry_after": 1798323341,
       "updated_at": "2026-12-26T22:17:16+00:00",
       "error": "خواندن کپشن‌های صفحه روبینو برای بررسی تکراری‌بودن ناموفق بود؛ دانلود و انتشار شروع نشد.",
       "final_caption": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/Su-0hOtTFl0.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/Su-0hOtTFl0.mp4",
+      "sha256": "213adac34fe8e79af0e75b3c4643940a554966152d0f8bd3157212b5b1a4bfa2",
+      "size_bytes": 47498030,
+      "quality": 1920
     }
   },
   "channels": {},
