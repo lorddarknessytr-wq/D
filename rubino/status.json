@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T22:14:39+00:00",
+  "updated_at": "2026-12-26T22:14:45+00:00",
   "events": [
-    {
-      "id": "ab69b4fdda7549ff80e9fe8490c07fe2",
-      "time": "2026-12-25T22:24:20+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "42fbf6842bf85315a898fb0f885443a4",
-      "title": "مگس نمیتونه تحمل کنه!"
-    },
     {
       "id": "dc4f4591a99c4623b9f83b13906085e2",
       "time": "2026-12-25T22:39:29+00:00",
@@ -1227,6 +1219,18 @@
       "title": "مگس نمیتونه تحمل کنه!",
       "stage": "runflare_download",
       "percent": 63,
+      "attempt": 1,
+      "retry_from": "caption_preflight"
+    },
+    {
+      "id": "progress:42fbf6842bf85315a898fb0f885443a4:1:runflare_download:74",
+      "time": "2026-12-26T22:14:45+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 74%",
+      "job_id": "42fbf6842bf85315a898fb0f885443a4",
+      "title": "مگس نمیتونه تحمل کنه!",
+      "stage": "runflare_download",
+      "percent": 74,
       "attempt": 1,
       "retry_from": "caption_preflight"
     }
@@ -4134,18 +4138,18 @@
       "job_id": "42fbf6842bf85315a898fb0f885443a4",
       "title": "مگس نمیتونه تحمل کنه!",
       "stage": "runflare_download",
-      "percent": 63,
-      "message": "دریافت فایل آماده از GitHub: 63%",
+      "percent": 74,
+      "message": "دریافت فایل آماده از GitHub: 74%",
       "attempt": 1,
       "retry_from": "caption_preflight",
       "stages": {
         "runflare_download": {
-          "percent": 63,
-          "message": "دریافت فایل آماده از GitHub: 63%",
-          "updated_at": "2026-12-26T22:14:39+00:00"
+          "percent": 74,
+          "message": "دریافت فایل آماده از GitHub: 74%",
+          "updated_at": "2026-12-26T22:14:45+00:00"
         }
       },
-      "updated_at": "2026-12-26T22:14:39+00:00"
+      "updated_at": "2026-12-26T22:14:45+00:00"
     }
   }
 }
