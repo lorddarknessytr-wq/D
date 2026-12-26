@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T22:22:03+00:00",
+  "updated_at": "2026-12-26T22:22:13+00:00",
   "events": [
-    {
-      "id": "0e560991b39a4f5bb0e4ba9d6846597c",
-      "time": "2026-12-26T12:18:55+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "42fbf6842bf85315a898fb0f885443a4",
-      "title": "مگس نمیتونه تحمل کنه!"
-    },
     {
       "id": "bc60ce75a830468a8410b29de553c0ba",
       "time": "2026-12-26T12:21:13+00:00",
@@ -1501,6 +1493,18 @@
       "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "caption_preflight"
+    },
+    {
+      "id": "progress:61a3ec9528b75ba5874e4d06cf96dbc3:1:rubino_upload:0",
+      "time": "2026-12-26T22:22:13+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
+      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "caption_preflight"
     }
@@ -4407,9 +4411,9 @@
     "61a3ec9528b75ba5874e4d06cf96dbc3": {
       "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
       "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "caption_preflight",
       "stages": {
@@ -4422,9 +4426,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-26T22:22:03+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-26T22:22:13+00:00"
         }
       },
-      "updated_at": "2026-12-26T22:22:03+00:00"
+      "updated_at": "2026-12-26T22:22:13+00:00"
     }
   }
 }
