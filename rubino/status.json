@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T22:21:44+00:00",
+  "updated_at": "2026-12-26T22:21:57+00:00",
   "events": [
-    {
-      "id": "b4a71179e4c34daf8c3ce561022f1837",
-      "time": "2026-12-26T12:03:38+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "42fbf6842bf85315a898fb0f885443a4",
-      "title": "مگس نمیتونه تحمل کنه!"
-    },
     {
       "id": "bb0da4b6ed2443589ee73b4cd55be237",
       "time": "2026-12-26T12:05:57+00:00",
@@ -1493,6 +1485,18 @@
       "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
       "stage": "rubino_preflight",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "caption_preflight"
+    },
+    {
+      "id": "progress:61a3ec9528b75ba5874e4d06cf96dbc3:1:rubino_preflight:40",
+      "time": "2026-12-26T22:21:57+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
+      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
+      "stage": "rubino_preflight",
+      "percent": 40,
       "attempt": 1,
       "retry_from": "caption_preflight"
     }
@@ -4400,8 +4404,8 @@
       "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
       "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "caption_preflight",
       "stages": {
@@ -4411,12 +4415,12 @@
           "updated_at": "2026-12-26T22:21:33+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-26T22:21:44+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-26T22:21:57+00:00"
         }
       },
-      "updated_at": "2026-12-26T22:21:44+00:00"
+      "updated_at": "2026-12-26T22:21:57+00:00"
     }
   }
 }
