@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T10:31:51+00:00",
+  "updated_at": "2026-12-26T10:33:48+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8096,6 +8096,20 @@
       "caption_preflight_attempts": 390,
       "retry_after": 1798282011,
       "updated_at": "2026-12-26T10:31:51+00:00",
+      "error": "خواندن کپشن‌های صفحه روبینو برای بررسی تکراری‌بودن ناموفق بود؛ دانلود و انتشار شروع نشد."
+    },
+    "61a3ec9528b75ba5874e4d06cf96dbc3": {
+      "status": "queued",
+      "created_at": "2026-12-26T10:33:48+00:00",
+      "event_key": "61a3ec9528b75ba5874e4d06cf96dbc3",
+      "account_id": "cc200492f7",
+      "youtube_id": "Su-0hOtTFl0",
+      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
+      "youtube_url": "https://www.youtube.com/watch?v=Su-0hOtTFl0",
+      "retry_stage": "caption_preflight",
+      "caption_preflight_attempts": 1,
+      "retry_after": 1798281288,
+      "updated_at": "2026-12-26T10:33:48+00:00",
       "error": "خواندن کپشن‌های صفحه روبینو برای بررسی تکراری‌بودن ناموفق بود؛ دانلود و انتشار شروع نشد."
     }
   },
