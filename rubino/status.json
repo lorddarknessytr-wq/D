@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T22:23:33+00:00",
+  "updated_at": "2026-12-26T22:23:39+00:00",
   "events": [
-    {
-      "id": "d7ecdac26714408d878c9c7409944ad3",
-      "time": "2026-12-26T13:07:12+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @barbariio_yt ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
-      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts"
-    },
     {
       "id": "8bd5fa9ff6cc461eaf7f1fbdf2ce0b53",
       "time": "2026-12-26T13:20:14+00:00",
@@ -1546,6 +1538,17 @@
       "verified_item_id": "6b303e313665701b35c7ede0",
       "verification_method": "profile_feed",
       "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3"
+    },
+    {
+      "id": "quota-paused-page:barbariio_yt-1798323802",
+      "time": "2026-12-26T22:23:39+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @barbariio_yt: سقف 1/1 انتشار موفق در 2 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-27 00:23 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@barbariio_yt",
+      "page_key": "page:barbariio_yt",
+      "pause_until": 1798331002,
+      "window_seconds": 7200,
+      "window_limit": 1
     }
   ],
   "progress": {
