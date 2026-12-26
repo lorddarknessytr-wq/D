@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T22:23:28+00:00",
+  "updated_at": "2026-12-26T22:23:33+00:00",
   "events": [
-    {
-      "id": "88352583171f4e459976501bed32b4d6",
-      "time": "2026-12-26T13:04:53+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "42fbf6842bf85315a898fb0f885443a4",
-      "title": "مگس نمیتونه تحمل کنه!"
-    },
     {
       "id": "d7ecdac26714408d878c9c7409944ad3",
       "time": "2026-12-26T13:07:12+00:00",
@@ -1527,6 +1519,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "2e8708b74a7c5e0aacb8f91335505561",
+      "time": "2026-12-26T22:23:33+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b303e313665701b35c7ede0 قطعی شد. سهم این صفحه: 1/1 در 2 ساعت؛ باقی‌مانده: 0.",
+      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
+      "rubino": "@barbariio_yt",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/Su-0hOtTFl0.mp4",
+      "rubino_url": "https://rubika.ir/post/wbIPAIEcMu",
+      "date": "2026-12-26T22:23:17+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=Su-0hOtTFl0",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b303e313665701b35c7ede0",
+      "youtube_id": "Su-0hOtTFl0",
+      "account_id": "cc200492f7",
+      "page_key": "page:barbariio_yt",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1798331002,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b303e313665701b35c7ede0",
+      "verification_method": "profile_feed",
+      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3"
     }
   ],
   "progress": {
