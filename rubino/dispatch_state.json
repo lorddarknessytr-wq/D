@@ -1143,10 +1143,18 @@
       "last_video_timestamp": 1798156800,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1798281057,
+      "last_successful_scan": 1798281066,
       "startup_scan_boot_id": "c847ee344f1c47c0a95108bb7a784d44",
       "seed_recovery_version": 3,
       "recent_videos": [
+        {
+          "id": "Su-0hOtTFl0",
+          "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀#shorts",
+          "upload_date": "",
+          "timestamp": null,
+          "url": "https://www.youtube.com/watch?v=Su-0hOtTFl0",
+          "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3"
+        },
         {
           "id": "mZAz2-PNkew",
           "title": "من راجب ماینکرفت حرف نمیزنم💔#shorts",
@@ -1232,5 +1240,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-26T10:31:05+00:00"
+  "updated_at": "2026-12-26T10:31:06+00:00"
 }
