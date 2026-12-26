@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T17:26:39+00:00",
+  "updated_at": "2026-12-26T17:39:45+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8093,9 +8093,9 @@
       "title": "مگس نمیتونه تحمل کنه!",
       "youtube_url": "https://www.youtube.com/watch?v=Hjsu4frM1M0",
       "retry_stage": "caption_preflight",
-      "caption_preflight_attempts": 417,
-      "retry_after": 1798306780,
-      "updated_at": "2026-12-26T17:24:40+00:00",
+      "caption_preflight_attempts": 418,
+      "retry_after": 1798307685,
+      "updated_at": "2026-12-26T17:39:45+00:00",
       "error": "خواندن کپشن‌های صفحه روبینو برای بررسی تکراری‌بودن ناموفق بود؛ دانلود و انتشار شروع نشد."
     },
     "61a3ec9528b75ba5874e4d06cf96dbc3": {
