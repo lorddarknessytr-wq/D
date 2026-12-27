@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T13:45:14+00:00",
+  "updated_at": "2026-12-27T14:34:57+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1798345405",
-      "time": "2026-12-27T04:23:42+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-27 07:23 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1798356205,
-      "window_seconds": 10800,
-      "window_limit": 1
-    },
     {
       "id": "c1aa500287394a959fba3a8146bdbcc1",
       "time": "2026-12-27T04:24:40+00:00",
@@ -1851,46 +1840,21 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 10800
+    },
+    {
+      "id": "progress:1bb79b62bdbf5d089a74361b7e58a8c3:1:runflare_download:0",
+      "time": "2026-12-27T14:34:57+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
+      "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "73b563857f62591db4796c6e7d9252cb": {
-      "job_id": "73b563857f62591db4796c6e7d9252cb",
-      "title": "مگس باهوش شد!",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 100,
-          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-          "updated_at": "2026-12-18T08:47:47+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-18T08:48:14+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-18T08:48:40+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-18T08:49:05+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-18T08:49:18+00:00"
-        }
-      },
-      "updated_at": "2026-12-18T08:49:18+00:00"
-    },
     "f96896611e315931b59cb5c905c1685b": {
       "job_id": "f96896611e315931b59cb5c905c1685b",
       "title": "دارک و مگس و تاپ زندانی شدن!",
@@ -4788,6 +4752,23 @@
         }
       },
       "updated_at": "2026-12-27T13:43:07+00:00"
+    },
+    "1bb79b62bdbf5d089a74361b7e58a8c3": {
+      "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
+      "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-27T14:34:57+00:00"
+        }
+      },
+      "updated_at": "2026-12-27T14:34:57+00:00"
     }
   }
 }
