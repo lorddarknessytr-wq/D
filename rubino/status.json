@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T07:27:22+00:00",
+  "updated_at": "2026-12-27T10:26:45+00:00",
   "events": [
-    {
-      "id": "progress:42fbf6842bf85315a898fb0f885443a4:1:rubino_verify:100",
-      "time": "2026-12-26T22:16:27+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "42fbf6842bf85315a898fb0f885443a4",
-      "title": "مگس نمیتونه تحمل کنه!",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "caption_preflight"
-    },
     {
       "id": "progress:42fbf6842bf85315a898fb0f885443a4:1:complete:100",
       "time": "2026-12-26T22:16:43+00:00",
@@ -1860,6 +1848,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 10800
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1798367203",
+      "time": "2026-12-27T10:26:45+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
