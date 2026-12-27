@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T14:58:05+00:00",
+  "updated_at": "2026-12-27T14:59:45+00:00",
   "events": [
-    {
-      "id": "progress:9ce213b0f994558aa53b049b978ae5ed:1:runflare_download:100",
-      "time": "2026-12-27T10:28:31+00:00",
-      "type": "progress",
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-      "job_id": "9ce213b0f994558aa53b049b978ae5ed",
-      "title": "دارک نباید میفهمید سگش چطوری مرده!",
-      "stage": "runflare_download",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9ce213b0f994558aa53b049b978ae5ed:1:rubino_preflight:0",
       "time": "2026-12-27T10:28:42+00:00",
@@ -1858,6 +1846,19 @@
       "pause_until": 1798390631,
       "window_seconds": 7200,
       "window_limit": 1
+    },
+    {
+      "id": "f92f508de516447da21a9d1e4a84adfd",
+      "time": "2026-12-27T14:59:45+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @barbariio_yt: 1/1 انتشار موفق در 2 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-27 16:57 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@barbariio_yt",
+      "page_key": "page:barbariio_yt",
+      "pause_until": 1798390631,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 7200
     }
   ],
   "progress": {
