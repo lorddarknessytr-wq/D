@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T19:51:30+00:00",
+  "updated_at": "2026-12-27T19:51:45+00:00",
   "events": [
-    {
-      "id": "progress:1bb79b62bdbf5d089a74361b7e58a8c3:1:runflare_download:49",
-      "time": "2026-12-27T14:44:45+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 49%",
-      "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
-      "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 49,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:1bb79b62bdbf5d089a74361b7e58a8c3:1:runflare_download:52",
       "time": "2026-12-27T14:45:18+00:00",
@@ -1831,6 +1819,18 @@
       "title": "من راجب ماینکرفت حرف نمیزنم💔 #shorts",
       "stage": "rubino_upload",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:23edc94d1fe85d2d8cc4a7c8e17e497d:1:rubino_verify:0",
+      "time": "2026-12-27T19:51:45+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "23edc94d1fe85d2d8cc4a7c8e17e497d",
+      "title": "من راجب ماینکرفت حرف نمیزنم💔 #shorts",
+      "stage": "rubino_verify",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4737,9 +4737,9 @@
     "23edc94d1fe85d2d8cc4a7c8e17e497d": {
       "job_id": "23edc94d1fe85d2d8cc4a7c8e17e497d",
       "title": "من راجب ماینکرفت حرف نمیزنم💔 #shorts",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4757,9 +4757,14 @@
           "percent": 100,
           "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
           "updated_at": "2026-12-27T19:51:30+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-27T19:51:45+00:00"
         }
       },
-      "updated_at": "2026-12-27T19:51:30+00:00"
+      "updated_at": "2026-12-27T19:51:45+00:00"
     }
   }
 }
