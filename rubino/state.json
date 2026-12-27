@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T14:34:32+00:00",
+  "updated_at": "2026-12-27T14:52:54+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8670,7 +8670,14 @@
       "final_caption": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
       "updated_at": "2026-12-27T14:34:32+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/Wr-n1T4pmmU.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/Wr-n1T4pmmU.mp4",
+      "sha256": "e87a7a34c587d9936aefc583173cc09e20ac0ade9faa35fbd415e6e15ef71e57",
+      "size_bytes": 31984152,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
