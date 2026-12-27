@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T16:52:42+00:00",
+  "updated_at": "2026-12-27T16:52:57+00:00",
   "events": [
-    {
-      "id": "progress:6d7e9092a70552e6875efa8c045a6307:1:runflare_download:11",
-      "time": "2026-12-27T12:28:33+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 11%",
-      "job_id": "6d7e9092a70552e6875efa8c045a6307",
-      "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
-      "stage": "runflare_download",
-      "percent": 11,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:6d7e9092a70552e6875efa8c045a6307:1:runflare_download:13",
       "time": "2026-12-27T12:28:38+00:00",
@@ -1855,6 +1843,17 @@
       "verified_item_id": "6b314196eb24c84d33b52955",
       "verification_method": "profile_feed",
       "job_id": "5998365f03d85d948f6e4bed1aaecd3a"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1798390322",
+      "time": "2026-12-27T16:52:57+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-27 19:52 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798401122,
+      "window_seconds": 10800,
+      "window_limit": 1
     }
   ],
   "progress": {
