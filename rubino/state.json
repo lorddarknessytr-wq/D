@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T19:51:58+00:00",
+  "updated_at": "2026-12-27T19:52:33+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8872,7 +8872,7 @@
       "counted_upload_page_key": "page:barbariio_yt"
     },
     "23edc94d1fe85d2d8cc4a7c8e17e497d": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-27T19:41:50+00:00",
       "event_key": "23edc94d1fe85d2d8cc4a7c8e17e497d",
       "account_id": "cc200492f7",
@@ -8881,7 +8881,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=mZAz2-PNkew",
       "final_caption": "من راجب ماینکرفت حرف نمیزنم💔 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-27T19:50:21+00:00",
+      "updated_at": "2026-12-27T19:52:33+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/mZAz2-PNkew.mp4",
@@ -8930,7 +8930,13 @@
       "reservation_key": "barbariio_yt:mZAz2-PNkew",
       "publish_response_at": "2026-12-27T19:51:05+00:00",
       "verification_last_check_epoch": 1798401118.5111568,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b316c28e9165f70e1bc8571",
+      "rubino_url": "https://rubika.ir/post/KEAouODzKe",
+      "verified_after_response": true,
+      "verified_at": "2026-12-27T19:52:33+00:00",
+      "verified_item_id": "6b316c28e9165f70e1bc8571",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -10793,6 +10799,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/PhBJFvhdYe",
       "verified_at": "2026-12-27T17:39:25+00:00",
+      "page_key": "page:barbariio_yt"
+    },
+    "cc200492f7:mZAz2-PNkew": {
+      "job_id": "23edc94d1fe85d2d8cc4a7c8e17e497d",
+      "verified_item_id": "6b316c28e9165f70e1bc8571",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/KEAouODzKe",
+      "verified_at": "2026-12-27T19:52:33+00:00"
+    },
+    "barbariio_yt:mZAz2-PNkew": {
+      "job_id": "23edc94d1fe85d2d8cc4a7c8e17e497d",
+      "verified_item_id": "6b316c28e9165f70e1bc8571",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/KEAouODzKe",
+      "verified_at": "2026-12-27T19:52:33+00:00",
       "page_key": "page:barbariio_yt"
     }
   },
@@ -12731,8 +12752,12 @@
       "title": "من راجب ماینکرفت حرف نمیزنم💔 #shorts",
       "caption_hash": "2c360ab67ef86ec2f3d05dbd5a887867bb64600af7a5e176ec40bd24f32a117e",
       "sha256": "3fab9c9ec8f5867963d44551fdf29bf73e7c13201530aa2070bb1c9df57ae860",
-      "status": "publishing",
-      "updated_at": "2026-12-27T19:50:21+00:00"
+      "status": "published",
+      "updated_at": "2026-12-27T19:52:33+00:00",
+      "verified_item_id": "6b316c28e9165f70e1bc8571",
+      "rubino_url": "https://rubika.ir/post/KEAouODzKe",
+      "publish_mode": "post",
+      "verified_at": "2026-12-27T19:52:33+00:00"
     }
   },
   "applied_recovery_actions": [
