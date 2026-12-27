@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T07:24:02+00:00",
+  "updated_at": "2026-12-27T07:24:08+00:00",
   "events": [
-    {
-      "id": "89033bdb87ba4309b266838fc15b1dce",
-      "time": "2026-12-26T21:45:28+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @barbariio_yt ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
-      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts"
-    },
     {
       "id": "a625e60f2da545b5b402d931044b8ded",
       "time": "2026-12-26T21:58:49+00:00",
@@ -1831,6 +1823,18 @@
       "title": "تبر چوبی vs دارک",
       "stage": "runflare_download",
       "percent": 10,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:8ff83757f1be5faf82b85739d184ec09:1:runflare_download:21",
+      "time": "2026-12-27T07:24:08+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 21%",
+      "job_id": "8ff83757f1be5faf82b85739d184ec09",
+      "title": "تبر چوبی vs دارک",
+      "stage": "runflare_download",
+      "percent": 21,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4738,18 +4742,18 @@
       "job_id": "8ff83757f1be5faf82b85739d184ec09",
       "title": "تبر چوبی vs دارک",
       "stage": "runflare_download",
-      "percent": 10,
-      "message": "دریافت فایل آماده از GitHub: 10%",
+      "percent": 21,
+      "message": "دریافت فایل آماده از GitHub: 21%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 10,
-          "message": "دریافت فایل آماده از GitHub: 10%",
-          "updated_at": "2026-12-27T07:24:02+00:00"
+          "percent": 21,
+          "message": "دریافت فایل آماده از GitHub: 21%",
+          "updated_at": "2026-12-27T07:24:08+00:00"
         }
       },
-      "updated_at": "2026-12-27T07:24:02+00:00"
+      "updated_at": "2026-12-27T07:24:08+00:00"
     }
   }
 }
