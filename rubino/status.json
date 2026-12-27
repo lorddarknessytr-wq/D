@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T12:34:24+00:00",
+  "updated_at": "2026-12-27T12:34:30+00:00",
   "events": [
-    {
-      "id": "progress:16acdf31c2f151b6977251af49b6baf7:1:complete:100",
-      "time": "2026-12-27T01:20:21+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "16acdf31c2f151b6977251af49b6baf7",
-      "title": "مگس میخواد آبش سفید باشه 🥀",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "cca5810b630354eea092527841dd0365",
       "time": "2026-12-27T01:20:25+00:00",
@@ -1864,6 +1852,17 @@
       "verified_item_id": "6b31059a3665701b35f53d42",
       "verification_method": "profile_feed",
       "job_id": "6d7e9092a70552e6875efa8c045a6307"
+    },
+    {
+      "id": "quota-paused-page:barbariio_yt-1798374852",
+      "time": "2026-12-27T12:34:29+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @barbariio_yt: سقف 1/1 انتشار موفق در 2 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-27 14:34 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@barbariio_yt",
+      "page_key": "page:barbariio_yt",
+      "pause_until": 1798382052,
+      "window_seconds": 7200,
+      "window_limit": 1
     }
   ],
   "progress": {
