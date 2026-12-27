@@ -11,7 +11,7 @@
       "seed_upload_timestamp_video_id": "HI5sw_MYh1o",
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1798375901,
+      "last_successful_scan": 1798375902,
       "startup_scan_boot_id": "056d8e8d43d3452ea880cd8cc0cdb942",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1135,15 +1135,28 @@
     "cc200492f7:UC5Mh7pyEugsGMEXvtz2cMCw": {
       "last_video_id": "Wr-n1T4pmmU",
       "seed_video_id": "GX77Pgq3YPI",
-      "last_scan": 1798375896,
+      "last_scan": 1798376203,
       "warned_seed_missing": false,
-      "pending_videos": [],
+      "pending_videos": [
+        {
+          "id": "_k91nDvDS4A",
+          "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌#shorts",
+          "upload_date": "",
+          "timestamp": null
+        },
+        {
+          "id": "mZAz2-PNkew",
+          "title": "من راجب ماینکرفت حرف نمیزنم💔#shorts",
+          "upload_date": "",
+          "timestamp": null
+        }
+      ],
       "seed_upload_timestamp": 1797335101,
       "seed_upload_timestamp_video_id": "GX77Pgq3YPI",
       "last_video_timestamp": 1798329600,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1798375901,
+      "last_successful_scan": 1798376203,
       "startup_scan_boot_id": "056d8e8d43d3452ea880cd8cc0cdb942",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1248,5 +1261,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-27T12:51:41+00:00"
+  "updated_at": "2026-12-27T12:56:43+00:00"
 }
