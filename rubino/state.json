@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T16:43:46+00:00",
+  "updated_at": "2026-12-27T16:44:07+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8728,6 +8728,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:barbariio_yt"
+    },
+    "5998365f03d85d948f6e4bed1aaecd3a": {
+      "status": "downloading",
+      "created_at": "2026-12-27T16:44:05+00:00",
+      "event_key": "5998365f03d85d948f6e4bed1aaecd3a",
+      "account_id": "de74cf61db",
+      "youtube_id": "o8uiP2t1lmM",
+      "title": "هیچوقت این کارو باهاش نکن 😭🥀",
+      "youtube_url": "https://www.youtube.com/watch?v=o8uiP2t1lmM",
+      "final_caption": "هیچوقت این کارو باهاش نکن 😭🥀\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-27T16:44:07+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
