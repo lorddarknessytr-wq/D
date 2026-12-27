@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T17:31:34+00:00",
+  "updated_at": "2026-12-27T17:32:20+00:00",
   "events": [
-    {
-      "id": "progress:d75a85940562512dadba6e3fedf72a30:1:runflare_download:8",
-      "time": "2026-12-27T13:32:29+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 8%",
-      "job_id": "d75a85940562512dadba6e3fedf72a30",
-      "title": "مگس باز ایده جدید داد!",
-      "stage": "runflare_download",
-      "percent": 8,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:d75a85940562512dadba6e3fedf72a30:1:runflare_download:17",
       "time": "2026-12-27T13:33:24+00:00",
@@ -1835,6 +1823,18 @@
       "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
       "percent": 88,
+      "attempt": 2,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:46985b95687e55beb2475a01b6a972ae:2:runflare_download:89",
+      "time": "2026-12-27T17:32:20+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 89%",
+      "job_id": "46985b95687e55beb2475a01b6a972ae",
+      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
+      "stage": "runflare_download",
+      "percent": 89,
       "attempt": 2,
       "retry_from": "runflare_download"
     }
@@ -4742,18 +4742,18 @@
       "job_id": "46985b95687e55beb2475a01b6a972ae",
       "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
-      "percent": 88,
-      "message": "دریافت فایل آماده از GitHub: 88%",
+      "percent": 89,
+      "message": "دریافت فایل آماده از GitHub: 89%",
       "attempt": 2,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 88,
-          "message": "دریافت فایل آماده از GitHub: 88%",
-          "updated_at": "2026-12-27T17:31:33+00:00"
+          "percent": 89,
+          "message": "دریافت فایل آماده از GitHub: 89%",
+          "updated_at": "2026-12-27T17:32:20+00:00"
         }
       },
-      "updated_at": "2026-12-27T17:31:33+00:00"
+      "updated_at": "2026-12-27T17:32:20+00:00"
     }
   }
 }
