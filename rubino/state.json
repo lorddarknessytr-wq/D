@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T07:23:48+00:00",
+  "updated_at": "2026-12-27T07:25:02+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8381,7 +8381,14 @@
       "final_caption": "تبر چوبی vs دارک\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-27T07:23:48+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/4eXEKB4z_AU.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/4eXEKB4z_AU.mp4",
+      "sha256": "87b184786a67d73268b55ee34afde5ee8f2b80d3673eea46a522979b82db4f33",
+      "size_bytes": 9839214,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
