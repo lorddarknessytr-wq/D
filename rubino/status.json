@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T07:26:35+00:00",
+  "updated_at": "2026-12-27T07:26:40+00:00",
   "events": [
-    {
-      "id": "progress:42fbf6842bf85315a898fb0f885443a4:1:rubino_upload:100",
-      "time": "2026-12-26T22:16:02+00:00",
-      "type": "progress",
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-      "job_id": "42fbf6842bf85315a898fb0f885443a4",
-      "title": "مگس نمیتونه تحمل کنه!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "caption_preflight"
-    },
     {
       "id": "progress:42fbf6842bf85315a898fb0f885443a4:1:rubino_verify:0",
       "time": "2026-12-26T22:16:07+00:00",
@@ -1845,6 +1833,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "61c38f27d4b15073a7814f34e5efc8e5",
+      "time": "2026-12-27T07:26:40+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b30bd7b9b1db050c633b2c4 قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
+      "title": "تبر چوبی vs دارک",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/4eXEKB4z_AU.mp4",
+      "rubino_url": "https://rubika.ir/post/PoYwajmWQc",
+      "date": "2026-12-27T07:26:24+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=4eXEKB4z_AU",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b30bd7b9b1db050c633b2c4",
+      "youtube_id": "4eXEKB4z_AU",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1798367189,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b30bd7b9b1db050c633b2c4",
+      "verification_method": "profile_feed",
+      "job_id": "8ff83757f1be5faf82b85739d184ec09"
     }
   ],
   "progress": {
