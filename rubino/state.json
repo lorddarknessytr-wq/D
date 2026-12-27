@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T10:30:02+00:00",
+  "updated_at": "2026-12-27T10:30:12+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8458,7 +8458,6 @@
       "sha256": "efd814bd0275cda5d522af53b8fc2703e03ec6492532cd08cbf4adf2d15f7c29",
       "size_bytes": 15445794,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "دارک نباید میفهمید سگش چطوری مرده!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -8505,7 +8504,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-27T10:30:02+00:00",
       "verified_item_id": "6b30e891d904d18b9e0382b2",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "faf2adddb4355604b24e7215aa8bafe3",
+      "completion_notified": false
     }
   },
   "channels": {},
