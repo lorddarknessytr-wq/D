@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "barbariio",
-  "updated_at": "2026-12-27T12:27:13+00:00",
+  "updated_at": "2026-12-27T12:53:14+00:00",
   "videos": [
     {
       "youtube_id": "a_ubfDu-kEg",
@@ -338,6 +338,32 @@
       "size_bytes": 53791411,
       "sha256": "116002a0aba748a3642c46fb72e08a0a4d872df941c0dbc0a3d986d86f392e09",
       "job_id": "6d7e9092a70552e6875efa8c045a6307"
+    },
+    {
+      "youtube_id": "Wr-n1T4pmmU",
+      "file": "downloads/rubino/barbariio/Wr-n1T4pmmU.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/Wr-n1T4pmmU.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/Wr-n1T4pmmU.mp4",
+      "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
+      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-27T12:53:14+00:00",
+      "upload_date": "20261227",
+      "upload_timestamp": 1798375869,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=Wr-n1T4pmmU",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 51,
+      "youtube_channel_title": "Barbari",
+      "channel_handle": "@Barbariio",
+      "size_bytes": 31984152,
+      "sha256": "e87a7a34c587d9936aefc583173cc09e20ac0ade9faa35fbd415e6e15ef71e57",
+      "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3"
     }
   ]
 }
