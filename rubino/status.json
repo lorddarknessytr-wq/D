@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T12:28:59+00:00",
+  "updated_at": "2026-12-27T12:29:04+00:00",
   "events": [
-    {
-      "id": "progress:61a3ec9528b75ba5874e4d06cf96dbc3:1:runflare_download:83",
-      "time": "2026-12-26T22:20:53+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 83%",
-      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
-      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
-      "stage": "runflare_download",
-      "percent": 83,
-      "attempt": 1,
-      "retry_from": "caption_preflight"
-    },
     {
       "id": "progress:61a3ec9528b75ba5874e4d06cf96dbc3:1:runflare_download:86",
       "time": "2026-12-26T22:20:58+00:00",
@@ -1855,6 +1843,18 @@
       "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
       "stage": "runflare_download",
       "percent": 21,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:6d7e9092a70552e6875efa8c045a6307:1:runflare_download:23",
+      "time": "2026-12-27T12:29:04+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 23%",
+      "job_id": "6d7e9092a70552e6875efa8c045a6307",
+      "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
+      "stage": "runflare_download",
+      "percent": 23,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4762,18 +4762,18 @@
       "job_id": "6d7e9092a70552e6875efa8c045a6307",
       "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
       "stage": "runflare_download",
-      "percent": 21,
-      "message": "دریافت فایل آماده از GitHub: 21%",
+      "percent": 23,
+      "message": "دریافت فایل آماده از GitHub: 23%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 21,
-          "message": "دریافت فایل آماده از GitHub: 21%",
-          "updated_at": "2026-12-27T12:28:59+00:00"
+          "percent": 23,
+          "message": "دریافت فایل آماده از GitHub: 23%",
+          "updated_at": "2026-12-27T12:29:04+00:00"
         }
       },
-      "updated_at": "2026-12-27T12:28:59+00:00"
+      "updated_at": "2026-12-27T12:29:04+00:00"
     }
   }
 }
