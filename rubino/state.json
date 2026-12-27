@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T16:50:19+00:00",
+  "updated_at": "2026-12-27T16:50:54+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8730,7 +8730,7 @@
       "counted_upload_page_key": "page:barbariio_yt"
     },
     "5998365f03d85d948f6e4bed1aaecd3a": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-27T16:44:05+00:00",
       "event_key": "5998365f03d85d948f6e4bed1aaecd3a",
       "account_id": "de74cf61db",
@@ -8739,7 +8739,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=o8uiP2t1lmM",
       "final_caption": "هیچوقت این کارو باهاش نکن 😭🥀\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-27T16:48:46+00:00",
+      "updated_at": "2026-12-27T16:50:54+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/o8uiP2t1lmM.mp4",
@@ -8788,7 +8788,13 @@
       "reservation_key": "topplayer_asli:o8uiP2t1lmM",
       "publish_response_at": "2026-12-27T16:49:27+00:00",
       "verification_last_check_epoch": 1798390219.1708326,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b314196eb24c84d33b52955",
+      "rubino_url": "https://rubika.ir/post/GkimgxmIcy",
+      "verified_after_response": true,
+      "verified_at": "2026-12-27T16:50:54+00:00",
+      "verified_item_id": "6b314196eb24c84d33b52955",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -10622,6 +10628,21 @@
       "rubino_url": "https://rubika.ir/post/RxRTdGBhXG",
       "verified_at": "2026-12-27T14:56:18+00:00",
       "page_key": "page:barbariio_yt"
+    },
+    "de74cf61db:o8uiP2t1lmM": {
+      "job_id": "5998365f03d85d948f6e4bed1aaecd3a",
+      "verified_item_id": "6b314196eb24c84d33b52955",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/GkimgxmIcy",
+      "verified_at": "2026-12-27T16:50:54+00:00"
+    },
+    "topplayer_asli:o8uiP2t1lmM": {
+      "job_id": "5998365f03d85d948f6e4bed1aaecd3a",
+      "verified_item_id": "6b314196eb24c84d33b52955",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/GkimgxmIcy",
+      "verified_at": "2026-12-27T16:50:54+00:00",
+      "page_key": "page:topplayer_asli"
     }
   },
   "caption_duplicates": {},
@@ -12529,8 +12550,12 @@
       "title": "هیچوقت این کارو باهاش نکن 😭🥀",
       "caption_hash": "5e56145b1f84a0003124289bdf5033c388b48cde5f22ff0a9e4be9cae3fa2f9c",
       "sha256": "dcdca5458ea3546c9ca9f6a0cb2a4e06e9fcdcf84f64075be2afd33497963507",
-      "status": "publishing",
-      "updated_at": "2026-12-27T16:48:46+00:00"
+      "status": "published",
+      "updated_at": "2026-12-27T16:50:54+00:00",
+      "verified_item_id": "6b314196eb24c84d33b52955",
+      "rubino_url": "https://rubika.ir/post/GkimgxmIcy",
+      "publish_mode": "post",
+      "verified_at": "2026-12-27T16:50:54+00:00"
     }
   },
   "applied_recovery_actions": [
