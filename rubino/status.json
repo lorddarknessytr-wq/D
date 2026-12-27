@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T04:22:07+00:00",
+  "updated_at": "2026-12-27T04:22:20+00:00",
   "events": [
-    {
-      "id": "94a55e615c314d68848f2b1766133cd8",
-      "time": "2026-12-26T19:58:56+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @barbariio_yt ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
-      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts"
-    },
     {
       "id": "2a225d98f4504475bd29fdf1df13144f",
       "time": "2026-12-26T20:12:25+00:00",
@@ -1764,6 +1756,18 @@
       "title": "قلاده زرد کشته شد! 😭",
       "stage": "rubino_preflight",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:c8427b4ee4cc5285aba417dd4078fd31:1:rubino_preflight:40",
+      "time": "2026-12-27T04:22:20+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "c8427b4ee4cc5285aba417dd4078fd31",
+      "title": "قلاده زرد کشته شد! 😭",
+      "stage": "rubino_preflight",
+      "percent": 40,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4671,8 +4675,8 @@
       "job_id": "c8427b4ee4cc5285aba417dd4078fd31",
       "title": "قلاده زرد کشته شد! 😭",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4682,12 +4686,12 @@
           "updated_at": "2026-12-27T04:21:56+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-27T04:22:07+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-27T04:22:20+00:00"
         }
       },
-      "updated_at": "2026-12-27T04:22:07+00:00"
+      "updated_at": "2026-12-27T04:22:20+00:00"
     }
   }
 }
