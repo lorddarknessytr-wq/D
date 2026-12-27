@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T01:18:39+00:00",
+  "updated_at": "2026-12-27T01:19:15+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8231,7 +8231,7 @@
       "counted_upload_page_key": "page:barbariio_yt"
     },
     "16acdf31c2f151b6977251af49b6baf7": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-27T01:16:47+00:00",
       "event_key": "16acdf31c2f151b6977251af49b6baf7",
       "account_id": "de74cf61db",
@@ -8240,7 +8240,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=__YjWjAA3U0",
       "final_caption": "مگس میخواد آبش سفید باشه 🥀\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-27T01:16:48+00:00",
+      "updated_at": "2026-12-27T01:19:15+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/__YjWjAA3U0.mp4",
@@ -8248,7 +8248,45 @@
       "sha256": "e0936511dbdb1375637e6a7fc6d16bb6189e931aa1a6479f9ebf67c1ea97ad86",
       "size_bytes": 17188832,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "مگس میخواد آبش سفید باشه 🥀\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b27ed7f1f9d36818b6b7e98",
+        "6b27fc6fe4aa8a2a9d6b82fd",
+        "6b280bc2e4aa8a2a9d6b830c",
+        "6b281a98facb5c78ec6b7df4",
+        "6b28298b1f9d36818b6b7ea5",
+        "6b283875e4aa8a2a9d6b831d",
+        "6b28473645fc5c59f26b7eb1",
+        "6b285645e4aa8a2a9d6b8336",
+        "6b2890f7544a892edf6b80cf",
+        "6b28a0121f9d36818b6b7eb7",
+        "6b28afb5544a892edf6b80de",
+        "6b28bebdfacb5c78ec6b7e07",
+        "6b28cda5544a892edf6b80fb",
+        "6b28dc601f9d36818b6b7ef3",
+        "6b28eb438cd791f6976b7d8e",
+        "6b28fa00544a892edf6b81db",
+        "6b290c60e4aa8a2a9d6b85d1",
+        "6b29378ae4aa8a2a9d6b8703",
+        "6b29628be4aa8a2a9d6b871e",
+        "6b298e8ce4aa8a2a9d6b872e",
+        "6b29b999e4aa8a2a9d6b873b",
+        "6b29e4a31f9d36818b6b7fd0",
+        "6b2a0f85e4aa8a2a9d6b874a",
+        "6b303c9bd28324b97fef07b2"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-27T01:19:15+00:00",
+      "publish_started_epoch": 1798334355.115617,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-27T01:19:15+00:00",
+      "reservation_key": "topplayer_asli:__YjWjAA3U0"
     }
   },
   "channels": {},
@@ -11770,6 +11808,17 @@
       "rubino_url": "https://rubika.ir/post/wbIPAIEcMu",
       "publish_mode": "post",
       "verified_at": "2026-12-26T22:23:07+00:00"
+    },
+    "topplayer_asli:__YjWjAA3U0": {
+      "job_id": "16acdf31c2f151b6977251af49b6baf7",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "__YjWjAA3U0",
+      "title": "مگس میخواد آبش سفید باشه 🥀",
+      "caption_hash": "fffc446d455a8799d61acb31afb2d09c55afbf165f8b9b1048d08ecbffd810ad",
+      "sha256": "e0936511dbdb1375637e6a7fc6d16bb6189e931aa1a6479f9ebf67c1ea97ad86",
+      "status": "publishing",
+      "updated_at": "2026-12-27T01:19:15+00:00"
     }
   },
   "applied_recovery_actions": [
