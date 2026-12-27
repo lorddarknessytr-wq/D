@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T17:36:13+00:00",
+  "updated_at": "2026-12-27T17:36:37+00:00",
   "events": [
-    {
-      "id": "progress:d75a85940562512dadba6e3fedf72a30:1:runflare_download:87",
-      "time": "2026-12-27T13:37:33+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 87%",
-      "job_id": "d75a85940562512dadba6e3fedf72a30",
-      "title": "مگس باز ایده جدید داد!",
-      "stage": "runflare_download",
-      "percent": 87,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:d75a85940562512dadba6e3fedf72a30:1:runflare_download:96",
       "time": "2026-12-27T13:37:48+00:00",
@@ -1835,6 +1823,18 @@
       "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
       "stage": "rubino_preflight",
       "percent": 0,
+      "attempt": 2,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:46985b95687e55beb2475a01b6a972ae:2:rubino_preflight:40",
+      "time": "2026-12-27T17:36:37+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "46985b95687e55beb2475a01b6a972ae",
+      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
+      "stage": "rubino_preflight",
+      "percent": 40,
       "attempt": 2,
       "retry_from": "runflare_download"
     }
@@ -4742,8 +4742,8 @@
       "job_id": "46985b95687e55beb2475a01b6a972ae",
       "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 2,
       "retry_from": "runflare_download",
       "stages": {
@@ -4753,12 +4753,12 @@
           "updated_at": "2026-12-27T17:35:38+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-27T17:36:13+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-27T17:36:37+00:00"
         }
       },
-      "updated_at": "2026-12-27T17:36:13+00:00"
+      "updated_at": "2026-12-27T17:36:37+00:00"
     }
   }
 }
