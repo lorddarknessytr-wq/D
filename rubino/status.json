@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T16:52:27+00:00",
+  "updated_at": "2026-12-27T16:52:42+00:00",
   "events": [
-    {
-      "id": "progress:6d7e9092a70552e6875efa8c045a6307:1:runflare_download:9",
-      "time": "2026-12-27T12:28:27+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 9%",
-      "job_id": "6d7e9092a70552e6875efa8c045a6307",
-      "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
-      "stage": "runflare_download",
-      "percent": 9,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:6d7e9092a70552e6875efa8c045a6307:1:runflare_download:11",
       "time": "2026-12-27T12:28:33+00:00",
@@ -1840,6 +1828,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "b279dadb39f8586f965b9569c8b19f62",
+      "time": "2026-12-27T16:52:42+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b314196eb24c84d33b52955 قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
+      "title": "هیچوقت این کارو باهاش نکن 😭🥀",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/o8uiP2t1lmM.mp4",
+      "rubino_url": "https://rubika.ir/post/GkimgxmIcy",
+      "date": "2026-12-27T16:51:43+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=o8uiP2t1lmM",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b314196eb24c84d33b52955",
+      "youtube_id": "o8uiP2t1lmM",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1798401122,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b314196eb24c84d33b52955",
+      "verification_method": "profile_feed",
+      "job_id": "5998365f03d85d948f6e4bed1aaecd3a"
     }
   ],
   "progress": {
