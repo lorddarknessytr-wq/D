@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T14:49:40+00:00",
+  "updated_at": "2026-12-27T14:49:58+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1798356389",
-      "time": "2026-12-27T07:26:46+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-27 10:26 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1798367189,
-      "window_seconds": 10800,
-      "window_limit": 1
-    },
     {
       "id": "c275230579bf470a9b8bbb3ab264284f",
       "time": "2026-12-27T07:27:22+00:00",
@@ -1838,6 +1827,18 @@
       "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
       "stage": "runflare_download",
       "percent": 78,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:1bb79b62bdbf5d089a74361b7e58a8c3:1:runflare_download:81",
+      "time": "2026-12-27T14:49:58+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 81%",
+      "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
+      "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 81,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4745,18 +4746,18 @@
       "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
       "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
       "stage": "runflare_download",
-      "percent": 78,
-      "message": "دریافت فایل آماده از GitHub: 78%",
+      "percent": 81,
+      "message": "دریافت فایل آماده از GitHub: 81%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 78,
-          "message": "دریافت فایل آماده از GitHub: 78%",
-          "updated_at": "2026-12-27T14:49:40+00:00"
+          "percent": 81,
+          "message": "دریافت فایل آماده از GitHub: 81%",
+          "updated_at": "2026-12-27T14:49:58+00:00"
         }
       },
-      "updated_at": "2026-12-27T14:49:40+00:00"
+      "updated_at": "2026-12-27T14:49:58+00:00"
     }
   }
 }
