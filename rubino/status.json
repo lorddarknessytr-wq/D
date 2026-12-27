@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T10:30:33+00:00",
+  "updated_at": "2026-12-27T10:31:08+00:00",
   "events": [
-    {
-      "id": "progress:61a3ec9528b75ba5874e4d06cf96dbc3:1:runflare_download:55",
-      "time": "2026-12-26T22:19:40+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 55%",
-      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
-      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
-      "stage": "runflare_download",
-      "percent": 55,
-      "attempt": 1,
-      "retry_from": "caption_preflight"
-    },
     {
       "id": "progress:61a3ec9528b75ba5874e4d06cf96dbc3:1:runflare_download:57",
       "time": "2026-12-26T22:19:45+00:00",
@@ -1856,6 +1844,19 @@
       "pause_until": 1798378217,
       "window_seconds": 10800,
       "window_limit": 1
+    },
+    {
+      "id": "83dfa84141034f20847ea8717151e344",
+      "time": "2026-12-27T10:31:08+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 3 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-27 13:30 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798378217,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 10800
     }
   ],
   "progress": {
