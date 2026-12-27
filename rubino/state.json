@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T07:25:02+00:00",
+  "updated_at": "2026-12-27T07:25:33+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8371,7 +8371,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "8ff83757f1be5faf82b85739d184ec09": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-27T07:23:48+00:00",
       "event_key": "8ff83757f1be5faf82b85739d184ec09",
       "account_id": "de74cf61db",
@@ -8380,7 +8380,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=4eXEKB4z_AU",
       "final_caption": "تبر چوبی vs دارک\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-27T07:23:48+00:00",
+      "updated_at": "2026-12-27T07:25:33+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/4eXEKB4z_AU.mp4",
@@ -8388,7 +8388,45 @@
       "sha256": "87b184786a67d73268b55ee34afde5ee8f2b80d3673eea46a522979b82db4f33",
       "size_bytes": 9839214,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "تبر چوبی vs دارک\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b280bc2e4aa8a2a9d6b830c",
+        "6b281a98facb5c78ec6b7df4",
+        "6b28298b1f9d36818b6b7ea5",
+        "6b283875e4aa8a2a9d6b831d",
+        "6b28473645fc5c59f26b7eb1",
+        "6b285645e4aa8a2a9d6b8336",
+        "6b2890f7544a892edf6b80cf",
+        "6b28a0121f9d36818b6b7eb7",
+        "6b28afb5544a892edf6b80de",
+        "6b28bebdfacb5c78ec6b7e07",
+        "6b28cda5544a892edf6b80fb",
+        "6b28dc601f9d36818b6b7ef3",
+        "6b28eb438cd791f6976b7d8e",
+        "6b28fa00544a892edf6b81db",
+        "6b290c60e4aa8a2a9d6b85d1",
+        "6b29378ae4aa8a2a9d6b8703",
+        "6b29628be4aa8a2a9d6b871e",
+        "6b298e8ce4aa8a2a9d6b872e",
+        "6b29b999e4aa8a2a9d6b873b",
+        "6b29e4a31f9d36818b6b7fd0",
+        "6b2a0f85e4aa8a2a9d6b874a",
+        "6b303c9bd28324b97fef07b2",
+        "6b3067a6c5d40c21a27c39c5",
+        "6b3092943665701b35c9513e"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-27T07:25:33+00:00",
+      "publish_started_epoch": 1798356333.130201,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-27T07:25:33+00:00",
+      "reservation_key": "topplayer_asli:4eXEKB4z_AU"
     }
   },
   "channels": {},
@@ -11970,6 +12008,17 @@
       "rubino_url": "https://rubika.ir/post/HixAjWZhUp",
       "publish_mode": "post",
       "verified_at": "2026-12-27T04:23:10+00:00"
+    },
+    "topplayer_asli:4eXEKB4z_AU": {
+      "job_id": "8ff83757f1be5faf82b85739d184ec09",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "4eXEKB4z_AU",
+      "title": "تبر چوبی vs دارک",
+      "caption_hash": "6c84a9091791fc5db51d2410a19e0e4815005f53ea70837afc5b304c923daab7",
+      "sha256": "87b184786a67d73268b55ee34afde5ee8f2b80d3673eea46a522979b82db4f33",
+      "status": "publishing",
+      "updated_at": "2026-12-27T07:25:33+00:00"
     }
   },
   "applied_recovery_actions": [
