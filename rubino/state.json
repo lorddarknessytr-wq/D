@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T01:16:48+00:00",
+  "updated_at": "2026-12-27T01:18:39+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8241,7 +8241,14 @@
       "final_caption": "مگس میخواد آبش سفید باشه 🥀\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-27T01:16:48+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/__YjWjAA3U0.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/__YjWjAA3U0.mp4",
+      "sha256": "e0936511dbdb1375637e6a7fc6d16bb6189e931aa1a6479f9ebf67c1ea97ad86",
+      "size_bytes": 17188832,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
