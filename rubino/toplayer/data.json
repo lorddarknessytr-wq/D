@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-27T04:24:12+00:00",
+  "updated_at": "2026-12-27T07:27:50+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -2966,6 +2966,32 @@
       "size_bytes": 9839214,
       "sha256": "87b184786a67d73268b55ee34afde5ee8f2b80d3673eea46a522979b82db4f33",
       "job_id": "8ff83757f1be5faf82b85739d184ec09"
+    },
+    {
+      "youtube_id": "cNA-_fj0L0w",
+      "file": "downloads/rubino/toplayer/cNA-_fj0L0w.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/cNA-_fj0L0w.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/cNA-_fj0L0w.mp4",
+      "title": "دارک نباید میفهمید سگش چطوری مرده!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "دارک نباید میفهمید سگش چطوری مرده!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-27T07:27:50+00:00",
+      "upload_date": "20261204",
+      "upload_timestamp": 1796380213,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=cNA-_fj0L0w",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 33,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 15445794,
+      "sha256": "efd814bd0275cda5d522af53b8fc2703e03ec6492532cd08cbf4adf2d15f7c29",
+      "job_id": "9ce213b0f994558aa53b049b978ae5ed"
     }
   ]
 }
