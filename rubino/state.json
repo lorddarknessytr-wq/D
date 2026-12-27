@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T14:55:44+00:00",
+  "updated_at": "2026-12-27T14:56:18+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8660,7 +8660,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "1bb79b62bdbf5d089a74361b7e58a8c3": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-27T14:34:29+00:00",
       "event_key": "1bb79b62bdbf5d089a74361b7e58a8c3",
       "account_id": "cc200492f7",
@@ -8669,7 +8669,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=Wr-n1T4pmmU",
       "final_caption": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-27T14:54:08+00:00",
+      "updated_at": "2026-12-27T14:56:18+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/Wr-n1T4pmmU.mp4",
@@ -8718,7 +8718,13 @@
       "reservation_key": "barbariio_yt:Wr-n1T4pmmU",
       "publish_response_at": "2026-12-27T14:54:53+00:00",
       "verification_last_check_epoch": 1798383344.7884326,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b3126bc00950ba8cca4e67b",
+      "rubino_url": "https://rubika.ir/post/RxRTdGBhXG",
+      "verified_after_response": true,
+      "verified_at": "2026-12-27T14:56:18+00:00",
+      "verified_item_id": "6b3126bc00950ba8cca4e67b",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -10537,6 +10543,21 @@
       "rubino_url": "https://rubika.ir/post/gyPoQIGXqH",
       "verified_at": "2026-12-27T13:41:49+00:00",
       "page_key": "page:topplayer_asli"
+    },
+    "cc200492f7:Wr-n1T4pmmU": {
+      "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
+      "verified_item_id": "6b3126bc00950ba8cca4e67b",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/RxRTdGBhXG",
+      "verified_at": "2026-12-27T14:56:18+00:00"
+    },
+    "barbariio_yt:Wr-n1T4pmmU": {
+      "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
+      "verified_item_id": "6b3126bc00950ba8cca4e67b",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/RxRTdGBhXG",
+      "verified_at": "2026-12-27T14:56:18+00:00",
+      "page_key": "page:barbariio_yt"
     }
   },
   "caption_duplicates": {},
@@ -12429,8 +12450,12 @@
       "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
       "caption_hash": "82676efb44d6d4ed3d13ec57cd23e445b1b3625eb949a8f151605f14de42342f",
       "sha256": "e87a7a34c587d9936aefc583173cc09e20ac0ade9faa35fbd415e6e15ef71e57",
-      "status": "publishing",
-      "updated_at": "2026-12-27T14:54:08+00:00"
+      "status": "published",
+      "updated_at": "2026-12-27T14:56:18+00:00",
+      "verified_item_id": "6b3126bc00950ba8cca4e67b",
+      "rubino_url": "https://rubika.ir/post/RxRTdGBhXG",
+      "publish_mode": "post",
+      "verified_at": "2026-12-27T14:56:18+00:00"
     }
   },
   "applied_recovery_actions": [
