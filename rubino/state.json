@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T20:06:30+00:00",
+  "updated_at": "2026-12-27T20:10:28+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9003,6 +9003,19 @@
       "verification_last_check_epoch": 1798401908.5718126,
       "error": "روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
       "publish_rejected": true
+    },
+    "feb58ccec48f5e8b91f6afda8d328cad": {
+      "status": "downloading",
+      "created_at": "2026-12-27T20:10:26+00:00",
+      "event_key": "feb58ccec48f5e8b91f6afda8d328cad",
+      "account_id": "de74cf61db",
+      "youtube_id": "UDBO-WoHzoA",
+      "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
+      "youtube_url": "https://www.youtube.com/watch?v=UDBO-WoHzoA",
+      "final_caption": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-27T20:10:28+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
