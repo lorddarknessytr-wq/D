@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T10:27:01+00:00",
+  "updated_at": "2026-12-27T10:27:09+00:00",
   "events": [
-    {
-      "id": "3f6ec279c8da5fa69e80bdf366e9d92f",
-      "time": "2026-12-26T22:16:48+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b303c9bd28324b97fef07b2 قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
-      "title": "مگس نمیتونه تحمل کنه!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Hjsu4frM1M0.mp4",
-      "rubino_url": "https://rubika.ir/post/BIHvIoLpWV",
-      "date": "2026-12-26T22:16:32+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=Hjsu4frM1M0",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b303c9bd28324b97fef07b2",
-      "youtube_id": "Hjsu4frM1M0",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1798334196,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b303c9bd28324b97fef07b2",
-      "verification_method": "profile_feed",
-      "job_id": "42fbf6842bf85315a898fb0f885443a4"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1798323396",
       "time": "2026-12-26T22:17:02+00:00",
@@ -1854,6 +1827,18 @@
       "title": "دارک نباید میفهمید سگش چطوری مرده!",
       "stage": "runflare_download",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9ce213b0f994558aa53b049b978ae5ed:1:runflare_download:6",
+      "time": "2026-12-27T10:27:09+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 6%",
+      "job_id": "9ce213b0f994558aa53b049b978ae5ed",
+      "title": "دارک نباید میفهمید سگش چطوری مرده!",
+      "stage": "runflare_download",
+      "percent": 6,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4761,18 +4746,18 @@
       "job_id": "9ce213b0f994558aa53b049b978ae5ed",
       "title": "دارک نباید میفهمید سگش چطوری مرده!",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 6,
+      "message": "دریافت فایل آماده از GitHub: 6%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-27T10:27:01+00:00"
+          "percent": 6,
+          "message": "دریافت فایل آماده از GitHub: 6%",
+          "updated_at": "2026-12-27T10:27:09+00:00"
         }
       },
-      "updated_at": "2026-12-27T10:27:01+00:00"
+      "updated_at": "2026-12-27T10:27:09+00:00"
     }
   }
 }
