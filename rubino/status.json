@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T07:26:40+00:00",
+  "updated_at": "2026-12-27T07:26:46+00:00",
   "events": [
-    {
-      "id": "progress:42fbf6842bf85315a898fb0f885443a4:1:rubino_verify:0",
-      "time": "2026-12-26T22:16:07+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "42fbf6842bf85315a898fb0f885443a4",
-      "title": "مگس نمیتونه تحمل کنه!",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "caption_preflight"
-    },
     {
       "id": "progress:42fbf6842bf85315a898fb0f885443a4:1:rubino_verify:22",
       "time": "2026-12-26T22:16:18+00:00",
@@ -1860,6 +1848,17 @@
       "verified_item_id": "6b30bd7b9b1db050c633b2c4",
       "verification_method": "profile_feed",
       "job_id": "8ff83757f1be5faf82b85739d184ec09"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1798356389",
+      "time": "2026-12-27T07:26:46+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-27 10:26 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798367189,
+      "window_seconds": 10800,
+      "window_limit": 1
     }
   ],
   "progress": {
