@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:17:02+00:00",
+  "updated_at": "2026-12-27T20:17:53+00:00",
   "events": [
-    {
-      "id": "progress:5998365f03d85d948f6e4bed1aaecd3a:1:runflare_download:100",
-      "time": "2026-12-27T16:47:23+00:00",
-      "type": "progress",
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-      "job_id": "5998365f03d85d948f6e4bed1aaecd3a",
-      "title": "هیچوقت این کارو باهاش نکن 😭🥀",
-      "stage": "runflare_download",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:5998365f03d85d948f6e4bed1aaecd3a:1:rubino_preflight:0",
       "time": "2026-12-27T16:47:56+00:00",
@@ -1834,6 +1822,18 @@
       "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
       "stage": "runflare_download",
       "percent": 50,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:runflare_download:55",
+      "time": "2026-12-27T20:17:53+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 55%",
+      "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
+      "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
+      "stage": "runflare_download",
+      "percent": 55,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4736,18 +4736,18 @@
       "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
       "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
       "stage": "runflare_download",
-      "percent": 50,
-      "message": "دریافت فایل آماده از GitHub: 50%",
+      "percent": 55,
+      "message": "دریافت فایل آماده از GitHub: 55%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 50,
-          "message": "دریافت فایل آماده از GitHub: 50%",
-          "updated_at": "2026-12-27T20:17:02+00:00"
+          "percent": 55,
+          "message": "دریافت فایل آماده از GitHub: 55%",
+          "updated_at": "2026-12-27T20:17:53+00:00"
         }
       },
-      "updated_at": "2026-12-27T20:17:02+00:00"
+      "updated_at": "2026-12-27T20:17:53+00:00"
     }
   }
 }
