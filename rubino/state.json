@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T12:33:47+00:00",
+  "updated_at": "2026-12-27T12:33:57+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8520,7 +8520,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "6d7e9092a70552e6875efa8c045a6307": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-27T12:27:52+00:00",
       "event_key": "6d7e9092a70552e6875efa8c045a6307",
       "account_id": "cc200492f7",
@@ -8529,7 +8529,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=Y99S88876To",
       "final_caption": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-27T12:33:04+00:00",
+      "updated_at": "2026-12-27T12:33:57+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/Y99S88876To.mp4",
@@ -8578,7 +8578,13 @@
       "reservation_key": "barbariio_yt:Y99S88876To",
       "publish_response_at": "2026-12-27T12:33:31+00:00",
       "verification_last_check_epoch": 1798374827.6006818,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b31059a3665701b35f53d42",
+      "rubino_url": "https://rubika.ir/post/StpiOGaKeh",
+      "verified_after_response": true,
+      "verified_at": "2026-12-27T12:33:57+00:00",
+      "verified_item_id": "6b31059a3665701b35f53d42",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -10367,6 +10373,21 @@
       "rubino_url": "https://rubika.ir/post/ZUeYWihOLw",
       "verified_at": "2026-12-27T10:30:02+00:00",
       "page_key": "page:topplayer_asli"
+    },
+    "cc200492f7:Y99S88876To": {
+      "job_id": "6d7e9092a70552e6875efa8c045a6307",
+      "verified_item_id": "6b31059a3665701b35f53d42",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/StpiOGaKeh",
+      "verified_at": "2026-12-27T12:33:57+00:00"
+    },
+    "barbariio_yt:Y99S88876To": {
+      "job_id": "6d7e9092a70552e6875efa8c045a6307",
+      "verified_item_id": "6b31059a3665701b35f53d42",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/StpiOGaKeh",
+      "verified_at": "2026-12-27T12:33:57+00:00",
+      "page_key": "page:barbariio_yt"
     }
   },
   "caption_duplicates": {},
@@ -12229,8 +12250,12 @@
       "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
       "caption_hash": "bf034b3f88d9b2d1c16b526fb1f09869e685105d093c181364f332df52793027",
       "sha256": "116002a0aba748a3642c46fb72e08a0a4d872df941c0dbc0a3d986d86f392e09",
-      "status": "publishing",
-      "updated_at": "2026-12-27T12:33:04+00:00"
+      "status": "published",
+      "updated_at": "2026-12-27T12:33:57+00:00",
+      "verified_item_id": "6b31059a3665701b35f53d42",
+      "rubino_url": "https://rubika.ir/post/StpiOGaKeh",
+      "publish_mode": "post",
+      "verified_at": "2026-12-27T12:33:57+00:00"
     }
   },
   "applied_recovery_actions": [
