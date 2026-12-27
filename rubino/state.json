@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T14:56:18+00:00",
+  "updated_at": "2026-12-27T14:56:52+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8677,7 +8677,6 @@
       "sha256": "e87a7a34c587d9936aefc583173cc09e20ac0ade9faa35fbd415e6e15ef71e57",
       "size_bytes": 31984152,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@barbariio_yt",
@@ -8724,7 +8723,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-27T14:56:18+00:00",
       "verified_item_id": "6b3126bc00950ba8cca4e67b",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "58057265ebc059f8b5d990fa146a3609",
+      "completion_notified": false
     }
   },
   "channels": {},
