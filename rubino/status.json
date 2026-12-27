@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:26:32+00:00",
+  "updated_at": "2026-12-27T20:26:50+00:00",
   "events": [
-    {
-      "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:9",
-      "time": "2026-12-27T17:01:58+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 9%",
-      "job_id": "46985b95687e55beb2475a01b6a972ae",
-      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
-      "stage": "runflare_download",
-      "percent": 9,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:10",
       "time": "2026-12-27T17:02:12+00:00",
@@ -1821,6 +1809,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "31cc5fd14f9e52e096b3f6ee29658de0",
+      "time": "2026-12-27T20:26:50+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b3173ba30fec6ad08f5e884 قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
+      "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/UDBO-WoHzoA.mp4",
+      "rubino_url": "https://rubika.ir/post/kkUNxLNvTo",
+      "date": "2026-12-27T20:25:40+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=UDBO-WoHzoA",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b3173ba30fec6ad08f5e884",
+      "youtube_id": "UDBO-WoHzoA",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1798413964,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b3173ba30fec6ad08f5e884",
+      "verification_method": "profile_feed",
+      "job_id": "feb58ccec48f5e8b91f6afda8d328cad"
     }
   ],
   "progress": {
