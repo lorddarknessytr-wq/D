@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T17:39:25+00:00",
+  "updated_at": "2026-12-27T17:39:58+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8811,7 +8811,6 @@
       "rubino_page_key": "page:barbariio_yt",
       "updated_at": "2026-12-27T17:39:25+00:00",
       "runflare_attempts": 2,
-      "retry_stage": "rubino_preflight",
       "retry_after": 1798391955,
       "error": "RuntimeError: دریافت فایل ناقص ماند: expected=67082278, received=40412672; فایل برای ادامه نگه داشته شد.",
       "download_attempts": 1,
@@ -8866,7 +8865,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-27T17:39:25+00:00",
       "verified_item_id": "6b314cf59653a79d49b76a67",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "e466620d3cc15389a1dd781fa80a266a",
+      "completion_notified": false
     }
   },
   "channels": {},
