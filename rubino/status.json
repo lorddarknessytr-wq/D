@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T17:01:36+00:00",
+  "updated_at": "2026-12-27T17:01:58+00:00",
   "events": [
-    {
-      "id": "progress:6d7e9092a70552e6875efa8c045a6307:1:runflare_download:27",
-      "time": "2026-12-27T12:29:15+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 27%",
-      "job_id": "6d7e9092a70552e6875efa8c045a6307",
-      "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
-      "stage": "runflare_download",
-      "percent": 27,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:6d7e9092a70552e6875efa8c045a6307:1:runflare_download:29",
       "time": "2026-12-27T12:29:20+00:00",
@@ -1853,6 +1841,18 @@
       "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
       "percent": 7,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:9",
+      "time": "2026-12-27T17:01:58+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 9%",
+      "job_id": "46985b95687e55beb2475a01b6a972ae",
+      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
+      "stage": "runflare_download",
+      "percent": 9,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4760,18 +4760,18 @@
       "job_id": "46985b95687e55beb2475a01b6a972ae",
       "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
-      "percent": 7,
-      "message": "دریافت فایل آماده از GitHub: 7%",
+      "percent": 9,
+      "message": "دریافت فایل آماده از GitHub: 9%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 7,
-          "message": "دریافت فایل آماده از GitHub: 7%",
-          "updated_at": "2026-12-27T17:01:36+00:00"
+          "percent": 9,
+          "message": "دریافت فایل آماده از GitHub: 9%",
+          "updated_at": "2026-12-27T17:01:58+00:00"
         }
       },
-      "updated_at": "2026-12-27T17:01:36+00:00"
+      "updated_at": "2026-12-27T17:01:58+00:00"
     }
   }
 }
