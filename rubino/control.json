@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T07:27:54+00:00",
+  "updated_at": "2026-12-27T10:32:13+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -4348,7 +4348,7 @@
       "attempt": 1,
       "type": "upload_video",
       "source": "youtube_channel",
-      "status": "ready",
+      "status": "published",
       "account_id": "de74cf61db",
       "youtube_url": "https://www.youtube.com/watch?v=cNA-_fj0L0w",
       "youtube_id": "cNA-_fj0L0w",
@@ -4375,7 +4375,9 @@
       "video_duration": 33,
       "is_long": false,
       "prepared_at": "2026-12-27T07:27:54+00:00",
-      "prepare_attempts": 1
+      "prepare_attempts": 1,
+      "published_at": "2026-12-27T10:30:02+00:00",
+      "publish_notified": true
     },
     {
       "id": "d75a85940562512dadba6e3fedf72a30",
