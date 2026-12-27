@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "barbariio",
-  "updated_at": "2026-12-26T10:33:18+00:00",
+  "updated_at": "2026-12-27T12:27:13+00:00",
   "videos": [
     {
       "youtube_id": "a_ubfDu-kEg",
@@ -312,6 +312,32 @@
       "size_bytes": 47498030,
       "sha256": "213adac34fe8e79af0e75b3c4643940a554966152d0f8bd3157212b5b1a4bfa2",
       "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3"
+    },
+    {
+      "youtube_id": "Y99S88876To",
+      "file": "downloads/rubino/barbariio/Y99S88876To.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/Y99S88876To.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/Y99S88876To.mp4",
+      "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
+      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-27T12:27:13+00:00",
+      "upload_date": "20261227",
+      "upload_timestamp": 1798373832,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=Y99S88876To",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 124,
+      "youtube_channel_title": "Barbari",
+      "channel_handle": "@Barbariio",
+      "size_bytes": 53791411,
+      "sha256": "116002a0aba748a3642c46fb72e08a0a4d872df941c0dbc0a3d986d86f392e09",
+      "job_id": "6d7e9092a70552e6875efa8c045a6307"
     }
   ]
 }
