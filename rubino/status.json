@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T01:20:31+00:00",
+  "updated_at": "2026-12-27T01:21:07+00:00",
   "events": [
-    {
-      "id": "5bc9c7b43c0747d8b3cec3f9eaa0c11b",
-      "time": "2026-12-26T17:39:52+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "42fbf6842bf85315a898fb0f885443a4",
-      "title": "مگس نمیتونه تحمل کنه!"
-    },
     {
       "id": "d1914ee1a7f74a42b8a08aa656462d7a",
       "time": "2026-12-26T17:41:49+00:00",
@@ -1693,6 +1685,19 @@
       "pause_until": 1798345214,
       "window_seconds": 10800,
       "window_limit": 1
+    },
+    {
+      "id": "88fd2773f0014702aeccea9c6dd628eb",
+      "time": "2026-12-27T01:21:07+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 3 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-27 04:20 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798345214,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 10800
     }
   ],
   "progress": {
