@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:17:53+00:00",
+  "updated_at": "2026-12-27T20:18:11+00:00",
   "events": [
-    {
-      "id": "progress:5998365f03d85d948f6e4bed1aaecd3a:1:rubino_preflight:0",
-      "time": "2026-12-27T16:47:56+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "5998365f03d85d948f6e4bed1aaecd3a",
-      "title": "هیچوقت این کارو باهاش نکن 😭🥀",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:5998365f03d85d948f6e4bed1aaecd3a:1:rubino_preflight:40",
       "time": "2026-12-27T16:48:19+00:00",
@@ -1834,6 +1822,18 @@
       "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
       "stage": "runflare_download",
       "percent": 55,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:runflare_download:61",
+      "time": "2026-12-27T20:18:11+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 61%",
+      "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
+      "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
+      "stage": "runflare_download",
+      "percent": 61,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4736,18 +4736,18 @@
       "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
       "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
       "stage": "runflare_download",
-      "percent": 55,
-      "message": "دریافت فایل آماده از GitHub: 55%",
+      "percent": 61,
+      "message": "دریافت فایل آماده از GitHub: 61%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 55,
-          "message": "دریافت فایل آماده از GitHub: 55%",
-          "updated_at": "2026-12-27T20:17:53+00:00"
+          "percent": 61,
+          "message": "دریافت فایل آماده از GitHub: 61%",
+          "updated_at": "2026-12-27T20:18:11+00:00"
         }
       },
-      "updated_at": "2026-12-27T20:17:53+00:00"
+      "updated_at": "2026-12-27T20:18:11+00:00"
     }
   }
 }
