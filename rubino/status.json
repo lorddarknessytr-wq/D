@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T01:18:24+00:00",
+  "updated_at": "2026-12-27T01:18:30+00:00",
   "events": [
-    {
-      "id": "ebdb4b7daec9498494b1177cd38ce90d",
-      "time": "2026-12-26T15:55:06+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @barbariio_yt ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
-      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts"
-    },
     {
       "id": "686045e1c73444dcbbe1dfa73219a9a5",
       "time": "2026-12-26T16:08:30+00:00",
@@ -1625,6 +1617,18 @@
       "title": "مگس میخواد آبش سفید باشه 🥀",
       "stage": "runflare_download",
       "percent": 97,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:16acdf31c2f151b6977251af49b6baf7:1:runflare_download:99",
+      "time": "2026-12-27T01:18:30+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 99%",
+      "job_id": "16acdf31c2f151b6977251af49b6baf7",
+      "title": "مگس میخواد آبش سفید باشه 🥀",
+      "stage": "runflare_download",
+      "percent": 99,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4532,18 +4536,18 @@
       "job_id": "16acdf31c2f151b6977251af49b6baf7",
       "title": "مگس میخواد آبش سفید باشه 🥀",
       "stage": "runflare_download",
-      "percent": 97,
-      "message": "دریافت فایل آماده از GitHub: 97%",
+      "percent": 99,
+      "message": "دریافت فایل آماده از GitHub: 99%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 97,
-          "message": "دریافت فایل آماده از GitHub: 97%",
-          "updated_at": "2026-12-27T01:18:24+00:00"
+          "percent": 99,
+          "message": "دریافت فایل آماده از GitHub: 99%",
+          "updated_at": "2026-12-27T01:18:30+00:00"
         }
       },
-      "updated_at": "2026-12-27T01:18:24+00:00"
+      "updated_at": "2026-12-27T01:18:30+00:00"
     }
   }
 }
