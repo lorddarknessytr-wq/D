@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:02:54+00:00",
+  "updated_at": "2026-12-27T20:03:30+00:00",
   "events": [
-    {
-      "id": "progress:1bb79b62bdbf5d089a74361b7e58a8c3:1:rubino_upload:0",
-      "time": "2026-12-27T14:54:32+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
-      "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:1bb79b62bdbf5d089a74361b7e58a8c3:1:rubino_upload:100",
       "time": "2026-12-27T14:55:18+00:00",
@@ -1841,6 +1829,18 @@
       "title": "ویلیجر احمق!",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:d8ca60ac9cab5ce3a3300fb456eb2cb1:1:rubino_upload:0",
+      "time": "2026-12-27T20:03:30+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "d8ca60ac9cab5ce3a3300fb456eb2cb1",
+      "title": "ویلیجر احمق!",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4747,9 +4747,9 @@
     "d8ca60ac9cab5ce3a3300fb456eb2cb1": {
       "job_id": "d8ca60ac9cab5ce3a3300fb456eb2cb1",
       "title": "ویلیجر احمق!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4762,9 +4762,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-27T20:02:54+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-27T20:03:30+00:00"
         }
       },
-      "updated_at": "2026-12-27T20:02:54+00:00"
+      "updated_at": "2026-12-27T20:03:30+00:00"
     }
   }
 }
