@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T12:30:33+00:00",
+  "updated_at": "2026-12-27T12:30:38+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:barbariio_yt-1798323802",
-      "time": "2026-12-26T22:23:39+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @barbariio_yt: سقف 1/1 انتشار موفق در 2 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-27 00:23 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@barbariio_yt",
-      "page_key": "page:barbariio_yt",
-      "pause_until": 1798331002,
-      "window_seconds": 7200,
-      "window_limit": 1
-    },
     {
       "id": "21e84bbacafd4755a827e0a5fcb0570a",
       "time": "2026-12-26T22:24:15+00:00",
@@ -1840,6 +1829,18 @@
       "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
       "stage": "runflare_download",
       "percent": 56,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:6d7e9092a70552e6875efa8c045a6307:1:runflare_download:58",
+      "time": "2026-12-27T12:30:38+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 58%",
+      "job_id": "6d7e9092a70552e6875efa8c045a6307",
+      "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
+      "stage": "runflare_download",
+      "percent": 58,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4747,18 +4748,18 @@
       "job_id": "6d7e9092a70552e6875efa8c045a6307",
       "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
       "stage": "runflare_download",
-      "percent": 56,
-      "message": "دریافت فایل آماده از GitHub: 56%",
+      "percent": 58,
+      "message": "دریافت فایل آماده از GitHub: 58%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 56,
-          "message": "دریافت فایل آماده از GitHub: 56%",
-          "updated_at": "2026-12-27T12:30:33+00:00"
+          "percent": 58,
+          "message": "دریافت فایل آماده از GitHub: 58%",
+          "updated_at": "2026-12-27T12:30:38+00:00"
         }
       },
-      "updated_at": "2026-12-27T12:30:33+00:00"
+      "updated_at": "2026-12-27T12:30:38+00:00"
     }
   }
 }
