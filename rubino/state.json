@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T04:23:10+00:00",
+  "updated_at": "2026-12-27T04:23:20+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8318,7 +8318,6 @@
       "sha256": "3025e0e9a05f8692247d2eb6ba5ca2ce005abf59977647a722ecadfe606a5641",
       "size_bytes": 15838524,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "قلاده زرد کشته شد! 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -8365,7 +8364,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-27T04:23:10+00:00",
       "verified_item_id": "6b3092943665701b35c9513e",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "c14e82a196e75e079f02af220d7647dd",
+      "completion_notified": false
     }
   },
   "channels": {},
