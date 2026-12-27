@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T17:43:38+00:00",
+  "updated_at": "2026-12-27T19:41:03+00:00",
   "events": [
-    {
-      "id": "progress:d75a85940562512dadba6e3fedf72a30:1:rubino_verify:100",
-      "time": "2026-12-27T13:42:14+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "d75a85940562512dadba6e3fedf72a30",
-      "title": "مگس باز ایده جدید داد!",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:d75a85940562512dadba6e3fedf72a30:1:complete:100",
       "time": "2026-12-27T13:43:07+00:00",
@@ -1852,6 +1840,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 7200
+    },
+    {
+      "id": "quota-resumed-page:barbariio_yt-1798400457",
+      "time": "2026-12-27T19:41:03+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @barbariio_yt آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@barbariio_yt",
+      "page_key": "page:barbariio_yt"
     }
   ],
   "progress": {
