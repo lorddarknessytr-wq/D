@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T16:56:57+00:00",
+  "updated_at": "2026-12-27T16:57:18+00:00",
   "paused": false,
   "pause_reason": null,
-  "batch_count": 1,
+  "batch_count": 0,
   "upload_timestamps": [
     1797455021.7468107,
     1797459053.9009044,
@@ -109,20 +109,12 @@
   "window_limit": 12,
   "window_seconds": 43200,
   "upload_windows": {
-    "page:barbariio_yt": [
-      1798383431.0103362
-    ],
+    "page:barbariio_yt": [],
     "page:topplayer_asli": [
       1798390322.3532858
     ]
   },
   "paused_accounts": {
-    "page:barbariio_yt": {
-      "pause_until": 1798390631,
-      "count": 1,
-      "updated_at": "2026-12-27T16:56:10+00:00",
-      "notice_sent": true
-    },
     "page:topplayer_asli": {
       "pause_until": 1798401122,
       "count": 1,
@@ -8806,6 +8798,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "46985b95687e55beb2475a01b6a972ae": {
+      "status": "downloading",
+      "created_at": "2026-12-27T16:57:16+00:00",
+      "event_key": "46985b95687e55beb2475a01b6a972ae",
+      "account_id": "cc200492f7",
+      "youtube_id": "_k91nDvDS4A",
+      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
+      "youtube_url": "https://www.youtube.com/watch?v=_k91nDvDS4A",
+      "final_caption": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:barbariio_yt",
+      "updated_at": "2026-12-27T16:57:18+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
