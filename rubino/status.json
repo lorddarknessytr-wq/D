@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T19:42:18+00:00",
+  "updated_at": "2026-12-27T19:42:56+00:00",
   "events": [
-    {
-      "id": "99c7552afae153449296a4f054b3a9db",
-      "time": "2026-12-27T13:43:22+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b3115469421998d967a728e قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
-      "title": "مگس باز ایده جدید داد!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/eF1r2F26wiU.mp4",
-      "rubino_url": "https://rubika.ir/post/gyPoQIGXqH",
-      "date": "2026-12-27T13:42:22+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=eF1r2F26wiU",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b3115469421998d967a728e",
-      "youtube_id": "eF1r2F26wiU",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1798389762,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b3115469421998d967a728e",
-      "verification_method": "profile_feed",
-      "job_id": "d75a85940562512dadba6e3fedf72a30"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1798378962",
       "time": "2026-12-27T13:43:37+00:00",
@@ -1846,6 +1819,18 @@
       "title": "من راجب ماینکرفت حرف نمیزنم💔 #shorts",
       "stage": "runflare_download",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:23edc94d1fe85d2d8cc4a7c8e17e497d:1:runflare_download:8",
+      "time": "2026-12-27T19:42:56+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 8%",
+      "job_id": "23edc94d1fe85d2d8cc4a7c8e17e497d",
+      "title": "من راجب ماینکرفت حرف نمیزنم💔 #shorts",
+      "stage": "runflare_download",
+      "percent": 8,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4753,18 +4738,18 @@
       "job_id": "23edc94d1fe85d2d8cc4a7c8e17e497d",
       "title": "من راجب ماینکرفت حرف نمیزنم💔 #shorts",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 8,
+      "message": "دریافت فایل آماده از GitHub: 8%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-27T19:42:18+00:00"
+          "percent": 8,
+          "message": "دریافت فایل آماده از GitHub: 8%",
+          "updated_at": "2026-12-27T19:42:56+00:00"
         }
       },
-      "updated_at": "2026-12-27T19:42:18+00:00"
+      "updated_at": "2026-12-27T19:42:56+00:00"
     }
   }
 }
