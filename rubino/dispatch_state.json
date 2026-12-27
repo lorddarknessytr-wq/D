@@ -11,7 +11,7 @@
       "seed_upload_timestamp_video_id": "HI5sw_MYh1o",
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1798376519,
+      "last_successful_scan": 1798376521,
       "startup_scan_boot_id": "056d8e8d43d3452ea880cd8cc0cdb942",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1143,10 +1143,18 @@
       "last_video_timestamp": 1798329600,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1798376514,
+      "last_successful_scan": 1798376521,
       "startup_scan_boot_id": "056d8e8d43d3452ea880cd8cc0cdb942",
       "seed_recovery_version": 3,
       "recent_videos": [
+        {
+          "id": "Wr-n1T4pmmU",
+          "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅#shorts",
+          "upload_date": "",
+          "timestamp": null,
+          "url": "https://www.youtube.com/watch?v=Wr-n1T4pmmU",
+          "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3"
+        },
         {
           "id": "Y99S88876To",
           "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸#shorts",
@@ -1248,5 +1256,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-27T13:02:00+00:00"
+  "updated_at": "2026-12-27T13:02:01+00:00"
 }
