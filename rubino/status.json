@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:11:00+00:00",
+  "updated_at": "2026-12-27T20:11:37+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:barbariio_yt-1798383431",
-      "time": "2026-12-27T14:58:05+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @barbariio_yt: سقف 1/1 انتشار موفق در 2 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-27 16:57 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@barbariio_yt",
-      "page_key": "page:barbariio_yt",
-      "pause_until": 1798390631,
-      "window_seconds": 7200,
-      "window_limit": 1
-    },
     {
       "id": "f92f508de516447da21a9d1e4a84adfd",
       "time": "2026-12-27T14:59:45+00:00",
@@ -1830,6 +1819,18 @@
       "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
       "stage": "runflare_download",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:runflare_download:5",
+      "time": "2026-12-27T20:11:37+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 5%",
+      "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
+      "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
+      "stage": "runflare_download",
+      "percent": 5,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4732,18 +4733,18 @@
       "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
       "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 5,
+      "message": "دریافت فایل آماده از GitHub: 5%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-27T20:11:00+00:00"
+          "percent": 5,
+          "message": "دریافت فایل آماده از GitHub: 5%",
+          "updated_at": "2026-12-27T20:11:37+00:00"
         }
       },
-      "updated_at": "2026-12-27T20:11:00+00:00"
+      "updated_at": "2026-12-27T20:11:37+00:00"
     }
   }
 }
