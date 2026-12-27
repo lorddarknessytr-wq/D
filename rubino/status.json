@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T10:27:09+00:00",
+  "updated_at": "2026-12-27T10:27:14+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1798323396",
-      "time": "2026-12-26T22:17:02+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-27 01:16 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1798334196,
-      "window_seconds": 10800,
-      "window_limit": 1
-    },
     {
       "id": "progress:61a3ec9528b75ba5874e4d06cf96dbc3:1:runflare_download:0",
       "time": "2026-12-26T22:17:22+00:00",
@@ -1839,6 +1828,18 @@
       "title": "دارک نباید میفهمید سگش چطوری مرده!",
       "stage": "runflare_download",
       "percent": 6,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9ce213b0f994558aa53b049b978ae5ed:1:runflare_download:13",
+      "time": "2026-12-27T10:27:14+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 13%",
+      "job_id": "9ce213b0f994558aa53b049b978ae5ed",
+      "title": "دارک نباید میفهمید سگش چطوری مرده!",
+      "stage": "runflare_download",
+      "percent": 13,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4746,18 +4747,18 @@
       "job_id": "9ce213b0f994558aa53b049b978ae5ed",
       "title": "دارک نباید میفهمید سگش چطوری مرده!",
       "stage": "runflare_download",
-      "percent": 6,
-      "message": "دریافت فایل آماده از GitHub: 6%",
+      "percent": 13,
+      "message": "دریافت فایل آماده از GitHub: 13%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 6,
-          "message": "دریافت فایل آماده از GitHub: 6%",
-          "updated_at": "2026-12-27T10:27:09+00:00"
+          "percent": 13,
+          "message": "دریافت فایل آماده از GitHub: 13%",
+          "updated_at": "2026-12-27T10:27:14+00:00"
         }
       },
-      "updated_at": "2026-12-27T10:27:09+00:00"
+      "updated_at": "2026-12-27T10:27:14+00:00"
     }
   }
 }
