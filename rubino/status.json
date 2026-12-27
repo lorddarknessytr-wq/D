@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:06:19+00:00",
+  "updated_at": "2026-12-27T20:07:01+00:00",
   "events": [
-    {
-      "id": "progress:1bb79b62bdbf5d089a74361b7e58a8c3:1:complete:100",
-      "time": "2026-12-27T14:57:35+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
-      "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "58057265ebc059f8b5d990fa146a3609",
       "time": "2026-12-27T14:57:50+00:00",
@@ -1847,6 +1835,18 @@
       "verification_status": "rejected",
       "returned_id_is_verified": false,
       "retry_blocked": false
+    },
+    {
+      "id": "progress:d8ca60ac9cab5ce3a3300fb456eb2cb1:1:failed:100",
+      "time": "2026-12-27T20:07:01+00:00",
+      "type": "progress",
+      "message": "❌ روبینو درخواست را رد کرد: روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
+      "job_id": "d8ca60ac9cab5ce3a3300fb456eb2cb1",
+      "title": "ویلیجر احمق!",
+      "stage": "failed",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -4751,9 +4751,9 @@
     "d8ca60ac9cab5ce3a3300fb456eb2cb1": {
       "job_id": "d8ca60ac9cab5ce3a3300fb456eb2cb1",
       "title": "ویلیجر احمق!",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "message": "تأیید انتشار در روبینو: بررسی 1/1؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+      "stage": "failed",
+      "percent": 100,
+      "message": "❌ روبینو درخواست را رد کرد: روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4778,7 +4778,7 @@
           "updated_at": "2026-12-27T20:05:39+00:00"
         }
       },
-      "updated_at": "2026-12-27T20:05:39+00:00"
+      "updated_at": "2026-12-27T20:07:01+00:00"
     }
   }
 }
