@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:00:36+00:00",
+  "updated_at": "2026-12-27T20:00:51+00:00",
   "events": [
-    {
-      "id": "progress:1bb79b62bdbf5d089a74361b7e58a8c3:1:runflare_download:98",
-      "time": "2026-12-27T14:52:14+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 98%",
-      "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
-      "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 98,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:1bb79b62bdbf5d089a74361b7e58a8c3:1:runflare_download:99",
       "time": "2026-12-27T14:52:30+00:00",
@@ -1841,6 +1829,18 @@
       "title": "ویلیجر احمق!",
       "stage": "runflare_download",
       "percent": 84,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:d8ca60ac9cab5ce3a3300fb456eb2cb1:1:runflare_download:96",
+      "time": "2026-12-27T20:00:51+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 96%",
+      "job_id": "d8ca60ac9cab5ce3a3300fb456eb2cb1",
+      "title": "ویلیجر احمق!",
+      "stage": "runflare_download",
+      "percent": 96,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4748,18 +4748,18 @@
       "job_id": "d8ca60ac9cab5ce3a3300fb456eb2cb1",
       "title": "ویلیجر احمق!",
       "stage": "runflare_download",
-      "percent": 84,
-      "message": "دریافت فایل آماده از GitHub: 84%",
+      "percent": 96,
+      "message": "دریافت فایل آماده از GitHub: 96%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 84,
-          "message": "دریافت فایل آماده از GitHub: 84%",
-          "updated_at": "2026-12-27T20:00:36+00:00"
+          "percent": 96,
+          "message": "دریافت فایل آماده از GitHub: 96%",
+          "updated_at": "2026-12-27T20:00:51+00:00"
         }
       },
-      "updated_at": "2026-12-27T20:00:36+00:00"
+      "updated_at": "2026-12-27T20:00:51+00:00"
     }
   }
 }
