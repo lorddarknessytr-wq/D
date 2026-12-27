@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:19:42+00:00",
+  "updated_at": "2026-12-27T20:20:00+00:00",
   "events": [
-    {
-      "id": "progress:5998365f03d85d948f6e4bed1aaecd3a:1:rubino_upload:100",
-      "time": "2026-12-27T16:49:52+00:00",
-      "type": "progress",
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-      "job_id": "5998365f03d85d948f6e4bed1aaecd3a",
-      "title": "هیچوقت این کارو باهاش نکن 😭🥀",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:5998365f03d85d948f6e4bed1aaecd3a:1:rubino_verify:0",
       "time": "2026-12-27T16:50:06+00:00",
@@ -1834,6 +1822,18 @@
       "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
       "stage": "runflare_download",
       "percent": 78,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:runflare_download:83",
+      "time": "2026-12-27T20:20:00+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 83%",
+      "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
+      "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
+      "stage": "runflare_download",
+      "percent": 83,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4736,18 +4736,18 @@
       "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
       "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
       "stage": "runflare_download",
-      "percent": 78,
-      "message": "دریافت فایل آماده از GitHub: 78%",
+      "percent": 83,
+      "message": "دریافت فایل آماده از GitHub: 83%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 78,
-          "message": "دریافت فایل آماده از GitHub: 78%",
-          "updated_at": "2026-12-27T20:19:42+00:00"
+          "percent": 83,
+          "message": "دریافت فایل آماده از GitHub: 83%",
+          "updated_at": "2026-12-27T20:20:00+00:00"
         }
       },
-      "updated_at": "2026-12-27T20:19:42+00:00"
+      "updated_at": "2026-12-27T20:20:00+00:00"
     }
   }
 }
