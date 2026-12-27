@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T04:21:56+00:00",
+  "updated_at": "2026-12-27T04:22:07+00:00",
   "events": [
-    {
-      "id": "52ee872cab7948a7943fafc45fb0d061",
-      "time": "2026-12-26T19:57:16+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "42fbf6842bf85315a898fb0f885443a4",
-      "title": "مگس نمیتونه تحمل کنه!"
-    },
     {
       "id": "94a55e615c314d68848f2b1766133cd8",
       "time": "2026-12-26T19:58:56+00:00",
@@ -1760,6 +1752,18 @@
       "title": "قلاده زرد کشته شد! 😭",
       "stage": "runflare_download",
       "percent": 99,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:c8427b4ee4cc5285aba417dd4078fd31:1:rubino_preflight:0",
+      "time": "2026-12-27T04:22:07+00:00",
+      "type": "progress",
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "job_id": "c8427b4ee4cc5285aba417dd4078fd31",
+      "title": "قلاده زرد کشته شد! 😭",
+      "stage": "rubino_preflight",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4666,9 +4670,9 @@
     "c8427b4ee4cc5285aba417dd4078fd31": {
       "job_id": "c8427b4ee4cc5285aba417dd4078fd31",
       "title": "قلاده زرد کشته شد! 😭",
-      "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "stage": "rubino_preflight",
+      "percent": 0,
+      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4676,9 +4680,14 @@
           "percent": 99,
           "message": "دریافت فایل آماده از GitHub: 99%",
           "updated_at": "2026-12-27T04:21:56+00:00"
+        },
+        "rubino_preflight": {
+          "percent": 0,
+          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+          "updated_at": "2026-12-27T04:22:07+00:00"
         }
       },
-      "updated_at": "2026-12-27T04:21:56+00:00"
+      "updated_at": "2026-12-27T04:22:07+00:00"
     }
   }
 }
