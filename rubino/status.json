@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T14:57:50+00:00",
+  "updated_at": "2026-12-27T14:58:05+00:00",
   "events": [
-    {
-      "id": "progress:9ce213b0f994558aa53b049b978ae5ed:1:runflare_download:99",
-      "time": "2026-12-27T10:28:26+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 99%",
-      "job_id": "9ce213b0f994558aa53b049b978ae5ed",
-      "title": "دارک نباید میفهمید سگش چطوری مرده!",
-      "stage": "runflare_download",
-      "percent": 99,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9ce213b0f994558aa53b049b978ae5ed:1:runflare_download:100",
       "time": "2026-12-27T10:28:31+00:00",
@@ -1859,6 +1847,17 @@
       "verified_item_id": "6b3126bc00950ba8cca4e67b",
       "verification_method": "profile_feed",
       "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3"
+    },
+    {
+      "id": "quota-paused-page:barbariio_yt-1798383431",
+      "time": "2026-12-27T14:58:05+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @barbariio_yt: سقف 1/1 انتشار موفق در 2 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-27 16:57 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@barbariio_yt",
+      "page_key": "page:barbariio_yt",
+      "pause_until": 1798390631,
+      "window_seconds": 7200,
+      "window_limit": 1
     }
   ],
   "progress": {
