@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T17:26:09+00:00",
+  "updated_at": "2026-12-27T17:26:25+00:00",
   "events": [
-    {
-      "id": "progress:6d7e9092a70552e6875efa8c045a6307:1:rubino_verify:100",
-      "time": "2026-12-27T12:34:03+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "6d7e9092a70552e6875efa8c045a6307",
-      "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:6d7e9092a70552e6875efa8c045a6307:1:complete:100",
       "time": "2026-12-27T12:34:18+00:00",
@@ -1848,6 +1836,18 @@
       "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
       "percent": 74,
+      "attempt": 2,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:46985b95687e55beb2475a01b6a972ae:2:runflare_download:75",
+      "time": "2026-12-27T17:26:24+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 75%",
+      "job_id": "46985b95687e55beb2475a01b6a972ae",
+      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
+      "stage": "runflare_download",
+      "percent": 75,
       "attempt": 2,
       "retry_from": "runflare_download"
     }
@@ -4755,18 +4755,18 @@
       "job_id": "46985b95687e55beb2475a01b6a972ae",
       "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
-      "percent": 74,
-      "message": "دریافت فایل آماده از GitHub: 74%",
+      "percent": 75,
+      "message": "دریافت فایل آماده از GitHub: 75%",
       "attempt": 2,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 74,
-          "message": "دریافت فایل آماده از GitHub: 74%",
-          "updated_at": "2026-12-27T17:26:09+00:00"
+          "percent": 75,
+          "message": "دریافت فایل آماده از GitHub: 75%",
+          "updated_at": "2026-12-27T17:26:24+00:00"
         }
       },
-      "updated_at": "2026-12-27T17:26:09+00:00"
+      "updated_at": "2026-12-27T17:26:24+00:00"
     }
   }
 }
