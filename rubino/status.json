@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T04:23:16+00:00",
+  "updated_at": "2026-12-27T04:23:31+00:00",
   "events": [
-    {
-      "id": "03814c9b37e34be38fda3c351ddabd46",
-      "time": "2026-12-26T20:58:15+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "42fbf6842bf85315a898fb0f885443a4",
-      "title": "مگس نمیتونه تحمل کنه!"
-    },
     {
       "id": "ac38501b38864744886772f0ff6b9fae",
       "time": "2026-12-26T20:59:57+00:00",
@@ -1791,6 +1783,18 @@
       "job_id": "c8427b4ee4cc5285aba417dd4078fd31",
       "title": "قلاده زرد کشته شد! 😭",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:c8427b4ee4cc5285aba417dd4078fd31:1:complete:100",
+      "time": "2026-12-27T04:23:31+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "c8427b4ee4cc5285aba417dd4078fd31",
+      "title": "قلاده زرد کشته شد! 😭",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4698,9 +4702,9 @@
     "c8427b4ee4cc5285aba417dd4078fd31": {
       "job_id": "c8427b4ee4cc5285aba417dd4078fd31",
       "title": "قلاده زرد کشته شد! 😭",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4723,9 +4727,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-27T04:23:16+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-27T04:23:31+00:00"
         }
       },
-      "updated_at": "2026-12-27T04:23:16+00:00"
+      "updated_at": "2026-12-27T04:23:31+00:00"
     }
   }
 }
