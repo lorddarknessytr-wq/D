@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T16:46:38+00:00",
+  "updated_at": "2026-12-27T16:46:53+00:00",
   "events": [
-    {
-      "id": "progress:9ce213b0f994558aa53b049b978ae5ed:1:rubino_verify:0",
-      "time": "2026-12-27T10:29:48+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "9ce213b0f994558aa53b049b978ae5ed",
-      "title": "دارک نباید میفهمید سگش چطوری مرده!",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9ce213b0f994558aa53b049b978ae5ed:1:rubino_verify:22",
       "time": "2026-12-27T10:29:58+00:00",
@@ -1853,6 +1841,18 @@
       "title": "هیچوقت این کارو باهاش نکن 😭🥀",
       "stage": "runflare_download",
       "percent": 64,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:5998365f03d85d948f6e4bed1aaecd3a:1:runflare_download:85",
+      "time": "2026-12-27T16:46:53+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 85%",
+      "job_id": "5998365f03d85d948f6e4bed1aaecd3a",
+      "title": "هیچوقت این کارو باهاش نکن 😭🥀",
+      "stage": "runflare_download",
+      "percent": 85,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4760,18 +4760,18 @@
       "job_id": "5998365f03d85d948f6e4bed1aaecd3a",
       "title": "هیچوقت این کارو باهاش نکن 😭🥀",
       "stage": "runflare_download",
-      "percent": 64,
-      "message": "دریافت فایل آماده از GitHub: 64%",
+      "percent": 85,
+      "message": "دریافت فایل آماده از GitHub: 85%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 64,
-          "message": "دریافت فایل آماده از GitHub: 64%",
-          "updated_at": "2026-12-27T16:46:38+00:00"
+          "percent": 85,
+          "message": "دریافت فایل آماده از GitHub: 85%",
+          "updated_at": "2026-12-27T16:46:53+00:00"
         }
       },
-      "updated_at": "2026-12-27T16:46:38+00:00"
+      "updated_at": "2026-12-27T16:46:53+00:00"
     }
   }
 }
