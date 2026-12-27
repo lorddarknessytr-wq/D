@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T04:22:02+00:00",
+  "updated_at": "2026-12-27T04:22:29+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8301,7 +8301,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "c8427b4ee4cc5285aba417dd4078fd31": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-27T04:20:25+00:00",
       "event_key": "c8427b4ee4cc5285aba417dd4078fd31",
       "account_id": "de74cf61db",
@@ -8310,7 +8310,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=YBBCUsZeHw4",
       "final_caption": "قلاده زرد کشته شد! 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-27T04:20:25+00:00",
+      "updated_at": "2026-12-27T04:22:29+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/YBBCUsZeHw4.mp4",
@@ -8318,7 +8318,45 @@
       "sha256": "3025e0e9a05f8692247d2eb6ba5ca2ce005abf59977647a722ecadfe606a5641",
       "size_bytes": 15838524,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "قلاده زرد کشته شد! 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b27fc6fe4aa8a2a9d6b82fd",
+        "6b280bc2e4aa8a2a9d6b830c",
+        "6b281a98facb5c78ec6b7df4",
+        "6b28298b1f9d36818b6b7ea5",
+        "6b283875e4aa8a2a9d6b831d",
+        "6b28473645fc5c59f26b7eb1",
+        "6b285645e4aa8a2a9d6b8336",
+        "6b2890f7544a892edf6b80cf",
+        "6b28a0121f9d36818b6b7eb7",
+        "6b28afb5544a892edf6b80de",
+        "6b28bebdfacb5c78ec6b7e07",
+        "6b28cda5544a892edf6b80fb",
+        "6b28dc601f9d36818b6b7ef3",
+        "6b28eb438cd791f6976b7d8e",
+        "6b28fa00544a892edf6b81db",
+        "6b290c60e4aa8a2a9d6b85d1",
+        "6b29378ae4aa8a2a9d6b8703",
+        "6b29628be4aa8a2a9d6b871e",
+        "6b298e8ce4aa8a2a9d6b872e",
+        "6b29b999e4aa8a2a9d6b873b",
+        "6b29e4a31f9d36818b6b7fd0",
+        "6b2a0f85e4aa8a2a9d6b874a",
+        "6b303c9bd28324b97fef07b2",
+        "6b3067a6c5d40c21a27c39c5"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-27T04:22:29+00:00",
+      "publish_started_epoch": 1798345349.8592072,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-27T04:22:29+00:00",
+      "reservation_key": "topplayer_asli:YBBCUsZeHw4"
     }
   },
   "channels": {},
@@ -11870,6 +11908,17 @@
       "rubino_url": "https://rubika.ir/post/tpwiwbZCEi",
       "publish_mode": "post",
       "verified_at": "2026-12-27T01:20:00+00:00"
+    },
+    "topplayer_asli:YBBCUsZeHw4": {
+      "job_id": "c8427b4ee4cc5285aba417dd4078fd31",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "YBBCUsZeHw4",
+      "title": "قلاده زرد کشته شد! 😭",
+      "caption_hash": "ae4d3c5677475f0875f19a49ab7546ac8c05ec7ea27156318a4af94c2c0c81a3",
+      "sha256": "3025e0e9a05f8692247d2eb6ba5ca2ce005abf59977647a722ecadfe606a5641",
+      "status": "publishing",
+      "updated_at": "2026-12-27T04:22:29+00:00"
     }
   },
   "applied_recovery_actions": [
