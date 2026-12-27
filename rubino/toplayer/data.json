@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-26T22:16:51+00:00",
+  "updated_at": "2026-12-27T01:24:22+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -2914,6 +2914,32 @@
       "size_bytes": 17188832,
       "sha256": "e0936511dbdb1375637e6a7fc6d16bb6189e931aa1a6479f9ebf67c1ea97ad86",
       "job_id": "16acdf31c2f151b6977251af49b6baf7"
+    },
+    {
+      "youtube_id": "YBBCUsZeHw4",
+      "file": "downloads/rubino/toplayer/YBBCUsZeHw4.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/YBBCUsZeHw4.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/YBBCUsZeHw4.mp4",
+      "title": "قلاده زرد کشته شد! 😭",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "قلاده زرد کشته شد! 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-27T01:24:22+00:00",
+      "upload_date": "20261202",
+      "upload_timestamp": 1796207438,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=YBBCUsZeHw4",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 21,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 15838524,
+      "sha256": "3025e0e9a05f8692247d2eb6ba5ca2ce005abf59977647a722ecadfe606a5641",
+      "job_id": "c8427b4ee4cc5285aba417dd4078fd31"
     }
   ]
 }
