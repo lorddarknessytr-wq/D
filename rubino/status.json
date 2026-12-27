@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T13:43:22+00:00",
+  "updated_at": "2026-12-27T13:43:37+00:00",
   "events": [
-    {
-      "id": "progress:c8427b4ee4cc5285aba417dd4078fd31:1:complete:100",
-      "time": "2026-12-27T04:23:31+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "c8427b4ee4cc5285aba417dd4078fd31",
-      "title": "قلاده زرد کشته شد! 😭",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "c14e82a196e75e079f02af220d7647dd",
       "time": "2026-12-27T04:23:36+00:00",
@@ -1866,6 +1854,17 @@
       "verified_item_id": "6b3115469421998d967a728e",
       "verification_method": "profile_feed",
       "job_id": "d75a85940562512dadba6e3fedf72a30"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1798378962",
+      "time": "2026-12-27T13:43:37+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-27 16:42 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798389762,
+      "window_seconds": 10800,
+      "window_limit": 1
     }
   ],
   "progress": {
