@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T04:21:01+00:00",
+  "updated_at": "2026-12-27T04:21:06+00:00",
   "events": [
-    {
-      "id": "2a747f0167024d82b1fc5d4d8c062963",
-      "time": "2026-12-26T18:40:40+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "42fbf6842bf85315a898fb0f885443a4",
-      "title": "مگس نمیتونه تحمل کنه!"
-    },
     {
       "id": "dedb9f9f8ce8493bada91b2870792ed7",
       "time": "2026-12-26T18:42:21+00:00",
@@ -1720,6 +1712,18 @@
       "title": "قلاده زرد کشته شد! 😭",
       "stage": "runflare_download",
       "percent": 33,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:c8427b4ee4cc5285aba417dd4078fd31:1:runflare_download:39",
+      "time": "2026-12-27T04:21:06+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 39%",
+      "job_id": "c8427b4ee4cc5285aba417dd4078fd31",
+      "title": "قلاده زرد کشته شد! 😭",
+      "stage": "runflare_download",
+      "percent": 39,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4627,18 +4631,18 @@
       "job_id": "c8427b4ee4cc5285aba417dd4078fd31",
       "title": "قلاده زرد کشته شد! 😭",
       "stage": "runflare_download",
-      "percent": 33,
-      "message": "دریافت فایل آماده از GitHub: 33%",
+      "percent": 39,
+      "message": "دریافت فایل آماده از GitHub: 39%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 33,
-          "message": "دریافت فایل آماده از GitHub: 33%",
-          "updated_at": "2026-12-27T04:21:00+00:00"
+          "percent": 39,
+          "message": "دریافت فایل آماده از GitHub: 39%",
+          "updated_at": "2026-12-27T04:21:06+00:00"
         }
       },
-      "updated_at": "2026-12-27T04:21:00+00:00"
+      "updated_at": "2026-12-27T04:21:06+00:00"
     }
   }
 }
