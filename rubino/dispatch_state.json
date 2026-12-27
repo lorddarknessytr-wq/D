@@ -11,7 +11,7 @@
       "seed_upload_timestamp_video_id": "HI5sw_MYh1o",
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1798375594,
+      "last_successful_scan": 1798375595,
       "startup_scan_boot_id": "056d8e8d43d3452ea880cd8cc0cdb942",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1133,17 +1133,24 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     },
     "cc200492f7:UC5Mh7pyEugsGMEXvtz2cMCw": {
-      "last_video_id": "Y99S88876To",
+      "last_video_id": "Wr-n1T4pmmU",
       "seed_video_id": "GX77Pgq3YPI",
-      "last_scan": 1798375588,
+      "last_scan": 1798375896,
       "warned_seed_missing": false,
-      "pending_videos": [],
+      "pending_videos": [
+        {
+          "id": "Wr-n1T4pmmU",
+          "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅#shorts",
+          "upload_date": "20261227",
+          "timestamp": null
+        }
+      ],
       "seed_upload_timestamp": 1797335101,
       "seed_upload_timestamp_video_id": "GX77Pgq3YPI",
       "last_video_timestamp": 1798329600,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1798375588,
+      "last_successful_scan": 1798375896,
       "startup_scan_boot_id": "056d8e8d43d3452ea880cd8cc0cdb942",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1248,5 +1255,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-27T12:46:34+00:00"
+  "updated_at": "2026-12-27T12:51:36+00:00"
 }
