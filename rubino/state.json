@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T12:58:17+00:00",
+  "updated_at": "2026-12-27T12:58:22+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 1,
@@ -126,7 +126,7 @@
     "page:barbariio_yt": {
       "pause_until": 1798382052,
       "count": 1,
-      "updated_at": "2026-12-27T12:57:51+00:00",
+      "updated_at": "2026-12-27T12:58:22+00:00",
       "notice_sent": true
     }
   },
