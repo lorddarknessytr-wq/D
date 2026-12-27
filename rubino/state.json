@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T13:41:15+00:00",
+  "updated_at": "2026-12-27T13:41:49+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8590,7 +8590,7 @@
       "counted_upload_page_key": "page:barbariio_yt"
     },
     "d75a85940562512dadba6e3fedf72a30": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-27T13:31:23+00:00",
       "event_key": "d75a85940562512dadba6e3fedf72a30",
       "account_id": "de74cf61db",
@@ -8599,7 +8599,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=eF1r2F26wiU",
       "final_caption": "مگس باز ایده جدید داد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-27T13:39:41+00:00",
+      "updated_at": "2026-12-27T13:41:49+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/eF1r2F26wiU.mp4",
@@ -8648,7 +8648,13 @@
       "reservation_key": "topplayer_asli:eF1r2F26wiU",
       "publish_response_at": "2026-12-27T13:40:23+00:00",
       "verification_last_check_epoch": 1798378875.3780093,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b3115469421998d967a728e",
+      "rubino_url": "https://rubika.ir/post/gyPoQIGXqH",
+      "verified_after_response": true,
+      "verified_at": "2026-12-27T13:41:49+00:00",
+      "verified_item_id": "6b3115469421998d967a728e",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -10452,6 +10458,21 @@
       "rubino_url": "https://rubika.ir/post/StpiOGaKeh",
       "verified_at": "2026-12-27T12:33:57+00:00",
       "page_key": "page:barbariio_yt"
+    },
+    "de74cf61db:eF1r2F26wiU": {
+      "job_id": "d75a85940562512dadba6e3fedf72a30",
+      "verified_item_id": "6b3115469421998d967a728e",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/gyPoQIGXqH",
+      "verified_at": "2026-12-27T13:41:49+00:00"
+    },
+    "topplayer_asli:eF1r2F26wiU": {
+      "job_id": "d75a85940562512dadba6e3fedf72a30",
+      "verified_item_id": "6b3115469421998d967a728e",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/gyPoQIGXqH",
+      "verified_at": "2026-12-27T13:41:49+00:00",
+      "page_key": "page:topplayer_asli"
     }
   },
   "caption_duplicates": {},
@@ -12329,8 +12350,12 @@
       "title": "مگس باز ایده جدید داد!",
       "caption_hash": "5867a95fe1380ad5aa1f28857b1e3ef49e5cd2757bf5618b23c46fcdf92676a7",
       "sha256": "7e752a5d31beec630db53397a51429fb8a0d596ec7f38dfa587f8d6efbd3bc52",
-      "status": "publishing",
-      "updated_at": "2026-12-27T13:39:41+00:00"
+      "status": "published",
+      "updated_at": "2026-12-27T13:41:49+00:00",
+      "verified_item_id": "6b3115469421998d967a728e",
+      "rubino_url": "https://rubika.ir/post/gyPoQIGXqH",
+      "publish_mode": "post",
+      "verified_at": "2026-12-27T13:41:49+00:00"
     }
   },
   "applied_recovery_actions": [
