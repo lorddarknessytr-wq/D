@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-27T07:27:50+00:00",
+  "updated_at": "2026-12-27T10:32:15+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -2992,6 +2992,32 @@
       "size_bytes": 15445794,
       "sha256": "efd814bd0275cda5d522af53b8fc2703e03ec6492532cd08cbf4adf2d15f7c29",
       "job_id": "9ce213b0f994558aa53b049b978ae5ed"
+    },
+    {
+      "youtube_id": "eF1r2F26wiU",
+      "file": "downloads/rubino/toplayer/eF1r2F26wiU.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/eF1r2F26wiU.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/eF1r2F26wiU.mp4",
+      "title": "مگس باز ایده جدید داد!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "مگس باز ایده جدید داد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-27T10:32:15+00:00",
+      "upload_date": "20261205",
+      "upload_timestamp": 1796466611,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=eF1r2F26wiU",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 19,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 11980575,
+      "sha256": "7e752a5d31beec630db53397a51429fb8a0d596ec7f38dfa587f8d6efbd3bc52",
+      "job_id": "d75a85940562512dadba6e3fedf72a30"
     }
   ]
 }
