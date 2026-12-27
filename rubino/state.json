@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T14:34:11+00:00",
+  "updated_at": "2026-12-27T14:34:32+00:00",
   "paused": false,
   "pause_reason": null,
-  "batch_count": 1,
+  "batch_count": 0,
   "upload_timestamps": [
     1797447113.7419505,
     1797451064.174318,
@@ -109,20 +109,12 @@
   "window_limit": 12,
   "window_seconds": 43200,
   "upload_windows": {
-    "page:barbariio_yt": [
-      1798374852.503924
-    ],
+    "page:barbariio_yt": [],
     "page:topplayer_asli": [
       1798378962.3243167
     ]
   },
   "paused_accounts": {
-    "page:barbariio_yt": {
-      "pause_until": 1798382052,
-      "count": 1,
-      "updated_at": "2026-12-27T14:33:24+00:00",
-      "notice_sent": true
-    },
     "page:topplayer_asli": {
       "pause_until": 1798389762,
       "count": 1,
@@ -8666,6 +8658,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "1bb79b62bdbf5d089a74361b7e58a8c3": {
+      "status": "downloading",
+      "created_at": "2026-12-27T14:34:29+00:00",
+      "event_key": "1bb79b62bdbf5d089a74361b7e58a8c3",
+      "account_id": "cc200492f7",
+      "youtube_id": "Wr-n1T4pmmU",
+      "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
+      "youtube_url": "https://www.youtube.com/watch?v=Wr-n1T4pmmU",
+      "final_caption": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:barbariio_yt",
+      "updated_at": "2026-12-27T14:34:32+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
