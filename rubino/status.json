@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T13:21:30+00:00",
+  "updated_at": "2026-12-27T13:22:03+00:00",
   "events": [
-    {
-      "id": "88fd2773f0014702aeccea9c6dd628eb",
-      "time": "2026-12-27T01:21:07+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 3 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-27 04:20 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1798345214,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 10800
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1798345215",
       "time": "2026-12-27T04:20:16+00:00",
@@ -1851,6 +1838,19 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 10800
+    },
+    {
+      "id": "d75e8a4490e646ecaa21b15835ca6fb3",
+      "time": "2026-12-27T13:22:03+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @barbariio_yt: 1/1 انتشار موفق در 2 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-27 14:34 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@barbariio_yt",
+      "page_key": "page:barbariio_yt",
+      "pause_until": 1798382052,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 7200
     }
   ],
   "progress": {
