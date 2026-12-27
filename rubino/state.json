@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T01:20:00+00:00",
+  "updated_at": "2026-12-27T01:20:10+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8248,7 +8248,6 @@
       "sha256": "e0936511dbdb1375637e6a7fc6d16bb6189e931aa1a6479f9ebf67c1ea97ad86",
       "size_bytes": 17188832,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "مگس میخواد آبش سفید باشه 🥀\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -8295,7 +8294,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-27T01:20:00+00:00",
       "verified_item_id": "6b3067a6c5d40c21a27c39c5",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "cca5810b630354eea092527841dd0365",
+      "completion_notified": false
     }
   },
   "channels": {},
