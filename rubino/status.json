@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:14:40+00:00",
+  "updated_at": "2026-12-27T20:15:10+00:00",
   "events": [
-    {
-      "id": "progress:5998365f03d85d948f6e4bed1aaecd3a:1:runflare_download:42",
-      "time": "2026-12-27T16:46:12+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 42%",
-      "job_id": "5998365f03d85d948f6e4bed1aaecd3a",
-      "title": "هیچوقت این کارو باهاش نکن 😭🥀",
-      "stage": "runflare_download",
-      "percent": 42,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:5998365f03d85d948f6e4bed1aaecd3a:1:runflare_download:64",
       "time": "2026-12-27T16:46:38+00:00",
@@ -1834,6 +1822,18 @@
       "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
       "stage": "runflare_download",
       "percent": 27,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:runflare_download:33",
+      "time": "2026-12-27T20:15:10+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 33%",
+      "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
+      "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
+      "stage": "runflare_download",
+      "percent": 33,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4736,18 +4736,18 @@
       "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
       "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
       "stage": "runflare_download",
-      "percent": 27,
-      "message": "دریافت فایل آماده از GitHub: 27%",
+      "percent": 33,
+      "message": "دریافت فایل آماده از GitHub: 33%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 27,
-          "message": "دریافت فایل آماده از GitHub: 27%",
-          "updated_at": "2026-12-27T20:14:40+00:00"
+          "percent": 33,
+          "message": "دریافت فایل آماده از GitHub: 33%",
+          "updated_at": "2026-12-27T20:15:10+00:00"
         }
       },
-      "updated_at": "2026-12-27T20:14:40+00:00"
+      "updated_at": "2026-12-27T20:15:10+00:00"
     }
   }
 }
