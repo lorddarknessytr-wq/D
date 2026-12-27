@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T16:57:18+00:00",
+  "updated_at": "2026-12-27T17:18:45+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8800,7 +8800,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "46985b95687e55beb2475a01b6a972ae": {
-      "status": "downloading",
+      "status": "queued",
       "created_at": "2026-12-27T16:57:16+00:00",
       "event_key": "46985b95687e55beb2475a01b6a972ae",
       "account_id": "cc200492f7",
@@ -8809,8 +8809,11 @@
       "youtube_url": "https://www.youtube.com/watch?v=_k91nDvDS4A",
       "final_caption": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-27T16:57:18+00:00",
-      "runflare_attempts": 1
+      "updated_at": "2026-12-27T17:18:45+00:00",
+      "runflare_attempts": 1,
+      "retry_stage": "runflare_download",
+      "retry_after": 1798391955,
+      "error": "RuntimeError: دریافت فایل ناقص ماند: expected=67082278, received=40412672; فایل برای ادامه نگه داشته شد."
     }
   },
   "channels": {},
