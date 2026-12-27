@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T10:27:36+00:00",
+  "updated_at": "2026-12-27T10:27:42+00:00",
   "events": [
-    {
-      "id": "progress:61a3ec9528b75ba5874e4d06cf96dbc3:1:runflare_download:8",
-      "time": "2026-12-26T22:17:45+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 8%",
-      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
-      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
-      "stage": "runflare_download",
-      "percent": 8,
-      "attempt": 1,
-      "retry_from": "caption_preflight"
-    },
     {
       "id": "progress:61a3ec9528b75ba5874e4d06cf96dbc3:1:runflare_download:11",
       "time": "2026-12-26T22:17:51+00:00",
@@ -1840,6 +1828,18 @@
       "title": "دارک نباید میفهمید سگش چطوری مرده!",
       "stage": "runflare_download",
       "percent": 40,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9ce213b0f994558aa53b049b978ae5ed:1:runflare_download:47",
+      "time": "2026-12-27T10:27:42+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 47%",
+      "job_id": "9ce213b0f994558aa53b049b978ae5ed",
+      "title": "دارک نباید میفهمید سگش چطوری مرده!",
+      "stage": "runflare_download",
+      "percent": 47,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4747,18 +4747,18 @@
       "job_id": "9ce213b0f994558aa53b049b978ae5ed",
       "title": "دارک نباید میفهمید سگش چطوری مرده!",
       "stage": "runflare_download",
-      "percent": 40,
-      "message": "دریافت فایل آماده از GitHub: 40%",
+      "percent": 47,
+      "message": "دریافت فایل آماده از GitHub: 47%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 40,
-          "message": "دریافت فایل آماده از GitHub: 40%",
-          "updated_at": "2026-12-27T10:27:36+00:00"
+          "percent": 47,
+          "message": "دریافت فایل آماده از GitHub: 47%",
+          "updated_at": "2026-12-27T10:27:42+00:00"
         }
       },
-      "updated_at": "2026-12-27T10:27:36+00:00"
+      "updated_at": "2026-12-27T10:27:42+00:00"
     }
   }
 }
