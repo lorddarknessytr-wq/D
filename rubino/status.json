@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T17:32:35+00:00",
+  "updated_at": "2026-12-27T17:32:50+00:00",
   "events": [
-    {
-      "id": "progress:d75a85940562512dadba6e3fedf72a30:1:runflare_download:26",
-      "time": "2026-12-27T13:34:29+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 26%",
-      "job_id": "d75a85940562512dadba6e3fedf72a30",
-      "title": "مگس باز ایده جدید داد!",
-      "stage": "runflare_download",
-      "percent": 26,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:d75a85940562512dadba6e3fedf72a30:1:runflare_download:35",
       "time": "2026-12-27T13:34:56+00:00",
@@ -1835,6 +1823,18 @@
       "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
       "percent": 91,
+      "attempt": 2,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:46985b95687e55beb2475a01b6a972ae:2:runflare_download:93",
+      "time": "2026-12-27T17:32:50+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 93%",
+      "job_id": "46985b95687e55beb2475a01b6a972ae",
+      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
+      "stage": "runflare_download",
+      "percent": 93,
       "attempt": 2,
       "retry_from": "runflare_download"
     }
@@ -4742,18 +4742,18 @@
       "job_id": "46985b95687e55beb2475a01b6a972ae",
       "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
-      "percent": 91,
-      "message": "دریافت فایل آماده از GitHub: 91%",
+      "percent": 93,
+      "message": "دریافت فایل آماده از GitHub: 93%",
       "attempt": 2,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 91,
-          "message": "دریافت فایل آماده از GitHub: 91%",
-          "updated_at": "2026-12-27T17:32:35+00:00"
+          "percent": 93,
+          "message": "دریافت فایل آماده از GitHub: 93%",
+          "updated_at": "2026-12-27T17:32:50+00:00"
         }
       },
-      "updated_at": "2026-12-27T17:32:35+00:00"
+      "updated_at": "2026-12-27T17:32:50+00:00"
     }
   }
 }
