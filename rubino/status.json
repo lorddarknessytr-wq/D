@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T01:19:21+00:00",
+  "updated_at": "2026-12-27T01:19:40+00:00",
   "events": [
-    {
-      "id": "e9407db4f4644cc68ea4ff61777bcf76",
-      "time": "2026-12-26T16:41:04+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @barbariio_yt ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
-      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts"
-    },
     {
       "id": "3c50eaadf3fe49c3b382853d839c8b68",
       "time": "2026-12-26T16:54:26+00:00",
@@ -1649,6 +1641,18 @@
       "title": "مگس میخواد آبش سفید باشه 🥀",
       "stage": "rubino_upload",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:16acdf31c2f151b6977251af49b6baf7:1:rubino_upload:100",
+      "time": "2026-12-27T01:19:40+00:00",
+      "type": "progress",
+      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "job_id": "16acdf31c2f151b6977251af49b6baf7",
+      "title": "مگس میخواد آبش سفید باشه 🥀",
+      "stage": "rubino_upload",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4556,8 +4560,8 @@
       "job_id": "16acdf31c2f151b6977251af49b6baf7",
       "title": "مگس میخواد آبش سفید باشه 🥀",
       "stage": "rubino_upload",
-      "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "percent": 100,
+      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4572,12 +4576,12 @@
           "updated_at": "2026-12-27T01:19:11+00:00"
         },
         "rubino_upload": {
-          "percent": 0,
-          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-          "updated_at": "2026-12-27T01:19:21+00:00"
+          "percent": 100,
+          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+          "updated_at": "2026-12-27T01:19:40+00:00"
         }
       },
-      "updated_at": "2026-12-27T01:19:21+00:00"
+      "updated_at": "2026-12-27T01:19:40+00:00"
     }
   }
 }
