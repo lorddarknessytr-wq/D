@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:25:31+00:00",
+  "updated_at": "2026-12-27T20:26:32+00:00",
   "events": [
-    {
-      "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:7",
-      "time": "2026-12-27T17:01:36+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 7%",
-      "job_id": "46985b95687e55beb2475a01b6a972ae",
-      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
-      "stage": "runflare_download",
-      "percent": 7,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:9",
       "time": "2026-12-27T17:01:58+00:00",
@@ -1818,6 +1806,18 @@
       "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
       "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:complete:100",
+      "time": "2026-12-27T20:26:32+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
+      "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4720,9 +4720,9 @@
     "feb58ccec48f5e8b91f6afda8d328cad": {
       "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
       "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4745,9 +4745,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-27T20:25:31+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-27T20:26:32+00:00"
         }
       },
-      "updated_at": "2026-12-27T20:25:31+00:00"
+      "updated_at": "2026-12-27T20:26:32+00:00"
     }
   }
 }
