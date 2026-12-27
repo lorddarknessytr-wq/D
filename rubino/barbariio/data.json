@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "barbariio",
-  "updated_at": "2026-12-27T12:53:14+00:00",
+  "updated_at": "2026-12-27T15:00:03+00:00",
   "videos": [
     {
       "youtube_id": "a_ubfDu-kEg",
@@ -364,6 +364,32 @@
       "size_bytes": 31984152,
       "sha256": "e87a7a34c587d9936aefc583173cc09e20ac0ade9faa35fbd415e6e15ef71e57",
       "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3"
+    },
+    {
+      "youtube_id": "_k91nDvDS4A",
+      "file": "downloads/rubino/barbariio/_k91nDvDS4A.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/_k91nDvDS4A.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/_k91nDvDS4A.mp4",
+      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
+      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-27T15:00:03+00:00",
+      "upload_date": "20261225",
+      "upload_timestamp": 1798194629,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=_k91nDvDS4A",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 100,
+      "youtube_channel_title": "Barbari",
+      "channel_handle": "@Barbariio",
+      "size_bytes": 67082278,
+      "sha256": "2aea9ae484ba6870c4cc7bb3268e0b1411c77853c2ddc08c12764b76bd0e86ba",
+      "job_id": "46985b95687e55beb2475a01b6a972ae"
     }
   ]
 }
