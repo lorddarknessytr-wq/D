@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T10:32:19+00:00",
+  "updated_at": "2026-12-27T12:26:01+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -5198,6 +5198,25 @@
       "prepare_attempts": 1,
       "published_at": "2026-12-26T22:23:07+00:00",
       "publish_notified": true
+    },
+    {
+      "id": "6d7e9092a70552e6875efa8c045a6307",
+      "attempt": 1,
+      "type": "upload_video",
+      "source": "youtube_channel",
+      "status": "queued",
+      "account_id": "cc200492f7",
+      "youtube_url": "https://www.youtube.com/watch?v=Y99S88876To",
+      "youtube_id": "Y99S88876To",
+      "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸#shorts",
+      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "channel_slug": "barbariio",
+      "channel_handle": "@Barbariio",
+      "quality": 1920,
+      "post_format": "Reels",
+      "publish_mode": "post",
+      "upload_date": "20261227",
+      "created_at": "2026-12-27T12:26:01+00:00"
     }
   ],
   "resume_token": "d42c1dbad6464646b4ff850e3ba585f2",
