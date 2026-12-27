@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T04:21:06+00:00",
+  "updated_at": "2026-12-27T04:21:11+00:00",
   "events": [
-    {
-      "id": "dedb9f9f8ce8493bada91b2870792ed7",
-      "time": "2026-12-26T18:42:21+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @barbariio_yt ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
-      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts"
-    },
     {
       "id": "e71a3fb557ed4029aad442e708d04043",
       "time": "2026-12-26T18:55:56+00:00",
@@ -1724,6 +1716,18 @@
       "title": "قلاده زرد کشته شد! 😭",
       "stage": "runflare_download",
       "percent": 39,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:c8427b4ee4cc5285aba417dd4078fd31:1:runflare_download:46",
+      "time": "2026-12-27T04:21:11+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 46%",
+      "job_id": "c8427b4ee4cc5285aba417dd4078fd31",
+      "title": "قلاده زرد کشته شد! 😭",
+      "stage": "runflare_download",
+      "percent": 46,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4631,18 +4635,18 @@
       "job_id": "c8427b4ee4cc5285aba417dd4078fd31",
       "title": "قلاده زرد کشته شد! 😭",
       "stage": "runflare_download",
-      "percent": 39,
-      "message": "دریافت فایل آماده از GitHub: 39%",
+      "percent": 46,
+      "message": "دریافت فایل آماده از GitHub: 46%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 39,
-          "message": "دریافت فایل آماده از GitHub: 39%",
-          "updated_at": "2026-12-27T04:21:06+00:00"
+          "percent": 46,
+          "message": "دریافت فایل آماده از GitHub: 46%",
+          "updated_at": "2026-12-27T04:21:11+00:00"
         }
       },
-      "updated_at": "2026-12-27T04:21:06+00:00"
+      "updated_at": "2026-12-27T04:21:11+00:00"
     }
   }
 }
