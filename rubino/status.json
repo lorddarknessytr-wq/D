@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:13:42+00:00",
+  "updated_at": "2026-12-27T20:14:15+00:00",
   "events": [
-    {
-      "id": "progress:5998365f03d85d948f6e4bed1aaecd3a:1:runflare_download:0",
-      "time": "2026-12-27T16:44:32+00:00",
-      "type": "progress",
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-      "job_id": "5998365f03d85d948f6e4bed1aaecd3a",
-      "title": "هیچوقت این کارو باهاش نکن 😭🥀",
-      "stage": "runflare_download",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:5998365f03d85d948f6e4bed1aaecd3a:1:runflare_download:21",
       "time": "2026-12-27T16:45:07+00:00",
@@ -1834,6 +1822,18 @@
       "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
       "stage": "runflare_download",
       "percent": 16,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:runflare_download:22",
+      "time": "2026-12-27T20:14:14+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 22%",
+      "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
+      "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
+      "stage": "runflare_download",
+      "percent": 22,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4736,18 +4736,18 @@
       "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
       "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
       "stage": "runflare_download",
-      "percent": 16,
-      "message": "دریافت فایل آماده از GitHub: 16%",
+      "percent": 22,
+      "message": "دریافت فایل آماده از GitHub: 22%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 16,
-          "message": "دریافت فایل آماده از GitHub: 16%",
-          "updated_at": "2026-12-27T20:13:42+00:00"
+          "percent": 22,
+          "message": "دریافت فایل آماده از GitHub: 22%",
+          "updated_at": "2026-12-27T20:14:14+00:00"
         }
       },
-      "updated_at": "2026-12-27T20:13:42+00:00"
+      "updated_at": "2026-12-27T20:14:14+00:00"
     }
   }
 }
