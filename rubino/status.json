@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T14:57:35+00:00",
+  "updated_at": "2026-12-27T14:57:50+00:00",
   "events": [
-    {
-      "id": "progress:9ce213b0f994558aa53b049b978ae5ed:1:runflare_download:95",
-      "time": "2026-12-27T10:28:20+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 95%",
-      "job_id": "9ce213b0f994558aa53b049b978ae5ed",
-      "title": "دارک نباید میفهمید سگش چطوری مرده!",
-      "stage": "runflare_download",
-      "percent": 95,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9ce213b0f994558aa53b049b978ae5ed:1:runflare_download:99",
       "time": "2026-12-27T10:28:26+00:00",
@@ -1844,6 +1832,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "58057265ebc059f8b5d990fa146a3609",
+      "time": "2026-12-27T14:57:50+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b3126bc00950ba8cca4e67b قطعی شد. سهم این صفحه: 1/1 در 2 ساعت؛ باقی‌مانده: 0.",
+      "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
+      "rubino": "@barbariio_yt",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/Wr-n1T4pmmU.mp4",
+      "rubino_url": "https://rubika.ir/post/RxRTdGBhXG",
+      "date": "2026-12-27T14:56:52+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=Wr-n1T4pmmU",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b3126bc00950ba8cca4e67b",
+      "youtube_id": "Wr-n1T4pmmU",
+      "account_id": "cc200492f7",
+      "page_key": "page:barbariio_yt",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1798390631,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b3126bc00950ba8cca4e67b",
+      "verification_method": "profile_feed",
+      "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3"
     }
   ],
   "progress": {
