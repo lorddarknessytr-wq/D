@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T17:39:50+00:00",
+  "updated_at": "2026-12-27T17:40:42+00:00",
   "events": [
-    {
-      "id": "progress:d75a85940562512dadba6e3fedf72a30:1:rubino_upload:0",
-      "time": "2026-12-27T13:40:06+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "d75a85940562512dadba6e3fedf72a30",
-      "title": "مگس باز ایده جدید داد!",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:d75a85940562512dadba6e3fedf72a30:1:rubino_upload:100",
       "time": "2026-12-27T13:40:47+00:00",
@@ -1834,6 +1822,18 @@
       "job_id": "46985b95687e55beb2475a01b6a972ae",
       "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 2,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:46985b95687e55beb2475a01b6a972ae:2:complete:100",
+      "time": "2026-12-27T17:40:42+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "46985b95687e55beb2475a01b6a972ae",
+      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
+      "stage": "complete",
       "percent": 100,
       "attempt": 2,
       "retry_from": "runflare_download"
@@ -4741,9 +4741,9 @@
     "46985b95687e55beb2475a01b6a972ae": {
       "job_id": "46985b95687e55beb2475a01b6a972ae",
       "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 2,
       "retry_from": "runflare_download",
       "stages": {
@@ -4766,9 +4766,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-27T17:39:50+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-27T17:40:42+00:00"
         }
       },
-      "updated_at": "2026-12-27T17:39:50+00:00"
+      "updated_at": "2026-12-27T17:40:42+00:00"
     }
   }
 }
