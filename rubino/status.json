@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T14:36:06+00:00",
+  "updated_at": "2026-12-27T14:37:01+00:00",
   "events": [
-    {
-      "id": "progress:8ff83757f1be5faf82b85739d184ec09:1:runflare_download:0",
-      "time": "2026-12-27T07:23:55+00:00",
-      "type": "progress",
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-      "job_id": "8ff83757f1be5faf82b85739d184ec09",
-      "title": "تبر چوبی vs دارک",
-      "stage": "runflare_download",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:8ff83757f1be5faf82b85739d184ec09:1:runflare_download:10",
       "time": "2026-12-27T07:24:02+00:00",
@@ -1853,6 +1841,18 @@
       "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
       "stage": "runflare_download",
       "percent": 6,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:1bb79b62bdbf5d089a74361b7e58a8c3:1:runflare_download:9",
+      "time": "2026-12-27T14:37:01+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 9%",
+      "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
+      "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 9,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4760,18 +4760,18 @@
       "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
       "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
       "stage": "runflare_download",
-      "percent": 6,
-      "message": "دریافت فایل آماده از GitHub: 6%",
+      "percent": 9,
+      "message": "دریافت فایل آماده از GitHub: 9%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 6,
-          "message": "دریافت فایل آماده از GitHub: 6%",
-          "updated_at": "2026-12-27T14:36:06+00:00"
+          "percent": 9,
+          "message": "دریافت فایل آماده از GitHub: 9%",
+          "updated_at": "2026-12-27T14:37:01+00:00"
         }
       },
-      "updated_at": "2026-12-27T14:36:06+00:00"
+      "updated_at": "2026-12-27T14:37:01+00:00"
     }
   }
 }
