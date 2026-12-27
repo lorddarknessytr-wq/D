@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T17:18:36+00:00",
+  "updated_at": "2026-12-27T17:19:10+00:00",
   "events": [
-    {
-      "id": "progress:6d7e9092a70552e6875efa8c045a6307:1:runflare_download:93",
-      "time": "2026-12-27T12:32:13+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 93%",
-      "job_id": "6d7e9092a70552e6875efa8c045a6307",
-      "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
-      "stage": "runflare_download",
-      "percent": 93,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:6d7e9092a70552e6875efa8c045a6307:1:runflare_download:95",
       "time": "2026-12-27T12:32:18+00:00",
@@ -1855,6 +1843,13 @@
       "percent": 60,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "1462bd774a364f36932db90624f325c4",
+      "time": "2026-12-27T17:19:10+00:00",
+      "type": "warning",
+      "message": "دریافت فایل آماده موقتاً ناموفق بود؛ تلاش بعدی حدود 30 ثانیه دیگر انجام می‌شود (1/3): RuntimeError: دریافت فایل ناقص ماند: expected=67082278, received=40412672; فایل برای ادامه نگه داشته شد.",
+      "job_id": "46985b95687e55beb2475a01b6a972ae"
     }
   ],
   "progress": {
