@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:22:21+00:00",
+  "updated_at": "2026-12-27T20:23:03+00:00",
   "events": [
-    {
-      "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:0",
-      "time": "2026-12-27T16:57:44+00:00",
-      "type": "progress",
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-      "job_id": "46985b95687e55beb2475a01b6a972ae",
-      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
-      "stage": "runflare_download",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:1",
       "time": "2026-12-27T16:58:21+00:00",
@@ -1819,6 +1807,18 @@
       "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:rubino_upload:0",
+      "time": "2026-12-27T20:23:03+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
+      "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4720,9 +4720,9 @@
     "feb58ccec48f5e8b91f6afda8d328cad": {
       "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
       "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4735,9 +4735,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-27T20:22:21+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-27T20:23:03+00:00"
         }
       },
-      "updated_at": "2026-12-27T20:22:21+00:00"
+      "updated_at": "2026-12-27T20:23:03+00:00"
     }
   }
 }
