@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T12:33:57+00:00",
+  "updated_at": "2026-12-27T12:34:07+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8537,7 +8537,6 @@
       "sha256": "116002a0aba748a3642c46fb72e08a0a4d872df941c0dbc0a3d986d86f392e09",
       "size_bytes": 53791411,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@barbariio_yt",
@@ -8584,7 +8583,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-27T12:33:57+00:00",
       "verified_item_id": "6b31059a3665701b35f53d42",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "fbffb9cbea595c5cad77dad81bbb99a3",
+      "completion_notified": false
     }
   },
   "channels": {},
