@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:09:57+00:00",
+  "updated_at": "2026-12-27T20:25:29+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -4492,7 +4492,7 @@
       "attempt": 1,
       "type": "upload_video",
       "source": "youtube_channel",
-      "status": "ready",
+      "status": "published",
       "account_id": "de74cf61db",
       "youtube_url": "https://www.youtube.com/watch?v=UDBO-WoHzoA",
       "youtube_id": "UDBO-WoHzoA",
@@ -4519,7 +4519,9 @@
       "video_duration": 30,
       "is_long": false,
       "prepared_at": "2026-12-27T20:09:57+00:00",
-      "prepare_attempts": 1
+      "prepare_attempts": 1,
+      "published_at": "2026-12-27T20:25:00+00:00",
+      "publish_notified": true
     },
     {
       "id": "0e1b076eef9a55dba6d2a9b191dff03a",
