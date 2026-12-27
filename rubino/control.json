@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T13:42:49+00:00",
+  "updated_at": "2026-12-27T13:42:57+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -4420,7 +4420,7 @@
       "attempt": 1,
       "type": "upload_video",
       "source": "youtube_channel",
-      "status": "queued",
+      "status": "ready",
       "account_id": "de74cf61db",
       "youtube_url": "https://www.youtube.com/watch?v=o8uiP2t1lmM",
       "youtube_id": "o8uiP2t1lmM",
@@ -4432,7 +4432,22 @@
       "post_format": "Reels",
       "publish_mode": "post",
       "upload_date": "",
-      "created_at": "2026-12-15T22:18:28+00:00"
+      "created_at": "2026-12-15T22:18:28+00:00",
+      "description": "",
+      "final_caption": "هیچوقت این کارو باهاش نکن 😭🥀\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "file_name": "o8uiP2t1lmM.mp4",
+      "file_path": "downloads/rubino/toplayer/o8uiP2t1lmM.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/o8uiP2t1lmM.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/o8uiP2t1lmM.mp4",
+      "sha256": "dcdca5458ea3546c9ca9f6a0cb2a4e06e9fcdcf84f64075be2afd33497963507",
+      "size_bytes": 4893077,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 8,
+      "is_long": false,
+      "prepared_at": "2026-12-27T13:42:57+00:00",
+      "prepare_attempts": 1
     },
     {
       "id": "d8ca60ac9cab5ce3a3300fb456eb2cb1",
