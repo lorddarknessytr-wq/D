@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T01:16:39+00:00",
+  "updated_at": "2026-12-27T01:16:54+00:00",
   "events": [
-    {
-      "id": "a5503f68b9b44f3587142711f23dad60",
-      "time": "2026-12-26T13:50:35+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "42fbf6842bf85315a898fb0f885443a4",
-      "title": "مگس نمیتونه تحمل کنه!"
-    },
     {
       "id": "929d37a490ab4a8a982c02e7117d3c75",
       "time": "2026-12-26T13:52:54+00:00",
@@ -1559,46 +1551,21 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:16acdf31c2f151b6977251af49b6baf7:1:runflare_download:0",
+      "time": "2026-12-27T01:16:54+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "16acdf31c2f151b6977251af49b6baf7",
+      "title": "مگس میخواد آبش سفید باشه 🥀",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "1d1de71801f45fc3b8561665f4633e45": {
-      "job_id": "1d1de71801f45fc3b8561665f4633e45",
-      "title": "مگس دیگه اون مگس قبلی نمیشه!",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-17T19:51:30+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-17T19:52:01+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-17T19:52:42+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-17T19:53:12+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-17T19:53:25+00:00"
-        }
-      },
-      "updated_at": "2026-12-17T19:53:25+00:00"
-    },
     "30c213e65267538d83a4a71a77fb211d": {
       "job_id": "30c213e65267538d83a4a71a77fb211d",
       "title": "زاویه دید: اگه اندردراگون میتونست به اورورلد حمله کنه!",
@@ -4496,6 +4463,23 @@
         }
       },
       "updated_at": "2026-12-26T22:23:28+00:00"
+    },
+    "16acdf31c2f151b6977251af49b6baf7": {
+      "job_id": "16acdf31c2f151b6977251af49b6baf7",
+      "title": "مگس میخواد آبش سفید باشه 🥀",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-27T01:16:54+00:00"
+        }
+      },
+      "updated_at": "2026-12-27T01:16:54+00:00"
     }
   }
 }
