@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T19:42:56+00:00",
+  "updated_at": "2026-12-27T19:43:57+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1798378962",
-      "time": "2026-12-27T13:43:37+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-27 16:42 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1798389762,
-      "window_seconds": 10800,
-      "window_limit": 1
-    },
     {
       "id": "8e8293d957714f72be2171febc4f21ca",
       "time": "2026-12-27T13:45:14+00:00",
@@ -1831,6 +1820,18 @@
       "title": "من راجب ماینکرفت حرف نمیزنم💔 #shorts",
       "stage": "runflare_download",
       "percent": 8,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:23edc94d1fe85d2d8cc4a7c8e17e497d:1:runflare_download:16",
+      "time": "2026-12-27T19:43:56+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 16%",
+      "job_id": "23edc94d1fe85d2d8cc4a7c8e17e497d",
+      "title": "من راجب ماینکرفت حرف نمیزنم💔 #shorts",
+      "stage": "runflare_download",
+      "percent": 16,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4738,18 +4739,18 @@
       "job_id": "23edc94d1fe85d2d8cc4a7c8e17e497d",
       "title": "من راجب ماینکرفت حرف نمیزنم💔 #shorts",
       "stage": "runflare_download",
-      "percent": 8,
-      "message": "دریافت فایل آماده از GitHub: 8%",
+      "percent": 16,
+      "message": "دریافت فایل آماده از GitHub: 16%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 8,
-          "message": "دریافت فایل آماده از GitHub: 8%",
-          "updated_at": "2026-12-27T19:42:56+00:00"
+          "percent": 16,
+          "message": "دریافت فایل آماده از GitHub: 16%",
+          "updated_at": "2026-12-27T19:43:56+00:00"
         }
       },
-      "updated_at": "2026-12-27T19:42:56+00:00"
+      "updated_at": "2026-12-27T19:43:56+00:00"
     }
   }
 }
