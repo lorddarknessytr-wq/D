@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T13:42:14+00:00",
+  "updated_at": "2026-12-27T13:43:07+00:00",
   "events": [
-    {
-      "id": "progress:c8427b4ee4cc5285aba417dd4078fd31:1:rubino_verify:22",
-      "time": "2026-12-27T04:23:06+00:00",
-      "type": "progress",
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-      "job_id": "c8427b4ee4cc5285aba417dd4078fd31",
-      "title": "قلاده زرد کشته شد! 😭",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:c8427b4ee4cc5285aba417dd4078fd31:1:rubino_verify:100",
       "time": "2026-12-27T04:23:16+00:00",
@@ -1848,6 +1836,18 @@
       "job_id": "d75a85940562512dadba6e3fedf72a30",
       "title": "مگس باز ایده جدید داد!",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:d75a85940562512dadba6e3fedf72a30:1:complete:100",
+      "time": "2026-12-27T13:43:07+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "d75a85940562512dadba6e3fedf72a30",
+      "title": "مگس باز ایده جدید داد!",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4755,9 +4755,9 @@
     "d75a85940562512dadba6e3fedf72a30": {
       "job_id": "d75a85940562512dadba6e3fedf72a30",
       "title": "مگس باز ایده جدید داد!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4780,9 +4780,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-27T13:42:14+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-27T13:43:07+00:00"
         }
       },
-      "updated_at": "2026-12-27T13:42:14+00:00"
+      "updated_at": "2026-12-27T13:43:07+00:00"
     }
   }
 }
