@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T01:19:50+00:00",
+  "updated_at": "2026-12-27T01:20:00+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8231,7 +8231,7 @@
       "counted_upload_page_key": "page:barbariio_yt"
     },
     "16acdf31c2f151b6977251af49b6baf7": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-27T01:16:47+00:00",
       "event_key": "16acdf31c2f151b6977251af49b6baf7",
       "account_id": "de74cf61db",
@@ -8240,7 +8240,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=__YjWjAA3U0",
       "final_caption": "مگس میخواد آبش سفید باشه 🥀\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-27T01:19:15+00:00",
+      "updated_at": "2026-12-27T01:20:00+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/__YjWjAA3U0.mp4",
@@ -8289,7 +8289,13 @@
       "reservation_key": "topplayer_asli:__YjWjAA3U0",
       "publish_response_at": "2026-12-27T01:19:34+00:00",
       "verification_last_check_epoch": 1798334390.3230293,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b3067a6c5d40c21a27c39c5",
+      "rubino_url": "https://rubika.ir/post/tpwiwbZCEi",
+      "verified_after_response": true,
+      "verified_at": "2026-12-27T01:20:00+00:00",
+      "verified_item_id": "6b3067a6c5d40c21a27c39c5",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -10018,6 +10024,21 @@
       "rubino_url": "https://rubika.ir/post/wbIPAIEcMu",
       "verified_at": "2026-12-26T22:23:07+00:00",
       "page_key": "page:barbariio_yt"
+    },
+    "de74cf61db:__YjWjAA3U0": {
+      "job_id": "16acdf31c2f151b6977251af49b6baf7",
+      "verified_item_id": "6b3067a6c5d40c21a27c39c5",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/tpwiwbZCEi",
+      "verified_at": "2026-12-27T01:20:00+00:00"
+    },
+    "topplayer_asli:__YjWjAA3U0": {
+      "job_id": "16acdf31c2f151b6977251af49b6baf7",
+      "verified_item_id": "6b3067a6c5d40c21a27c39c5",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/tpwiwbZCEi",
+      "verified_at": "2026-12-27T01:20:00+00:00",
+      "page_key": "page:topplayer_asli"
     }
   },
   "caption_duplicates": {},
@@ -11820,8 +11841,12 @@
       "title": "مگس میخواد آبش سفید باشه 🥀",
       "caption_hash": "fffc446d455a8799d61acb31afb2d09c55afbf165f8b9b1048d08ecbffd810ad",
       "sha256": "e0936511dbdb1375637e6a7fc6d16bb6189e931aa1a6479f9ebf67c1ea97ad86",
-      "status": "publishing",
-      "updated_at": "2026-12-27T01:19:15+00:00"
+      "status": "published",
+      "updated_at": "2026-12-27T01:20:00+00:00",
+      "verified_item_id": "6b3067a6c5d40c21a27c39c5",
+      "rubino_url": "https://rubika.ir/post/tpwiwbZCEi",
+      "publish_mode": "post",
+      "verified_at": "2026-12-27T01:20:00+00:00"
     }
   },
   "applied_recovery_actions": [
