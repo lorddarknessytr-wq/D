@@ -1137,14 +1137,7 @@
       "seed_video_id": "GX77Pgq3YPI",
       "last_scan": 1798375896,
       "warned_seed_missing": false,
-      "pending_videos": [
-        {
-          "id": "Wr-n1T4pmmU",
-          "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅#shorts",
-          "upload_date": "20261227",
-          "timestamp": null
-        }
-      ],
+      "pending_videos": [],
       "seed_upload_timestamp": 1797335101,
       "seed_upload_timestamp_video_id": "GX77Pgq3YPI",
       "last_video_timestamp": 1798329600,
@@ -1255,5 +1248,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-27T12:51:36+00:00"
+  "updated_at": "2026-12-27T12:51:39+00:00"
 }
