@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:05:39+00:00",
+  "updated_at": "2026-12-27T20:06:19+00:00",
   "events": [
-    {
-      "id": "progress:1bb79b62bdbf5d089a74361b7e58a8c3:1:rubino_verify:100",
-      "time": "2026-12-27T14:56:43+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
-      "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:1bb79b62bdbf5d089a74361b7e58a8c3:1:complete:100",
       "time": "2026-12-27T14:57:35+00:00",
@@ -1843,6 +1831,22 @@
       "percent": 22,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "4f9563f5cad24a03a0d1f0bdd82d0113",
+      "time": "2026-12-27T20:06:19+00:00",
+      "type": "error",
+      "message": "❌ روبینو درخواست انتشار «ویلیجر احمق!» را صریحاً رد کرد (InvalidInput). هیچ انتشار تأییدشده‌ای پیدا نشد؛ برای اصلاح مشخصات، مورد را بررسی کن.",
+      "title": "ویلیجر احمق!",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/6eUdP1a53lw.mp4",
+      "youtube_url": "https://www.youtube.com/watch?v=6eUdP1a53lw",
+      "rubino": "@topplayer_asli",
+      "publish_mode": "post",
+      "job_id": "d8ca60ac9cab5ce3a3300fb456eb2cb1",
+      "youtube_id": "6eUdP1a53lw",
+      "verification_status": "rejected",
+      "returned_id_is_verified": false,
+      "retry_blocked": false
     }
   ],
   "progress": {
