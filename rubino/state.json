@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T13:41:49+00:00",
+  "updated_at": "2026-12-27T13:42:22+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8607,7 +8607,6 @@
       "sha256": "7e752a5d31beec630db53397a51429fb8a0d596ec7f38dfa587f8d6efbd3bc52",
       "size_bytes": 11980575,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "مگس باز ایده جدید داد!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -8654,7 +8653,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-27T13:41:49+00:00",
       "verified_item_id": "6b3115469421998d967a728e",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "99c7552afae153449296a4f054b3a9db",
+      "completion_notified": false
     }
   },
   "channels": {},
