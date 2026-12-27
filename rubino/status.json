@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T01:20:21+00:00",
+  "updated_at": "2026-12-27T01:20:25+00:00",
   "events": [
-    {
-      "id": "6232ac399ec44244aebcd8d0d46457e2",
-      "time": "2026-12-26T17:24:47+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "42fbf6842bf85315a898fb0f885443a4",
-      "title": "مگس نمیتونه تحمل کنه!"
-    },
     {
       "id": "6f6a24a0659c4bfbab729e519ba782a5",
       "time": "2026-12-26T17:26:50+00:00",
@@ -1671,6 +1663,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "cca5810b630354eea092527841dd0365",
+      "time": "2026-12-27T01:20:25+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b3067a6c5d40c21a27c39c5 قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
+      "title": "مگس میخواد آبش سفید باشه 🥀",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/__YjWjAA3U0.mp4",
+      "rubino_url": "https://rubika.ir/post/tpwiwbZCEi",
+      "date": "2026-12-27T01:20:10+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=__YjWjAA3U0",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b3067a6c5d40c21a27c39c5",
+      "youtube_id": "__YjWjAA3U0",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1798345214,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b3067a6c5d40c21a27c39c5",
+      "verification_method": "profile_feed",
+      "job_id": "16acdf31c2f151b6977251af49b6baf7"
     }
   ],
   "progress": {
