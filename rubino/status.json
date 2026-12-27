@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T14:35:32+00:00",
+  "updated_at": "2026-12-27T14:36:06+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1798356218",
-      "time": "2026-12-27T07:23:39+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:8ff83757f1be5faf82b85739d184ec09:1:runflare_download:0",
       "time": "2026-12-27T07:23:55+00:00",
@@ -1849,6 +1841,18 @@
       "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
       "stage": "runflare_download",
       "percent": 3,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:1bb79b62bdbf5d089a74361b7e58a8c3:1:runflare_download:6",
+      "time": "2026-12-27T14:36:06+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 6%",
+      "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
+      "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 6,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4756,18 +4760,18 @@
       "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
       "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
       "stage": "runflare_download",
-      "percent": 3,
-      "message": "دریافت فایل آماده از GitHub: 3%",
+      "percent": 6,
+      "message": "دریافت فایل آماده از GitHub: 6%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 3,
-          "message": "دریافت فایل آماده از GitHub: 3%",
-          "updated_at": "2026-12-27T14:35:32+00:00"
+          "percent": 6,
+          "message": "دریافت فایل آماده از GitHub: 6%",
+          "updated_at": "2026-12-27T14:36:06+00:00"
         }
       },
-      "updated_at": "2026-12-27T14:35:32+00:00"
+      "updated_at": "2026-12-27T14:36:06+00:00"
     }
   }
 }
