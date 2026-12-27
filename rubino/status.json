@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T23:29:42+00:00",
+  "updated_at": "2026-12-27T23:30:03+00:00",
   "events": [
-    {
-      "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:21",
-      "time": "2026-12-27T17:05:21+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 21%",
-      "job_id": "46985b95687e55beb2475a01b6a972ae",
-      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
-      "stage": "runflare_download",
-      "percent": 21,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:23",
       "time": "2026-12-27T17:06:37+00:00",
@@ -1826,6 +1814,18 @@
       "title": "دوست جدید دارک 😔🥀",
       "stage": "runflare_download",
       "percent": 20,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:0e1b076eef9a55dba6d2a9b191dff03a:1:runflare_download:30",
+      "time": "2026-12-27T23:30:03+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 30%",
+      "job_id": "0e1b076eef9a55dba6d2a9b191dff03a",
+      "title": "دوست جدید دارک 😔🥀",
+      "stage": "runflare_download",
+      "percent": 30,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4728,18 +4728,18 @@
       "job_id": "0e1b076eef9a55dba6d2a9b191dff03a",
       "title": "دوست جدید دارک 😔🥀",
       "stage": "runflare_download",
-      "percent": 20,
-      "message": "دریافت فایل آماده از GitHub: 20%",
+      "percent": 30,
+      "message": "دریافت فایل آماده از GitHub: 30%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 20,
-          "message": "دریافت فایل آماده از GitHub: 20%",
-          "updated_at": "2026-12-27T23:29:42+00:00"
+          "percent": 30,
+          "message": "دریافت فایل آماده از GitHub: 30%",
+          "updated_at": "2026-12-27T23:30:03+00:00"
         }
       },
-      "updated_at": "2026-12-27T23:29:42+00:00"
+      "updated_at": "2026-12-27T23:30:03+00:00"
     }
   }
 }
