@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T12:30:28+00:00",
+  "updated_at": "2026-12-27T12:30:33+00:00",
   "events": [
-    {
-      "id": "2e8708b74a7c5e0aacb8f91335505561",
-      "time": "2026-12-26T22:23:33+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b303e313665701b35c7ede0 قطعی شد. سهم این صفحه: 1/1 در 2 ساعت؛ باقی‌مانده: 0.",
-      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
-      "rubino": "@barbariio_yt",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/Su-0hOtTFl0.mp4",
-      "rubino_url": "https://rubika.ir/post/wbIPAIEcMu",
-      "date": "2026-12-26T22:23:17+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=Su-0hOtTFl0",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b303e313665701b35c7ede0",
-      "youtube_id": "Su-0hOtTFl0",
-      "account_id": "cc200492f7",
-      "page_key": "page:barbariio_yt",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1798331002,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b303e313665701b35c7ede0",
-      "verification_method": "profile_feed",
-      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3"
-    },
     {
       "id": "quota-paused-page:barbariio_yt-1798323802",
       "time": "2026-12-26T22:23:39+00:00",
@@ -1855,6 +1828,18 @@
       "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
       "stage": "runflare_download",
       "percent": 54,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:6d7e9092a70552e6875efa8c045a6307:1:runflare_download:56",
+      "time": "2026-12-27T12:30:33+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 56%",
+      "job_id": "6d7e9092a70552e6875efa8c045a6307",
+      "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
+      "stage": "runflare_download",
+      "percent": 56,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4762,18 +4747,18 @@
       "job_id": "6d7e9092a70552e6875efa8c045a6307",
       "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
       "stage": "runflare_download",
-      "percent": 54,
-      "message": "دریافت فایل آماده از GitHub: 54%",
+      "percent": 56,
+      "message": "دریافت فایل آماده از GitHub: 56%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 54,
-          "message": "دریافت فایل آماده از GitHub: 54%",
-          "updated_at": "2026-12-27T12:30:28+00:00"
+          "percent": 56,
+          "message": "دریافت فایل آماده از GitHub: 56%",
+          "updated_at": "2026-12-27T12:30:33+00:00"
         }
       },
-      "updated_at": "2026-12-27T12:30:28+00:00"
+      "updated_at": "2026-12-27T12:30:33+00:00"
     }
   }
 }
