@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T19:54:20+00:00",
+  "updated_at": "2026-12-27T19:55:41+00:00",
   "events": [
-    {
-      "id": "progress:1bb79b62bdbf5d089a74361b7e58a8c3:1:runflare_download:68",
-      "time": "2026-12-27T14:47:48+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 68%",
-      "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
-      "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 68,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:1bb79b62bdbf5d089a74361b7e58a8c3:1:runflare_download:72",
       "time": "2026-12-27T14:48:31+00:00",
@@ -1847,6 +1835,14 @@
       "pause_until": 1798408405,
       "window_seconds": 7200,
       "window_limit": 1
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1798401335",
+      "time": "2026-12-27T19:55:41+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
