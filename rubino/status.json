@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T10:30:23+00:00",
+  "updated_at": "2026-12-27T10:30:28+00:00",
   "events": [
-    {
-      "id": "progress:61a3ec9528b75ba5874e4d06cf96dbc3:1:runflare_download:50",
-      "time": "2026-12-26T22:19:28+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 50%",
-      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
-      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts",
-      "stage": "runflare_download",
-      "percent": 50,
-      "attempt": 1,
-      "retry_from": "caption_preflight"
-    },
     {
       "id": "progress:61a3ec9528b75ba5874e4d06cf96dbc3:1:runflare_download:52",
       "time": "2026-12-26T22:19:34+00:00",
@@ -1842,6 +1830,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "faf2adddb4355604b24e7215aa8bafe3",
+      "time": "2026-12-27T10:30:28+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b30e891d904d18b9e0382b2 قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
+      "title": "دارک نباید میفهمید سگش چطوری مرده!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/cNA-_fj0L0w.mp4",
+      "rubino_url": "https://rubika.ir/post/ZUeYWihOLw",
+      "date": "2026-12-27T10:30:12+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=cNA-_fj0L0w",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b30e891d904d18b9e0382b2",
+      "youtube_id": "cNA-_fj0L0w",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1798378217,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b30e891d904d18b9e0382b2",
+      "verification_method": "profile_feed",
+      "job_id": "9ce213b0f994558aa53b049b978ae5ed"
     }
   ],
   "progress": {
