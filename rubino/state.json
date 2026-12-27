@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T17:35:47+00:00",
+  "updated_at": "2026-12-27T17:37:02+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8800,7 +8800,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "46985b95687e55beb2475a01b6a972ae": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-27T16:57:16+00:00",
       "event_key": "46985b95687e55beb2475a01b6a972ae",
       "account_id": "cc200492f7",
@@ -8809,7 +8809,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=_k91nDvDS4A",
       "final_caption": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-27T17:20:07+00:00",
+      "updated_at": "2026-12-27T17:37:02+00:00",
       "runflare_attempts": 2,
       "retry_stage": "rubino_preflight",
       "retry_after": 1798391955,
@@ -8819,7 +8819,45 @@
       "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/_k91nDvDS4A.mp4",
       "sha256": "2aea9ae484ba6870c4cc7bb3268e0b1411c77853c2ddc08c12764b76bd0e86ba",
       "size_bytes": 67082278,
-      "quality": 1920
+      "quality": 1920,
+      "caption": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@barbariio_yt",
+      "profile_id": "68374e473b775064471b1d08",
+      "preflight_post_ids": [
+        "68374e473b775064471b1d08",
+        "6b11da5ca67b389083d18afa",
+        "6b1329e4ec07fa6ec395d677",
+        "6b15658cddee4ae26943c607",
+        "6b15bca2f176cdfbb293ae4d",
+        "6b17a2400bb5a2614305ad42",
+        "6b18f751ee9aef09194740f7",
+        "6b1ac0cbd965cb04bf9e0f49",
+        "6b1dcf1d02e20af2a9b974a9",
+        "6b1dcfe561c99ae2a1c4652d",
+        "6b1dd0020f35f2f97dcab369",
+        "6b1ff11064ace4117ee30bd7",
+        "6b213b9da56e228b29a82476",
+        "6b21af91f912ff0521a1fb46",
+        "6b21b72890c5ce3e2070ee7e",
+        "6b28ab5d544a892edf6b80dc",
+        "6b28acdd1f9d36818b6b7ec4",
+        "6b28aea545fc5c59f26b7ebd",
+        "6b28b1b68cd791f6976b7d85",
+        "6b28b3691f9d36818b6b7ecc",
+        "6b2903cce4aa8a2a9d6b855d",
+        "6b292408544a892edf6b8301",
+        "6b303e313665701b35c7ede0",
+        "6b31059a3665701b35f53d42",
+        "6b3126bc00950ba8cca4e67b"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-27T17:37:02+00:00",
+      "publish_started_epoch": 1798393022.7336016,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-27T17:37:02+00:00",
+      "reservation_key": "barbariio_yt:_k91nDvDS4A"
     }
   },
   "channels": {},
@@ -12581,6 +12619,17 @@
       "rubino_url": "https://rubika.ir/post/GkimgxmIcy",
       "publish_mode": "post",
       "verified_at": "2026-12-27T16:50:54+00:00"
+    },
+    "barbariio_yt:_k91nDvDS4A": {
+      "job_id": "46985b95687e55beb2475a01b6a972ae",
+      "account_id": "cc200492f7",
+      "profile_username": "@barbariio_yt",
+      "youtube_id": "_k91nDvDS4A",
+      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
+      "caption_hash": "7169c32dd3c9591e0ac48b8753775904b771918dd55150c47d4ce16968ce674d",
+      "sha256": "2aea9ae484ba6870c4cc7bb3268e0b1411c77853c2ddc08c12764b76bd0e86ba",
+      "status": "publishing",
+      "updated_at": "2026-12-27T17:37:02+00:00"
     }
   },
   "applied_recovery_actions": [
