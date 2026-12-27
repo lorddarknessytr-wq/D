@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T12:27:52+00:00",
+  "updated_at": "2026-12-27T12:32:35+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8530,7 +8530,14 @@
       "final_caption": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
       "updated_at": "2026-12-27T12:27:52+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/Y99S88876To.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/Y99S88876To.mp4",
+      "sha256": "116002a0aba748a3642c46fb72e08a0a4d872df941c0dbc0a3d986d86f392e09",
+      "size_bytes": 53791411,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
