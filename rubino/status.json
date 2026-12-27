@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T01:18:46+00:00",
+  "updated_at": "2026-12-27T01:19:05+00:00",
   "events": [
-    {
-      "id": "6590927dd3b04fad9f1e8448b711246e",
-      "time": "2026-12-26T16:23:47+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @topplayer_asli ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "42fbf6842bf85315a898fb0f885443a4",
-      "title": "مگس نمیتونه تحمل کنه!"
-    },
     {
       "id": "43796a6eb2d34e34b9b960902bdda7ef",
       "time": "2026-12-26T16:25:45+00:00",
@@ -1637,6 +1629,18 @@
       "title": "مگس میخواد آبش سفید باشه 🥀",
       "stage": "rubino_preflight",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:16acdf31c2f151b6977251af49b6baf7:1:rubino_preflight:40",
+      "time": "2026-12-27T01:19:05+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "16acdf31c2f151b6977251af49b6baf7",
+      "title": "مگس میخواد آبش سفید باشه 🥀",
+      "stage": "rubino_preflight",
+      "percent": 40,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4544,8 +4548,8 @@
       "job_id": "16acdf31c2f151b6977251af49b6baf7",
       "title": "مگس میخواد آبش سفید باشه 🥀",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4555,12 +4559,12 @@
           "updated_at": "2026-12-27T01:18:35+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-27T01:18:46+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-27T01:19:05+00:00"
         }
       },
-      "updated_at": "2026-12-27T01:18:46+00:00"
+      "updated_at": "2026-12-27T01:19:05+00:00"
     }
   }
 }
