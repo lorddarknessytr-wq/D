@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T04:20:25+00:00",
+  "updated_at": "2026-12-27T04:22:02+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8311,7 +8311,14 @@
       "final_caption": "قلاده زرد کشته شد! 😭\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-27T04:20:25+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/YBBCUsZeHw4.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/YBBCUsZeHw4.mp4",
+      "sha256": "3025e0e9a05f8692247d2eb6ba5ca2ce005abf59977647a722ecadfe606a5641",
+      "size_bytes": 15838524,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
