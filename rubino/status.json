@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T04:23:31+00:00",
+  "updated_at": "2026-12-27T04:23:36+00:00",
   "events": [
-    {
-      "id": "ac38501b38864744886772f0ff6b9fae",
-      "time": "2026-12-26T20:59:57+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @barbariio_yt ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
-      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts"
-    },
     {
       "id": "fe62d88105194faba84f0cb4fe93a84f",
       "time": "2026-12-26T21:13:30+00:00",
@@ -1798,6 +1790,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "c14e82a196e75e079f02af220d7647dd",
+      "time": "2026-12-27T04:23:36+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b3092943665701b35c9513e قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
+      "title": "قلاده زرد کشته شد! 😭",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/YBBCUsZeHw4.mp4",
+      "rubino_url": "https://rubika.ir/post/HixAjWZhUp",
+      "date": "2026-12-27T04:23:20+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=YBBCUsZeHw4",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b3092943665701b35c9513e",
+      "youtube_id": "YBBCUsZeHw4",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1798356205,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b3092943665701b35c9513e",
+      "verification_method": "profile_feed",
+      "job_id": "c8427b4ee4cc5285aba417dd4078fd31"
     }
   ],
   "progress": {
