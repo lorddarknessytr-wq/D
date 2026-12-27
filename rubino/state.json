@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T23:26:42+00:00",
+  "updated_at": "2026-12-27T23:32:51+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9077,7 +9077,14 @@
       "final_caption": "دوست جدید دارک 😔🥀\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-27T23:26:42+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/Lqo8tcgGRDw.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Lqo8tcgGRDw.mp4",
+      "sha256": "f6cf03d12bf62a913d25e62ad4f79e4e7a77f1eee09d6d5a855dce32b136323f",
+      "size_bytes": 10390759,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
