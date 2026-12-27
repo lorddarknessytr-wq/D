@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T23:36:44+00:00",
+  "updated_at": "2026-12-27T23:37:38+00:00",
   "events": [
-    {
-      "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:48",
-      "time": "2026-12-27T17:15:55+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 48%",
-      "job_id": "46985b95687e55beb2475a01b6a972ae",
-      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
-      "stage": "runflare_download",
-      "percent": 48,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:50",
       "time": "2026-12-27T17:16:14+00:00",
@@ -1825,6 +1813,18 @@
       "job_id": "0e1b076eef9a55dba6d2a9b191dff03a",
       "title": "دوست جدید دارک 😔🥀",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:0e1b076eef9a55dba6d2a9b191dff03a:1:complete:100",
+      "time": "2026-12-27T23:37:37+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "0e1b076eef9a55dba6d2a9b191dff03a",
+      "title": "دوست جدید دارک 😔🥀",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4727,9 +4727,9 @@
     "0e1b076eef9a55dba6d2a9b191dff03a": {
       "job_id": "0e1b076eef9a55dba6d2a9b191dff03a",
       "title": "دوست جدید دارک 😔🥀",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4752,9 +4752,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-27T23:36:44+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-27T23:37:37+00:00"
         }
       },
-      "updated_at": "2026-12-27T23:36:44+00:00"
+      "updated_at": "2026-12-27T23:37:37+00:00"
     }
   }
 }
