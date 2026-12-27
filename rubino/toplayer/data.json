@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-27T01:24:22+00:00",
+  "updated_at": "2026-12-27T04:24:12+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -2940,6 +2940,32 @@
       "size_bytes": 15838524,
       "sha256": "3025e0e9a05f8692247d2eb6ba5ca2ce005abf59977647a722ecadfe606a5641",
       "job_id": "c8427b4ee4cc5285aba417dd4078fd31"
+    },
+    {
+      "youtube_id": "4eXEKB4z_AU",
+      "file": "downloads/rubino/toplayer/4eXEKB4z_AU.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/4eXEKB4z_AU.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/4eXEKB4z_AU.mp4",
+      "title": "تبر چوبی vs دارک",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "تبر چوبی vs دارک\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-27T04:24:12+00:00",
+      "upload_date": "20261203",
+      "upload_timestamp": 1796293832,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=4eXEKB4z_AU",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 14,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 9839214,
+      "sha256": "87b184786a67d73268b55ee34afde5ee8f2b80d3673eea46a522979b82db4f33",
+      "job_id": "8ff83757f1be5faf82b85739d184ec09"
     }
   ]
 }
