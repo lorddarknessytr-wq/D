@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T23:26:12+00:00",
+  "updated_at": "2026-12-27T23:27:08+00:00",
   "events": [
-    {
-      "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:17",
-      "time": "2026-12-27T17:03:56+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 17%",
-      "job_id": "46985b95687e55beb2475a01b6a972ae",
-      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
-      "stage": "runflare_download",
-      "percent": 17,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:18",
       "time": "2026-12-27T17:04:18+00:00",
@@ -1828,46 +1816,21 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:0e1b076eef9a55dba6d2a9b191dff03a:1:runflare_download:0",
+      "time": "2026-12-27T23:27:07+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "0e1b076eef9a55dba6d2a9b191dff03a",
+      "title": "دوست جدید دارک 😔🥀",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "34e13b0ccc145f1fa07a14d5b61bf855": {
-      "job_id": "34e13b0ccc145f1fa07a14d5b61bf855",
-      "title": "Find 50 living blocks",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 100,
-          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-          "updated_at": "2026-12-18T19:51:19+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-18T19:51:54+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-18T19:52:29+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-18T19:53:04+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-18T19:53:19+00:00"
-        }
-      },
-      "updated_at": "2026-12-18T19:53:19+00:00"
-    },
     "119751b0fbed5d7a801d4bb0176d1e2a": {
       "job_id": "119751b0fbed5d7a801d4bb0176d1e2a",
       "title": "POV: When the Builder Forgets to Build in Time",
@@ -4760,6 +4723,23 @@
         }
       },
       "updated_at": "2026-12-27T20:26:32+00:00"
+    },
+    "0e1b076eef9a55dba6d2a9b191dff03a": {
+      "job_id": "0e1b076eef9a55dba6d2a9b191dff03a",
+      "title": "دوست جدید دارک 😔🥀",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-27T23:27:07+00:00"
+        }
+      },
+      "updated_at": "2026-12-27T23:27:07+00:00"
     }
   }
 }
