@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T14:52:54+00:00",
+  "updated_at": "2026-12-27T14:54:08+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -8660,7 +8660,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "1bb79b62bdbf5d089a74361b7e58a8c3": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-27T14:34:29+00:00",
       "event_key": "1bb79b62bdbf5d089a74361b7e58a8c3",
       "account_id": "cc200492f7",
@@ -8669,7 +8669,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=Wr-n1T4pmmU",
       "final_caption": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-27T14:34:32+00:00",
+      "updated_at": "2026-12-27T14:54:08+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/Wr-n1T4pmmU.mp4",
@@ -8677,7 +8677,45 @@
       "sha256": "e87a7a34c587d9936aefc583173cc09e20ac0ade9faa35fbd415e6e15ef71e57",
       "size_bytes": 31984152,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@barbariio_yt",
+      "profile_id": "68374e473b775064471b1d08",
+      "preflight_post_ids": [
+        "68374e473b775064471b1d08",
+        "6b105151de21bae3f05741d9",
+        "6b11da5ca67b389083d18afa",
+        "6b1329e4ec07fa6ec395d677",
+        "6b15658cddee4ae26943c607",
+        "6b15bca2f176cdfbb293ae4d",
+        "6b17a2400bb5a2614305ad42",
+        "6b18f751ee9aef09194740f7",
+        "6b1ac0cbd965cb04bf9e0f49",
+        "6b1dcf1d02e20af2a9b974a9",
+        "6b1dcfe561c99ae2a1c4652d",
+        "6b1dd0020f35f2f97dcab369",
+        "6b1ff11064ace4117ee30bd7",
+        "6b213b9da56e228b29a82476",
+        "6b21af91f912ff0521a1fb46",
+        "6b21b72890c5ce3e2070ee7e",
+        "6b28ab5d544a892edf6b80dc",
+        "6b28acdd1f9d36818b6b7ec4",
+        "6b28aea545fc5c59f26b7ebd",
+        "6b28b1b68cd791f6976b7d85",
+        "6b28b3691f9d36818b6b7ecc",
+        "6b2903cce4aa8a2a9d6b855d",
+        "6b292408544a892edf6b8301",
+        "6b303e313665701b35c7ede0",
+        "6b31059a3665701b35f53d42"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-27T14:54:08+00:00",
+      "publish_started_epoch": 1798383248.0862536,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-27T14:54:08+00:00",
+      "reservation_key": "barbariio_yt:Wr-n1T4pmmU"
     }
   },
   "channels": {},
@@ -12379,6 +12417,17 @@
       "rubino_url": "https://rubika.ir/post/gyPoQIGXqH",
       "publish_mode": "post",
       "verified_at": "2026-12-27T13:41:49+00:00"
+    },
+    "barbariio_yt:Wr-n1T4pmmU": {
+      "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
+      "account_id": "cc200492f7",
+      "profile_username": "@barbariio_yt",
+      "youtube_id": "Wr-n1T4pmmU",
+      "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
+      "caption_hash": "82676efb44d6d4ed3d13ec57cd23e445b1b3625eb949a8f151605f14de42342f",
+      "sha256": "e87a7a34c587d9936aefc583173cc09e20ac0ade9faa35fbd415e6e15ef71e57",
+      "status": "publishing",
+      "updated_at": "2026-12-27T14:54:08+00:00"
     }
   },
   "applied_recovery_actions": [
