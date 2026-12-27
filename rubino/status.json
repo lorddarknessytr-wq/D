@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T13:38:03+00:00",
+  "updated_at": "2026-12-27T13:38:18+00:00",
   "events": [
-    {
-      "id": "progress:c8427b4ee4cc5285aba417dd4078fd31:1:runflare_download:86",
-      "time": "2026-12-27T04:21:45+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 86%",
-      "job_id": "c8427b4ee4cc5285aba417dd4078fd31",
-      "title": "قلاده زرد کشته شد! 😭",
-      "stage": "runflare_download",
-      "percent": 86,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:c8427b4ee4cc5285aba417dd4078fd31:1:runflare_download:92",
       "time": "2026-12-27T04:21:50+00:00",
@@ -1849,6 +1837,18 @@
       "title": "مگس باز ایده جدید داد!",
       "stage": "runflare_download",
       "percent": 99,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:d75a85940562512dadba6e3fedf72a30:1:runflare_download:100",
+      "time": "2026-12-27T13:38:18+00:00",
+      "type": "progress",
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "job_id": "d75a85940562512dadba6e3fedf72a30",
+      "title": "مگس باز ایده جدید داد!",
+      "stage": "runflare_download",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4756,18 +4756,18 @@
       "job_id": "d75a85940562512dadba6e3fedf72a30",
       "title": "مگس باز ایده جدید داد!",
       "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "percent": 100,
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-27T13:38:03+00:00"
+          "percent": 100,
+          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+          "updated_at": "2026-12-27T13:38:18+00:00"
         }
       },
-      "updated_at": "2026-12-27T13:38:03+00:00"
+      "updated_at": "2026-12-27T13:38:18+00:00"
     }
   }
 }
