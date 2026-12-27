@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T04:23:42+00:00",
+  "updated_at": "2026-12-27T04:24:40+00:00",
   "events": [
-    {
-      "id": "56ff206777e3492792b2d03541ace884",
-      "time": "2026-12-26T21:15:05+00:00",
-      "type": "warning",
-      "message": "پیش‌بررسی عنوان در صفحه @barbariio_yt ناموفق بود؛ برای جلوگیری از ارسال تکراری، دانلود فایل شروع نشد. تلاش دوباره حدود 900 ثانیه دیگر انجام می‌شود.",
-      "job_id": "61a3ec9528b75ba5874e4d06cf96dbc3",
-      "title": "ماینکرفت ولی اسم هر ماب رو بیارم ظاهر میشه😂💀 #shorts"
-    },
     {
       "id": "6b642977d96d46dfa8bce2a132e9ddbb",
       "time": "2026-12-26T21:28:31+00:00",
@@ -1820,6 +1812,19 @@
       "pause_until": 1798356205,
       "window_seconds": 10800,
       "window_limit": 1
+    },
+    {
+      "id": "c1aa500287394a959fba3a8146bdbcc1",
+      "time": "2026-12-27T04:24:40+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 3 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-27 07:23 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798356205,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 10800
     }
   ],
   "progress": {
