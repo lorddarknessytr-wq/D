@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T12:31:58+00:00",
+  "updated_at": "2026-12-27T12:32:03+00:00",
   "events": [
-    {
-      "id": "progress:16acdf31c2f151b6977251af49b6baf7:1:runflare_download:67",
-      "time": "2026-12-27T01:17:57+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 67%",
-      "job_id": "16acdf31c2f151b6977251af49b6baf7",
-      "title": "مگس میخواد آبش سفید باشه 🥀",
-      "stage": "runflare_download",
-      "percent": 67,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:16acdf31c2f151b6977251af49b6baf7:1:runflare_download:73",
       "time": "2026-12-27T01:18:02+00:00",
@@ -1847,6 +1835,18 @@
       "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
       "stage": "runflare_download",
       "percent": 87,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:6d7e9092a70552e6875efa8c045a6307:1:runflare_download:89",
+      "time": "2026-12-27T12:32:03+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 89%",
+      "job_id": "6d7e9092a70552e6875efa8c045a6307",
+      "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
+      "stage": "runflare_download",
+      "percent": 89,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4754,18 +4754,18 @@
       "job_id": "6d7e9092a70552e6875efa8c045a6307",
       "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
       "stage": "runflare_download",
-      "percent": 87,
-      "message": "دریافت فایل آماده از GitHub: 87%",
+      "percent": 89,
+      "message": "دریافت فایل آماده از GitHub: 89%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 87,
-          "message": "دریافت فایل آماده از GitHub: 87%",
-          "updated_at": "2026-12-27T12:31:58+00:00"
+          "percent": 89,
+          "message": "دریافت فایل آماده از GitHub: 89%",
+          "updated_at": "2026-12-27T12:32:03+00:00"
         }
       },
-      "updated_at": "2026-12-27T12:31:58+00:00"
+      "updated_at": "2026-12-27T12:32:03+00:00"
     }
   }
 }
