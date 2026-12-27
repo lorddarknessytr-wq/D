@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T20:26:04+00:00",
+  "updated_at": "2026-12-27T20:27:19+00:00",
   "paused": false,
   "pause_reason": null,
-  "batch_count": 0,
+  "batch_count": 1,
   "upload_timestamps": [
     1797466883.6385248,
     1797470706.8513825,
@@ -121,6 +121,11 @@
       "pause_until": 1798408405,
       "count": 1,
       "updated_at": "2026-12-27T19:54:29+00:00"
+    },
+    "page:topplayer_asli": {
+      "pause_until": 1798413964,
+      "count": 1,
+      "updated_at": "2026-12-27T20:27:19+00:00"
     }
   },
   "pause_until": null,
