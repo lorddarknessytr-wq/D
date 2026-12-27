@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T16:49:10+00:00",
+  "updated_at": "2026-12-27T16:49:52+00:00",
   "events": [
-    {
-      "id": "progress:6d7e9092a70552e6875efa8c045a6307:1:runflare_download:0",
-      "time": "2026-12-27T12:27:58+00:00",
-      "type": "progress",
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-      "job_id": "6d7e9092a70552e6875efa8c045a6307",
-      "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
-      "stage": "runflare_download",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:6d7e9092a70552e6875efa8c045a6307:1:runflare_download:1",
       "time": "2026-12-27T12:28:06+00:00",
@@ -1838,6 +1826,18 @@
       "title": "هیچوقت این کارو باهاش نکن 😭🥀",
       "stage": "rubino_upload",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:5998365f03d85d948f6e4bed1aaecd3a:1:rubino_upload:100",
+      "time": "2026-12-27T16:49:52+00:00",
+      "type": "progress",
+      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "job_id": "5998365f03d85d948f6e4bed1aaecd3a",
+      "title": "هیچوقت این کارو باهاش نکن 😭🥀",
+      "stage": "rubino_upload",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4745,8 +4745,8 @@
       "job_id": "5998365f03d85d948f6e4bed1aaecd3a",
       "title": "هیچوقت این کارو باهاش نکن 😭🥀",
       "stage": "rubino_upload",
-      "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "percent": 100,
+      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4761,12 +4761,12 @@
           "updated_at": "2026-12-27T16:48:36+00:00"
         },
         "rubino_upload": {
-          "percent": 0,
-          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-          "updated_at": "2026-12-27T16:49:10+00:00"
+          "percent": 100,
+          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+          "updated_at": "2026-12-27T16:49:52+00:00"
         }
       },
-      "updated_at": "2026-12-27T16:49:10+00:00"
+      "updated_at": "2026-12-27T16:49:52+00:00"
     }
   }
 }
