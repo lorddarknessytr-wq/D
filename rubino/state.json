@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T12:27:47+00:00",
+  "updated_at": "2026-12-27T12:27:52+00:00",
   "paused": false,
   "pause_reason": null,
-  "batch_count": 1,
+  "batch_count": 0,
   "upload_timestamps": [
     1797438588.2212121,
     1797442500.625229,
@@ -8518,6 +8518,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "6d7e9092a70552e6875efa8c045a6307": {
+      "status": "downloading",
+      "created_at": "2026-12-27T12:27:52+00:00",
+      "event_key": "6d7e9092a70552e6875efa8c045a6307",
+      "account_id": "cc200492f7",
+      "youtube_id": "Y99S88876To",
+      "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
+      "youtube_url": "https://www.youtube.com/watch?v=Y99S88876To",
+      "final_caption": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:barbariio_yt",
+      "updated_at": "2026-12-27T12:27:52+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
