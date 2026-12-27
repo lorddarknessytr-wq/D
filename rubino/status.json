@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T19:45:40+00:00",
+  "updated_at": "2026-12-27T19:46:17+00:00",
   "events": [
-    {
-      "id": "progress:1bb79b62bdbf5d089a74361b7e58a8c3:1:runflare_download:3",
-      "time": "2026-12-27T14:35:32+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 3%",
-      "job_id": "1bb79b62bdbf5d089a74361b7e58a8c3",
-      "title": "بلند پرواز ترین ماب ماینکرفت کدومه؟😂✅ #shorts",
-      "stage": "runflare_download",
-      "percent": 3,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:1bb79b62bdbf5d089a74361b7e58a8c3:1:runflare_download:6",
       "time": "2026-12-27T14:36:06+00:00",
@@ -1831,6 +1819,18 @@
       "title": "من راجب ماینکرفت حرف نمیزنم💔 #shorts",
       "stage": "runflare_download",
       "percent": 33,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:23edc94d1fe85d2d8cc4a7c8e17e497d:1:runflare_download:42",
+      "time": "2026-12-27T19:46:17+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 42%",
+      "job_id": "23edc94d1fe85d2d8cc4a7c8e17e497d",
+      "title": "من راجب ماینکرفت حرف نمیزنم💔 #shorts",
+      "stage": "runflare_download",
+      "percent": 42,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4738,18 +4738,18 @@
       "job_id": "23edc94d1fe85d2d8cc4a7c8e17e497d",
       "title": "من راجب ماینکرفت حرف نمیزنم💔 #shorts",
       "stage": "runflare_download",
-      "percent": 33,
-      "message": "دریافت فایل آماده از GitHub: 33%",
+      "percent": 42,
+      "message": "دریافت فایل آماده از GitHub: 42%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 33,
-          "message": "دریافت فایل آماده از GitHub: 33%",
-          "updated_at": "2026-12-27T19:45:40+00:00"
+          "percent": 42,
+          "message": "دریافت فایل آماده از GitHub: 42%",
+          "updated_at": "2026-12-27T19:46:17+00:00"
         }
       },
-      "updated_at": "2026-12-27T19:45:40+00:00"
+      "updated_at": "2026-12-27T19:46:17+00:00"
     }
   }
 }
