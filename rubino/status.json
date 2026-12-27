@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T23:37:52+00:00",
+  "updated_at": "2026-12-27T23:38:07+00:00",
   "events": [
-    {
-      "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:51",
-      "time": "2026-12-27T17:16:29+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 51%",
-      "job_id": "46985b95687e55beb2475a01b6a972ae",
-      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
-      "stage": "runflare_download",
-      "percent": 51,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:53",
       "time": "2026-12-27T17:16:44+00:00",
@@ -1843,6 +1831,17 @@
       "verified_item_id": "6b31a0998ce39bfb57d3c5e1",
       "verification_method": "profile_feed",
       "job_id": "0e1b076eef9a55dba6d2a9b191dff03a"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1798414632",
+      "time": "2026-12-27T23:38:07+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-28 02:37 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798425432,
+      "window_seconds": 10800,
+      "window_limit": 1
     }
   ],
   "progress": {
