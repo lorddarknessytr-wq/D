@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T12:30:54+00:00",
+  "updated_at": "2026-12-27T12:30:59+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1798334197",
-      "time": "2026-12-27T01:16:39+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:16acdf31c2f151b6977251af49b6baf7:1:runflare_download:0",
       "time": "2026-12-27T01:16:54+00:00",
@@ -1843,6 +1835,18 @@
       "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
       "stage": "runflare_download",
       "percent": 64,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:6d7e9092a70552e6875efa8c045a6307:1:runflare_download:66",
+      "time": "2026-12-27T12:30:59+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 66%",
+      "job_id": "6d7e9092a70552e6875efa8c045a6307",
+      "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
+      "stage": "runflare_download",
+      "percent": 66,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4750,18 +4754,18 @@
       "job_id": "6d7e9092a70552e6875efa8c045a6307",
       "title": "ماینکرفت ولی باید قیمت بلاک ها رو حدس بزنم😂💸 #shorts",
       "stage": "runflare_download",
-      "percent": 64,
-      "message": "دریافت فایل آماده از GitHub: 64%",
+      "percent": 66,
+      "message": "دریافت فایل آماده از GitHub: 66%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 64,
-          "message": "دریافت فایل آماده از GitHub: 64%",
-          "updated_at": "2026-12-27T12:30:53+00:00"
+          "percent": 66,
+          "message": "دریافت فایل آماده از GitHub: 66%",
+          "updated_at": "2026-12-27T12:30:59+00:00"
         }
       },
-      "updated_at": "2026-12-27T12:30:53+00:00"
+      "updated_at": "2026-12-27T12:30:59+00:00"
     }
   }
 }
