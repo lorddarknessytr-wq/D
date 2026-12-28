@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T05:54:45+00:00",
+  "updated_at": "2026-12-28T05:55:20+00:00",
   "events": [
-    {
-      "id": "progress:46985b95687e55beb2475a01b6a972ae:2:rubino_upload:100",
-      "time": "2026-12-27T17:38:23+00:00",
-      "type": "progress",
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-      "job_id": "46985b95687e55beb2475a01b6a972ae",
-      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "attempt": 2,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:46985b95687e55beb2475a01b6a972ae:2:rubino_verify:0",
       "time": "2026-12-27T17:38:38+00:00",
@@ -1855,6 +1843,18 @@
       "title": "برای این انجامش داد که... برای اینکه.... برای.... نه!...نه صبر کن ببینم...🥀",
       "stage": "runflare_download",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:791784b3e0205105820c4f016e62e8fd:1:runflare_download:7",
+      "time": "2026-12-28T05:55:20+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 7%",
+      "job_id": "791784b3e0205105820c4f016e62e8fd",
+      "title": "برای این انجامش داد که... برای اینکه.... برای.... نه!...نه صبر کن ببینم...🥀",
+      "stage": "runflare_download",
+      "percent": 7,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4767,18 +4767,18 @@
       "job_id": "791784b3e0205105820c4f016e62e8fd",
       "title": "برای این انجامش داد که... برای اینکه.... برای.... نه!...نه صبر کن ببینم...🥀",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 7,
+      "message": "دریافت فایل آماده از GitHub: 7%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-28T05:54:45+00:00"
+          "percent": 7,
+          "message": "دریافت فایل آماده از GitHub: 7%",
+          "updated_at": "2026-12-28T05:55:20+00:00"
         }
       },
-      "updated_at": "2026-12-28T05:54:45+00:00"
+      "updated_at": "2026-12-28T05:55:20+00:00"
     }
   }
 }
