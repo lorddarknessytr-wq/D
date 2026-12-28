@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T09:14:49+00:00",
+  "updated_at": "2026-12-28T09:15:03+00:00",
   "events": [
-    {
-      "id": "progress:d8ca60ac9cab5ce3a3300fb456eb2cb1:1:runflare_download:60",
-      "time": "2026-12-27T20:00:03+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 60%",
-      "job_id": "d8ca60ac9cab5ce3a3300fb456eb2cb1",
-      "title": "ویلیجر احمق!",
-      "stage": "runflare_download",
-      "percent": 60,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:d8ca60ac9cab5ce3a3300fb456eb2cb1:1:runflare_download:72",
       "time": "2026-12-27T20:00:18+00:00",
@@ -1845,6 +1833,18 @@
       "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
       "stage": "runflare_download",
       "percent": 85,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b959e36b4ec35097b81d67dba3bcc87c:1:runflare_download:93",
+      "time": "2026-12-28T09:15:03+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 93%",
+      "job_id": "b959e36b4ec35097b81d67dba3bcc87c",
+      "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
+      "stage": "runflare_download",
+      "percent": 93,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4757,18 +4757,18 @@
       "job_id": "b959e36b4ec35097b81d67dba3bcc87c",
       "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
       "stage": "runflare_download",
-      "percent": 85,
-      "message": "دریافت فایل آماده از GitHub: 85%",
+      "percent": 93,
+      "message": "دریافت فایل آماده از GitHub: 93%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 85,
-          "message": "دریافت فایل آماده از GitHub: 85%",
-          "updated_at": "2026-12-28T09:14:49+00:00"
+          "percent": 93,
+          "message": "دریافت فایل آماده از GitHub: 93%",
+          "updated_at": "2026-12-28T09:15:03+00:00"
         }
       },
-      "updated_at": "2026-12-28T09:14:49+00:00"
+      "updated_at": "2026-12-28T09:15:03+00:00"
     }
   }
 }
