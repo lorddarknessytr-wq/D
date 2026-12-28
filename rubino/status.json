@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T16:08:40+00:00",
+  "updated_at": "2026-12-28T16:09:17+00:00",
   "events": [
-    {
-      "id": "48a8984a365e4622aa23f2c29660dc99",
-      "time": "2026-12-28T02:55:17+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 3 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-28 05:52 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1798437177,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 10800
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1798437222",
       "time": "2026-12-28T05:53:48+00:00",
@@ -1835,6 +1822,18 @@
       "title": "کار تاپ پلیر تمومه؟!",
       "stage": "runflare_download",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7b4eceddc4d952a49e60e7e83e5c296b:1:runflare_download:5",
+      "time": "2026-12-28T16:09:17+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 5%",
+      "job_id": "7b4eceddc4d952a49e60e7e83e5c296b",
+      "title": "کار تاپ پلیر تمومه؟!",
+      "stage": "runflare_download",
+      "percent": 5,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4747,18 +4746,18 @@
       "job_id": "7b4eceddc4d952a49e60e7e83e5c296b",
       "title": "کار تاپ پلیر تمومه؟!",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 5,
+      "message": "دریافت فایل آماده از GitHub: 5%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-28T16:08:40+00:00"
+          "percent": 5,
+          "message": "دریافت فایل آماده از GitHub: 5%",
+          "updated_at": "2026-12-28T16:09:17+00:00"
         }
       },
-      "updated_at": "2026-12-28T16:08:40+00:00"
+      "updated_at": "2026-12-28T16:09:17+00:00"
     }
   }
 }
