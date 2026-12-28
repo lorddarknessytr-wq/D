@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:08:04+00:00",
+  "updated_at": "2026-12-28T13:09:12+00:00",
   "events": [
-    {
-      "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:rubino_upload:0",
-      "time": "2026-12-27T20:23:03+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
-      "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:rubino_upload:100",
       "time": "2026-12-27T20:23:52+00:00",
@@ -1854,6 +1842,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "7cf827980aeb5117add9fd29143877f8",
+      "time": "2026-12-28T13:09:12+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b325c0f7f5afd79e7932ccb قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
+      "title": "غیر قانونی ترین کار ماینکرفت!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/MmSLFWGsk9E.mp4",
+      "rubino_url": "https://rubika.ir/post/wdMRCVTTdk",
+      "date": "2026-12-28T13:05:08+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=MmSLFWGsk9E",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b325c0f7f5afd79e7932ccb",
+      "youtube_id": "MmSLFWGsk9E",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1798474032,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b325c0f7f5afd79e7932ccb",
+      "verification_method": "profile_feed",
+      "job_id": "55d489fd7b915519811734ab02a44173"
     }
   ],
   "progress": {
