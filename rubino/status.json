@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T00:07:07+00:00",
+  "updated_at": "2026-12-28T00:33:33+00:00",
   "events": [
-    {
-      "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:56",
-      "time": "2026-12-27T17:17:18+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 56%",
-      "job_id": "46985b95687e55beb2475a01b6a972ae",
-      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
-      "stage": "runflare_download",
-      "percent": 56,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:57",
       "time": "2026-12-27T17:18:05+00:00",
@@ -1835,6 +1823,19 @@
     {
       "id": "3bfe30a1cae24aa987c489b6e9f20647",
       "time": "2026-12-28T00:07:07+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 3 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-28 02:37 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798425432,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 10800
+    },
+    {
+      "id": "364fa1b9efeb478191a5319d101513a0",
+      "time": "2026-12-28T00:33:33+00:00",
       "type": "paused",
       "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 3 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-28 02:37 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
       "rubino": "@topplayer_asli",
