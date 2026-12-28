@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-27T23:37:23+00:00",
+  "updated_at": "2026-12-28T02:54:11+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -3148,6 +3148,32 @@
       "size_bytes": 18963911,
       "sha256": "236d5060ca0da4d2e22d212caca8dcfc318fbab6901bc2436ec7c93d3664fdd8",
       "job_id": "d6e116234ac15f9ba19431c562009979"
+    },
+    {
+      "youtube_id": "DJJ1LVAOeXI",
+      "file": "downloads/rubino/toplayer/DJJ1LVAOeXI.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/DJJ1LVAOeXI.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/DJJ1LVAOeXI.mp4",
+      "title": "برای این انجامش داد که... برای اینکه.... برای.... نه!...نه صبر کن ببینم...🥀",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "برای این انجامش داد که... برای اینکه.... برای.... نه!...نه صبر کن ببینم...🥀\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-28T02:54:11+00:00",
+      "upload_date": "20261211",
+      "upload_timestamp": 1796985003,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=DJJ1LVAOeXI",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 25,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 14690809,
+      "sha256": "83ebfb759bc49dc47c601de2e2033293158c81155f453284c2bbfea7f677f779",
+      "job_id": "791784b3e0205105820c4f016e62e8fd"
     }
   ]
 }
