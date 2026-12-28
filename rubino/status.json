@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:34:51+00:00",
+  "updated_at": "2026-12-28T13:35:37+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1798414632",
-      "time": "2026-12-27T23:38:07+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-28 02:37 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1798425432,
-      "window_seconds": 10800,
-      "window_limit": 1
-    },
     {
       "id": "15ba4cbb19b942bfa713864c9d82cdb2",
       "time": "2026-12-27T23:39:29+00:00",
@@ -1845,6 +1834,18 @@
       "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
       "percent": 61,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:1:runflare_download:64",
+      "time": "2026-12-28T13:35:37+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 64%",
+      "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
+      "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
+      "stage": "runflare_download",
+      "percent": 64,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4757,18 +4758,18 @@
       "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
       "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
-      "percent": 61,
-      "message": "دریافت فایل آماده از GitHub: 61%",
+      "percent": 64,
+      "message": "دریافت فایل آماده از GitHub: 64%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 61,
-          "message": "دریافت فایل آماده از GitHub: 61%",
-          "updated_at": "2026-12-28T13:34:51+00:00"
+          "percent": 64,
+          "message": "دریافت فایل آماده از GitHub: 64%",
+          "updated_at": "2026-12-28T13:35:37+00:00"
         }
       },
-      "updated_at": "2026-12-28T13:34:51+00:00"
+      "updated_at": "2026-12-28T13:35:37+00:00"
     }
   }
 }
