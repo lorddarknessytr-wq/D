@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T02:52:03+00:00",
+  "updated_at": "2026-12-28T02:52:37+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9154,7 +9154,6 @@
       "sha256": "236d5060ca0da4d2e22d212caca8dcfc318fbab6901bc2436ec7c93d3664fdd8",
       "size_bytes": 18963911,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "بهترین ایده تاریخ ماینکرفت توسط مگس!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -9201,7 +9200,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-28T02:52:03+00:00",
       "verified_item_id": "6b31ce7b4d5ceee656cae683",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "34a19a6f90f25571b02549258f72b521",
+      "completion_notified": false
     }
   },
   "channels": {},
