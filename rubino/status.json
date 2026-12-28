@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:44:50+00:00",
+  "updated_at": "2026-12-28T13:45:06+00:00",
   "events": [
-    {
-      "id": "progress:d6e116234ac15f9ba19431c562009979:1:runflare_download:71",
-      "time": "2026-12-28T02:46:31+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 71%",
-      "job_id": "d6e116234ac15f9ba19431c562009979",
-      "title": "بهترین ایده تاریخ ماینکرفت توسط مگس!",
-      "stage": "runflare_download",
-      "percent": 71,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:d6e116234ac15f9ba19431c562009979:1:runflare_download:77",
       "time": "2026-12-28T02:47:03+00:00",
@@ -1842,6 +1830,18 @@
       "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
       "percent": 95,
+      "attempt": 2,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:2:runflare_download:97",
+      "time": "2026-12-28T13:45:06+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 97%",
+      "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
+      "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
+      "stage": "runflare_download",
+      "percent": 97,
       "attempt": 2,
       "retry_from": "runflare_download"
     }
@@ -4754,18 +4754,18 @@
       "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
       "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
-      "percent": 95,
-      "message": "دریافت فایل آماده از GitHub: 95%",
+      "percent": 97,
+      "message": "دریافت فایل آماده از GitHub: 97%",
       "attempt": 2,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 95,
-          "message": "دریافت فایل آماده از GitHub: 95%",
-          "updated_at": "2026-12-28T13:44:50+00:00"
+          "percent": 97,
+          "message": "دریافت فایل آماده از GitHub: 97%",
+          "updated_at": "2026-12-28T13:45:06+00:00"
         }
       },
-      "updated_at": "2026-12-28T13:44:50+00:00"
+      "updated_at": "2026-12-28T13:45:06+00:00"
     }
   }
 }
