@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:09:12+00:00",
+  "updated_at": "2026-12-28T13:14:40+00:00",
   "events": [
-    {
-      "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:rubino_upload:100",
-      "time": "2026-12-27T20:23:52+00:00",
-      "type": "progress",
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-      "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
-      "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:rubino_verify:0",
       "time": "2026-12-27T20:24:09+00:00",
@@ -1869,6 +1857,17 @@
       "verified_item_id": "6b325c0f7f5afd79e7932ccb",
       "verification_method": "profile_feed",
       "job_id": "55d489fd7b915519811734ab02a44173"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1798463232",
+      "time": "2026-12-28T13:09:53+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-28 16:07 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798474032,
+      "window_seconds": 10800,
+      "window_limit": 1
     }
   ],
   "progress": {
