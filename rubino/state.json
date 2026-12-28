@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T16:21:58+00:00",
+  "updated_at": "2026-12-28T16:22:34+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9506,7 +9506,6 @@
       "sha256": "49ba15607c201f34fada98421208cae199180431d77fa1b75b2a352d339b0c47",
       "size_bytes": 18229341,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "کار تاپ پلیر تمومه؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -9553,7 +9552,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-28T16:21:58+00:00",
       "verified_item_id": "6b328c4bc9942cec82838346",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "83ce2972b2ba587a82615aea533b1889",
+      "completion_notified": false
     }
   },
   "channels": {},
