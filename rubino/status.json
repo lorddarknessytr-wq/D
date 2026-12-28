@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T15:51:08+00:00",
+  "updated_at": "2026-12-28T16:07:43+00:00",
   "events": [
-    {
-      "id": "34a19a6f90f25571b02549258f72b521",
-      "time": "2026-12-28T02:53:38+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b31ce7b4d5ceee656cae683 قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
-      "title": "بهترین ایده تاریخ ماینکرفت توسط مگس!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/K_YIllB5_zs.mp4",
-      "rubino_url": "https://rubika.ir/post/tATulqOexj",
-      "date": "2026-12-28T02:52:37+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=K_YIllB5_zs",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b31ce7b4d5ceee656cae683",
-      "youtube_id": "K_YIllB5_zs",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1798437177,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b31ce7b4d5ceee656cae683",
-      "verification_method": "profile_feed",
-      "job_id": "d6e116234ac15f9ba19431c562009979"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1798426377",
       "time": "2026-12-28T02:53:53+00:00",
@@ -1855,6 +1828,14 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @barbariio_yt آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@barbariio_yt",
       "page_key": "page:barbariio_yt"
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1798474056",
+      "time": "2026-12-28T16:07:42+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
