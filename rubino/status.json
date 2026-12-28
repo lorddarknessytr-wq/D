@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T09:21:06+00:00",
+  "updated_at": "2026-12-28T09:22:28+00:00",
   "events": [
-    {
-      "id": "progress:d8ca60ac9cab5ce3a3300fb456eb2cb1:1:failed:100",
-      "time": "2026-12-27T20:07:01+00:00",
-      "type": "progress",
-      "message": "❌ روبینو درخواست را رد کرد: روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
-      "job_id": "d8ca60ac9cab5ce3a3300fb456eb2cb1",
-      "title": "ویلیجر احمق!",
-      "stage": "failed",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:runflare_download:0",
       "time": "2026-12-27T20:11:00+00:00",
@@ -1857,6 +1845,19 @@
       "pause_until": 1798460401,
       "window_seconds": 10800,
       "window_limit": 1
+    },
+    {
+      "id": "ddd8d30cb0e24b6cb06ef20e9d1ecada",
+      "time": "2026-12-28T09:22:28+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 3 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-28 12:20 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798460401,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 10800
     }
   ],
   "progress": {
