@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:28:11+00:00",
+  "updated_at": "2026-12-28T13:28:38+00:00",
   "events": [
-    {
-      "id": "progress:0e1b076eef9a55dba6d2a9b191dff03a:1:runflare_download:99",
-      "time": "2026-12-27T23:32:27+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 99%",
-      "job_id": "0e1b076eef9a55dba6d2a9b191dff03a",
-      "title": "دوست جدید دارک 😔🥀",
-      "stage": "runflare_download",
-      "percent": 99,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:0e1b076eef9a55dba6d2a9b191dff03a:1:runflare_download:100",
       "time": "2026-12-27T23:32:42+00:00",
@@ -1860,6 +1848,18 @@
       "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
       "percent": 36,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:1:runflare_download:38",
+      "time": "2026-12-28T13:28:37+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 38%",
+      "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
+      "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
+      "stage": "runflare_download",
+      "percent": 38,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4772,18 +4772,18 @@
       "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
       "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
-      "percent": 36,
-      "message": "دریافت فایل آماده از GitHub: 36%",
+      "percent": 38,
+      "message": "دریافت فایل آماده از GitHub: 38%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 36,
-          "message": "دریافت فایل آماده از GitHub: 36%",
-          "updated_at": "2026-12-28T13:28:11+00:00"
+          "percent": 38,
+          "message": "دریافت فایل آماده از GitHub: 38%",
+          "updated_at": "2026-12-28T13:28:37+00:00"
         }
       },
-      "updated_at": "2026-12-28T13:28:11+00:00"
+      "updated_at": "2026-12-28T13:28:37+00:00"
     }
   }
 }
