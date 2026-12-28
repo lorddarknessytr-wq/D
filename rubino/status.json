@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T05:58:52+00:00",
+  "updated_at": "2026-12-28T05:59:10+00:00",
   "events": [
-    {
-      "id": "d51a79dc5d1a4a21a62e1dee69697c8e",
-      "time": "2026-12-27T17:43:38+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @barbariio_yt: 1/1 انتشار موفق در 2 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-27 19:40 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@barbariio_yt",
-      "page_key": "page:barbariio_yt",
-      "pause_until": 1798400417,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 7200
-    },
     {
       "id": "quota-resumed-page:barbariio_yt-1798400457",
       "time": "2026-12-27T19:41:03+00:00",
@@ -1841,6 +1828,18 @@
       "title": "برای این انجامش داد که... برای اینکه.... برای.... نه!...نه صبر کن ببینم...🥀",
       "stage": "runflare_download",
       "percent": 49,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:791784b3e0205105820c4f016e62e8fd:1:runflare_download:57",
+      "time": "2026-12-28T05:59:10+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 57%",
+      "job_id": "791784b3e0205105820c4f016e62e8fd",
+      "title": "برای این انجامش داد که... برای اینکه.... برای.... نه!...نه صبر کن ببینم...🥀",
+      "stage": "runflare_download",
+      "percent": 57,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4753,18 +4752,18 @@
       "job_id": "791784b3e0205105820c4f016e62e8fd",
       "title": "برای این انجامش داد که... برای اینکه.... برای.... نه!...نه صبر کن ببینم...🥀",
       "stage": "runflare_download",
-      "percent": 49,
-      "message": "دریافت فایل آماده از GitHub: 49%",
+      "percent": 57,
+      "message": "دریافت فایل آماده از GitHub: 57%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 49,
-          "message": "دریافت فایل آماده از GitHub: 49%",
-          "updated_at": "2026-12-28T05:58:52+00:00"
+          "percent": 57,
+          "message": "دریافت فایل آماده از GitHub: 57%",
+          "updated_at": "2026-12-28T05:59:10+00:00"
         }
       },
-      "updated_at": "2026-12-28T05:58:52+00:00"
+      "updated_at": "2026-12-28T05:59:10+00:00"
     }
   }
 }
