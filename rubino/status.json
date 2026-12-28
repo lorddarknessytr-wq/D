@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T19:59:12+00:00",
+  "updated_at": "2026-12-28T19:59:28+00:00",
   "events": [
-    {
-      "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:1:runflare_download:21",
-      "time": "2026-12-28T13:23:33+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 21%",
-      "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
-      "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
-      "stage": "runflare_download",
-      "percent": 21,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:1:runflare_download:23",
       "time": "2026-12-28T13:24:06+00:00",
@@ -1833,6 +1821,17 @@
       "verified_item_id": "6b32bed1b2e538b619836da6",
       "verification_method": "profile_feed",
       "job_id": "89ea775af6115bb095180c0eb669a8be"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1798487910",
+      "time": "2026-12-28T19:59:28+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-28 22:58 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798498710,
+      "window_seconds": 10800,
+      "window_limit": 1
     }
   ],
   "progress": {
