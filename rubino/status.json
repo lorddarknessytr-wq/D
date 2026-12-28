@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T02:53:38+00:00",
+  "updated_at": "2026-12-28T02:53:53+00:00",
   "events": [
-    {
-      "id": "progress:46985b95687e55beb2475a01b6a972ae:2:rubino_preflight:0",
-      "time": "2026-12-27T17:36:13+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "46985b95687e55beb2475a01b6a972ae",
-      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 2,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:46985b95687e55beb2475a01b6a972ae:2:rubino_preflight:40",
       "time": "2026-12-27T17:36:37+00:00",
@@ -1861,6 +1849,17 @@
       "verified_item_id": "6b31ce7b4d5ceee656cae683",
       "verification_method": "profile_feed",
       "job_id": "d6e116234ac15f9ba19431c562009979"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1798426377",
+      "time": "2026-12-28T02:53:53+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-28 05:52 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798437177,
+      "window_seconds": 10800,
+      "window_limit": 1
     }
   ],
   "progress": {
