@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T09:10:38+00:00",
+  "updated_at": "2026-12-28T09:11:12+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:barbariio_yt-1798401205",
-      "time": "2026-12-27T19:54:20+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @barbariio_yt: سقف 1/1 انتشار موفق در 2 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-27 21:53 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@barbariio_yt",
-      "page_key": "page:barbariio_yt",
-      "pause_until": 1798408405,
-      "window_seconds": 7200,
-      "window_limit": 1
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1798401335",
       "time": "2026-12-27T19:55:41+00:00",
@@ -1840,6 +1829,18 @@
       "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
       "stage": "runflare_download",
       "percent": 31,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b959e36b4ec35097b81d67dba3bcc87c:1:runflare_download:39",
+      "time": "2026-12-28T09:11:12+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 39%",
+      "job_id": "b959e36b4ec35097b81d67dba3bcc87c",
+      "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
+      "stage": "runflare_download",
+      "percent": 39,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4752,18 +4753,18 @@
       "job_id": "b959e36b4ec35097b81d67dba3bcc87c",
       "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
       "stage": "runflare_download",
-      "percent": 31,
-      "message": "دریافت فایل آماده از GitHub: 31%",
+      "percent": 39,
+      "message": "دریافت فایل آماده از GitHub: 39%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 31,
-          "message": "دریافت فایل آماده از GitHub: 31%",
-          "updated_at": "2026-12-28T09:10:38+00:00"
+          "percent": 39,
+          "message": "دریافت فایل آماده از GitHub: 39%",
+          "updated_at": "2026-12-28T09:11:12+00:00"
         }
       },
-      "updated_at": "2026-12-28T09:10:38+00:00"
+      "updated_at": "2026-12-28T09:11:12+00:00"
     }
   }
 }
