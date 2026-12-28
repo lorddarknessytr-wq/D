@@ -1,31 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T12:34:59+00:00",
+  "updated_at": "2026-12-28T12:37:35+00:00",
   "events": [
-    {
-      "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:runflare_download:33",
-      "time": "2026-12-27T20:15:10+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 33%",
-      "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
-      "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
-      "stage": "runflare_download",
-      "percent": 33,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
-    {
-      "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:runflare_download:39",
-      "time": "2026-12-27T20:15:33+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 39%",
-      "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
-      "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
-      "stage": "runflare_download",
-      "percent": 39,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:runflare_download:44",
       "time": "2026-12-27T20:16:41+00:00",
@@ -1852,6 +1828,30 @@
       "title": "غیر قانونی ترین کار ماینکرفت!",
       "stage": "runflare_download",
       "percent": 36,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:55d489fd7b915519811734ab02a44173:1:runflare_download:45",
+      "time": "2026-12-28T12:35:32+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 45%",
+      "job_id": "55d489fd7b915519811734ab02a44173",
+      "title": "غیر قانونی ترین کار ماینکرفت!",
+      "stage": "runflare_download",
+      "percent": 45,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:55d489fd7b915519811734ab02a44173:1:runflare_download:54",
+      "time": "2026-12-28T12:37:35+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 54%",
+      "job_id": "55d489fd7b915519811734ab02a44173",
+      "title": "غیر قانونی ترین کار ماینکرفت!",
+      "stage": "runflare_download",
+      "percent": 54,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4764,18 +4764,18 @@
       "job_id": "55d489fd7b915519811734ab02a44173",
       "title": "غیر قانونی ترین کار ماینکرفت!",
       "stage": "runflare_download",
-      "percent": 36,
-      "message": "دریافت فایل آماده از GitHub: 36%",
+      "percent": 54,
+      "message": "دریافت فایل آماده از GitHub: 54%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 36,
-          "message": "دریافت فایل آماده از GitHub: 36%",
-          "updated_at": "2026-12-28T12:34:59+00:00"
+          "percent": 54,
+          "message": "دریافت فایل آماده از GitHub: 54%",
+          "updated_at": "2026-12-28T12:37:35+00:00"
         }
       },
-      "updated_at": "2026-12-28T12:34:59+00:00"
+      "updated_at": "2026-12-28T12:37:35+00:00"
     }
   }
 }
