@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T23:20:07+00:00",
+  "updated_at": "2026-12-28T23:20:21+00:00",
   "events": [
-    {
-      "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:2:rubino_preflight:0",
-      "time": "2026-12-28T13:46:16+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
-      "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 2,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:2:rubino_preflight:40",
       "time": "2026-12-28T13:46:38+00:00",
@@ -1834,6 +1822,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "d11bf159f3475426861614941299b4bf",
+      "time": "2026-12-28T23:20:21+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b32edf72df66230bf9a1374 قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
+      "title": "مگس کارش تمومه!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/nbai8akXwow.mp4",
+      "rubino_url": "https://rubika.ir/post/DqDUKzcgZF",
+      "date": "2026-12-28T23:19:18+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=nbai8akXwow",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b32edf72df66230bf9a1374",
+      "youtube_id": "nbai8akXwow",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1798510780,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b32edf72df66230bf9a1374",
+      "verification_method": "profile_feed",
+      "job_id": "9755a9ec0c975495bafbbd078697190a"
     }
   ],
   "progress": {
