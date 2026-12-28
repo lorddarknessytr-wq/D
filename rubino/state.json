@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T16:21:22+00:00",
+  "updated_at": "2026-12-28T16:21:58+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9489,7 +9489,7 @@
       "counted_upload_page_key": "page:barbariio_yt"
     },
     "7b4eceddc4d952a49e60e7e83e5c296b": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-28T16:08:12+00:00",
       "event_key": "7b4eceddc4d952a49e60e7e83e5c296b",
       "account_id": "de74cf61db",
@@ -9498,7 +9498,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=3JQ1I2VrZ5E",
       "final_caption": "کار تاپ پلیر تمومه؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-28T16:19:38+00:00",
+      "updated_at": "2026-12-28T16:21:58+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/3JQ1I2VrZ5E.mp4",
@@ -9547,7 +9547,13 @@
       "reservation_key": "topplayer_asli:3JQ1I2VrZ5E",
       "publish_response_at": "2026-12-28T16:20:27+00:00",
       "verification_last_check_epoch": 1798474882.8032546,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b328c4bc9942cec82838346",
+      "rubino_url": "https://rubika.ir/post/lEGtgSoYLj",
+      "verified_after_response": true,
+      "verified_at": "2026-12-28T16:21:58+00:00",
+      "verified_item_id": "6b328c4bc9942cec82838346",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -11531,6 +11537,21 @@
       "rubino_url": "https://rubika.ir/post/BFQdpkRXUm",
       "verified_at": "2026-12-28T13:49:24+00:00",
       "page_key": "page:barbariio_yt"
+    },
+    "de74cf61db:3JQ1I2VrZ5E": {
+      "job_id": "7b4eceddc4d952a49e60e7e83e5c296b",
+      "verified_item_id": "6b328c4bc9942cec82838346",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/lEGtgSoYLj",
+      "verified_at": "2026-12-28T16:21:58+00:00"
+    },
+    "topplayer_asli:3JQ1I2VrZ5E": {
+      "job_id": "7b4eceddc4d952a49e60e7e83e5c296b",
+      "verified_item_id": "6b328c4bc9942cec82838346",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/lEGtgSoYLj",
+      "verified_at": "2026-12-28T16:21:58+00:00",
+      "page_key": "page:topplayer_asli"
     }
   },
   "caption_duplicates": {},
@@ -13601,8 +13622,12 @@
       "title": "کار تاپ پلیر تمومه؟!",
       "caption_hash": "60618fb75ba503f7bbcfbf989933fa3bd24b656da9f9cf6c2bee5ff235f6b24f",
       "sha256": "49ba15607c201f34fada98421208cae199180431d77fa1b75b2a352d339b0c47",
-      "status": "publishing",
-      "updated_at": "2026-12-28T16:19:38+00:00"
+      "status": "published",
+      "updated_at": "2026-12-28T16:21:58+00:00",
+      "verified_item_id": "6b328c4bc9942cec82838346",
+      "rubino_url": "https://rubika.ir/post/lEGtgSoYLj",
+      "publish_mode": "post",
+      "verified_at": "2026-12-28T16:21:58+00:00"
     }
   },
   "applied_recovery_actions": [
