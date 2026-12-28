@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T02:37:20+00:00",
+  "updated_at": "2026-12-28T02:38:16+00:00",
   "events": [
-    {
-      "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:59",
-      "time": "2026-12-27T17:18:21+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 59%",
-      "job_id": "46985b95687e55beb2475a01b6a972ae",
-      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
-      "stage": "runflare_download",
-      "percent": 59,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:60",
       "time": "2026-12-27T17:18:36+00:00",
@@ -1841,41 +1829,21 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:d6e116234ac15f9ba19431c562009979:1:runflare_download:0",
+      "time": "2026-12-28T02:38:16+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "d6e116234ac15f9ba19431c562009979",
+      "title": "بهترین ایده تاریخ ماینکرفت توسط مگس!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "119751b0fbed5d7a801d4bb0176d1e2a": {
-      "job_id": "119751b0fbed5d7a801d4bb0176d1e2a",
-      "title": "POV: When the Builder Forgets to Build in Time",
-      "stage": "failed",
-      "percent": 100,
-      "message": "❌ روبینو درخواست را رد کرد: روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 100,
-          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-          "updated_at": "2026-12-18T20:54:55+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-18T20:55:25+00:00"
-        },
-        "rubino_upload": {
-          "percent": 90,
-          "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
-          "updated_at": "2026-12-18T20:55:55+00:00"
-        },
-        "rubino_verify": {
-          "percent": 22,
-          "message": "تأیید انتشار در روبینو: بررسی 1/1؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
-          "updated_at": "2026-12-18T20:56:17+00:00"
-        }
-      },
-      "updated_at": "2026-12-18T20:56:38+00:00"
-    },
     "665b93036eec584b9936ae1c1a08a73b": {
       "job_id": "665b93036eec584b9936ae1c1a08a73b",
       "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
@@ -4773,6 +4741,23 @@
         }
       },
       "updated_at": "2026-12-27T23:37:37+00:00"
+    },
+    "d6e116234ac15f9ba19431c562009979": {
+      "job_id": "d6e116234ac15f9ba19431c562009979",
+      "title": "بهترین ایده تاریخ ماینکرفت توسط مگس!",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-28T02:38:16+00:00"
+        }
+      },
+      "updated_at": "2026-12-28T02:38:16+00:00"
     }
   }
 }
