@@ -1,11 +1,10 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T13:00:32+00:00",
+  "updated_at": "2026-12-28T13:07:12+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
   "upload_timestamps": [
-    1797482608.0434608,
     1797486503.0251126,
     1797490384.5559685,
     1797494208.8414185,
@@ -104,13 +103,16 @@
     1798414632.4702327,
     1798426377.3882675,
     1798438006.3841565,
-    1798449601.1611893
+    1798449601.1611893,
+    1798463232.3242524
   ],
   "window_limit": 12,
   "window_seconds": 43200,
   "upload_windows": {
     "page:barbariio_yt": [],
-    "page:topplayer_asli": []
+    "page:topplayer_asli": [
+      1798463232.3242524
+    ]
   },
   "paused_accounts": {},
   "pause_until": null,
@@ -9364,7 +9366,6 @@
       "sha256": "3c74d9a4c28f3360765fb6b43f5ab1e5211441b6f2db87b234b5c002df4f56e6",
       "size_bytes": 11617337,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "غیر قانونی ترین کار ماینکرفت!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -9411,7 +9412,11 @@
       "verified_after_response": true,
       "verified_at": "2026-12-28T13:00:32+00:00",
       "verified_item_id": "6b325c0f7f5afd79e7932ccb",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "7cf827980aeb5117add9fd29143877f8",
+      "completion_notified": false,
+      "counted_in_upload_window": true,
+      "counted_upload_page_key": "page:topplayer_asli"
     }
   },
   "channels": {},
