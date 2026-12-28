@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T02:38:16+00:00",
+  "updated_at": "2026-12-28T02:38:56+00:00",
   "events": [
-    {
-      "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:60",
-      "time": "2026-12-27T17:18:36+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 60%",
-      "job_id": "46985b95687e55beb2475a01b6a972ae",
-      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
-      "stage": "runflare_download",
-      "percent": 60,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "1462bd774a364f36932db90624f325c4",
       "time": "2026-12-27T17:19:10+00:00",
@@ -1839,6 +1827,18 @@
       "title": "بهترین ایده تاریخ ماینکرفت توسط مگس!",
       "stage": "runflare_download",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:d6e116234ac15f9ba19431c562009979:1:runflare_download:5",
+      "time": "2026-12-28T02:38:56+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 5%",
+      "job_id": "d6e116234ac15f9ba19431c562009979",
+      "title": "بهترین ایده تاریخ ماینکرفت توسط مگس!",
+      "stage": "runflare_download",
+      "percent": 5,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4746,18 +4746,18 @@
       "job_id": "d6e116234ac15f9ba19431c562009979",
       "title": "بهترین ایده تاریخ ماینکرفت توسط مگس!",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 5,
+      "message": "دریافت فایل آماده از GitHub: 5%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-28T02:38:16+00:00"
+          "percent": 5,
+          "message": "دریافت فایل آماده از GitHub: 5%",
+          "updated_at": "2026-12-28T02:38:56+00:00"
         }
       },
-      "updated_at": "2026-12-28T02:38:16+00:00"
+      "updated_at": "2026-12-28T02:38:56+00:00"
     }
   }
 }
