@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T05:55:20+00:00",
+  "updated_at": "2026-12-28T05:56:23+00:00",
   "events": [
-    {
-      "id": "progress:46985b95687e55beb2475a01b6a972ae:2:rubino_verify:0",
-      "time": "2026-12-27T17:38:38+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "46985b95687e55beb2475a01b6a972ae",
-      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 2,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:46985b95687e55beb2475a01b6a972ae:2:rubino_verify:22",
       "time": "2026-12-27T17:39:16+00:00",
@@ -1855,6 +1843,18 @@
       "title": "برای این انجامش داد که... برای اینکه.... برای.... نه!...نه صبر کن ببینم...🥀",
       "stage": "runflare_download",
       "percent": 7,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:791784b3e0205105820c4f016e62e8fd:1:runflare_download:14",
+      "time": "2026-12-28T05:56:23+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 14%",
+      "job_id": "791784b3e0205105820c4f016e62e8fd",
+      "title": "برای این انجامش داد که... برای اینکه.... برای.... نه!...نه صبر کن ببینم...🥀",
+      "stage": "runflare_download",
+      "percent": 14,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4767,18 +4767,18 @@
       "job_id": "791784b3e0205105820c4f016e62e8fd",
       "title": "برای این انجامش داد که... برای اینکه.... برای.... نه!...نه صبر کن ببینم...🥀",
       "stage": "runflare_download",
-      "percent": 7,
-      "message": "دریافت فایل آماده از GitHub: 7%",
+      "percent": 14,
+      "message": "دریافت فایل آماده از GitHub: 14%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 7,
-          "message": "دریافت فایل آماده از GitHub: 7%",
-          "updated_at": "2026-12-28T05:55:20+00:00"
+          "percent": 14,
+          "message": "دریافت فایل آماده از GitHub: 14%",
+          "updated_at": "2026-12-28T05:56:23+00:00"
         }
       },
-      "updated_at": "2026-12-28T05:55:20+00:00"
+      "updated_at": "2026-12-28T05:56:23+00:00"
     }
   }
 }
