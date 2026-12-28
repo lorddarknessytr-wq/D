@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T12:42:47+00:00",
+  "updated_at": "2026-12-28T12:43:28+00:00",
   "events": [
-    {
-      "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:runflare_download:67",
-      "time": "2026-12-27T20:18:52+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 67%",
-      "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
-      "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
-      "stage": "runflare_download",
-      "percent": 67,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:runflare_download:72",
       "time": "2026-12-27T20:19:18+00:00",
@@ -1852,6 +1840,18 @@
       "title": "غیر قانونی ترین کار ماینکرفت!",
       "stage": "runflare_download",
       "percent": 90,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:55d489fd7b915519811734ab02a44173:1:runflare_download:99",
+      "time": "2026-12-28T12:43:28+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 99%",
+      "job_id": "55d489fd7b915519811734ab02a44173",
+      "title": "غیر قانونی ترین کار ماینکرفت!",
+      "stage": "runflare_download",
+      "percent": 99,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4764,18 +4764,18 @@
       "job_id": "55d489fd7b915519811734ab02a44173",
       "title": "غیر قانونی ترین کار ماینکرفت!",
       "stage": "runflare_download",
-      "percent": 90,
-      "message": "دریافت فایل آماده از GitHub: 90%",
+      "percent": 99,
+      "message": "دریافت فایل آماده از GitHub: 99%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 90,
-          "message": "دریافت فایل آماده از GitHub: 90%",
-          "updated_at": "2026-12-28T12:42:47+00:00"
+          "percent": 99,
+          "message": "دریافت فایل آماده از GitHub: 99%",
+          "updated_at": "2026-12-28T12:43:28+00:00"
         }
       },
-      "updated_at": "2026-12-28T12:42:47+00:00"
+      "updated_at": "2026-12-28T12:43:28+00:00"
     }
   }
 }
