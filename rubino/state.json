@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T23:18:43+00:00",
+  "updated_at": "2026-12-28T23:19:18+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9710,7 +9710,6 @@
       "sha256": "cd32656c28ab1a358a283c56dc7504ed7d64ab19623ecf64d3cdf595f7cf61a6",
       "size_bytes": 27628729,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "مگس کارش تمومه!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -9757,7 +9756,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-28T23:18:43+00:00",
       "verified_item_id": "6b32edf72df66230bf9a1374",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "d11bf159f3475426861614941299b4bf",
+      "completion_notified": false
     }
   },
   "channels": {},
