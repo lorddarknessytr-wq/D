@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T23:13:47+00:00",
+  "updated_at": "2026-12-28T23:14:01+00:00",
   "events": [
-    {
-      "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:1:runflare_download:79",
-      "time": "2026-12-28T13:38:37+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 79%",
-      "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
-      "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
-      "stage": "runflare_download",
-      "percent": 79,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:1:runflare_download:81",
       "time": "2026-12-28T13:38:52+00:00",
@@ -1827,6 +1815,18 @@
       "title": "مگس کارش تمومه!",
       "stage": "runflare_download",
       "percent": 87,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:9755a9ec0c975495bafbbd078697190a:1:runflare_download:91",
+      "time": "2026-12-28T23:14:01+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 91%",
+      "job_id": "9755a9ec0c975495bafbbd078697190a",
+      "title": "مگس کارش تمومه!",
+      "stage": "runflare_download",
+      "percent": 91,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4734,18 +4734,18 @@
       "job_id": "9755a9ec0c975495bafbbd078697190a",
       "title": "مگس کارش تمومه!",
       "stage": "runflare_download",
-      "percent": 87,
-      "message": "دریافت فایل آماده از GitHub: 87%",
+      "percent": 91,
+      "message": "دریافت فایل آماده از GitHub: 91%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 87,
-          "message": "دریافت فایل آماده از GitHub: 87%",
-          "updated_at": "2026-12-28T23:13:47+00:00"
+          "percent": 91,
+          "message": "دریافت فایل آماده از GitHub: 91%",
+          "updated_at": "2026-12-28T23:14:01+00:00"
         }
       },
-      "updated_at": "2026-12-28T23:13:47+00:00"
+      "updated_at": "2026-12-28T23:14:01+00:00"
     }
   }
 }
