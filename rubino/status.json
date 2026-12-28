@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T00:33:33+00:00",
+  "updated_at": "2026-12-28T02:37:20+00:00",
   "events": [
-    {
-      "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:57",
-      "time": "2026-12-27T17:18:05+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 57%",
-      "job_id": "46985b95687e55beb2475a01b6a972ae",
-      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
-      "stage": "runflare_download",
-      "percent": 57,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:46985b95687e55beb2475a01b6a972ae:1:runflare_download:59",
       "time": "2026-12-27T17:18:21+00:00",
@@ -1845,6 +1833,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 10800
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1798425434",
+      "time": "2026-12-28T02:37:20+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
