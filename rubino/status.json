@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:17:50+00:00",
+  "updated_at": "2026-12-28T13:18:24+00:00",
   "events": [
-    {
-      "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:complete:100",
-      "time": "2026-12-27T20:26:32+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
-      "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "31cc5fd14f9e52e096b3f6ee29658de0",
       "time": "2026-12-27T20:26:50+00:00",
@@ -1867,6 +1855,18 @@
       "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
       "percent": 2,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:1:runflare_download:4",
+      "time": "2026-12-28T13:18:24+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 4%",
+      "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
+      "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
+      "stage": "runflare_download",
+      "percent": 4,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4779,18 +4779,18 @@
       "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
       "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
-      "percent": 2,
-      "message": "دریافت فایل آماده از GitHub: 2%",
+      "percent": 4,
+      "message": "دریافت فایل آماده از GitHub: 4%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 2,
-          "message": "دریافت فایل آماده از GitHub: 2%",
-          "updated_at": "2026-12-28T13:17:50+00:00"
+          "percent": 4,
+          "message": "دریافت فایل آماده از GitHub: 4%",
+          "updated_at": "2026-12-28T13:18:24+00:00"
         }
       },
-      "updated_at": "2026-12-28T13:17:50+00:00"
+      "updated_at": "2026-12-28T13:18:24+00:00"
     }
   }
 }
