@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T09:19:05+00:00",
+  "updated_at": "2026-12-28T09:19:40+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9294,7 +9294,6 @@
       "sha256": "6abfedc322310b84f914e085d369bdbd3bf753746972b8b3b711c03420d5b5c2",
       "size_bytes": 13431954,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -9341,7 +9340,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-28T09:19:05+00:00",
       "verified_item_id": "6b322930218ebf32d98289ca",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "19a1365c904052808ab1465496e1bb02",
+      "completion_notified": false
     }
   },
   "channels": {},
