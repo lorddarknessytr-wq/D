@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T02:47:17+00:00",
+  "updated_at": "2026-12-28T02:47:32+00:00",
   "events": [
-    {
-      "id": "progress:46985b95687e55beb2475a01b6a972ae:2:runflare_download:80",
-      "time": "2026-12-27T17:28:14+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 80%",
-      "job_id": "46985b95687e55beb2475a01b6a972ae",
-      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
-      "stage": "runflare_download",
-      "percent": 80,
-      "attempt": 2,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:46985b95687e55beb2475a01b6a972ae:2:runflare_download:82",
       "time": "2026-12-27T17:28:38+00:00",
@@ -1844,6 +1832,18 @@
       "title": "بهترین ایده تاریخ ماینکرفت توسط مگس!",
       "stage": "runflare_download",
       "percent": 82,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:d6e116234ac15f9ba19431c562009979:1:runflare_download:88",
+      "time": "2026-12-28T02:47:32+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 88%",
+      "job_id": "d6e116234ac15f9ba19431c562009979",
+      "title": "بهترین ایده تاریخ ماینکرفت توسط مگس!",
+      "stage": "runflare_download",
+      "percent": 88,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4751,18 +4751,18 @@
       "job_id": "d6e116234ac15f9ba19431c562009979",
       "title": "بهترین ایده تاریخ ماینکرفت توسط مگس!",
       "stage": "runflare_download",
-      "percent": 82,
-      "message": "دریافت فایل آماده از GitHub: 82%",
+      "percent": 88,
+      "message": "دریافت فایل آماده از GitHub: 88%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 82,
-          "message": "دریافت فایل آماده از GitHub: 82%",
-          "updated_at": "2026-12-28T02:47:17+00:00"
+          "percent": 88,
+          "message": "دریافت فایل آماده از GitHub: 88%",
+          "updated_at": "2026-12-28T02:47:32+00:00"
         }
       },
-      "updated_at": "2026-12-28T02:47:17+00:00"
+      "updated_at": "2026-12-28T02:47:32+00:00"
     }
   }
 }
