@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-28T09:20:35+00:00",
+  "updated_at": "2026-12-28T13:05:34+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -3226,6 +3226,32 @@
       "size_bytes": 11617337,
       "sha256": "3c74d9a4c28f3360765fb6b43f5ab1e5211441b6f2db87b234b5c002df4f56e6",
       "job_id": "55d489fd7b915519811734ab02a44173"
+    },
+    {
+      "youtube_id": "3JQ1I2VrZ5E",
+      "file": "downloads/rubino/toplayer/3JQ1I2VrZ5E.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/3JQ1I2VrZ5E.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/3JQ1I2VrZ5E.mp4",
+      "title": "کار تاپ پلیر تمومه؟!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "کار تاپ پلیر تمومه؟!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-28T13:05:34+00:00",
+      "upload_date": "20261215",
+      "upload_timestamp": 1797330630,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=3JQ1I2VrZ5E",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 32,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 18229341,
+      "sha256": "49ba15607c201f34fada98421208cae199180431d77fa1b75b2a352d339b0c47",
+      "job_id": "7b4eceddc4d952a49e60e7e83e5c296b"
     }
   ]
 }
