@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T23:20:21+00:00",
+  "updated_at": "2026-12-28T23:20:36+00:00",
   "events": [
-    {
-      "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:2:rubino_preflight:40",
-      "time": "2026-12-28T13:46:38+00:00",
-      "type": "progress",
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-      "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
-      "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
-      "stage": "rubino_preflight",
-      "percent": 40,
-      "attempt": 2,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:2:rubino_preflight:100",
       "time": "2026-12-28T13:46:54+00:00",
@@ -1849,6 +1837,17 @@
       "verified_item_id": "6b32edf72df66230bf9a1374",
       "verification_method": "profile_feed",
       "job_id": "9755a9ec0c975495bafbbd078697190a"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1798499980",
+      "time": "2026-12-28T23:20:36+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-29 02:19 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798510780,
+      "window_seconds": 10800,
+      "window_limit": 1
     }
   ],
   "progress": {
