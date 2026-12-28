@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T09:15:41+00:00",
+  "updated_at": "2026-12-28T09:16:54+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9277,7 +9277,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "b959e36b4ec35097b81d67dba3bcc87c": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-28T09:08:04+00:00",
       "event_key": "b959e36b4ec35097b81d67dba3bcc87c",
       "account_id": "de74cf61db",
@@ -9286,7 +9286,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=RCQT9X5yWuc",
       "final_caption": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-28T09:08:05+00:00",
+      "updated_at": "2026-12-28T09:16:54+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/RCQT9X5yWuc.mp4",
@@ -9294,7 +9294,45 @@
       "sha256": "6abfedc322310b84f914e085d369bdbd3bf753746972b8b3b711c03420d5b5c2",
       "size_bytes": 13431954,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b28afb5544a892edf6b80de",
+        "6b28bebdfacb5c78ec6b7e07",
+        "6b28cda5544a892edf6b80fb",
+        "6b28dc601f9d36818b6b7ef3",
+        "6b28eb438cd791f6976b7d8e",
+        "6b28fa00544a892edf6b81db",
+        "6b290c60e4aa8a2a9d6b85d1",
+        "6b29378ae4aa8a2a9d6b8703",
+        "6b29628be4aa8a2a9d6b871e",
+        "6b298e8ce4aa8a2a9d6b872e",
+        "6b29b999e4aa8a2a9d6b873b",
+        "6b29e4a31f9d36818b6b7fd0",
+        "6b2a0f85e4aa8a2a9d6b874a",
+        "6b303c9bd28324b97fef07b2",
+        "6b3067a6c5d40c21a27c39c5",
+        "6b3092943665701b35c9513e",
+        "6b30bd7b9b1db050c633b2c4",
+        "6b30e891d904d18b9e0382b2",
+        "6b3115469421998d967a728e",
+        "6b314196eb24c84d33b52955",
+        "6b3173ba30fec6ad08f5e884",
+        "6b31a0998ce39bfb57d3c5e1",
+        "6b31ce7b4d5ceee656cae683",
+        "6b31fbe70f37186115efc067"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-28T09:16:54+00:00",
+      "publish_started_epoch": 1798449414.1861172,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-28T09:16:54+00:00",
+      "reservation_key": "topplayer_asli:RCQT9X5yWuc"
     }
   },
   "channels": {},
@@ -13249,6 +13287,17 @@
       "rubino_url": "https://rubika.ir/post/kxAsrQGIbL",
       "publish_mode": "post",
       "verified_at": "2026-12-28T06:05:51+00:00"
+    },
+    "topplayer_asli:RCQT9X5yWuc": {
+      "job_id": "b959e36b4ec35097b81d67dba3bcc87c",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "RCQT9X5yWuc",
+      "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
+      "caption_hash": "3023aa0a1576631c173055fe9f26a5ab78edb4d9bd3a9cb6ec23e761c00950a6",
+      "sha256": "6abfedc322310b84f914e085d369bdbd3bf753746972b8b3b711c03420d5b5c2",
+      "status": "publishing",
+      "updated_at": "2026-12-28T09:16:54+00:00"
     }
   },
   "applied_recovery_actions": [
