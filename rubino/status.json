@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T19:53:00+00:00",
+  "updated_at": "2026-12-28T19:53:15+00:00",
   "events": [
-    {
-      "id": "7cf827980aeb5117add9fd29143877f8",
-      "time": "2026-12-28T13:09:12+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b325c0f7f5afd79e7932ccb قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
-      "title": "غیر قانونی ترین کار ماینکرفت!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/MmSLFWGsk9E.mp4",
-      "rubino_url": "https://rubika.ir/post/wdMRCVTTdk",
-      "date": "2026-12-28T13:05:08+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=MmSLFWGsk9E",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b325c0f7f5afd79e7932ccb",
-      "youtube_id": "MmSLFWGsk9E",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1798474032,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b325c0f7f5afd79e7932ccb",
-      "verification_method": "profile_feed",
-      "job_id": "55d489fd7b915519811734ab02a44173"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1798463232",
       "time": "2026-12-28T13:09:53+00:00",
@@ -1831,6 +1804,18 @@
       "title": "نهههه!! این کارو نکن!!",
       "stage": "runflare_download",
       "percent": 93,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:89ea775af6115bb095180c0eb669a8be:1:runflare_download:97",
+      "time": "2026-12-28T19:53:15+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 97%",
+      "job_id": "89ea775af6115bb095180c0eb669a8be",
+      "title": "نهههه!! این کارو نکن!!",
+      "stage": "runflare_download",
+      "percent": 97,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4738,18 +4723,18 @@
       "job_id": "89ea775af6115bb095180c0eb669a8be",
       "title": "نهههه!! این کارو نکن!!",
       "stage": "runflare_download",
-      "percent": 93,
-      "message": "دریافت فایل آماده از GitHub: 93%",
+      "percent": 97,
+      "message": "دریافت فایل آماده از GitHub: 97%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 93,
-          "message": "دریافت فایل آماده از GitHub: 93%",
-          "updated_at": "2026-12-28T19:53:00+00:00"
+          "percent": 97,
+          "message": "دریافت فایل آماده از GitHub: 97%",
+          "updated_at": "2026-12-28T19:53:15+00:00"
         }
       },
-      "updated_at": "2026-12-28T19:53:00+00:00"
+      "updated_at": "2026-12-28T19:53:15+00:00"
     }
   }
 }
