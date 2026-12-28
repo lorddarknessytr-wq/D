@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T02:55:17+00:00",
+  "updated_at": "2026-12-28T05:53:48+00:00",
   "events": [
-    {
-      "id": "progress:46985b95687e55beb2475a01b6a972ae:2:rubino_preflight:100",
-      "time": "2026-12-27T17:36:54+00:00",
-      "type": "progress",
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-      "job_id": "46985b95687e55beb2475a01b6a972ae",
-      "title": "ماینکرفت ولی من باید بلاک هارو حذف کنم😂❌ #shorts",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "attempt": 2,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:46985b95687e55beb2475a01b6a972ae:2:rubino_upload:0",
       "time": "2026-12-27T17:37:27+00:00",
@@ -1861,6 +1849,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 10800
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1798437222",
+      "time": "2026-12-28T05:53:48+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
