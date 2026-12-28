@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "toplayer",
-  "updated_at": "2026-12-28T20:01:28+00:00",
+  "updated_at": "2026-12-28T23:21:59+00:00",
   "videos": [
     {
       "youtube_id": "pqVE2bp6wkI",
@@ -3330,6 +3330,32 @@
       "size_bytes": 27628729,
       "sha256": "cd32656c28ab1a358a283c56dc7504ed7d64ab19623ecf64d3cdf595f7cf61a6",
       "job_id": "9755a9ec0c975495bafbbd078697190a"
+    },
+    {
+      "youtube_id": "DE3yjq1mads",
+      "file": "downloads/rubino/toplayer/DE3yjq1mads.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/DE3yjq1mads.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/DE3yjq1mads.mp4",
+      "title": "مگس نابغه شده!!",
+      "caption": "#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "مگس نابغه شده!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-28T23:21:59+00:00",
+      "upload_date": "20260611",
+      "upload_timestamp": 1781180249,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=DE3yjq1mads",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 65,
+      "youtube_channel_title": "Toplayer",
+      "channel_handle": "@Toplayer",
+      "size_bytes": 42504752,
+      "sha256": "e6ce17ceff23dd923f0f9cf478e805d880a0aa3e2e08c224115fe987e2365a36",
+      "job_id": "61d394cfb72a50a7bf910a34e93c9a85"
     }
   ]
 }
