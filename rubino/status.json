@@ -1,23 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T09:20:51+00:00",
+  "updated_at": "2026-12-28T09:21:06+00:00",
   "events": [
-    {
-      "id": "4f9563f5cad24a03a0d1f0bdd82d0113",
-      "time": "2026-12-27T20:06:19+00:00",
-      "type": "error",
-      "message": "❌ روبینو درخواست انتشار «ویلیجر احمق!» را صریحاً رد کرد (InvalidInput). هیچ انتشار تأییدشده‌ای پیدا نشد؛ برای اصلاح مشخصات، مورد را بررسی کن.",
-      "title": "ویلیجر احمق!",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/6eUdP1a53lw.mp4",
-      "youtube_url": "https://www.youtube.com/watch?v=6eUdP1a53lw",
-      "rubino": "@topplayer_asli",
-      "publish_mode": "post",
-      "job_id": "d8ca60ac9cab5ce3a3300fb456eb2cb1",
-      "youtube_id": "6eUdP1a53lw",
-      "verification_status": "rejected",
-      "returned_id_is_verified": false,
-      "retry_blocked": false
-    },
     {
       "id": "progress:d8ca60ac9cab5ce3a3300fb456eb2cb1:1:failed:100",
       "time": "2026-12-27T20:07:01+00:00",
@@ -1862,6 +1846,17 @@
       "verified_item_id": "6b322930218ebf32d98289ca",
       "verification_method": "profile_feed",
       "job_id": "b959e36b4ec35097b81d67dba3bcc87c"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1798449601",
+      "time": "2026-12-28T09:21:06+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-28 12:20 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798460401,
+      "window_seconds": 10800,
+      "window_limit": 1
     }
   ],
   "progress": {
