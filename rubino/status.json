@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T06:07:41+00:00",
+  "updated_at": "2026-12-28T06:09:03+00:00",
   "events": [
-    {
-      "id": "progress:23edc94d1fe85d2d8cc4a7c8e17e497d:1:rubino_upload:0",
-      "time": "2026-12-27T19:50:47+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "23edc94d1fe85d2d8cc4a7c8e17e497d",
-      "title": "من راجب ماینکرفت حرف نمیزنم💔 #shorts",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:23edc94d1fe85d2d8cc4a7c8e17e497d:1:rubino_upload:100",
       "time": "2026-12-27T19:51:30+00:00",
@@ -1860,6 +1848,19 @@
       "pause_until": 1798448806,
       "window_seconds": 10800,
       "window_limit": 1
+    },
+    {
+      "id": "bb062466c96a4b99ae80facca4657dc6",
+      "time": "2026-12-28T06:09:03+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 3 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-28 09:06 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798448806,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 10800
     }
   ],
   "progress": {
