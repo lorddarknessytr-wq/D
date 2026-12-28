@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T09:20:40+00:00",
+  "updated_at": "2026-12-28T12:32:59+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -5478,6 +5478,25 @@
       "prepare_attempts": 1,
       "published_at": "2026-12-27T19:52:33+00:00",
       "publish_notified": true
+    },
+    {
+      "id": "aa9f28ebddf455b69fd8390e2630c2ae",
+      "attempt": 1,
+      "type": "upload_video",
+      "source": "youtube_channel",
+      "status": "queued",
+      "account_id": "cc200492f7",
+      "youtube_url": "https://www.youtube.com/watch?v=L1WSoi4Il54",
+      "youtube_id": "L1WSoi4Il54",
+      "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌#shorts",
+      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "channel_slug": "barbariio",
+      "channel_handle": "@Barbariio",
+      "quality": 1920,
+      "post_format": "Reels",
+      "publish_mode": "post",
+      "upload_date": "",
+      "created_at": "2026-12-28T12:32:59+00:00"
     }
   ],
   "resume_token": "d42c1dbad6464646b4ff850e3ba585f2",
