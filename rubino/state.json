@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T19:32:05+00:00",
+  "updated_at": "2026-12-28T19:32:41+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9559,7 +9559,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "540449847d055cae8bdbc82980db65b8": {
-      "status": "publishing",
+      "status": "failed",
       "created_at": "2026-12-28T19:23:34+00:00",
       "event_key": "540449847d055cae8bdbc82980db65b8",
       "account_id": "de74cf61db",
@@ -9568,7 +9568,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=X-lq--vpzaQ",
       "final_caption": "برفرندر چی از جونم میخواد؟\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-28T19:30:07+00:00",
+      "updated_at": "2026-12-28T19:32:41+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/X-lq--vpzaQ.mp4",
@@ -9618,7 +9618,9 @@
       "publish_error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
       "publish_traceback": "Traceback (most recent call last):\n  File \"/app/rubino_bridge.py\", line 1227, in _publish\n    result = self.rubino.add_post(\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 212, in wrapper\n    return _run_sync(coro)\n           ^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 150, in _run_sync\n    return _sync_loop.run(coro)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/hybrid.py\", line 67, in run\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 456, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/app/maxrubika/rubino/add_post.py\", line 228, in add_post\n    return await self.request(\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/app/maxrubika/rubino/request.py\", line 130, in request\n    raise_exception(result.get('status_det'), result)\n  File \"/app/maxrubika/rubino/exceptions.py\", line 124, in raise_exception\n    raise exc_class(result)\nmaxrubika.rubino.exceptions.InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}\n",
       "publish_response_at": "2026-12-28T19:31:11+00:00",
-      "verification_last_check_epoch": 1798486325.3146284
+      "verification_last_check_epoch": 1798486325.3146284,
+      "error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
+      "publish_rejected": true
     }
   },
   "channels": {},
@@ -13702,8 +13704,10 @@
       "title": "برفرندر چی از جونم میخواد؟",
       "caption_hash": "788aafb1e22514c4fafb1fc7e4407ef6d06957dc358207468f8ac7b93a1d44de",
       "sha256": "0b4c4901fbfe8c9de716d40f3b4d128d327e323486767bdbb2cf5dfe21fbc880",
-      "status": "publishing",
-      "updated_at": "2026-12-28T19:30:07+00:00"
+      "status": "rejected",
+      "updated_at": "2026-12-28T19:32:41+00:00",
+      "rejected_at": "2026-12-28T19:32:41+00:00",
+      "error": "InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}"
     }
   },
   "applied_recovery_actions": [
