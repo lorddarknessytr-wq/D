@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T06:05:17+00:00",
+  "updated_at": "2026-12-28T06:05:51+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9207,7 +9207,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "791784b3e0205105820c4f016e62e8fd": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-28T05:54:17+00:00",
       "event_key": "791784b3e0205105820c4f016e62e8fd",
       "account_id": "de74cf61db",
@@ -9216,7 +9216,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=DJJ1LVAOeXI",
       "final_caption": "برای این انجامش داد که... برای اینکه.... برای.... نه!...نه صبر کن ببینم...🥀\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-28T06:03:39+00:00",
+      "updated_at": "2026-12-28T06:05:51+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/DJJ1LVAOeXI.mp4",
@@ -9265,7 +9265,13 @@
       "reservation_key": "topplayer_asli:DJJ1LVAOeXI",
       "publish_response_at": "2026-12-28T06:04:23+00:00",
       "verification_last_check_epoch": 1798437917.2705328,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b31fbe70f37186115efc067",
+      "rubino_url": "https://rubika.ir/post/kxAsrQGIbL",
+      "verified_after_response": true,
+      "verified_at": "2026-12-28T06:05:51+00:00",
+      "verified_item_id": "6b31fbe70f37186115efc067",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -11188,6 +11194,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/tATulqOexj",
       "verified_at": "2026-12-28T02:52:03+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:DJJ1LVAOeXI": {
+      "job_id": "791784b3e0205105820c4f016e62e8fd",
+      "verified_item_id": "6b31fbe70f37186115efc067",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/kxAsrQGIbL",
+      "verified_at": "2026-12-28T06:05:51+00:00"
+    },
+    "topplayer_asli:DJJ1LVAOeXI": {
+      "job_id": "791784b3e0205105820c4f016e62e8fd",
+      "verified_item_id": "6b31fbe70f37186115efc067",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/kxAsrQGIbL",
+      "verified_at": "2026-12-28T06:05:51+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -13199,8 +13220,12 @@
       "title": "برای این انجامش داد که... برای اینکه.... برای.... نه!...نه صبر کن ببینم...🥀",
       "caption_hash": "c63db427d3c15fd356ec0124dd6eb2204991a668c3cfed5fa561cf5b5846d147",
       "sha256": "83ebfb759bc49dc47c601de2e2033293158c81155f453284c2bbfea7f677f779",
-      "status": "publishing",
-      "updated_at": "2026-12-28T06:03:39+00:00"
+      "status": "published",
+      "updated_at": "2026-12-28T06:05:51+00:00",
+      "verified_item_id": "6b31fbe70f37186115efc067",
+      "rubino_url": "https://rubika.ir/post/kxAsrQGIbL",
+      "publish_mode": "post",
+      "verified_at": "2026-12-28T06:05:51+00:00"
     }
   },
   "applied_recovery_actions": [
