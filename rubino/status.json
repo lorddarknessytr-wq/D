@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T16:25:15+00:00",
+  "updated_at": "2026-12-28T19:23:05+00:00",
   "events": [
-    {
-      "id": "progress:b959e36b4ec35097b81d67dba3bcc87c:1:runflare_download:0",
-      "time": "2026-12-28T09:08:31+00:00",
-      "type": "progress",
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-      "job_id": "b959e36b4ec35097b81d67dba3bcc87c",
-      "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
-      "stage": "runflare_download",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:b959e36b4ec35097b81d67dba3bcc87c:1:runflare_download:7",
       "time": "2026-12-28T09:09:07+00:00",
@@ -1844,6 +1832,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 10800
+    },
+    {
+      "id": "quota-resumed-page:topplayer_asli-1798485779",
+      "time": "2026-12-28T19:23:05+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli"
     }
   ],
   "progress": {
