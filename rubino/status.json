@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:53:02+00:00",
+  "updated_at": "2026-12-28T15:51:08+00:00",
   "events": [
-    {
-      "id": "progress:d6e116234ac15f9ba19431c562009979:1:complete:100",
-      "time": "2026-12-28T02:53:23+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "d6e116234ac15f9ba19431c562009979",
-      "title": "بهترین ایده تاریخ ماینکرفت توسط مگس!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "34a19a6f90f25571b02549258f72b521",
       "time": "2026-12-28T02:53:38+00:00",
@@ -1859,6 +1847,14 @@
       "remaining_uploads": 0,
       "window_limit": 1,
       "window_seconds": 7200
+    },
+    {
+      "id": "quota-resumed-page:barbariio_yt-1798473062",
+      "time": "2026-12-28T15:51:08+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @barbariio_yt آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@barbariio_yt",
+      "page_key": "page:barbariio_yt"
     }
   ],
   "progress": {
