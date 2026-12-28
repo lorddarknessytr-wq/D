@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:33:09+00:00",
+  "updated_at": "2026-12-28T13:33:38+00:00",
   "events": [
-    {
-      "id": "progress:0e1b076eef9a55dba6d2a9b191dff03a:1:rubino_verify:100",
-      "time": "2026-12-27T23:36:44+00:00",
-      "type": "progress",
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-      "job_id": "0e1b076eef9a55dba6d2a9b191dff03a",
-      "title": "دوست جدید دارک 😔🥀",
-      "stage": "rubino_verify",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:0e1b076eef9a55dba6d2a9b191dff03a:1:complete:100",
       "time": "2026-12-27T23:37:37+00:00",
@@ -1860,6 +1848,18 @@
       "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
       "percent": 55,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:1:runflare_download:57",
+      "time": "2026-12-28T13:33:37+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 57%",
+      "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
+      "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
+      "stage": "runflare_download",
+      "percent": 57,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4772,18 +4772,18 @@
       "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
       "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
-      "percent": 55,
-      "message": "دریافت فایل آماده از GitHub: 55%",
+      "percent": 57,
+      "message": "دریافت فایل آماده از GitHub: 57%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 55,
-          "message": "دریافت فایل آماده از GitHub: 55%",
-          "updated_at": "2026-12-28T13:33:09+00:00"
+          "percent": 57,
+          "message": "دریافت فایل آماده از GitHub: 57%",
+          "updated_at": "2026-12-28T13:33:37+00:00"
         }
       },
-      "updated_at": "2026-12-28T13:33:09+00:00"
+      "updated_at": "2026-12-28T13:33:37+00:00"
     }
   }
 }
