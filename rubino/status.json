@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T19:38:38+00:00",
+  "updated_at": "2026-12-28T19:39:00+00:00",
   "events": [
-    {
-      "id": "progress:b959e36b4ec35097b81d67dba3bcc87c:1:complete:100",
-      "time": "2026-12-28T09:20:27+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "b959e36b4ec35097b81d67dba3bcc87c",
-      "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "19a1365c904052808ab1465496e1bb02",
       "time": "2026-12-28T09:20:51+00:00",
@@ -1842,6 +1830,18 @@
       "title": "نهههه!! این کارو نکن!!",
       "stage": "runflare_download",
       "percent": 6,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:89ea775af6115bb095180c0eb669a8be:1:runflare_download:9",
+      "time": "2026-12-28T19:39:00+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 9%",
+      "job_id": "89ea775af6115bb095180c0eb669a8be",
+      "title": "نهههه!! این کارو نکن!!",
+      "stage": "runflare_download",
+      "percent": 9,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4749,18 +4749,18 @@
       "job_id": "89ea775af6115bb095180c0eb669a8be",
       "title": "نهههه!! این کارو نکن!!",
       "stage": "runflare_download",
-      "percent": 6,
-      "message": "دریافت فایل آماده از GitHub: 6%",
+      "percent": 9,
+      "message": "دریافت فایل آماده از GitHub: 9%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 6,
-          "message": "دریافت فایل آماده از GitHub: 6%",
-          "updated_at": "2026-12-28T19:38:38+00:00"
+          "percent": 9,
+          "message": "دریافت فایل آماده از GitHub: 9%",
+          "updated_at": "2026-12-28T19:39:00+00:00"
         }
       },
-      "updated_at": "2026-12-28T19:38:38+00:00"
+      "updated_at": "2026-12-28T19:39:00+00:00"
     }
   }
 }
