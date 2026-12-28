@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:36:03+00:00",
+  "updated_at": "2026-12-28T13:36:42+00:00",
   "events": [
-    {
-      "id": "3bfe30a1cae24aa987c489b6e9f20647",
-      "time": "2026-12-28T00:07:07+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 3 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-28 02:37 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1798425432,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 10800
-    },
     {
       "id": "364fa1b9efeb478191a5319d101513a0",
       "time": "2026-12-28T00:33:33+00:00",
@@ -1845,6 +1832,18 @@
       "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
       "percent": 66,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:1:runflare_download:68",
+      "time": "2026-12-28T13:36:41+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 68%",
+      "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
+      "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
+      "stage": "runflare_download",
+      "percent": 68,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4757,18 +4756,18 @@
       "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
       "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
-      "percent": 66,
-      "message": "دریافت فایل آماده از GitHub: 66%",
+      "percent": 68,
+      "message": "دریافت فایل آماده از GitHub: 68%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 66,
-          "message": "دریافت فایل آماده از GitHub: 66%",
-          "updated_at": "2026-12-28T13:36:03+00:00"
+          "percent": 68,
+          "message": "دریافت فایل آماده از GitHub: 68%",
+          "updated_at": "2026-12-28T13:36:41+00:00"
         }
       },
-      "updated_at": "2026-12-28T13:36:03+00:00"
+      "updated_at": "2026-12-28T13:36:41+00:00"
     }
   }
 }
