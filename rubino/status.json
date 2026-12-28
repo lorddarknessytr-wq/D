@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T16:23:21+00:00",
+  "updated_at": "2026-12-28T16:23:36+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1798438006",
-      "time": "2026-12-28T06:07:41+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-28 09:06 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1798448806,
-      "window_seconds": 10800,
-      "window_limit": 1
-    },
     {
       "id": "bb062466c96a4b99ae80facca4657dc6",
       "time": "2026-12-28T06:09:03+00:00",
@@ -1825,6 +1814,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "83ce2972b2ba587a82615aea533b1889",
+      "time": "2026-12-28T16:23:36+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b328c4bc9942cec82838346 قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
+      "title": "کار تاپ پلیر تمومه؟!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/3JQ1I2VrZ5E.mp4",
+      "rubino_url": "https://rubika.ir/post/lEGtgSoYLj",
+      "date": "2026-12-28T16:22:34+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=3JQ1I2VrZ5E",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b328c4bc9942cec82838346",
+      "youtube_id": "3JQ1I2VrZ5E",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1798485774,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b328c4bc9942cec82838346",
+      "verification_method": "profile_feed",
+      "job_id": "7b4eceddc4d952a49e60e7e83e5c296b"
     }
   ],
   "progress": {
