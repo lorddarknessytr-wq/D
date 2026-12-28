@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T09:16:46+00:00",
+  "updated_at": "2026-12-28T09:17:20+00:00",
   "events": [
-    {
-      "id": "progress:d8ca60ac9cab5ce3a3300fb456eb2cb1:1:rubino_preflight:0",
-      "time": "2026-12-27T20:02:10+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "d8ca60ac9cab5ce3a3300fb456eb2cb1",
-      "title": "ویلیجر احمق!",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:d8ca60ac9cab5ce3a3300fb456eb2cb1:1:rubino_preflight:40",
       "time": "2026-12-27T20:02:34+00:00",
@@ -1845,6 +1833,18 @@
       "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b959e36b4ec35097b81d67dba3bcc87c:1:rubino_upload:0",
+      "time": "2026-12-28T09:17:19+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "b959e36b4ec35097b81d67dba3bcc87c",
+      "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4756,9 +4756,9 @@
     "b959e36b4ec35097b81d67dba3bcc87c": {
       "job_id": "b959e36b4ec35097b81d67dba3bcc87c",
       "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4771,9 +4771,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-28T09:16:46+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-28T09:17:19+00:00"
         }
       },
-      "updated_at": "2026-12-28T09:16:46+00:00"
+      "updated_at": "2026-12-28T09:17:19+00:00"
     }
   }
 }
