@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T12:47:10+00:00",
+  "updated_at": "2026-12-28T12:49:47+00:00",
   "events": [
-    {
-      "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:runflare_download:83",
-      "time": "2026-12-27T20:20:00+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 83%",
-      "job_id": "feb58ccec48f5e8b91f6afda8d328cad",
-      "title": "کلاچ دریم فیک بود!! ( اصلیش این بوده😔📃)",
-      "stage": "runflare_download",
-      "percent": 83,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:feb58ccec48f5e8b91f6afda8d328cad:1:runflare_download:89",
       "time": "2026-12-27T20:20:18+00:00",
@@ -1852,6 +1840,18 @@
       "title": "غیر قانونی ترین کار ماینکرفت!",
       "stage": "rubino_preflight",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:55d489fd7b915519811734ab02a44173:1:rubino_preflight:40",
+      "time": "2026-12-28T12:49:47+00:00",
+      "type": "progress",
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+      "job_id": "55d489fd7b915519811734ab02a44173",
+      "title": "غیر قانونی ترین کار ماینکرفت!",
+      "stage": "rubino_preflight",
+      "percent": 40,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4764,8 +4764,8 @@
       "job_id": "55d489fd7b915519811734ab02a44173",
       "title": "غیر قانونی ترین کار ماینکرفت!",
       "stage": "rubino_preflight",
-      "percent": 0,
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
+      "percent": 40,
+      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4775,12 +4775,12 @@
           "updated_at": "2026-12-28T12:44:41+00:00"
         },
         "rubino_preflight": {
-          "percent": 0,
-          "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-          "updated_at": "2026-12-28T12:47:10+00:00"
+          "percent": 40,
+          "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
+          "updated_at": "2026-12-28T12:49:47+00:00"
         }
       },
-      "updated_at": "2026-12-28T12:47:10+00:00"
+      "updated_at": "2026-12-28T12:49:47+00:00"
     }
   }
 }
