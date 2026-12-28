@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T09:10:24+00:00",
+  "updated_at": "2026-12-28T09:10:38+00:00",
   "events": [
-    {
-      "id": "69ee3f6a710756e3bcba699207470148",
-      "time": "2026-12-27T19:54:05+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b316c28e9165f70e1bc8571 قطعی شد. سهم این صفحه: 1/1 در 2 ساعت؛ باقی‌مانده: 0.",
-      "title": "من راجب ماینکرفت حرف نمیزنم💔 #shorts",
-      "rubino": "@barbariio_yt",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/mZAz2-PNkew.mp4",
-      "rubino_url": "https://rubika.ir/post/KEAouODzKe",
-      "date": "2026-12-27T19:53:06+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=mZAz2-PNkew",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b316c28e9165f70e1bc8571",
-      "youtube_id": "mZAz2-PNkew",
-      "account_id": "cc200492f7",
-      "page_key": "page:barbariio_yt",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1798408405,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b316c28e9165f70e1bc8571",
-      "verification_method": "profile_feed",
-      "job_id": "23edc94d1fe85d2d8cc4a7c8e17e497d"
-    },
     {
       "id": "quota-paused-page:barbariio_yt-1798401205",
       "time": "2026-12-27T19:54:20+00:00",
@@ -1855,6 +1828,18 @@
       "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
       "stage": "runflare_download",
       "percent": 23,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b959e36b4ec35097b81d67dba3bcc87c:1:runflare_download:31",
+      "time": "2026-12-28T09:10:38+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 31%",
+      "job_id": "b959e36b4ec35097b81d67dba3bcc87c",
+      "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
+      "stage": "runflare_download",
+      "percent": 31,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4767,18 +4752,18 @@
       "job_id": "b959e36b4ec35097b81d67dba3bcc87c",
       "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
       "stage": "runflare_download",
-      "percent": 23,
-      "message": "دریافت فایل آماده از GitHub: 23%",
+      "percent": 31,
+      "message": "دریافت فایل آماده از GitHub: 31%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 23,
-          "message": "دریافت فایل آماده از GitHub: 23%",
-          "updated_at": "2026-12-28T09:10:24+00:00"
+          "percent": 31,
+          "message": "دریافت فایل آماده از GitHub: 31%",
+          "updated_at": "2026-12-28T09:10:38+00:00"
         }
       },
-      "updated_at": "2026-12-28T09:10:24+00:00"
+      "updated_at": "2026-12-28T09:10:38+00:00"
     }
   }
 }
