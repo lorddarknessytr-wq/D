@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T16:11:34+00:00",
+  "updated_at": "2026-12-28T16:11:49+00:00",
   "events": [
-    {
-      "id": "progress:791784b3e0205105820c4f016e62e8fd:1:runflare_download:7",
-      "time": "2026-12-28T05:55:20+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 7%",
-      "job_id": "791784b3e0205105820c4f016e62e8fd",
-      "title": "برای این انجامش داد که... برای اینکه.... برای.... نه!...نه صبر کن ببینم...🥀",
-      "stage": "runflare_download",
-      "percent": 7,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:791784b3e0205105820c4f016e62e8fd:1:runflare_download:14",
       "time": "2026-12-28T05:56:23+00:00",
@@ -1838,6 +1826,18 @@
       "title": "کار تاپ پلیر تمومه؟!",
       "stage": "runflare_download",
       "percent": 17,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7b4eceddc4d952a49e60e7e83e5c296b:1:runflare_download:23",
+      "time": "2026-12-28T16:11:49+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 23%",
+      "job_id": "7b4eceddc4d952a49e60e7e83e5c296b",
+      "title": "کار تاپ پلیر تمومه؟!",
+      "stage": "runflare_download",
+      "percent": 23,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4750,18 +4750,18 @@
       "job_id": "7b4eceddc4d952a49e60e7e83e5c296b",
       "title": "کار تاپ پلیر تمومه؟!",
       "stage": "runflare_download",
-      "percent": 17,
-      "message": "دریافت فایل آماده از GitHub: 17%",
+      "percent": 23,
+      "message": "دریافت فایل آماده از GitHub: 23%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 17,
-          "message": "دریافت فایل آماده از GitHub: 17%",
-          "updated_at": "2026-12-28T16:11:34+00:00"
+          "percent": 23,
+          "message": "دریافت فایل آماده از GitHub: 23%",
+          "updated_at": "2026-12-28T16:11:49+00:00"
         }
       },
-      "updated_at": "2026-12-28T16:11:34+00:00"
+      "updated_at": "2026-12-28T16:11:49+00:00"
     }
   }
 }
