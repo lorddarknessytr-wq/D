@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T09:20:27+00:00",
+  "updated_at": "2026-12-28T09:20:51+00:00",
   "events": [
-    {
-      "id": "progress:d8ca60ac9cab5ce3a3300fb456eb2cb1:1:rubino_verify:22",
-      "time": "2026-12-27T20:05:39+00:00",
-      "type": "progress",
-      "message": "تأیید انتشار در روبینو: بررسی 1/1؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
-      "job_id": "d8ca60ac9cab5ce3a3300fb456eb2cb1",
-      "title": "ویلیجر احمق!",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "4f9563f5cad24a03a0d1f0bdd82d0113",
       "time": "2026-12-27T20:06:19+00:00",
@@ -1847,6 +1835,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "19a1365c904052808ab1465496e1bb02",
+      "time": "2026-12-28T09:20:51+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b322930218ebf32d98289ca قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
+      "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/RCQT9X5yWuc.mp4",
+      "rubino_url": "https://rubika.ir/post/mwVRwwXVSZ",
+      "date": "2026-12-28T09:19:40+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=RCQT9X5yWuc",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b322930218ebf32d98289ca",
+      "youtube_id": "RCQT9X5yWuc",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1798460401,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b322930218ebf32d98289ca",
+      "verification_method": "profile_feed",
+      "job_id": "b959e36b4ec35097b81d67dba3bcc87c"
     }
   ],
   "progress": {
