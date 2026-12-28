@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T19:23:37+00:00",
+  "updated_at": "2026-12-28T19:28:53+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9569,7 +9569,14 @@
       "final_caption": "برفرندر چی از جونم میخواد؟\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-28T19:23:37+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/X-lq--vpzaQ.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/X-lq--vpzaQ.mp4",
+      "sha256": "0b4c4901fbfe8c9de716d40f3b4d128d327e323486767bdbb2cf5dfe21fbc880",
+      "size_bytes": 8410373,
+      "quality": 1080,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
