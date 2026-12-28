@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:51:03+00:00",
+  "updated_at": "2026-12-28T13:51:18+00:00",
   "events": [
-    {
-      "id": "progress:d6e116234ac15f9ba19431c562009979:1:rubino_verify:22",
-      "time": "2026-12-28T02:51:54+00:00",
-      "type": "progress",
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-      "job_id": "d6e116234ac15f9ba19431c562009979",
-      "title": "بهترین ایده تاریخ ماینکرفت توسط مگس!",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:d6e116234ac15f9ba19431c562009979:1:rubino_verify:100",
       "time": "2026-12-28T02:52:28+00:00",
@@ -1859,6 +1847,17 @@
       "verified_item_id": "6b32688a218ebf32d9889cca",
       "verification_method": "profile_feed",
       "job_id": "aa9f28ebddf455b69fd8390e2630c2ae"
+    },
+    {
+      "id": "quota-paused-page:barbariio_yt-1798465820",
+      "time": "2026-12-28T13:51:18+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @barbariio_yt: سقف 1/1 انتشار موفق در 2 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-28 15:50 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@barbariio_yt",
+      "page_key": "page:barbariio_yt",
+      "pause_until": 1798473020,
+      "window_seconds": 7200,
+      "window_limit": 1
     }
   ],
   "progress": {
