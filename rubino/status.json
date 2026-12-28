@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T19:33:08+00:00",
+  "updated_at": "2026-12-28T19:33:45+00:00",
   "events": [
-    {
-      "id": "progress:b959e36b4ec35097b81d67dba3bcc87c:1:rubino_upload:100",
-      "time": "2026-12-28T09:18:02+00:00",
-      "type": "progress",
-      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-      "job_id": "b959e36b4ec35097b81d67dba3bcc87c",
-      "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
-      "stage": "rubino_upload",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:b959e36b4ec35097b81d67dba3bcc87c:1:rubino_verify:0",
       "time": "2026-12-28T09:18:17+00:00",
@@ -1844,6 +1832,18 @@
       "verification_status": "rejected",
       "returned_id_is_verified": false,
       "retry_blocked": false
+    },
+    {
+      "id": "progress:540449847d055cae8bdbc82980db65b8:1:failed:100",
+      "time": "2026-12-28T19:33:44+00:00",
+      "type": "progress",
+      "message": "❌ روبینو درخواست را رد کرد: روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
+      "job_id": "540449847d055cae8bdbc82980db65b8",
+      "title": "برفرندر چی از جونم میخواد؟",
+      "stage": "failed",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -4753,9 +4753,9 @@
     "540449847d055cae8bdbc82980db65b8": {
       "job_id": "540449847d055cae8bdbc82980db65b8",
       "title": "برفرندر چی از جونم میخواد؟",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "message": "تأیید انتشار در روبینو: بررسی 1/1؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+      "stage": "failed",
+      "percent": 100,
+      "message": "❌ روبینو درخواست را رد کرد: روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4780,7 +4780,7 @@
           "updated_at": "2026-12-28T19:32:31+00:00"
         }
       },
-      "updated_at": "2026-12-28T19:32:31+00:00"
+      "updated_at": "2026-12-28T19:33:44+00:00"
     }
   }
 }
