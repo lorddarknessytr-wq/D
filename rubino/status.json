@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T19:58:57+00:00",
+  "updated_at": "2026-12-28T19:59:12+00:00",
   "events": [
-    {
-      "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:1:runflare_download:19",
-      "time": "2026-12-28T13:23:12+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 19%",
-      "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
-      "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
-      "stage": "runflare_download",
-      "percent": 19,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:1:runflare_download:21",
       "time": "2026-12-28T13:23:33+00:00",
@@ -1818,6 +1806,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "b47091bf62b3504a957c7bbb056ce49a",
+      "time": "2026-12-28T19:59:12+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b32bed1b2e538b619836da6 قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
+      "title": "نهههه!! این کارو نکن!!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/EjTnzeFPbbk.mp4",
+      "rubino_url": "https://rubika.ir/post/yCUFGBNDeZ",
+      "date": "2026-12-28T19:58:09+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=EjTnzeFPbbk",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b32bed1b2e538b619836da6",
+      "youtube_id": "EjTnzeFPbbk",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1798498710,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b32bed1b2e538b619836da6",
+      "verification_method": "profile_feed",
+      "job_id": "89ea775af6115bb095180c0eb669a8be"
     }
   ],
   "progress": {
