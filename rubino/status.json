@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T06:07:12+00:00",
+  "updated_at": "2026-12-28T06:07:26+00:00",
   "events": [
-    {
-      "id": "progress:23edc94d1fe85d2d8cc4a7c8e17e497d:1:rubino_preflight:40",
-      "time": "2026-12-27T19:49:56+00:00",
-      "type": "progress",
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-      "job_id": "23edc94d1fe85d2d8cc4a7c8e17e497d",
-      "title": "من راجب ماینکرفت حرف نمیزنم💔 #shorts",
-      "stage": "rubino_preflight",
-      "percent": 40,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:23edc94d1fe85d2d8cc4a7c8e17e497d:1:rubino_preflight:100",
       "time": "2026-12-27T19:50:13+00:00",
@@ -1846,6 +1834,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "12879fb562735dc9abd7a0643bf1eda1",
+      "time": "2026-12-28T06:07:26+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b31fbe70f37186115efc067 قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
+      "title": "برای این انجامش داد که... برای اینکه.... برای.... نه!...نه صبر کن ببینم...🥀",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/DJJ1LVAOeXI.mp4",
+      "rubino_url": "https://rubika.ir/post/kxAsrQGIbL",
+      "date": "2026-12-28T06:06:27+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=DJJ1LVAOeXI",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b31fbe70f37186115efc067",
+      "youtube_id": "DJJ1LVAOeXI",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1798448806,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b31fbe70f37186115efc067",
+      "verification_method": "profile_feed",
+      "job_id": "791784b3e0205105820c4f016e62e8fd"
     }
   ],
   "progress": {
