@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T02:51:28+00:00",
+  "updated_at": "2026-12-28T02:52:03+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9137,7 +9137,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "d6e116234ac15f9ba19431c562009979": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-28T02:37:49+00:00",
       "event_key": "d6e116234ac15f9ba19431c562009979",
       "account_id": "de74cf61db",
@@ -9146,7 +9146,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=K_YIllB5_zs",
       "final_caption": "بهترین ایده تاریخ ماینکرفت توسط مگس!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-28T02:49:52+00:00",
+      "updated_at": "2026-12-28T02:52:03+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/K_YIllB5_zs.mp4",
@@ -9195,7 +9195,13 @@
       "reservation_key": "topplayer_asli:K_YIllB5_zs",
       "publish_response_at": "2026-12-28T02:50:35+00:00",
       "verification_last_check_epoch": 1798426288.2926002,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b31ce7b4d5ceee656cae683",
+      "rubino_url": "https://rubika.ir/post/tATulqOexj",
+      "verified_after_response": true,
+      "verified_at": "2026-12-28T02:52:03+00:00",
+      "verified_item_id": "6b31ce7b4d5ceee656cae683",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -11103,6 +11109,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/KYSJqVLuVG",
       "verified_at": "2026-12-27T23:36:18+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:K_YIllB5_zs": {
+      "job_id": "d6e116234ac15f9ba19431c562009979",
+      "verified_item_id": "6b31ce7b4d5ceee656cae683",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/tATulqOexj",
+      "verified_at": "2026-12-28T02:52:03+00:00"
+    },
+    "topplayer_asli:K_YIllB5_zs": {
+      "job_id": "d6e116234ac15f9ba19431c562009979",
+      "verified_item_id": "6b31ce7b4d5ceee656cae683",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/tATulqOexj",
+      "verified_at": "2026-12-28T02:52:03+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -13099,8 +13120,12 @@
       "title": "بهترین ایده تاریخ ماینکرفت توسط مگس!",
       "caption_hash": "218ec30b5282b95a04164193ab20045b9ef7eb918bc001fb6117d243f3653f9e",
       "sha256": "236d5060ca0da4d2e22d212caca8dcfc318fbab6901bc2436ec7c93d3664fdd8",
-      "status": "publishing",
-      "updated_at": "2026-12-28T02:49:52+00:00"
+      "status": "published",
+      "updated_at": "2026-12-28T02:52:03+00:00",
+      "verified_item_id": "6b31ce7b4d5ceee656cae683",
+      "rubino_url": "https://rubika.ir/post/tATulqOexj",
+      "publish_mode": "post",
+      "verified_at": "2026-12-28T02:52:03+00:00"
     }
   },
   "applied_recovery_actions": [
