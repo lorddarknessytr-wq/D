@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:34:15+00:00",
+  "updated_at": "2026-12-28T13:34:51+00:00",
   "events": [
-    {
-      "id": "41f3954c886d586ea1dbad774953d95d",
-      "time": "2026-12-27T23:37:52+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b31a0998ce39bfb57d3c5e1 قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
-      "title": "دوست جدید دارک 😔🥀",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/Lqo8tcgGRDw.mp4",
-      "rubino_url": "https://rubika.ir/post/KYSJqVLuVG",
-      "date": "2026-12-27T23:36:53+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=Lqo8tcgGRDw",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b31a0998ce39bfb57d3c5e1",
-      "youtube_id": "Lqo8tcgGRDw",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1798425432,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b31a0998ce39bfb57d3c5e1",
-      "verification_method": "profile_feed",
-      "job_id": "0e1b076eef9a55dba6d2a9b191dff03a"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1798414632",
       "time": "2026-12-27T23:38:07+00:00",
@@ -1860,6 +1833,18 @@
       "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
       "percent": 59,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:1:runflare_download:61",
+      "time": "2026-12-28T13:34:51+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 61%",
+      "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
+      "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
+      "stage": "runflare_download",
+      "percent": 61,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4772,18 +4757,18 @@
       "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
       "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
       "stage": "runflare_download",
-      "percent": 59,
-      "message": "دریافت فایل آماده از GitHub: 59%",
+      "percent": 61,
+      "message": "دریافت فایل آماده از GitHub: 61%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 59,
-          "message": "دریافت فایل آماده از GitHub: 59%",
-          "updated_at": "2026-12-28T13:34:14+00:00"
+          "percent": 61,
+          "message": "دریافت فایل آماده از GitHub: 61%",
+          "updated_at": "2026-12-28T13:34:51+00:00"
         }
       },
-      "updated_at": "2026-12-28T13:34:14+00:00"
+      "updated_at": "2026-12-28T13:34:51+00:00"
     }
   }
 }
