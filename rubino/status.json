@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:50:47+00:00",
+  "updated_at": "2026-12-28T13:51:03+00:00",
   "events": [
-    {
-      "id": "progress:d6e116234ac15f9ba19431c562009979:1:rubino_verify:0",
-      "time": "2026-12-28T02:51:15+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "d6e116234ac15f9ba19431c562009979",
-      "title": "بهترین ایده تاریخ ماینکرفت توسط مگس!",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:d6e116234ac15f9ba19431c562009979:1:rubino_verify:22",
       "time": "2026-12-28T02:51:54+00:00",
@@ -1844,6 +1832,33 @@
       "percent": 100,
       "attempt": 2,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "eff67a67c37f5ee6868514a73f308ca5",
+      "time": "2026-12-28T13:51:03+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b32688a218ebf32d9889cca قطعی شد. سهم این صفحه: 1/1 در 2 ساعت؛ باقی‌مانده: 0.",
+      "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
+      "rubino": "@barbariio_yt",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/L1WSoi4Il54.mp4",
+      "rubino_url": "https://rubika.ir/post/BFQdpkRXUm",
+      "date": "2026-12-28T13:50:00+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=L1WSoi4Il54",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b32688a218ebf32d9889cca",
+      "youtube_id": "L1WSoi4Il54",
+      "account_id": "cc200492f7",
+      "page_key": "page:barbariio_yt",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1798473020,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b32688a218ebf32d9889cca",
+      "verification_method": "profile_feed",
+      "job_id": "aa9f28ebddf455b69fd8390e2630c2ae"
     }
   ],
   "progress": {
