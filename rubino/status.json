@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T09:08:31+00:00",
+  "updated_at": "2026-12-28T09:09:07+00:00",
   "events": [
-    {
-      "id": "progress:23edc94d1fe85d2d8cc4a7c8e17e497d:1:rubino_verify:22",
-      "time": "2026-12-27T19:52:24+00:00",
-      "type": "progress",
-      "message": "تأیید انتشار در روبینو: بررسی 1/8؛ شناسهٔ پست تأیید شد.",
-      "job_id": "23edc94d1fe85d2d8cc4a7c8e17e497d",
-      "title": "من راجب ماینکرفت حرف نمیزنم💔 #shorts",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:23edc94d1fe85d2d8cc4a7c8e17e497d:1:rubino_verify:100",
       "time": "2026-12-27T19:52:57+00:00",
@@ -1855,6 +1843,18 @@
       "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
       "stage": "runflare_download",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:b959e36b4ec35097b81d67dba3bcc87c:1:runflare_download:7",
+      "time": "2026-12-28T09:09:07+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 7%",
+      "job_id": "b959e36b4ec35097b81d67dba3bcc87c",
+      "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
+      "stage": "runflare_download",
+      "percent": 7,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4767,18 +4767,18 @@
       "job_id": "b959e36b4ec35097b81d67dba3bcc87c",
       "title": "هیچوقت ویلی رو برای ناهار روی منقل ذغالی نپز!",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 7,
+      "message": "دریافت فایل آماده از GitHub: 7%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-28T09:08:31+00:00"
+          "percent": 7,
+          "message": "دریافت فایل آماده از GitHub: 7%",
+          "updated_at": "2026-12-28T09:09:07+00:00"
         }
       },
-      "updated_at": "2026-12-28T09:08:31+00:00"
+      "updated_at": "2026-12-28T09:09:07+00:00"
     }
   }
 }
