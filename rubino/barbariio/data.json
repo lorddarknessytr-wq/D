@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "barbariio",
-  "updated_at": "2026-12-27T17:42:34+00:00",
+  "updated_at": "2026-12-28T12:34:23+00:00",
   "videos": [
     {
       "youtube_id": "a_ubfDu-kEg",
@@ -416,6 +416,32 @@
       "size_bytes": 12466598,
       "sha256": "3fab9c9ec8f5867963d44551fdf29bf73e7c13201530aa2070bb1c9df57ae860",
       "job_id": "23edc94d1fe85d2d8cc4a7c8e17e497d"
+    },
+    {
+      "youtube_id": "L1WSoi4Il54",
+      "file": "downloads/rubino/barbariio/L1WSoi4Il54.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/L1WSoi4Il54.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/L1WSoi4Il54.mp4",
+      "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
+      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-28T12:34:23+00:00",
+      "upload_date": "20261228",
+      "upload_timestamp": 1798460673,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=L1WSoi4Il54",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 77,
+      "youtube_channel_title": "Barbari",
+      "channel_handle": "@Barbariio",
+      "size_bytes": 49099279,
+      "sha256": "64349994c550dd87942a92439c9f4ca17ccfa94ba81b5daf2a3b18d51979df2a",
+      "job_id": "aa9f28ebddf455b69fd8390e2630c2ae"
     }
   ]
 }
