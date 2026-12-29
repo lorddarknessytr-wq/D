@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T02:49:41+00:00",
+  "updated_at": "2026-12-29T02:49:56+00:00",
   "events": [
-    {
-      "id": "progress:540449847d055cae8bdbc82980db65b8:1:rubino_preflight:0",
-      "time": "2026-12-28T19:29:21+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "540449847d055cae8bdbc82980db65b8",
-      "title": "برفرندر چی از جونم میخواد؟",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:540449847d055cae8bdbc82980db65b8:1:rubino_preflight:40",
       "time": "2026-12-28T19:29:41+00:00",
@@ -1842,6 +1830,17 @@
       "verified_item_id": "6b331f062df66230bf9ae81e",
       "verification_method": "profile_feed",
       "job_id": "61d394cfb72a50a7bf910a34e93c9a85"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1798512538",
+      "time": "2026-12-29T02:49:55+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-29 05:48 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798523338,
+      "window_seconds": 10800,
+      "window_limit": 1
     }
   ],
   "progress": {
