@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T06:11:15+00:00",
+  "updated_at": "2026-12-29T06:12:38+00:00",
   "events": [
-    {
-      "id": "progress:89ea775af6115bb095180c0eb669a8be:1:rubino_preflight:40",
-      "time": "2026-12-28T19:54:46+00:00",
-      "type": "progress",
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-      "job_id": "89ea775af6115bb095180c0eb669a8be",
-      "title": "نهههه!! این کارو نکن!!",
-      "stage": "rubino_preflight",
-      "percent": 40,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:89ea775af6115bb095180c0eb669a8be:1:rubino_preflight:100",
       "time": "2026-12-28T19:55:04+00:00",
@@ -1848,6 +1836,19 @@
       "pause_until": 1798535418,
       "window_seconds": 10800,
       "window_limit": 1
+    },
+    {
+      "id": "f778be6e3f3346c19383247152e4dfe6",
+      "time": "2026-12-29T06:12:38+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 3 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-29 09:10 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798535418,
+      "successful_uploads": 1,
+      "remaining_uploads": 0,
+      "window_limit": 1,
+      "window_seconds": 10800
     }
   ],
   "progress": {
