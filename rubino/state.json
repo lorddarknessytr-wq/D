@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-29T06:09:20+00:00",
+  "updated_at": "2026-12-29T06:09:56+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9850,7 +9850,6 @@
       "sha256": "3afa2f1fd8552fc739875ab34af7da4fbadbeca990bde1a6d9162701c2f72c83",
       "size_bytes": 28295780,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "مگس به شدت اعتراض داره!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -9897,7 +9896,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-29T06:09:20+00:00",
       "verified_item_id": "6b334e347f5afd79e7a1fa75",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "b9cae7653f5e522bac37233cf5519ace",
+      "completion_notified": false
     }
   },
   "channels": {},
