@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-29T05:49:56+00:00",
+  "updated_at": "2026-12-29T05:50:19+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9831,6 +9831,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "042029f870ce5aeb9e03a342cc2d42f2": {
+      "status": "downloading",
+      "created_at": "2026-12-29T05:50:18+00:00",
+      "event_key": "042029f870ce5aeb9e03a342cc2d42f2",
+      "account_id": "de74cf61db",
+      "youtube_id": "MRSCIjl1m7A",
+      "title": "مگس به شدت اعتراض داره!",
+      "youtube_url": "https://www.youtube.com/watch?v=MRSCIjl1m7A",
+      "final_caption": "مگس به شدت اعتراض داره!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-29T05:50:19+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
