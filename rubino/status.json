@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T02:26:28+00:00",
+  "updated_at": "2026-12-29T02:26:46+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:barbariio_yt-1798473062",
-      "time": "2026-12-28T15:51:08+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @barbariio_yt آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@barbariio_yt",
-      "page_key": "page:barbariio_yt"
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1798474056",
       "time": "2026-12-28T16:07:42+00:00",
@@ -1828,6 +1820,18 @@
       "title": "مگس نابغه شده!!",
       "stage": "runflare_download",
       "percent": 17,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:61d394cfb72a50a7bf910a34e93c9a85:1:runflare_download:19",
+      "time": "2026-12-29T02:26:46+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 19%",
+      "job_id": "61d394cfb72a50a7bf910a34e93c9a85",
+      "title": "مگس نابغه شده!!",
+      "stage": "runflare_download",
+      "percent": 19,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4735,18 +4739,18 @@
       "job_id": "61d394cfb72a50a7bf910a34e93c9a85",
       "title": "مگس نابغه شده!!",
       "stage": "runflare_download",
-      "percent": 17,
-      "message": "دریافت فایل آماده از GitHub: 17%",
+      "percent": 19,
+      "message": "دریافت فایل آماده از GitHub: 19%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 17,
-          "message": "دریافت فایل آماده از GitHub: 17%",
-          "updated_at": "2026-12-29T02:26:28+00:00"
+          "percent": 19,
+          "message": "دریافت فایل آماده از GitHub: 19%",
+          "updated_at": "2026-12-29T02:26:46+00:00"
         }
       },
-      "updated_at": "2026-12-29T02:26:28+00:00"
+      "updated_at": "2026-12-29T02:26:46+00:00"
     }
   }
 }
