@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T09:12:25+00:00",
+  "updated_at": "2026-12-29T09:14:19+00:00",
   "events": [
-    {
-      "id": "progress:89ea775af6115bb095180c0eb669a8be:1:rubino_verify:0",
-      "time": "2026-12-28T19:56:43+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "89ea775af6115bb095180c0eb669a8be",
-      "title": "نهههه!! این کارو نکن!!",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:89ea775af6115bb095180c0eb669a8be:1:rubino_verify:22",
       "time": "2026-12-28T19:57:23+00:00",
@@ -1843,6 +1831,18 @@
       "title": "POV: When the Builder Forgets to Build in Time",
       "stage": "runflare_download",
       "percent": 11,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:3bfde9de1e435267a77572748f0dc18a:1:runflare_download:23",
+      "time": "2026-12-29T09:14:19+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 23%",
+      "job_id": "3bfde9de1e435267a77572748f0dc18a",
+      "title": "POV: When the Builder Forgets to Build in Time",
+      "stage": "runflare_download",
+      "percent": 23,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4750,18 +4750,18 @@
       "job_id": "3bfde9de1e435267a77572748f0dc18a",
       "title": "POV: When the Builder Forgets to Build in Time",
       "stage": "runflare_download",
-      "percent": 11,
-      "message": "دریافت فایل آماده از GitHub: 11%",
+      "percent": 23,
+      "message": "دریافت فایل آماده از GitHub: 23%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 11,
-          "message": "دریافت فایل آماده از GitHub: 11%",
-          "updated_at": "2026-12-29T09:12:25+00:00"
+          "percent": 23,
+          "message": "دریافت فایل آماده از GitHub: 23%",
+          "updated_at": "2026-12-29T09:14:19+00:00"
         }
       },
-      "updated_at": "2026-12-29T09:12:25+00:00"
+      "updated_at": "2026-12-29T09:14:19+00:00"
     }
   }
 }
