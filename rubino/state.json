@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-29T02:20:10+00:00",
+  "updated_at": "2026-12-29T02:20:33+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9761,6 +9761,19 @@
       "completion_notified": true,
       "counted_in_upload_window": true,
       "counted_upload_page_key": "page:topplayer_asli"
+    },
+    "61d394cfb72a50a7bf910a34e93c9a85": {
+      "status": "downloading",
+      "created_at": "2026-12-29T02:20:32+00:00",
+      "event_key": "61d394cfb72a50a7bf910a34e93c9a85",
+      "account_id": "de74cf61db",
+      "youtube_id": "DE3yjq1mads",
+      "title": "مگس نابغه شده!!",
+      "youtube_url": "https://www.youtube.com/watch?v=DE3yjq1mads",
+      "final_caption": "مگس نابغه شده!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "rubino_page_key": "page:topplayer_asli",
+      "updated_at": "2026-12-29T02:20:33+00:00",
+      "runflare_attempts": 1
     }
   },
   "channels": {},
