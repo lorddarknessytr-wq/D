@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T02:48:28+00:00",
+  "updated_at": "2026-12-29T02:49:26+00:00",
   "events": [
-    {
-      "id": "progress:540449847d055cae8bdbc82980db65b8:1:runflare_download:99",
-      "time": "2026-12-28T19:28:23+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 99%",
-      "job_id": "540449847d055cae8bdbc82980db65b8",
-      "title": "برفرندر چی از جونم میخواد؟",
-      "stage": "runflare_download",
-      "percent": 99,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:540449847d055cae8bdbc82980db65b8:1:runflare_download:100",
       "time": "2026-12-28T19:28:44+00:00",
@@ -1824,6 +1812,18 @@
       "job_id": "61d394cfb72a50a7bf910a34e93c9a85",
       "title": "مگس نابغه شده!!",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:61d394cfb72a50a7bf910a34e93c9a85:1:complete:100",
+      "time": "2026-12-29T02:49:26+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "61d394cfb72a50a7bf910a34e93c9a85",
+      "title": "مگس نابغه شده!!",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4731,9 +4731,9 @@
     "61d394cfb72a50a7bf910a34e93c9a85": {
       "job_id": "61d394cfb72a50a7bf910a34e93c9a85",
       "title": "مگس نابغه شده!!",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4756,9 +4756,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-29T02:48:28+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-29T02:49:26+00:00"
         }
       },
-      "updated_at": "2026-12-29T02:48:28+00:00"
+      "updated_at": "2026-12-29T02:49:26+00:00"
     }
   }
 }
