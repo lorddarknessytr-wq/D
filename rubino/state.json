@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-29T06:05:48+00:00",
+  "updated_at": "2026-12-29T06:07:02+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9833,7 +9833,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "042029f870ce5aeb9e03a342cc2d42f2": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-29T05:50:18+00:00",
       "event_key": "042029f870ce5aeb9e03a342cc2d42f2",
       "account_id": "de74cf61db",
@@ -9842,7 +9842,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=MRSCIjl1m7A",
       "final_caption": "مگس به شدت اعتراض داره!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-29T05:50:19+00:00",
+      "updated_at": "2026-12-29T06:07:02+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/MRSCIjl1m7A.mp4",
@@ -9850,7 +9850,45 @@
       "sha256": "3afa2f1fd8552fc739875ab34af7da4fbadbeca990bde1a6d9162701c2f72c83",
       "size_bytes": 28295780,
       "quality": 1920,
-      "retry_stage": "rubino_preflight"
+      "retry_stage": "rubino_preflight",
+      "caption": "مگس به شدت اعتراض داره!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@topplayer_asli",
+      "profile_id": "6b0c514ec13563c308fed074",
+      "preflight_post_ids": [
+        "6b0c514ec13563c308fed074",
+        "6b290c60e4aa8a2a9d6b85d1",
+        "6b29378ae4aa8a2a9d6b8703",
+        "6b29628be4aa8a2a9d6b871e",
+        "6b298e8ce4aa8a2a9d6b872e",
+        "6b29b999e4aa8a2a9d6b873b",
+        "6b29e4a31f9d36818b6b7fd0",
+        "6b2a0f85e4aa8a2a9d6b874a",
+        "6b303c9bd28324b97fef07b2",
+        "6b3067a6c5d40c21a27c39c5",
+        "6b3092943665701b35c9513e",
+        "6b30bd7b9b1db050c633b2c4",
+        "6b30e891d904d18b9e0382b2",
+        "6b3115469421998d967a728e",
+        "6b314196eb24c84d33b52955",
+        "6b3173ba30fec6ad08f5e884",
+        "6b31a0998ce39bfb57d3c5e1",
+        "6b31ce7b4d5ceee656cae683",
+        "6b31fbe70f37186115efc067",
+        "6b322930218ebf32d98289ca",
+        "6b325c0f7f5afd79e7932ccb",
+        "6b328c4bc9942cec82838346",
+        "6b32bed1b2e538b619836da6",
+        "6b32edf72df66230bf9a1374",
+        "6b331f062df66230bf9ae81e"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-29T06:07:02+00:00",
+      "publish_started_epoch": 1798524422.242992,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-29T06:07:02+00:00",
+      "reservation_key": "topplayer_asli:MRSCIjl1m7A"
     }
   },
   "channels": {},
@@ -14028,6 +14066,17 @@
       "rubino_url": "https://rubika.ir/post/QQVxJwjKut",
       "publish_mode": "post",
       "verified_at": "2026-12-29T02:48:01+00:00"
+    },
+    "topplayer_asli:MRSCIjl1m7A": {
+      "job_id": "042029f870ce5aeb9e03a342cc2d42f2",
+      "account_id": "de74cf61db",
+      "profile_username": "@topplayer_asli",
+      "youtube_id": "MRSCIjl1m7A",
+      "title": "مگس به شدت اعتراض داره!",
+      "caption_hash": "2c57b014e837c4a144a6a170b8b87585fc0f680e68665a49fab43ff64c88f9ef",
+      "sha256": "3afa2f1fd8552fc739875ab34af7da4fbadbeca990bde1a6d9162701c2f72c83",
+      "status": "publishing",
+      "updated_at": "2026-12-29T06:07:02+00:00"
     }
   },
   "applied_recovery_actions": [
