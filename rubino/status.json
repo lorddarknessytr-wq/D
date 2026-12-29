@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T02:44:02+00:00",
+  "updated_at": "2026-12-29T02:44:17+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1798485779",
-      "time": "2026-12-28T19:23:05+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:540449847d055cae8bdbc82980db65b8:1:runflare_download:0",
       "time": "2026-12-28T19:24:03+00:00",
@@ -1821,6 +1813,18 @@
       "title": "مگس نابغه شده!!",
       "stage": "runflare_download",
       "percent": 99,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:61d394cfb72a50a7bf910a34e93c9a85:1:runflare_download:100",
+      "time": "2026-12-29T02:44:17+00:00",
+      "type": "progress",
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+      "job_id": "61d394cfb72a50a7bf910a34e93c9a85",
+      "title": "مگس نابغه شده!!",
+      "stage": "runflare_download",
+      "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4728,18 +4732,18 @@
       "job_id": "61d394cfb72a50a7bf910a34e93c9a85",
       "title": "مگس نابغه شده!!",
       "stage": "runflare_download",
-      "percent": 99,
-      "message": "دریافت فایل آماده از GitHub: 99%",
+      "percent": 100,
+      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-29T02:44:02+00:00"
+          "percent": 100,
+          "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
+          "updated_at": "2026-12-29T02:44:17+00:00"
         }
       },
-      "updated_at": "2026-12-29T02:44:02+00:00"
+      "updated_at": "2026-12-29T02:44:17+00:00"
     }
   }
 }
