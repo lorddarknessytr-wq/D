@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T06:11:00+00:00",
+  "updated_at": "2026-12-29T06:11:15+00:00",
   "events": [
-    {
-      "id": "progress:89ea775af6115bb095180c0eb669a8be:1:rubino_preflight:0",
-      "time": "2026-12-28T19:54:23+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "89ea775af6115bb095180c0eb669a8be",
-      "title": "نهههه!! این کارو نکن!!",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:89ea775af6115bb095180c0eb669a8be:1:rubino_preflight:40",
       "time": "2026-12-28T19:54:46+00:00",
@@ -1849,6 +1837,17 @@
       "verified_item_id": "6b334e347f5afd79e7a1fa75",
       "verification_method": "profile_feed",
       "job_id": "042029f870ce5aeb9e03a342cc2d42f2"
+    },
+    {
+      "id": "quota-paused-page:topplayer_asli-1798524618",
+      "time": "2026-12-29T06:11:14+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-29 09:10 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@topplayer_asli",
+      "page_key": "page:topplayer_asli",
+      "pause_until": 1798535418,
+      "window_seconds": 10800,
+      "window_limit": 1
     }
   ],
   "progress": {
