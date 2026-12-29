@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T02:49:26+00:00",
+  "updated_at": "2026-12-29T02:49:41+00:00",
   "events": [
-    {
-      "id": "progress:540449847d055cae8bdbc82980db65b8:1:runflare_download:100",
-      "time": "2026-12-28T19:28:44+00:00",
-      "type": "progress",
-      "message": "✅ دریافت فایل و بررسی اندازه و SHA256 کامل شد.",
-      "job_id": "540449847d055cae8bdbc82980db65b8",
-      "title": "برفرندر چی از جونم میخواد؟",
-      "stage": "runflare_download",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:540449847d055cae8bdbc82980db65b8:1:rubino_preflight:0",
       "time": "2026-12-28T19:29:21+00:00",
@@ -1827,6 +1815,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "f0c0b1c9c31551f38c8614ad30f94d5d",
+      "time": "2026-12-29T02:49:41+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b331f062df66230bf9ae81e قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
+      "title": "مگس نابغه شده!!",
+      "rubino": "@topplayer_asli",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/DE3yjq1mads.mp4",
+      "rubino_url": "https://rubika.ir/post/QQVxJwjKut",
+      "date": "2026-12-29T02:48:37+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=DE3yjq1mads",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b331f062df66230bf9ae81e",
+      "youtube_id": "DE3yjq1mads",
+      "account_id": "de74cf61db",
+      "page_key": "page:topplayer_asli",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1798523338,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b331f062df66230bf9ae81e",
+      "verification_method": "profile_feed",
+      "job_id": "61d394cfb72a50a7bf910a34e93c9a85"
     }
   ],
   "progress": {
