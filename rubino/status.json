@@ -1,31 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T09:40:02+00:00",
+  "updated_at": "2026-12-29T09:42:10+00:00",
   "events": [
-    {
-      "id": "progress:9755a9ec0c975495bafbbd078697190a:1:runflare_download:45",
-      "time": "2026-12-28T23:08:16+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 45%",
-      "job_id": "9755a9ec0c975495bafbbd078697190a",
-      "title": "مگس کارش تمومه!",
-      "stage": "runflare_download",
-      "percent": 45,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
-    {
-      "id": "progress:9755a9ec0c975495bafbbd078697190a:1:runflare_download:49",
-      "time": "2026-12-28T23:08:59+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 49%",
-      "job_id": "9755a9ec0c975495bafbbd078697190a",
-      "title": "مگس کارش تمومه!",
-      "stage": "runflare_download",
-      "percent": 49,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9755a9ec0c975495bafbbd078697190a:1:runflare_download:53",
       "time": "2026-12-28T23:09:25+00:00",
@@ -1836,6 +1812,30 @@
       "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
       "stage": "runflare_download",
       "percent": 11,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:6d3c5638546052289e03125a5e42b50e:1:runflare_download:23",
+      "time": "2026-12-29T09:42:02+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 23%",
+      "job_id": "6d3c5638546052289e03125a5e42b50e",
+      "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
+      "stage": "runflare_download",
+      "percent": 23,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:6d3c5638546052289e03125a5e42b50e:1:runflare_download:35",
+      "time": "2026-12-29T09:42:10+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 35%",
+      "job_id": "6d3c5638546052289e03125a5e42b50e",
+      "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
+      "stage": "runflare_download",
+      "percent": 35,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4738,18 +4738,18 @@
       "job_id": "6d3c5638546052289e03125a5e42b50e",
       "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
       "stage": "runflare_download",
-      "percent": 11,
-      "message": "دریافت فایل آماده از GitHub: 11%",
+      "percent": 35,
+      "message": "دریافت فایل آماده از GitHub: 35%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 11,
-          "message": "دریافت فایل آماده از GitHub: 11%",
-          "updated_at": "2026-12-29T09:40:02+00:00"
+          "percent": 35,
+          "message": "دریافت فایل آماده از GitHub: 35%",
+          "updated_at": "2026-12-29T09:42:10+00:00"
         }
       },
-      "updated_at": "2026-12-29T09:40:02+00:00"
+      "updated_at": "2026-12-29T09:42:10+00:00"
     }
   }
 }
