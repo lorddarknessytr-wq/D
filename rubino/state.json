@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-29T06:08:44+00:00",
+  "updated_at": "2026-12-29T06:09:20+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9833,7 +9833,7 @@
       "counted_upload_page_key": "page:topplayer_asli"
     },
     "042029f870ce5aeb9e03a342cc2d42f2": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-29T05:50:18+00:00",
       "event_key": "042029f870ce5aeb9e03a342cc2d42f2",
       "account_id": "de74cf61db",
@@ -9842,7 +9842,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=MRSCIjl1m7A",
       "final_caption": "مگس به شدت اعتراض داره!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
-      "updated_at": "2026-12-29T06:07:02+00:00",
+      "updated_at": "2026-12-29T06:09:20+00:00",
       "runflare_attempts": 1,
       "download_attempts": 1,
       "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/MRSCIjl1m7A.mp4",
@@ -9891,7 +9891,13 @@
       "reservation_key": "topplayer_asli:MRSCIjl1m7A",
       "publish_response_at": "2026-12-29T06:07:48+00:00",
       "verification_last_check_epoch": 1798524524.7287025,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b334e347f5afd79e7a1fa75",
+      "rubino_url": "https://rubika.ir/post/BquCmXMcIz",
+      "verified_after_response": true,
+      "verified_at": "2026-12-29T06:09:20+00:00",
+      "verified_item_id": "6b334e347f5afd79e7a1fa75",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -11934,6 +11940,21 @@
       "publish_mode": "post",
       "rubino_url": "https://rubika.ir/post/QQVxJwjKut",
       "verified_at": "2026-12-29T02:48:01+00:00",
+      "page_key": "page:topplayer_asli"
+    },
+    "de74cf61db:MRSCIjl1m7A": {
+      "job_id": "042029f870ce5aeb9e03a342cc2d42f2",
+      "verified_item_id": "6b334e347f5afd79e7a1fa75",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/BquCmXMcIz",
+      "verified_at": "2026-12-29T06:09:20+00:00"
+    },
+    "topplayer_asli:MRSCIjl1m7A": {
+      "job_id": "042029f870ce5aeb9e03a342cc2d42f2",
+      "verified_item_id": "6b334e347f5afd79e7a1fa75",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/BquCmXMcIz",
+      "verified_at": "2026-12-29T06:09:20+00:00",
       "page_key": "page:topplayer_asli"
     }
   },
@@ -14078,8 +14099,12 @@
       "title": "مگس به شدت اعتراض داره!",
       "caption_hash": "2c57b014e837c4a144a6a170b8b87585fc0f680e68665a49fab43ff64c88f9ef",
       "sha256": "3afa2f1fd8552fc739875ab34af7da4fbadbeca990bde1a6d9162701c2f72c83",
-      "status": "publishing",
-      "updated_at": "2026-12-29T06:07:02+00:00"
+      "status": "published",
+      "updated_at": "2026-12-29T06:09:20+00:00",
+      "verified_item_id": "6b334e347f5afd79e7a1fa75",
+      "rubino_url": "https://rubika.ir/post/BquCmXMcIz",
+      "publish_mode": "post",
+      "verified_at": "2026-12-29T06:09:20+00:00"
     }
   },
   "applied_recovery_actions": [
