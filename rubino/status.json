@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T09:47:11+00:00",
+  "updated_at": "2026-12-29T09:47:26+00:00",
   "events": [
-    {
-      "id": "progress:9755a9ec0c975495bafbbd078697190a:1:runflare_download:98",
-      "time": "2026-12-28T23:14:32+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 98%",
-      "job_id": "9755a9ec0c975495bafbbd078697190a",
-      "title": "مگس کارش تمومه!",
-      "stage": "runflare_download",
-      "percent": 98,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9755a9ec0c975495bafbbd078697190a:1:runflare_download:99",
       "time": "2026-12-28T23:14:47+00:00",
@@ -1836,6 +1824,18 @@
       "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
       "stage": "rubino_upload",
       "percent": 90,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:6d3c5638546052289e03125a5e42b50e:1:rubino_verify:0",
+      "time": "2026-12-29T09:47:26+00:00",
+      "type": "progress",
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+      "job_id": "6d3c5638546052289e03125a5e42b50e",
+      "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
+      "stage": "rubino_verify",
+      "percent": 0,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4737,9 +4737,9 @@
     "6d3c5638546052289e03125a5e42b50e": {
       "job_id": "6d3c5638546052289e03125a5e42b50e",
       "title": "غیر قابل پیشبینی ترین ویدیو تاریخ!",
-      "stage": "rubino_upload",
-      "percent": 90,
-      "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
+      "stage": "rubino_verify",
+      "percent": 0,
+      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4757,9 +4757,14 @@
           "percent": 90,
           "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
           "updated_at": "2026-12-29T09:47:11+00:00"
+        },
+        "rubino_verify": {
+          "percent": 0,
+          "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
+          "updated_at": "2026-12-29T09:47:26+00:00"
         }
       },
-      "updated_at": "2026-12-29T09:47:11+00:00"
+      "updated_at": "2026-12-29T09:47:26+00:00"
     }
   }
 }
