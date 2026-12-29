@@ -1,34 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T02:43:01+00:00",
+  "updated_at": "2026-12-29T02:43:33+00:00",
   "events": [
-    {
-      "id": "83ce2972b2ba587a82615aea533b1889",
-      "time": "2026-12-28T16:23:36+00:00",
-      "type": "uploaded",
-      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b328c4bc9942cec82838346 قطعی شد. سهم این صفحه: 1/1 در 3 ساعت؛ باقی‌مانده: 0.",
-      "title": "کار تاپ پلیر تمومه؟!",
-      "rubino": "@topplayer_asli",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/3JQ1I2VrZ5E.mp4",
-      "rubino_url": "https://rubika.ir/post/lEGtgSoYLj",
-      "date": "2026-12-28T16:22:34+00:00",
-      "youtube_url": "https://www.youtube.com/watch?v=3JQ1I2VrZ5E",
-      "quality": 1920,
-      "channel": "",
-      "publish_mode": "post",
-      "story_id": "",
-      "post_id": "6b328c4bc9942cec82838346",
-      "youtube_id": "3JQ1I2VrZ5E",
-      "account_id": "de74cf61db",
-      "page_key": "page:topplayer_asli",
-      "successful_uploads_6h": 1,
-      "remaining_uploads_6h": 0,
-      "next_upload_slot_at": 1798485774,
-      "verification_status": "confirmed",
-      "verified_item_id": "6b328c4bc9942cec82838346",
-      "verification_method": "profile_feed",
-      "job_id": "7b4eceddc4d952a49e60e7e83e5c296b"
-    },
     {
       "id": "quota-paused-page:topplayer_asli-1798474974",
       "time": "2026-12-28T16:23:51+00:00",
@@ -1836,6 +1809,18 @@
       "title": "مگس نابغه شده!!",
       "stage": "runflare_download",
       "percent": 93,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:61d394cfb72a50a7bf910a34e93c9a85:1:runflare_download:96",
+      "time": "2026-12-29T02:43:33+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 96%",
+      "job_id": "61d394cfb72a50a7bf910a34e93c9a85",
+      "title": "مگس نابغه شده!!",
+      "stage": "runflare_download",
+      "percent": 96,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4743,18 +4728,18 @@
       "job_id": "61d394cfb72a50a7bf910a34e93c9a85",
       "title": "مگس نابغه شده!!",
       "stage": "runflare_download",
-      "percent": 93,
-      "message": "دریافت فایل آماده از GitHub: 93%",
+      "percent": 96,
+      "message": "دریافت فایل آماده از GitHub: 96%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 93,
-          "message": "دریافت فایل آماده از GitHub: 93%",
-          "updated_at": "2026-12-29T02:43:01+00:00"
+          "percent": 96,
+          "message": "دریافت فایل آماده از GitHub: 96%",
+          "updated_at": "2026-12-29T02:43:33+00:00"
         }
       },
-      "updated_at": "2026-12-29T02:43:01+00:00"
+      "updated_at": "2026-12-29T02:43:33+00:00"
     }
   }
 }
