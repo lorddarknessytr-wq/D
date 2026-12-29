@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-29T05:50:19+00:00",
+  "updated_at": "2026-12-29T06:05:48+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9843,7 +9843,14 @@
       "final_caption": "مگس به شدت اعتراض داره!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:topplayer_asli",
       "updated_at": "2026-12-29T05:50:19+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/toplayer/MRSCIjl1m7A.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/MRSCIjl1m7A.mp4",
+      "sha256": "3afa2f1fd8552fc739875ab34af7da4fbadbeca990bde1a6d9162701c2f72c83",
+      "size_bytes": 28295780,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
