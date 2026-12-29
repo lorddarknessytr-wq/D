@@ -1,23 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T05:52:55+00:00",
+  "updated_at": "2026-12-29T05:54:25+00:00",
   "events": [
-    {
-      "id": "37d8fbfabb8a4e669da7705b9dea4d60",
-      "time": "2026-12-28T19:33:08+00:00",
-      "type": "error",
-      "message": "❌ روبینو درخواست انتشار «برفرندر چی از جونم میخواد؟» را صریحاً رد کرد (InvalidInput). هیچ انتشار تأییدشده‌ای پیدا نشد؛ برای اصلاح مشخصات، مورد را بررسی کن.",
-      "title": "برفرندر چی از جونم میخواد؟",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/X-lq--vpzaQ.mp4",
-      "youtube_url": "https://www.youtube.com/watch?v=X-lq--vpzaQ",
-      "rubino": "@topplayer_asli",
-      "publish_mode": "post",
-      "job_id": "540449847d055cae8bdbc82980db65b8",
-      "youtube_id": "X-lq--vpzaQ",
-      "verification_status": "rejected",
-      "returned_id_is_verified": false,
-      "retry_blocked": false
-    },
     {
       "id": "progress:540449847d055cae8bdbc82980db65b8:1:failed:100",
       "time": "2026-12-28T19:33:44+00:00",
@@ -1836,6 +1820,18 @@
       "title": "مگس به شدت اعتراض داره!",
       "stage": "runflare_download",
       "percent": 11,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:042029f870ce5aeb9e03a342cc2d42f2:1:runflare_download:14",
+      "time": "2026-12-29T05:54:25+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 14%",
+      "job_id": "042029f870ce5aeb9e03a342cc2d42f2",
+      "title": "مگس به شدت اعتراض داره!",
+      "stage": "runflare_download",
+      "percent": 14,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4743,18 +4739,18 @@
       "job_id": "042029f870ce5aeb9e03a342cc2d42f2",
       "title": "مگس به شدت اعتراض داره!",
       "stage": "runflare_download",
-      "percent": 11,
-      "message": "دریافت فایل آماده از GitHub: 11%",
+      "percent": 14,
+      "message": "دریافت فایل آماده از GitHub: 14%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 11,
-          "message": "دریافت فایل آماده از GitHub: 11%",
-          "updated_at": "2026-12-29T05:52:55+00:00"
+          "percent": 14,
+          "message": "دریافت فایل آماده از GitHub: 14%",
+          "updated_at": "2026-12-29T05:54:25+00:00"
         }
       },
-      "updated_at": "2026-12-29T05:52:55+00:00"
+      "updated_at": "2026-12-29T05:54:25+00:00"
     }
   }
 }
