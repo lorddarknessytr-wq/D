@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T07:22:01+00:00",
+  "updated_at": "2026-12-29T09:22:37+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -5208,7 +5208,7 @@
       "attempt": 2,
       "type": "upload_video",
       "source": "youtube_channel",
-      "status": "ready",
+      "status": "failed",
       "account_id": "de74cf61db",
       "youtube_url": "https://www.youtube.com/watch?v=UInB1MCEktE",
       "youtube_id": "UInB1MCEktE",
@@ -5235,7 +5235,9 @@
       "video_duration": 34,
       "is_long": false,
       "prepared_at": "2026-12-29T07:22:01+00:00",
-      "prepare_attempts": 1
+      "prepare_attempts": 1,
+      "error": "روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
+      "failed_at": "2026-12-29T09:22:37+00:00"
     },
     {
       "id": "6d3c5638546052289e03125a5e42b50e",
