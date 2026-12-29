@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T06:43:24+00:00",
+  "updated_at": "2026-12-29T06:45:32+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -5067,8 +5067,8 @@
       "publish_mode": "post",
       "upload_date": "",
       "created_at": "2026-12-20T07:55:10+00:00",
-      "prepare_attempts": 3,
-      "retry_after": 1798526599,
+      "prepare_attempts": 4,
+      "retry_after": 1798528172,
       "prepare_error": "YouTubeAccessRestrictedError: YouTube returned thumbnails but no actual media stream (HTTP 403/PO-token/IP restriction). ERROR: [youtube] DRJnKX7J4o4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U | [youtube] DRJnKX7J4o4: Unable to download API page: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>) | [youtube] DRJnKX7J4o4: Unable to download API page: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>) | [youtube] DRJnKX7J4o4: Unable to download API page: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>) | ERROR: [youtube] DRJnKX7J4o4: Failed to extract any player response; please report this issue on  h"
     },
     {
