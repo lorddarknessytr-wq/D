@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T09:16:29+00:00",
+  "updated_at": "2026-12-29T09:16:44+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1798498757",
-      "time": "2026-12-28T22:59:23+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:9755a9ec0c975495bafbbd078697190a:1:runflare_download:0",
       "time": "2026-12-28T23:00:24+00:00",
@@ -1828,6 +1820,18 @@
       "title": "POV: When the Builder Forgets to Build in Time",
       "stage": "runflare_download",
       "percent": 93,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:3bfde9de1e435267a77572748f0dc18a:1:runflare_download:99",
+      "time": "2026-12-29T09:16:43+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 99%",
+      "job_id": "3bfde9de1e435267a77572748f0dc18a",
+      "title": "POV: When the Builder Forgets to Build in Time",
+      "stage": "runflare_download",
+      "percent": 99,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4735,18 +4739,18 @@
       "job_id": "3bfde9de1e435267a77572748f0dc18a",
       "title": "POV: When the Builder Forgets to Build in Time",
       "stage": "runflare_download",
-      "percent": 93,
-      "message": "دریافت فایل آماده از GitHub: 93%",
+      "percent": 99,
+      "message": "دریافت فایل آماده از GitHub: 99%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 93,
-          "message": "دریافت فایل آماده از GitHub: 93%",
-          "updated_at": "2026-12-29T09:16:29+00:00"
+          "percent": 99,
+          "message": "دریافت فایل آماده از GitHub: 99%",
+          "updated_at": "2026-12-29T09:16:43+00:00"
         }
       },
-      "updated_at": "2026-12-29T09:16:29+00:00"
+      "updated_at": "2026-12-29T09:16:43+00:00"
     }
   }
 }
