@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T09:10:49+00:00",
+  "updated_at": "2026-12-29T09:11:49+00:00",
   "events": [
-    {
-      "id": "progress:89ea775af6115bb095180c0eb669a8be:1:rubino_upload:0",
-      "time": "2026-12-28T19:55:41+00:00",
-      "type": "progress",
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-      "job_id": "89ea775af6115bb095180c0eb669a8be",
-      "title": "نهههه!! این کارو نکن!!",
-      "stage": "rubino_upload",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:89ea775af6115bb095180c0eb669a8be:1:rubino_upload:100",
       "time": "2026-12-28T19:56:28+00:00",
@@ -1845,46 +1833,21 @@
       "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
       "rubino": "@topplayer_asli",
       "page_key": "page:topplayer_asli"
+    },
+    {
+      "id": "progress:3bfde9de1e435267a77572748f0dc18a:1:runflare_download:0",
+      "time": "2026-12-29T09:11:49+00:00",
+      "type": "progress",
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "job_id": "3bfde9de1e435267a77572748f0dc18a",
+      "title": "POV: When the Builder Forgets to Build in Time",
+      "stage": "runflare_download",
+      "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
-    "15725ad7bc235a93b2e7c178e859ab53": {
-      "job_id": "15725ad7bc235a93b2e7c178e859ab53",
-      "title": "دمنشن چهارم ماینکرفت؟؟؟!!!🥹",
-      "stage": "complete",
-      "percent": 100,
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "attempt": 1,
-      "retry_from": "runflare_download",
-      "stages": {
-        "runflare_download": {
-          "percent": 99,
-          "message": "دریافت فایل آماده از GitHub: 99%",
-          "updated_at": "2026-12-19T16:36:03+00:00"
-        },
-        "rubino_preflight": {
-          "percent": 100,
-          "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-          "updated_at": "2026-12-19T16:36:33+00:00"
-        },
-        "rubino_upload": {
-          "percent": 100,
-          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
-          "updated_at": "2026-12-19T16:37:01+00:00"
-        },
-        "rubino_verify": {
-          "percent": 100,
-          "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
-          "updated_at": "2026-12-19T16:37:30+00:00"
-        },
-        "complete": {
-          "percent": 100,
-          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-          "updated_at": "2026-12-19T16:37:44+00:00"
-        }
-      },
-      "updated_at": "2026-12-19T16:37:44+00:00"
-    },
     "a4002afad5b356d9847dedbe3076d730": {
       "job_id": "a4002afad5b356d9847dedbe3076d730",
       "title": "هیچوقت به دارک دروغ نگو!",
@@ -4782,6 +4745,23 @@
         }
       },
       "updated_at": "2026-12-29T06:10:45+00:00"
+    },
+    "3bfde9de1e435267a77572748f0dc18a": {
+      "job_id": "3bfde9de1e435267a77572748f0dc18a",
+      "title": "POV: When the Builder Forgets to Build in Time",
+      "stage": "runflare_download",
+      "percent": 0,
+      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "attempt": 1,
+      "retry_from": "runflare_download",
+      "stages": {
+        "runflare_download": {
+          "percent": 0,
+          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+          "updated_at": "2026-12-29T09:11:49+00:00"
+        }
+      },
+      "updated_at": "2026-12-29T09:11:49+00:00"
     }
   }
 }
