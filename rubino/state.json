@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-29T02:48:01+00:00",
+  "updated_at": "2026-12-29T02:48:37+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -9780,7 +9780,6 @@
       "sha256": "e6ce17ceff23dd923f0f9cf478e805d880a0aa3e2e08c224115fe987e2365a36",
       "size_bytes": 42504752,
       "quality": 1920,
-      "retry_stage": "rubino_preflight",
       "caption": "مگس نابغه شده!!\n\n#تاپلیر #تاپ_پلیر #تاپ‌پلیر #تاپپلیر #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "publish_mode": "post",
       "profile_username": "@topplayer_asli",
@@ -9827,7 +9826,9 @@
       "verified_after_response": true,
       "verified_at": "2026-12-29T02:48:01+00:00",
       "verified_item_id": "6b331f062df66230bf9ae81e",
-      "verification_error": null
+      "verification_error": null,
+      "completion_event_id": "f0c0b1c9c31551f38c8614ad30f94d5d",
+      "completion_notified": false
     }
   },
   "channels": {},
