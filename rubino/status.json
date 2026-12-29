@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T02:23:51+00:00",
+  "updated_at": "2026-12-29T02:24:27+00:00",
   "events": [
-    {
-      "id": "progress:aa9f28ebddf455b69fd8390e2630c2ae:2:complete:100",
-      "time": "2026-12-28T13:50:47+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "aa9f28ebddf455b69fd8390e2630c2ae",
-      "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌ #shorts",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 2,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "eff67a67c37f5ee6868514a73f308ca5",
       "time": "2026-12-28T13:51:03+00:00",
@@ -1843,6 +1831,18 @@
       "title": "مگس نابغه شده!!",
       "stage": "runflare_download",
       "percent": 7,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:61d394cfb72a50a7bf910a34e93c9a85:1:runflare_download:9",
+      "time": "2026-12-29T02:24:27+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 9%",
+      "job_id": "61d394cfb72a50a7bf910a34e93c9a85",
+      "title": "مگس نابغه شده!!",
+      "stage": "runflare_download",
+      "percent": 9,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4750,18 +4750,18 @@
       "job_id": "61d394cfb72a50a7bf910a34e93c9a85",
       "title": "مگس نابغه شده!!",
       "stage": "runflare_download",
-      "percent": 7,
-      "message": "دریافت فایل آماده از GitHub: 7%",
+      "percent": 9,
+      "message": "دریافت فایل آماده از GitHub: 9%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 7,
-          "message": "دریافت فایل آماده از GitHub: 7%",
-          "updated_at": "2026-12-29T02:23:51+00:00"
+          "percent": 9,
+          "message": "دریافت فایل آماده از GitHub: 9%",
+          "updated_at": "2026-12-29T02:24:27+00:00"
         }
       },
-      "updated_at": "2026-12-29T02:23:51+00:00"
+      "updated_at": "2026-12-29T02:24:27+00:00"
     }
   }
 }
