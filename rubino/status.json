@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T09:21:24+00:00",
+  "updated_at": "2026-12-29T09:21:59+00:00",
   "events": [
-    {
-      "id": "progress:9755a9ec0c975495bafbbd078697190a:1:runflare_download:34",
-      "time": "2026-12-28T23:06:39+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 34%",
-      "job_id": "9755a9ec0c975495bafbbd078697190a",
-      "title": "مگس کارش تمومه!",
-      "stage": "runflare_download",
-      "percent": 34,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9755a9ec0c975495bafbbd078697190a:1:runflare_download:37",
       "time": "2026-12-28T23:07:09+00:00",
@@ -1838,6 +1826,18 @@
       "verification_status": "rejected",
       "returned_id_is_verified": false,
       "retry_blocked": false
+    },
+    {
+      "id": "progress:3bfde9de1e435267a77572748f0dc18a:1:failed:100",
+      "time": "2026-12-29T09:21:59+00:00",
+      "type": "progress",
+      "message": "❌ روبینو درخواست را رد کرد: روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
+      "job_id": "3bfde9de1e435267a77572748f0dc18a",
+      "title": "POV: When the Builder Forgets to Build in Time",
+      "stage": "failed",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
     }
   ],
   "progress": {
@@ -4742,9 +4742,9 @@
     "3bfde9de1e435267a77572748f0dc18a": {
       "job_id": "3bfde9de1e435267a77572748f0dc18a",
       "title": "POV: When the Builder Forgets to Build in Time",
-      "stage": "rubino_verify",
-      "percent": 22,
-      "message": "تأیید انتشار در روبینو: بررسی 1/1؛ هنوز تأیید نشده؛ ارسال مجدد ممنوع است.",
+      "stage": "failed",
+      "percent": 100,
+      "message": "❌ روبینو درخواست را رد کرد: روبینو درخواست انتشار را رد کرد: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4769,7 +4769,7 @@
           "updated_at": "2026-12-29T09:20:46+00:00"
         }
       },
-      "updated_at": "2026-12-29T09:20:46+00:00"
+      "updated_at": "2026-12-29T09:21:59+00:00"
     }
   }
 }
