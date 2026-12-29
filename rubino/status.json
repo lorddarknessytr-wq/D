@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T09:16:00+00:00",
+  "updated_at": "2026-12-29T09:16:15+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1798487910",
-      "time": "2026-12-28T19:59:28+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-28 22:58 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1798498710,
-      "window_seconds": 10800,
-      "window_limit": 1
-    },
     {
       "id": "9b6669e29b8b4ed296f251508d47c1ad",
       "time": "2026-12-28T20:02:17+00:00",
@@ -1828,6 +1817,18 @@
       "title": "POV: When the Builder Forgets to Build in Time",
       "stage": "runflare_download",
       "percent": 69,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:3bfde9de1e435267a77572748f0dc18a:1:runflare_download:81",
+      "time": "2026-12-29T09:16:15+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 81%",
+      "job_id": "3bfde9de1e435267a77572748f0dc18a",
+      "title": "POV: When the Builder Forgets to Build in Time",
+      "stage": "runflare_download",
+      "percent": 81,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4735,18 +4736,18 @@
       "job_id": "3bfde9de1e435267a77572748f0dc18a",
       "title": "POV: When the Builder Forgets to Build in Time",
       "stage": "runflare_download",
-      "percent": 69,
-      "message": "دریافت فایل آماده از GitHub: 69%",
+      "percent": 81,
+      "message": "دریافت فایل آماده از GitHub: 81%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 69,
-          "message": "دریافت فایل آماده از GitHub: 69%",
-          "updated_at": "2026-12-29T09:16:00+00:00"
+          "percent": 81,
+          "message": "دریافت فایل آماده از GitHub: 81%",
+          "updated_at": "2026-12-29T09:16:15+00:00"
         }
       },
-      "updated_at": "2026-12-29T09:16:00+00:00"
+      "updated_at": "2026-12-29T09:16:15+00:00"
     }
   }
 }
