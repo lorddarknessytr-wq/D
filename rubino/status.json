@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T05:50:47+00:00",
+  "updated_at": "2026-12-29T05:51:24+00:00",
   "events": [
-    {
-      "id": "progress:540449847d055cae8bdbc82980db65b8:1:rubino_upload:90",
-      "time": "2026-12-28T19:31:38+00:00",
-      "type": "progress",
-      "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
-      "job_id": "540449847d055cae8bdbc82980db65b8",
-      "title": "برفرندر چی از جونم میخواد؟",
-      "stage": "rubino_upload",
-      "percent": 90,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:540449847d055cae8bdbc82980db65b8:1:rubino_verify:0",
       "time": "2026-12-28T19:31:52+00:00",
@@ -1836,6 +1824,18 @@
       "title": "مگس به شدت اعتراض داره!",
       "stage": "runflare_download",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:042029f870ce5aeb9e03a342cc2d42f2:1:runflare_download:3",
+      "time": "2026-12-29T05:51:24+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 3%",
+      "job_id": "042029f870ce5aeb9e03a342cc2d42f2",
+      "title": "مگس به شدت اعتراض داره!",
+      "stage": "runflare_download",
+      "percent": 3,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4743,18 +4743,18 @@
       "job_id": "042029f870ce5aeb9e03a342cc2d42f2",
       "title": "مگس به شدت اعتراض داره!",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 3,
+      "message": "دریافت فایل آماده از GitHub: 3%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-29T05:50:47+00:00"
+          "percent": 3,
+          "message": "دریافت فایل آماده از GitHub: 3%",
+          "updated_at": "2026-12-29T05:51:24+00:00"
         }
       },
-      "updated_at": "2026-12-29T05:50:47+00:00"
+      "updated_at": "2026-12-29T05:51:24+00:00"
     }
   }
 }
