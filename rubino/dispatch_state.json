@@ -11,7 +11,7 @@
       "seed_upload_timestamp_video_id": "HI5sw_MYh1o",
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1798626912,
+      "last_successful_scan": 1798626914,
       "startup_scan_boot_id": "d5c71e86e5e24e2fb1b3ee42e20ed347",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1133,17 +1133,24 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     },
     "cc200492f7:UC5Mh7pyEugsGMEXvtz2cMCw": {
-      "last_video_id": "L1WSoi4Il54",
+      "last_video_id": "uxnT5odw8fU",
       "seed_video_id": "GX77Pgq3YPI",
-      "last_scan": 1798626628,
+      "last_scan": 1798626934,
       "warned_seed_missing": false,
-      "pending_videos": [],
+      "pending_videos": [
+        {
+          "id": "uxnT5odw8fU",
+          "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅#shorts",
+          "upload_date": "",
+          "timestamp": null
+        }
+      ],
       "seed_upload_timestamp": 1797335101,
       "seed_upload_timestamp_video_id": "GX77Pgq3YPI",
       "last_video_timestamp": 1798329600,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1798626630,
+      "last_successful_scan": 1798626934,
       "startup_scan_boot_id": "d5c71e86e5e24e2fb1b3ee42e20ed347",
       "seed_recovery_version": 3,
       "recent_videos": [
@@ -1264,5 +1271,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-30T10:35:12+00:00"
+  "updated_at": "2026-12-30T10:35:38+00:00"
 }
