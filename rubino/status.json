@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T10:44:09+00:00",
+  "updated_at": "2026-12-30T10:45:00+00:00",
   "events": [
-    {
-      "id": "progress:9755a9ec0c975495bafbbd078697190a:1:complete:100",
-      "time": "2026-12-28T23:20:07+00:00",
-      "type": "progress",
-      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
-      "job_id": "9755a9ec0c975495bafbbd078697190a",
-      "title": "مگس کارش تمومه!",
-      "stage": "complete",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "d11bf159f3475426861614941299b4bf",
       "time": "2026-12-28T23:20:21+00:00",
@@ -1840,6 +1828,18 @@
       "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
       "stage": "runflare_download",
       "percent": 10,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7fa82af39f5552e08dd85438972a5c38:1:runflare_download:11",
+      "time": "2026-12-30T10:45:00+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 11%",
+      "job_id": "7fa82af39f5552e08dd85438972a5c38",
+      "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 11,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4737,18 +4737,18 @@
       "job_id": "7fa82af39f5552e08dd85438972a5c38",
       "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
       "stage": "runflare_download",
-      "percent": 10,
-      "message": "دریافت فایل آماده از GitHub: 10%",
+      "percent": 11,
+      "message": "دریافت فایل آماده از GitHub: 11%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 10,
-          "message": "دریافت فایل آماده از GitHub: 10%",
-          "updated_at": "2026-12-30T10:44:09+00:00"
+          "percent": 11,
+          "message": "دریافت فایل آماده از GitHub: 11%",
+          "updated_at": "2026-12-30T10:45:00+00:00"
         }
       },
-      "updated_at": "2026-12-30T10:44:09+00:00"
+      "updated_at": "2026-12-30T10:45:00+00:00"
     }
   }
 }
