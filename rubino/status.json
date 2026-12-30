@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T13:49:12+00:00",
+  "updated_at": "2026-12-30T13:50:10+00:00",
   "events": [
-    {
-      "id": "progress:3bfde9de1e435267a77572748f0dc18a:1:rubino_upload:90",
-      "time": "2026-12-29T09:19:52+00:00",
-      "type": "progress",
-      "message": "پاسخ API خطا داشت؛ در حال جست‌وجوی انتشار واقعی: InvalidInput: {\"status\": \"INVALID_INPUT\", \"dev_message\": \"Invalid input received. Please check and try again.\"}",
-      "job_id": "3bfde9de1e435267a77572748f0dc18a",
-      "title": "POV: When the Builder Forgets to Build in Time",
-      "stage": "rubino_upload",
-      "percent": 90,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:3bfde9de1e435267a77572748f0dc18a:1:rubino_verify:0",
       "time": "2026-12-29T09:20:06+00:00",
@@ -1812,6 +1800,18 @@
       "job_id": "f6eaea1dd01058a499bb06373b9908d6",
       "title": "بلاک های گرون و ارزون ماینکرفت😂💀 #shorts",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:f6eaea1dd01058a499bb06373b9908d6:1:complete:100",
+      "time": "2026-12-30T13:50:10+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "f6eaea1dd01058a499bb06373b9908d6",
+      "title": "بلاک های گرون و ارزون ماینکرفت😂💀 #shorts",
+      "stage": "complete",
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
@@ -4709,9 +4709,9 @@
     "f6eaea1dd01058a499bb06373b9908d6": {
       "job_id": "f6eaea1dd01058a499bb06373b9908d6",
       "title": "بلاک های گرون و ارزون ماینکرفت😂💀 #shorts",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
@@ -4734,9 +4734,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-30T13:49:12+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-30T13:50:10+00:00"
         }
       },
-      "updated_at": "2026-12-30T13:49:12+00:00"
+      "updated_at": "2026-12-30T13:50:10+00:00"
     }
   }
 }
