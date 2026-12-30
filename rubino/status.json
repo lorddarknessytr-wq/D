@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T10:45:34+00:00",
+  "updated_at": "2026-12-30T10:45:55+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1798499980",
-      "time": "2026-12-28T23:20:36+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-29 02:19 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1798510780,
-      "window_seconds": 10800,
-      "window_limit": 1
-    },
     {
       "id": "df3e40e6eb6040489148e370b0ece0db",
       "time": "2026-12-28T23:22:22+00:00",
@@ -1825,6 +1814,18 @@
       "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
       "stage": "runflare_download",
       "percent": 13,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7fa82af39f5552e08dd85438972a5c38:1:runflare_download:15",
+      "time": "2026-12-30T10:45:55+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 15%",
+      "job_id": "7fa82af39f5552e08dd85438972a5c38",
+      "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 15,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4722,18 +4723,18 @@
       "job_id": "7fa82af39f5552e08dd85438972a5c38",
       "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
       "stage": "runflare_download",
-      "percent": 13,
-      "message": "دریافت فایل آماده از GitHub: 13%",
+      "percent": 15,
+      "message": "دریافت فایل آماده از GitHub: 15%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 13,
-          "message": "دریافت فایل آماده از GitHub: 13%",
-          "updated_at": "2026-12-30T10:45:34+00:00"
+          "percent": 15,
+          "message": "دریافت فایل آماده از GitHub: 15%",
+          "updated_at": "2026-12-30T10:45:55+00:00"
         }
       },
-      "updated_at": "2026-12-30T10:45:34+00:00"
+      "updated_at": "2026-12-30T10:45:55+00:00"
     }
   }
 }
