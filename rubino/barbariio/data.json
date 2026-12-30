@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "barbariio",
-  "updated_at": "2026-12-28T12:34:23+00:00",
+  "updated_at": "2026-12-30T10:38:32+00:00",
   "videos": [
     {
       "youtube_id": "a_ubfDu-kEg",
@@ -442,6 +442,32 @@
       "size_bytes": 49099279,
       "sha256": "64349994c550dd87942a92439c9f4ca17ccfa94ba81b5daf2a3b18d51979df2a",
       "job_id": "aa9f28ebddf455b69fd8390e2630c2ae"
+    },
+    {
+      "youtube_id": "uxnT5odw8fU",
+      "file": "downloads/rubino/barbariio/uxnT5odw8fU.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/uxnT5odw8fU.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/uxnT5odw8fU.mp4",
+      "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
+      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-30T10:38:32+00:00",
+      "upload_date": "20261230",
+      "upload_timestamp": 1798626630,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=uxnT5odw8fU",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 93,
+      "youtube_channel_title": "Barbari",
+      "channel_handle": "@Barbariio",
+      "size_bytes": 62498849,
+      "sha256": "8dc911a24bfe131b61fe6cb98aa355b1d378cd606fd99dde598aa3049f16b0b8",
+      "job_id": "7fa82af39f5552e08dd85438972a5c38"
     }
   ]
 }
