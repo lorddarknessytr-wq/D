@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-30T11:12:17+00:00",
+  "updated_at": "2026-12-30T11:16:24+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -10042,9 +10042,15 @@
       "rubino_page_key": "page:barbariio_yt",
       "updated_at": "2026-12-30T11:12:17+00:00",
       "runflare_attempts": 2,
-      "retry_stage": "runflare_download",
+      "retry_stage": "rubino_preflight",
       "retry_after": 1798629099,
-      "error": "RuntimeError: دریافت فایل ناقص ماند: expected=62498849, received=57898304; فایل برای ادامه نگه داشته شد."
+      "error": "RuntimeError: دریافت فایل ناقص ماند: expected=62498849, received=57898304; فایل برای ادامه نگه داشته شد.",
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/uxnT5odw8fU.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/uxnT5odw8fU.mp4",
+      "sha256": "8dc911a24bfe131b61fe6cb98aa355b1d378cd606fd99dde598aa3049f16b0b8",
+      "size_bytes": 62498849,
+      "quality": 1920
     }
   },
   "channels": {},
