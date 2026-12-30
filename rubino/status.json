@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T11:21:12+00:00",
+  "updated_at": "2026-12-30T11:22:24+00:00",
   "events": [
-    {
-      "id": "progress:042029f870ce5aeb9e03a342cc2d42f2:1:runflare_download:11",
-      "time": "2026-12-29T05:52:55+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 11%",
-      "job_id": "042029f870ce5aeb9e03a342cc2d42f2",
-      "title": "مگس به شدت اعتراض داره!",
-      "stage": "runflare_download",
-      "percent": 11,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:042029f870ce5aeb9e03a342cc2d42f2:1:runflare_download:14",
       "time": "2026-12-29T05:54:25+00:00",
@@ -1812,6 +1800,18 @@
       "job_id": "7fa82af39f5552e08dd85438972a5c38",
       "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
       "stage": "rubino_verify",
+      "percent": 100,
+      "attempt": 2,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7fa82af39f5552e08dd85438972a5c38:2:complete:100",
+      "time": "2026-12-30T11:22:24+00:00",
+      "type": "progress",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+      "job_id": "7fa82af39f5552e08dd85438972a5c38",
+      "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
+      "stage": "complete",
       "percent": 100,
       "attempt": 2,
       "retry_from": "runflare_download"
@@ -4709,9 +4709,9 @@
     "7fa82af39f5552e08dd85438972a5c38": {
       "job_id": "7fa82af39f5552e08dd85438972a5c38",
       "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
-      "stage": "rubino_verify",
+      "stage": "complete",
       "percent": 100,
-      "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
+      "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
       "attempt": 2,
       "retry_from": "runflare_download",
       "stages": {
@@ -4734,9 +4734,14 @@
           "percent": 100,
           "message": "✅ انتشار واقعی در صفحه روبینو تأیید شد؛ انتشار تکراری انجام نمی‌شود.",
           "updated_at": "2026-12-30T11:21:11+00:00"
+        },
+        "complete": {
+          "percent": 100,
+          "message": "✅ انتشار در روبینو کامل شد؛ لینک‌ها ثبت شدند.",
+          "updated_at": "2026-12-30T11:22:24+00:00"
         }
       },
-      "updated_at": "2026-12-30T11:21:11+00:00"
+      "updated_at": "2026-12-30T11:22:24+00:00"
     }
   }
 }
