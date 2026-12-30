@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-30T11:19:59+00:00",
+  "updated_at": "2026-12-30T11:20:41+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -10031,7 +10031,7 @@
       "publish_rejected": true
     },
     "7fa82af39f5552e08dd85438972a5c38": {
-      "status": "publishing",
+      "status": "published",
       "created_at": "2026-12-30T10:39:11+00:00",
       "event_key": "7fa82af39f5552e08dd85438972a5c38",
       "account_id": "cc200492f7",
@@ -10040,7 +10040,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=uxnT5odw8fU",
       "final_caption": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-30T11:17:47+00:00",
+      "updated_at": "2026-12-30T11:20:41+00:00",
       "runflare_attempts": 2,
       "retry_stage": "rubino_preflight",
       "retry_after": 1798629099,
@@ -10091,7 +10091,13 @@
       "reservation_key": "barbariio_yt:uxnT5odw8fU",
       "publish_response_at": "2026-12-30T11:18:44+00:00",
       "verification_last_check_epoch": 1798629599.6640642,
-      "verification_found_by": "profile_feed"
+      "verification_found_by": "profile_feed",
+      "post_id": "6b34e894dcac7b76b3bca333",
+      "rubino_url": "https://rubika.ir/post/zZkKgagbCD",
+      "verified_after_response": true,
+      "verified_at": "2026-12-30T11:20:41+00:00",
+      "verified_item_id": "6b34e894dcac7b76b3bca333",
+      "verification_error": null
     }
   },
   "channels": {},
@@ -12150,6 +12156,21 @@
       "rubino_url": "https://rubika.ir/post/BquCmXMcIz",
       "verified_at": "2026-12-29T06:09:20+00:00",
       "page_key": "page:topplayer_asli"
+    },
+    "cc200492f7:uxnT5odw8fU": {
+      "job_id": "7fa82af39f5552e08dd85438972a5c38",
+      "verified_item_id": "6b34e894dcac7b76b3bca333",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/zZkKgagbCD",
+      "verified_at": "2026-12-30T11:20:41+00:00"
+    },
+    "barbariio_yt:uxnT5odw8fU": {
+      "job_id": "7fa82af39f5552e08dd85438972a5c38",
+      "verified_item_id": "6b34e894dcac7b76b3bca333",
+      "publish_mode": "post",
+      "rubino_url": "https://rubika.ir/post/zZkKgagbCD",
+      "verified_at": "2026-12-30T11:20:41+00:00",
+      "page_key": "page:barbariio_yt"
     }
   },
   "caption_duplicates": {},
@@ -14308,8 +14329,12 @@
       "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
       "caption_hash": "e79cbe20bfd8e462f40015292585fcdd9f65a3046602960aeefa7a3a604d686d",
       "sha256": "8dc911a24bfe131b61fe6cb98aa355b1d378cd606fd99dde598aa3049f16b0b8",
-      "status": "publishing",
-      "updated_at": "2026-12-30T11:17:47+00:00"
+      "status": "published",
+      "updated_at": "2026-12-30T11:20:41+00:00",
+      "verified_item_id": "6b34e894dcac7b76b3bca333",
+      "rubino_url": "https://rubika.ir/post/zZkKgagbCD",
+      "publish_mode": "post",
+      "verified_at": "2026-12-30T11:20:41+00:00"
     }
   },
   "applied_recovery_actions": [
