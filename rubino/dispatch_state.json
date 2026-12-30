@@ -1143,10 +1143,18 @@
       "last_video_timestamp": 1798329600,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1798626934,
+      "last_successful_scan": 1798626944,
       "startup_scan_boot_id": "d5c71e86e5e24e2fb1b3ee42e20ed347",
       "seed_recovery_version": 3,
       "recent_videos": [
+        {
+          "id": "uxnT5odw8fU",
+          "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅#shorts",
+          "upload_date": "",
+          "timestamp": null,
+          "url": "https://www.youtube.com/watch?v=uxnT5odw8fU",
+          "job_id": "7fa82af39f5552e08dd85438972a5c38"
+        },
         {
           "id": "L1WSoi4Il54",
           "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌#shorts",
@@ -1264,5 +1272,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-30T10:35:41+00:00"
+  "updated_at": "2026-12-30T10:35:44+00:00"
 }
