@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T13:43:53+00:00",
+  "updated_at": "2026-12-30T13:44:08+00:00",
   "events": [
-    {
-      "id": "progress:3bfde9de1e435267a77572748f0dc18a:1:runflare_download:34",
-      "time": "2026-12-29T09:14:34+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 34%",
-      "job_id": "3bfde9de1e435267a77572748f0dc18a",
-      "title": "POV: When the Builder Forgets to Build in Time",
-      "stage": "runflare_download",
-      "percent": 34,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:3bfde9de1e435267a77572748f0dc18a:1:runflare_download:46",
       "time": "2026-12-29T09:14:49+00:00",
@@ -1813,6 +1801,18 @@
       "title": "بلاک های گرون و ارزون ماینکرفت😂💀 #shorts",
       "stage": "runflare_download",
       "percent": 92,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:f6eaea1dd01058a499bb06373b9908d6:1:runflare_download:95",
+      "time": "2026-12-30T13:44:08+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 95%",
+      "job_id": "f6eaea1dd01058a499bb06373b9908d6",
+      "title": "بلاک های گرون و ارزون ماینکرفت😂💀 #shorts",
+      "stage": "runflare_download",
+      "percent": 95,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4710,18 +4710,18 @@
       "job_id": "f6eaea1dd01058a499bb06373b9908d6",
       "title": "بلاک های گرون و ارزون ماینکرفت😂💀 #shorts",
       "stage": "runflare_download",
-      "percent": 92,
-      "message": "دریافت فایل آماده از GitHub: 92%",
+      "percent": 95,
+      "message": "دریافت فایل آماده از GitHub: 95%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 92,
-          "message": "دریافت فایل آماده از GitHub: 92%",
-          "updated_at": "2026-12-30T13:43:53+00:00"
+          "percent": 95,
+          "message": "دریافت فایل آماده از GitHub: 95%",
+          "updated_at": "2026-12-30T13:44:08+00:00"
         }
       },
-      "updated_at": "2026-12-30T13:43:53+00:00"
+      "updated_at": "2026-12-30T13:44:08+00:00"
     }
   }
 }
