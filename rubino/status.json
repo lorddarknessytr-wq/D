@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T13:50:10+00:00",
+  "updated_at": "2026-12-30T13:50:25+00:00",
   "events": [
-    {
-      "id": "progress:3bfde9de1e435267a77572748f0dc18a:1:rubino_verify:0",
-      "time": "2026-12-29T09:20:06+00:00",
-      "type": "progress",
-      "message": "در حال تأیید وجود پست/استوری در صفحه روبینو؛ ارسال مجدد غیرفعال است…",
-      "job_id": "3bfde9de1e435267a77572748f0dc18a",
-      "title": "POV: When the Builder Forgets to Build in Time",
-      "stage": "rubino_verify",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:3bfde9de1e435267a77572748f0dc18a:1:rubino_verify:22",
       "time": "2026-12-29T09:20:46+00:00",
@@ -1815,6 +1803,33 @@
       "percent": 100,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "c89a528eaac8582a9a0ac501b549129b",
+      "time": "2026-12-30T13:50:25+00:00",
+      "type": "uploaded",
+      "message": "✅ انتشار در روبینو با شناسهٔ تأییدشدهٔ 6b350b5e2df66230bfc9748e قطعی شد. سهم این صفحه: 1/1 در 2 ساعت؛ باقی‌مانده: 0.",
+      "title": "بلاک های گرون و ارزون ماینکرفت😂💀 #shorts",
+      "rubino": "@barbariio_yt",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/vDLxfPU83UM.mp4",
+      "rubino_url": "https://rubika.ir/post/UwamSHVlPE",
+      "date": "2026-12-30T13:49:21+00:00",
+      "youtube_url": "https://www.youtube.com/watch?v=vDLxfPU83UM",
+      "quality": 1920,
+      "channel": "",
+      "publish_mode": "post",
+      "story_id": "",
+      "post_id": "6b350b5e2df66230bfc9748e",
+      "youtube_id": "vDLxfPU83UM",
+      "account_id": "cc200492f7",
+      "page_key": "page:barbariio_yt",
+      "successful_uploads_6h": 1,
+      "remaining_uploads_6h": 0,
+      "next_upload_slot_at": 1798645783,
+      "verification_status": "confirmed",
+      "verified_item_id": "6b350b5e2df66230bfc9748e",
+      "verification_method": "profile_feed",
+      "job_id": "f6eaea1dd01058a499bb06373b9908d6"
     }
   ],
   "progress": {
