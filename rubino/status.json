@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T11:17:38+00:00",
+  "updated_at": "2026-12-30T11:18:15+00:00",
   "events": [
-    {
-      "id": "cbf321bc346c4e678d1daa69647883fc",
-      "time": "2026-12-29T02:51:20+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: 1/1 انتشار موفق در 3 ساعت اخیر؛ سهمیهٔ بعدی پس از 2026-12-29 05:48 UTC آزاد می‌شود. صفحات دیگر متوقف نیستند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1798523338,
-      "successful_uploads": 1,
-      "remaining_uploads": 0,
-      "window_limit": 1,
-      "window_seconds": 10800
-    },
     {
       "id": "quota-resumed-page:topplayer_asli-1798523382",
       "time": "2026-12-29T05:49:48+00:00",
@@ -1810,6 +1797,18 @@
       "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
       "stage": "rubino_preflight",
       "percent": 100,
+      "attempt": 2,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7fa82af39f5552e08dd85438972a5c38:2:rubino_upload:0",
+      "time": "2026-12-30T11:18:15+00:00",
+      "type": "progress",
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "job_id": "7fa82af39f5552e08dd85438972a5c38",
+      "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
+      "stage": "rubino_upload",
+      "percent": 0,
       "attempt": 2,
       "retry_from": "runflare_download"
     }
@@ -4706,9 +4705,9 @@
     "7fa82af39f5552e08dd85438972a5c38": {
       "job_id": "7fa82af39f5552e08dd85438972a5c38",
       "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
+      "stage": "rubino_upload",
+      "percent": 0,
+      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
       "attempt": 2,
       "retry_from": "runflare_download",
       "stages": {
@@ -4721,9 +4720,14 @@
           "percent": 100,
           "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
           "updated_at": "2026-12-30T11:17:38+00:00"
+        },
+        "rubino_upload": {
+          "percent": 0,
+          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+          "updated_at": "2026-12-30T11:18:15+00:00"
         }
       },
-      "updated_at": "2026-12-30T11:17:38+00:00"
+      "updated_at": "2026-12-30T11:18:15+00:00"
     }
   }
 }
