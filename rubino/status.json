@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T11:10:18+00:00",
+  "updated_at": "2026-12-30T11:10:50+00:00",
   "events": [
-    {
-      "id": "progress:61d394cfb72a50a7bf910a34e93c9a85:1:rubino_preflight:0",
-      "time": "2026-12-29T02:44:54+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "61d394cfb72a50a7bf910a34e93c9a85",
-      "title": "مگس نابغه شده!!",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:61d394cfb72a50a7bf910a34e93c9a85:1:rubino_preflight:40",
       "time": "2026-12-29T02:45:15+00:00",
@@ -1829,6 +1817,18 @@
       "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
       "stage": "runflare_download",
       "percent": 90,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7fa82af39f5552e08dd85438972a5c38:1:runflare_download:92",
+      "time": "2026-12-30T11:10:50+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 92%",
+      "job_id": "7fa82af39f5552e08dd85438972a5c38",
+      "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 92,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4726,18 +4726,18 @@
       "job_id": "7fa82af39f5552e08dd85438972a5c38",
       "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
       "stage": "runflare_download",
-      "percent": 90,
-      "message": "دریافت فایل آماده از GitHub: 90%",
+      "percent": 92,
+      "message": "دریافت فایل آماده از GitHub: 92%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 90,
-          "message": "دریافت فایل آماده از GitHub: 90%",
-          "updated_at": "2026-12-30T11:10:17+00:00"
+          "percent": 92,
+          "message": "دریافت فایل آماده از GitHub: 92%",
+          "updated_at": "2026-12-30T11:10:50+00:00"
         }
       },
-      "updated_at": "2026-12-30T11:10:17+00:00"
+      "updated_at": "2026-12-30T11:10:50+00:00"
     }
   }
 }
