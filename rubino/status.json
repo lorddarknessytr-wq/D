@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T11:18:15+00:00",
+  "updated_at": "2026-12-30T11:19:30+00:00",
   "events": [
-    {
-      "id": "quota-resumed-page:topplayer_asli-1798523382",
-      "time": "2026-12-29T05:49:48+00:00",
-      "type": "resumed",
-      "message": "✅ ظرفیت انتشار صفحهٔ @topplayer_asli آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli"
-    },
     {
       "id": "progress:042029f870ce5aeb9e03a342cc2d42f2:1:runflare_download:0",
       "time": "2026-12-29T05:50:47+00:00",
@@ -1809,6 +1801,18 @@
       "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
       "stage": "rubino_upload",
       "percent": 0,
+      "attempt": 2,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7fa82af39f5552e08dd85438972a5c38:2:rubino_upload:100",
+      "time": "2026-12-30T11:19:30+00:00",
+      "type": "progress",
+      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+      "job_id": "7fa82af39f5552e08dd85438972a5c38",
+      "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
+      "stage": "rubino_upload",
+      "percent": 100,
       "attempt": 2,
       "retry_from": "runflare_download"
     }
@@ -4706,8 +4710,8 @@
       "job_id": "7fa82af39f5552e08dd85438972a5c38",
       "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
       "stage": "rubino_upload",
-      "percent": 0,
-      "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
+      "percent": 100,
+      "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
       "attempt": 2,
       "retry_from": "runflare_download",
       "stages": {
@@ -4722,12 +4726,12 @@
           "updated_at": "2026-12-30T11:17:38+00:00"
         },
         "rubino_upload": {
-          "percent": 0,
-          "message": "در حال ارسال ویدیو به روبینو؛ منتظر پاسخ سرویس هستیم…",
-          "updated_at": "2026-12-30T11:18:15+00:00"
+          "percent": 100,
+          "message": "✅ پاسخ ارسال دریافت شد؛ در حال بررسی نهایی خود صفحه روبینو…",
+          "updated_at": "2026-12-30T11:19:30+00:00"
         }
       },
-      "updated_at": "2026-12-30T11:18:15+00:00"
+      "updated_at": "2026-12-30T11:19:30+00:00"
     }
   }
 }
