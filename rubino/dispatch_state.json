@@ -1143,18 +1143,10 @@
       "last_video_timestamp": 1798329600,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1798621413,
+      "last_successful_scan": 1798621418,
       "startup_scan_boot_id": "d5c71e86e5e24e2fb1b3ee42e20ed347",
       "seed_recovery_version": 3,
       "recent_videos": [
-        {
-          "id": "jak1aTBtWww",
-          "title": "ماینکرفت ولی ماب ها درامد دارن😂💵#shorts",
-          "upload_date": "",
-          "timestamp": null,
-          "url": "https://www.youtube.com/watch?v=jak1aTBtWww",
-          "job_id": "3e3e78dbe88f586eba52321142fbf5a5"
-        },
         {
           "id": "L1WSoi4Il54",
           "title": "ماینکرفت ولی من باید رنگ هارو حذف کنم😂❌#shorts",
@@ -1272,5 +1264,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-30T09:03:37+00:00"
+  "updated_at": "2026-12-30T09:03:38+00:00"
 }
