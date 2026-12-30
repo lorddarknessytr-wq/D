@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T11:22:42+00:00",
+  "updated_at": "2026-12-30T11:23:02+00:00",
   "events": [
-    {
-      "id": "progress:042029f870ce5aeb9e03a342cc2d42f2:1:runflare_download:18",
-      "time": "2026-12-29T05:54:45+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 18%",
-      "job_id": "042029f870ce5aeb9e03a342cc2d42f2",
-      "title": "مگس به شدت اعتراض داره!",
-      "stage": "runflare_download",
-      "percent": 18,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:042029f870ce5aeb9e03a342cc2d42f2:1:runflare_download:22",
       "time": "2026-12-29T05:55:22+00:00",
@@ -1830,6 +1818,17 @@
       "verified_item_id": "6b34e894dcac7b76b3bca333",
       "verification_method": "profile_feed",
       "job_id": "7fa82af39f5552e08dd85438972a5c38"
+    },
+    {
+      "id": "quota-paused-page:barbariio_yt-1798629702",
+      "time": "2026-12-30T11:23:02+00:00",
+      "type": "paused",
+      "message": "⏸️ صفحهٔ @barbariio_yt: سقف 1/1 انتشار موفق در 2 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-30 13:21 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
+      "rubino": "@barbariio_yt",
+      "page_key": "page:barbariio_yt",
+      "pause_until": 1798636902,
+      "window_seconds": 7200,
+      "window_limit": 1
     }
   ],
   "progress": {
