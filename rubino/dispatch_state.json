@@ -1143,10 +1143,18 @@
       "last_video_timestamp": 1798329600,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1798629019,
+      "last_successful_scan": 1798629029,
       "startup_scan_boot_id": "2a6e01e6412a4910b928559d0c6fbe9b",
       "seed_recovery_version": 3,
       "recent_videos": [
+        {
+          "id": "vDLxfPU83UM",
+          "title": "بلاک های گرون و ارزون ماینکرفت😂💀#shorts",
+          "upload_date": "",
+          "timestamp": null,
+          "url": "https://www.youtube.com/watch?v=vDLxfPU83UM",
+          "job_id": "f6eaea1dd01058a499bb06373b9908d6"
+        },
         {
           "id": "uxnT5odw8fU",
           "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅#shorts",
@@ -1272,5 +1280,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2026-12-30T11:10:27+00:00"
+  "updated_at": "2026-12-30T11:10:29+00:00"
 }
