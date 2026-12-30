@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T13:40:54+00:00",
+  "updated_at": "2026-12-30T13:41:37+00:00",
   "events": [
-    {
-      "id": "quota-paused-page:topplayer_asli-1798524618",
-      "time": "2026-12-29T06:11:14+00:00",
-      "type": "paused",
-      "message": "⏸️ صفحهٔ @topplayer_asli: سقف 1/1 انتشار موفق در 3 ساعت تکمیل شد. ادامهٔ خودکار پس از 2026-12-29 09:10 UTC؛ سایر صفحه‌ها ادامه می‌دهند.",
-      "rubino": "@topplayer_asli",
-      "page_key": "page:topplayer_asli",
-      "pause_until": 1798535418,
-      "window_seconds": 10800,
-      "window_limit": 1
-    },
     {
       "id": "f778be6e3f3346c19383247152e4dfe6",
       "time": "2026-12-29T06:12:38+00:00",
@@ -1809,6 +1798,18 @@
       "title": "بلاک های گرون و ارزون ماینکرفت😂💀 #shorts",
       "stage": "runflare_download",
       "percent": 77,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:f6eaea1dd01058a499bb06373b9908d6:1:runflare_download:79",
+      "time": "2026-12-30T13:41:37+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 79%",
+      "job_id": "f6eaea1dd01058a499bb06373b9908d6",
+      "title": "بلاک های گرون و ارزون ماینکرفت😂💀 #shorts",
+      "stage": "runflare_download",
+      "percent": 79,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4706,18 +4707,18 @@
       "job_id": "f6eaea1dd01058a499bb06373b9908d6",
       "title": "بلاک های گرون و ارزون ماینکرفت😂💀 #shorts",
       "stage": "runflare_download",
-      "percent": 77,
-      "message": "دریافت فایل آماده از GitHub: 77%",
+      "percent": 79,
+      "message": "دریافت فایل آماده از GitHub: 79%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 77,
-          "message": "دریافت فایل آماده از GitHub: 77%",
-          "updated_at": "2026-12-30T13:40:54+00:00"
+          "percent": 79,
+          "message": "دریافت فایل آماده از GitHub: 79%",
+          "updated_at": "2026-12-30T13:41:37+00:00"
         }
       },
-      "updated_at": "2026-12-30T13:40:54+00:00"
+      "updated_at": "2026-12-30T13:41:37+00:00"
     }
   }
 }
