@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T11:10:50+00:00",
+  "updated_at": "2026-12-30T11:11:38+00:00",
   "events": [
-    {
-      "id": "progress:61d394cfb72a50a7bf910a34e93c9a85:1:rubino_preflight:40",
-      "time": "2026-12-29T02:45:15+00:00",
-      "type": "progress",
-      "message": "✅ مشخصات و کاور آماده شد؛ در حال ثبت وضعیت فعلی صفحه…",
-      "job_id": "61d394cfb72a50a7bf910a34e93c9a85",
-      "title": "مگس نابغه شده!!",
-      "stage": "rubino_preflight",
-      "percent": 40,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:61d394cfb72a50a7bf910a34e93c9a85:1:rubino_preflight:100",
       "time": "2026-12-29T02:45:31+00:00",
@@ -1831,6 +1819,13 @@
       "percent": 92,
       "attempt": 1,
       "retry_from": "runflare_download"
+    },
+    {
+      "id": "2fb50c33cee94411b17a1d3dbd14544f",
+      "time": "2026-12-30T11:11:38+00:00",
+      "type": "warning",
+      "message": "دریافت فایل آماده موقتاً ناموفق بود؛ تلاش بعدی حدود 30 ثانیه دیگر انجام می‌شود (1/3): RuntimeError: دریافت فایل ناقص ماند: expected=62498849, received=57898304; فایل برای ادامه نگه داشته شد.",
+      "job_id": "7fa82af39f5552e08dd85438972a5c38"
     }
   ],
   "progress": {
