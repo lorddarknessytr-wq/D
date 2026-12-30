@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T10:50:12+00:00",
+  "updated_at": "2026-12-30T10:50:28+00:00",
   "events": [
-    {
-      "id": "progress:61d394cfb72a50a7bf910a34e93c9a85:1:runflare_download:14",
-      "time": "2026-12-29T02:25:37+00:00",
-      "type": "progress",
-      "message": "دریافت فایل آماده از GitHub: 14%",
-      "job_id": "61d394cfb72a50a7bf910a34e93c9a85",
-      "title": "مگس نابغه شده!!",
-      "stage": "runflare_download",
-      "percent": 14,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:61d394cfb72a50a7bf910a34e93c9a85:1:runflare_download:17",
       "time": "2026-12-29T02:26:28+00:00",
@@ -1829,6 +1817,18 @@
       "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
       "stage": "runflare_download",
       "percent": 28,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7fa82af39f5552e08dd85438972a5c38:1:runflare_download:30",
+      "time": "2026-12-30T10:50:28+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 30%",
+      "job_id": "7fa82af39f5552e08dd85438972a5c38",
+      "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 30,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4726,18 +4726,18 @@
       "job_id": "7fa82af39f5552e08dd85438972a5c38",
       "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
       "stage": "runflare_download",
-      "percent": 28,
-      "message": "دریافت فایل آماده از GitHub: 28%",
+      "percent": 30,
+      "message": "دریافت فایل آماده از GitHub: 30%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 28,
-          "message": "دریافت فایل آماده از GitHub: 28%",
-          "updated_at": "2026-12-30T10:50:12+00:00"
+          "percent": 30,
+          "message": "دریافت فایل آماده از GitHub: 30%",
+          "updated_at": "2026-12-30T10:50:28+00:00"
         }
       },
-      "updated_at": "2026-12-30T10:50:12+00:00"
+      "updated_at": "2026-12-30T10:50:28+00:00"
     }
   }
 }
