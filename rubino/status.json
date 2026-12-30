@@ -1,23 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T13:50:40+00:00",
+  "updated_at": "2026-12-30T15:49:59+00:00",
   "events": [
-    {
-      "id": "3739103f2a254e6ba685864d1c0ac99b",
-      "time": "2026-12-29T09:21:24+00:00",
-      "type": "error",
-      "message": "❌ روبینو درخواست انتشار «POV: When the Builder Forgets to Build in Time» را صریحاً رد کرد (InvalidInput). هیچ انتشار تأییدشده‌ای پیدا نشد؛ برای اصلاح مشخصات، مورد را بررسی کن.",
-      "title": "POV: When the Builder Forgets to Build in Time",
-      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/toplayer/UInB1MCEktE.mp4",
-      "youtube_url": "https://www.youtube.com/watch?v=UInB1MCEktE",
-      "rubino": "@topplayer_asli",
-      "publish_mode": "post",
-      "job_id": "3bfde9de1e435267a77572748f0dc18a",
-      "youtube_id": "UInB1MCEktE",
-      "verification_status": "rejected",
-      "returned_id_is_verified": false,
-      "retry_blocked": false
-    },
     {
       "id": "progress:3bfde9de1e435267a77572748f0dc18a:1:failed:100",
       "time": "2026-12-29T09:21:59+00:00",
@@ -1829,6 +1813,14 @@
       "pause_until": 1798645783,
       "window_seconds": 7200,
       "window_limit": 1
+    },
+    {
+      "id": "quota-resumed-page:barbariio_yt-1798645792",
+      "time": "2026-12-30T15:49:59+00:00",
+      "type": "resumed",
+      "message": "✅ ظرفیت انتشار صفحهٔ @barbariio_yt آزاد شد؛ پردازش ویدیوهای بعدی این صفحه ادامه پیدا می‌کند.",
+      "rubino": "@barbariio_yt",
+      "page_key": "page:barbariio_yt"
     }
   ],
   "progress": {
