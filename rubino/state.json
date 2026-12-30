@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-30T11:11:09+00:00",
+  "updated_at": "2026-12-30T11:12:17+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -10031,7 +10031,7 @@
       "publish_rejected": true
     },
     "7fa82af39f5552e08dd85438972a5c38": {
-      "status": "queued",
+      "status": "downloading",
       "created_at": "2026-12-30T10:39:11+00:00",
       "event_key": "7fa82af39f5552e08dd85438972a5c38",
       "account_id": "cc200492f7",
@@ -10040,8 +10040,8 @@
       "youtube_url": "https://www.youtube.com/watch?v=uxnT5odw8fU",
       "final_caption": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-30T11:11:09+00:00",
-      "runflare_attempts": 1,
+      "updated_at": "2026-12-30T11:12:17+00:00",
+      "runflare_attempts": 2,
       "retry_stage": "runflare_download",
       "retry_after": 1798629099,
       "error": "RuntimeError: دریافت فایل ناقص ماند: expected=62498849, received=57898304; فایل برای ادامه نگه داشته شد."
