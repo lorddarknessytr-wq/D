@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T14:08:10+00:00",
+  "updated_at": "2026-12-30T10:35:40+00:00",
   "global": {
     "preferred_quality": 1920,
     "batch_limit": 8,
@@ -5689,6 +5689,25 @@
       "created_at": "2026-12-29T10:37:57+00:00",
       "prepare_attempts": 8,
       "prepare_error": "DownloadError: ERROR: [youtube] jak1aTBtWww: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
+    },
+    {
+      "id": "7fa82af39f5552e08dd85438972a5c38",
+      "attempt": 1,
+      "type": "upload_video",
+      "source": "youtube_channel",
+      "status": "queued",
+      "account_id": "cc200492f7",
+      "youtube_url": "https://www.youtube.com/watch?v=uxnT5odw8fU",
+      "youtube_id": "uxnT5odw8fU",
+      "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅#shorts",
+      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "channel_slug": "barbariio",
+      "channel_handle": "@Barbariio",
+      "quality": 1920,
+      "post_format": "Reels",
+      "publish_mode": "post",
+      "upload_date": "",
+      "created_at": "2026-12-30T10:35:40+00:00"
     }
   ],
   "resume_token": "d42c1dbad6464646b4ff850e3ba585f2",
