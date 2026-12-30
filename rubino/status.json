@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T10:39:41+00:00",
+  "updated_at": "2026-12-30T10:40:18+00:00",
   "events": [
-    {
-      "id": "progress:9755a9ec0c975495bafbbd078697190a:1:rubino_preflight:100",
-      "time": "2026-12-28T23:16:16+00:00",
-      "type": "progress",
-      "message": "✅ snapshot صفحه ذخیره شد؛ آمادهٔ ارسال امن هستیم.",
-      "job_id": "9755a9ec0c975495bafbbd078697190a",
-      "title": "مگس کارش تمومه!",
-      "stage": "rubino_preflight",
-      "percent": 100,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:9755a9ec0c975495bafbbd078697190a:1:rubino_upload:0",
       "time": "2026-12-28T23:16:51+00:00",
@@ -1840,6 +1828,18 @@
       "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
       "stage": "runflare_download",
       "percent": 0,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:7fa82af39f5552e08dd85438972a5c38:1:runflare_download:1",
+      "time": "2026-12-30T10:40:18+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 1%",
+      "job_id": "7fa82af39f5552e08dd85438972a5c38",
+      "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
+      "stage": "runflare_download",
+      "percent": 1,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4737,18 +4737,18 @@
       "job_id": "7fa82af39f5552e08dd85438972a5c38",
       "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
       "stage": "runflare_download",
-      "percent": 0,
-      "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
+      "percent": 1,
+      "message": "دریافت فایل آماده از GitHub: 1%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 0,
-          "message": "در حال دریافت/ادامهٔ فایل آماده از GitHub در Runflare…",
-          "updated_at": "2026-12-30T10:39:41+00:00"
+          "percent": 1,
+          "message": "دریافت فایل آماده از GitHub: 1%",
+          "updated_at": "2026-12-30T10:40:18+00:00"
         }
       },
-      "updated_at": "2026-12-30T10:39:41+00:00"
+      "updated_at": "2026-12-30T10:40:18+00:00"
     }
   }
 }
