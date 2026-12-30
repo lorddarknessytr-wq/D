@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-30T13:22:50+00:00",
+  "updated_at": "2026-12-30T13:45:03+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -10113,7 +10113,14 @@
       "final_caption": "بلاک های گرون و ارزون ماینکرفت😂💀 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
       "updated_at": "2026-12-30T13:22:50+00:00",
-      "runflare_attempts": 1
+      "runflare_attempts": 1,
+      "download_attempts": 1,
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/vDLxfPU83UM.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/vDLxfPU83UM.mp4",
+      "sha256": "af8ee93c00814013bbda1c7faa9178565598360c2db18b8482b00857f69d6ffd",
+      "size_bytes": 40728018,
+      "quality": 1920,
+      "retry_stage": "rubino_preflight"
     }
   },
   "channels": {},
