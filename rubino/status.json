@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T13:35:25+00:00",
+  "updated_at": "2026-12-30T13:36:09+00:00",
   "events": [
-    {
-      "id": "progress:042029f870ce5aeb9e03a342cc2d42f2:1:rubino_preflight:0",
-      "time": "2026-12-29T06:06:15+00:00",
-      "type": "progress",
-      "message": "در حال بررسی مشخصات ویدیوی آماده و صفحه روبینو…",
-      "job_id": "042029f870ce5aeb9e03a342cc2d42f2",
-      "title": "مگس به شدت اعتراض داره!",
-      "stage": "rubino_preflight",
-      "percent": 0,
-      "attempt": 1,
-      "retry_from": "runflare_download"
-    },
     {
       "id": "progress:042029f870ce5aeb9e03a342cc2d42f2:1:rubino_preflight:40",
       "time": "2026-12-29T06:06:37+00:00",
@@ -1824,6 +1812,18 @@
       "title": "بلاک های گرون و ارزون ماینکرفت😂💀 #shorts",
       "stage": "runflare_download",
       "percent": 51,
+      "attempt": 1,
+      "retry_from": "runflare_download"
+    },
+    {
+      "id": "progress:f6eaea1dd01058a499bb06373b9908d6:1:runflare_download:54",
+      "time": "2026-12-30T13:36:09+00:00",
+      "type": "progress",
+      "message": "دریافت فایل آماده از GitHub: 54%",
+      "job_id": "f6eaea1dd01058a499bb06373b9908d6",
+      "title": "بلاک های گرون و ارزون ماینکرفت😂💀 #shorts",
+      "stage": "runflare_download",
+      "percent": 54,
       "attempt": 1,
       "retry_from": "runflare_download"
     }
@@ -4721,18 +4721,18 @@
       "job_id": "f6eaea1dd01058a499bb06373b9908d6",
       "title": "بلاک های گرون و ارزون ماینکرفت😂💀 #shorts",
       "stage": "runflare_download",
-      "percent": 51,
-      "message": "دریافت فایل آماده از GitHub: 51%",
+      "percent": 54,
+      "message": "دریافت فایل آماده از GitHub: 54%",
       "attempt": 1,
       "retry_from": "runflare_download",
       "stages": {
         "runflare_download": {
-          "percent": 51,
-          "message": "دریافت فایل آماده از GitHub: 51%",
-          "updated_at": "2026-12-30T13:35:25+00:00"
+          "percent": 54,
+          "message": "دریافت فایل آماده از GitHub: 54%",
+          "updated_at": "2026-12-30T13:36:09+00:00"
         }
       },
-      "updated_at": "2026-12-30T13:35:25+00:00"
+      "updated_at": "2026-12-30T13:36:09+00:00"
     }
   }
 }
