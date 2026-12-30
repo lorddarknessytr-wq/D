@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "barbariio",
-  "updated_at": "2026-12-30T10:38:32+00:00",
+  "updated_at": "2026-12-30T11:22:50+00:00",
   "videos": [
     {
       "youtube_id": "a_ubfDu-kEg",
@@ -468,6 +468,32 @@
       "size_bytes": 62498849,
       "sha256": "8dc911a24bfe131b61fe6cb98aa355b1d378cd606fd99dde598aa3049f16b0b8",
       "job_id": "7fa82af39f5552e08dd85438972a5c38"
+    },
+    {
+      "youtube_id": "vDLxfPU83UM",
+      "file": "downloads/rubino/barbariio/vDLxfPU83UM.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/vDLxfPU83UM.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/vDLxfPU83UM.mp4",
+      "title": "بلاک های گرون و ارزون ماینکرفت😂💀 #shorts",
+      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "بلاک های گرون و ارزون ماینکرفت😂💀 #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2026-12-30T11:22:50+00:00",
+      "upload_date": "20261230",
+      "upload_timestamp": 1798628436,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=vDLxfPU83UM",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 65,
+      "youtube_channel_title": "Barbari",
+      "channel_handle": "@Barbariio",
+      "size_bytes": 40728018,
+      "sha256": "af8ee93c00814013bbda1c7faa9178565598360c2db18b8482b00857f69d6ffd",
+      "job_id": "f6eaea1dd01058a499bb06373b9908d6"
     }
   ]
 }
