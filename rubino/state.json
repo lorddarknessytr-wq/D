@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-30T11:16:24+00:00",
+  "updated_at": "2026-12-30T11:17:47+00:00",
   "paused": false,
   "pause_reason": null,
   "batch_count": 0,
@@ -10031,7 +10031,7 @@
       "publish_rejected": true
     },
     "7fa82af39f5552e08dd85438972a5c38": {
-      "status": "downloading",
+      "status": "publishing",
       "created_at": "2026-12-30T10:39:11+00:00",
       "event_key": "7fa82af39f5552e08dd85438972a5c38",
       "account_id": "cc200492f7",
@@ -10040,7 +10040,7 @@
       "youtube_url": "https://www.youtube.com/watch?v=uxnT5odw8fU",
       "final_caption": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
       "rubino_page_key": "page:barbariio_yt",
-      "updated_at": "2026-12-30T11:12:17+00:00",
+      "updated_at": "2026-12-30T11:17:47+00:00",
       "runflare_attempts": 2,
       "retry_stage": "rubino_preflight",
       "retry_after": 1798629099,
@@ -10050,7 +10050,45 @@
       "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/uxnT5odw8fU.mp4",
       "sha256": "8dc911a24bfe131b61fe6cb98aa355b1d378cd606fd99dde598aa3049f16b0b8",
       "size_bytes": 62498849,
-      "quality": 1920
+      "quality": 1920,
+      "caption": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "profile_username": "@barbariio_yt",
+      "profile_id": "68374e473b775064471b1d08",
+      "preflight_post_ids": [
+        "68374e473b775064471b1d08",
+        "6b15bca2f176cdfbb293ae4d",
+        "6b17a2400bb5a2614305ad42",
+        "6b18f751ee9aef09194740f7",
+        "6b1ac0cbd965cb04bf9e0f49",
+        "6b1dcf1d02e20af2a9b974a9",
+        "6b1dcfe561c99ae2a1c4652d",
+        "6b1dd0020f35f2f97dcab369",
+        "6b1ff11064ace4117ee30bd7",
+        "6b213b9da56e228b29a82476",
+        "6b21af91f912ff0521a1fb46",
+        "6b21b72890c5ce3e2070ee7e",
+        "6b28ab5d544a892edf6b80dc",
+        "6b28acdd1f9d36818b6b7ec4",
+        "6b28aea545fc5c59f26b7ebd",
+        "6b28b1b68cd791f6976b7d85",
+        "6b28b3691f9d36818b6b7ecc",
+        "6b2903cce4aa8a2a9d6b855d",
+        "6b292408544a892edf6b8301",
+        "6b303e313665701b35c7ede0",
+        "6b31059a3665701b35f53d42",
+        "6b3126bc00950ba8cca4e67b",
+        "6b314cf59653a79d49b76a67",
+        "6b316c28e9165f70e1bc8571",
+        "6b32688a218ebf32d9889cca"
+      ],
+      "preflight_story_ids": [],
+      "publish_started_at": "2026-12-30T11:17:47+00:00",
+      "publish_started_epoch": 1798629467.8020098,
+      "verification_checks": 0,
+      "verification_last_check": null,
+      "preflight_completed_at": "2026-12-30T11:17:47+00:00",
+      "reservation_key": "barbariio_yt:uxnT5odw8fU"
     }
   },
   "channels": {},
@@ -14258,6 +14296,17 @@
       "rubino_url": "https://rubika.ir/post/BquCmXMcIz",
       "publish_mode": "post",
       "verified_at": "2026-12-29T06:09:20+00:00"
+    },
+    "barbariio_yt:uxnT5odw8fU": {
+      "job_id": "7fa82af39f5552e08dd85438972a5c38",
+      "account_id": "cc200492f7",
+      "profile_username": "@barbariio_yt",
+      "youtube_id": "uxnT5odw8fU",
+      "title": "ماینکرفت ولی اسم هر آیتم رو بیارم ظاهر میشه😂✅ #shorts",
+      "caption_hash": "e79cbe20bfd8e462f40015292585fcdd9f65a3046602960aeefa7a3a604d686d",
+      "sha256": "8dc911a24bfe131b61fe6cb98aa355b1d378cd606fd99dde598aa3049f16b0b8",
+      "status": "publishing",
+      "updated_at": "2026-12-30T11:17:47+00:00"
     }
   },
   "applied_recovery_actions": [
