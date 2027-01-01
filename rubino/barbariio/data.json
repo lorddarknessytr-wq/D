@@ -1,7 +1,7 @@
 {
   "version": 1,
   "youtube_channel": "barbariio",
-  "updated_at": "2026-12-30T11:22:50+00:00",
+  "updated_at": "2027-01-01T10:45:08+00:00",
   "videos": [
     {
       "youtube_id": "a_ubfDu-kEg",
@@ -494,6 +494,32 @@
       "size_bytes": 40728018,
       "sha256": "af8ee93c00814013bbda1c7faa9178565598360c2db18b8482b00857f69d6ffd",
       "job_id": "f6eaea1dd01058a499bb06373b9908d6"
+    },
+    {
+      "youtube_id": "RhHKt3F66KY",
+      "file": "downloads/rubino/barbariio/RhHKt3F66KY.mp4",
+      "file_url": "https://raw.githubusercontent.com/lorddarknessytr-wq/D/main/downloads/rubino/barbariio/RhHKt3F66KY.mp4",
+      "github_url": "https://github.com/lorddarknessytr-wq/D/blob/main/downloads/rubino/barbariio/RhHKt3F66KY.mp4",
+      "title": "ماینکرفت ولی من اعضای بدنم رو از دست میدم😂❌ #shorts",
+      "caption": "#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "final_caption": "ماینکرفت ولی من اعضای بدنم رو از دست میدم😂❌ #shorts\n\n#بربری #ماینکرافت #ماینکرفت #یوتیوب #یوتیوبر #ماین_کرافت #ماین_کرفت",
+      "publish_mode": "post",
+      "post_format": "Reels",
+      "date": "2027-01-01T10:45:08+00:00",
+      "upload_date": "20270101",
+      "upload_timestamp": 1798799424,
+      "description": "",
+      "youtube_url": "https://www.youtube.com/watch?v=RhHKt3F66KY",
+      "quality": 1920,
+      "requested_quality": 1920,
+      "video_width": 1080,
+      "video_height": 1920,
+      "video_duration": 70,
+      "youtube_channel_title": "Barbari",
+      "channel_handle": "@Barbariio",
+      "size_bytes": 44452470,
+      "sha256": "91b1f65f02e04ce1f015a1dbc81b2bee5e0fe25e84c042ff7c4717ec54a675d9",
+      "job_id": "bde9dda31f5c5b90a3c02d9a451ce3b4"
     }
   ]
 }
