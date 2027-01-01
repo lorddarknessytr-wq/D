@@ -1143,10 +1143,18 @@
       "last_video_timestamp": 1798329600,
       "needs_manual_recovery": false,
       "last_error": null,
-      "last_successful_scan": 1798800235,
+      "last_successful_scan": 1798800244,
       "startup_scan_boot_id": "1649f481df4844a2a24fdc4fb3506031",
       "seed_recovery_version": 3,
       "recent_videos": [
+        {
+          "id": "RhHKt3F66KY",
+          "title": "ماینکرفت ولی من اعضای بدنم رو از دست میدم😂❌#shorts",
+          "upload_date": "",
+          "timestamp": null,
+          "url": "https://www.youtube.com/watch?v=RhHKt3F66KY",
+          "job_id": "bde9dda31f5c5b90a3c02d9a451ce3b4"
+        },
         {
           "id": "vDLxfPU83UM",
           "title": "بلاک های گرون و ارزون ماینکرفت😂💀#shorts",
@@ -1280,5 +1288,5 @@
       "last_channel_rescan_token": "d42c1dbad6464646b4ff850e3ba585f2"
     }
   },
-  "updated_at": "2027-01-01T10:44:03+00:00"
+  "updated_at": "2027-01-01T10:44:04+00:00"
 }
